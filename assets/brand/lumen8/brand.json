@@ -1,0 +1,95 @@
+{
+  "name": "Lumen8",
+  "logo_name": "LUMEN8",
+  "naming": {
+    "running_text": "Lumen8",
+    "logo_and_caps_labels": "LUMEN8",
+    "domain": "lumen8.ai",
+    "never": ["Lumen 8", "Lumen-8", "LumenEight", "Lumeneight", "L8 (internal ticket prefix only)", "LUMEN8 inside a sentence"],
+    "retired_names_never_used": ["Ampowr", "AmpiTOWER", "Helioflux"],
+    "sister_brands_not_mixed_in": ["HelioAtlas", "HelioField", "AgrosIQ", "dBCAD"]
+  },
+  "descriptor": "Sustainable development platform",
+  "line": "Infrastructure for a sustainable world.",
+  "concept": "The existing 3D LUMEN8 logo: white panelled, textured letters with a 3D '8', plus SUSTAINABLE DEVELOPMENT set below. The 3D raster is the primary logo; the flat traces are for print and one-colour use only.",
+  "colors": {
+    "bg": { "hex": "#04060C", "role": "Primary ground: site, app, social, icons" },
+    "bg_2": { "hex": "#070B14", "role": "Raised sections on the ground" },
+    "bg_3": { "hex": "#0B1020", "role": "Panels and cards" },
+    "ink": { "hex": "#EAF0F8", "role": "Main text on dark" },
+    "ink_2": { "hex": "#AAB4C6", "role": "Secondary text, sub-lines" },
+    "muted": { "hex": "#6F7B91", "role": "Labels, captions, rules" },
+    "cyan": { "hex": "#22D3EE", "role": "Primary accent: links, highlights, the key phrase in a headline" },
+    "cyan_2": { "hex": "#67E8F9", "role": "Accent on very dark grounds, highlighted words in social cards" },
+    "blue": { "hex": "#3B82F6", "role": "Secondary accent, buttons, charts" },
+    "blue_2": { "hex": "#60A5FA", "role": "Lighter blue for charts and hover" },
+    "green": { "hex": "#34D399", "role": "Positive values and impact; end of the accent rule" },
+    "white": { "hex": "#FFFFFF", "role": "Headlines on dark, ground for light layouts" },
+    "logo_white": { "hex": "#F6F7FA", "role": "Median tone of the white 3D logo" },
+    "logo_ink": { "hex": "#0F182A", "role": "Median tone of the ink (light-ground) 3D logo; for matching type beside it, not for recolouring" }
+  },
+  "module_colors": {
+    "power": { "hex": "#38BDF8", "role": "Clean power pillar: Utility, Wind, Hydro, Geothermal" },
+    "access": { "hex": "#2DD4BF", "role": "Energy access pillar: Village, Behavioural Twin" },
+    "land": { "hex": "#4ADE80", "role": "Food, land and water pillar: Agri, Aqua, Hydroponics" },
+    "trade": { "hex": "#60A5FA", "role": "Connectivity and trade pillar: Telco, Marine, Supply Chain" },
+    "intel": { "hex": "#E2E8F0", "role": "Intelligence and impact pillar: Portfolio, Jarvis" }
+  },
+  "light_theme": {
+    "bg": "#FBFCFE", "bg_2": "#F3F6FA", "bg_3": "#E9EEF5", "ink": "#0B1324", "ink_2": "#3D4A5F", "muted": "#64728A",
+    "cyan": "#0891B2", "blue": "#2563EB", "green": "#059669",
+    "note": "The light theme of lumen8.ai (site.css). Use the ink logo on it."
+  },
+  "gradient": {
+    "accent": { "direction": "135deg", "stops": [[0, "#22D3EE"], [1, "#3B82F6"]], "use": "Buttons and accents, as on lumen8.ai" },
+    "rule": { "direction": "90deg", "stops": [[0, "#22D3EE"], [0.55, "#3B82F6"], [1, "#34D399"]], "use": "The 3 px rule along the bottom of social images" }
+  },
+  "never": [
+    "purple or violet (the site's own rule: 'No purple anywhere on this site')",
+    "pink or rose (the site maps its rose token to teal: 'No pink anywhere on this site')",
+    "recolouring the 3D logo, or setting it on a busy photo without a dark scrim"
+  ],
+  "type": {
+    "display": { "family": "Space Grotesk", "weights": [500, 600, 700], "use": "Headlines, card titles, numbers in large type" },
+    "body": { "family": "Inter", "weights": [400, 500], "use": "Body copy, sub-lines, interface" },
+    "mono": { "family": "JetBrains Mono", "weights": [400, 500, 600], "use": "Labels in spaced capitals, data, captions, URLs" },
+    "logo": "The LUMEN8 letters and the SUSTAINABLE DEVELOPMENT line are artwork, not a font. Never retype them.",
+    "source": "Google Fonts, as loaded by lumen8.ai; all three are under the SIL Open Font License"
+  },
+  "logo_files": {
+    "primary_dark_ground": "lumen8-lockup-dark.png",
+    "primary_light_ground": "lumen8-lockup-light.png",
+    "wordmark_dark_ground": "lumen8-wordmark-dark.png",
+    "wordmark_light_ground": "lumen8-wordmark-light.png",
+    "mark_3d_dark_ground": "lumen8-mark-dark.png",
+    "mark_3d_light_ground": "lumen8-mark-light.png",
+    "mono_logo": ["lumen8-logo-mono-white.svg", "lumen8-logo-mono-black.svg"],
+    "mono_wordmark": ["lumen8-wordmark-mono-white.svg", "lumen8-wordmark-mono-black.svg"],
+    "mono_mark": ["lumen8-mark-mono-white.svg", "lumen8-mark-mono-black.svg"],
+    "app_icon": "lumen8-app-icon.png",
+    "app_icon_square": "lumen8-app-icon-square.png",
+    "favicon": ["favicon.svg", "favicon.ico", "png/favicon-16.png", "png/favicon-32.png", "png/favicon-48.png"]
+  },
+  "icon": {
+    "ground": "#04060C",
+    "mark": "the 3D 8",
+    "mark_height_share": { "app_icon": 0.56, "maskable": 0.50, "apple_touch": 0.58, "avatar": 0.52 },
+    "app_icon_corner_radius_share": 0.2237,
+    "maskable_safe_circle": "diameter 80 % of the canvas; the 8 sits well inside it",
+    "favicons": "flat traced 8 in white on a rounded #04060C square (the 3D texture does not survive 16-48 px)"
+  },
+  "clear_space": "the height of the 8's upper counter (about one sixth of the LUMEN8 letter height) on every side; for the lockup, measure from the LUMEN8 letters, not the descriptor line",
+  "min_size": {
+    "lockup_px": 160,
+    "lockup_mm": 30,
+    "wordmark_px": 100,
+    "mark_px": 16,
+    "note": "Below 160 px wide the SUSTAINABLE DEVELOPMENT line stops being legible; use the wordmark instead."
+  },
+  "grounds": {
+    "lumen8-lockup-dark.png": "on #04060C to mid-grey and on dark photos",
+    "lumen8-lockup-light.png": "on white and light greys",
+    "mono_white": "on photos, on colour, embossing, foil and one-colour print",
+    "mono_black": "on white paper, fax, stamps and one-colour print"
+  }
+}

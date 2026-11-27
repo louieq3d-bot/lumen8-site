@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen8 Brand Pack</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* A dark brand book, like the site: label column left, specimens right. Single dark look by choice, as lumen8.ai. */
+:root{--bg:#04060c;--bg2:#070b14;--bg3:#0b1020;--line:rgba(255,255,255,.08);--fg:#eaf0f8;--fg2:#aab4c6;--mute:#6f7b91;
+--cyan:#22d3ee;--cyan2:#67e8f9;--blue:#3b82f6;--green:#34d399;
+--disp:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;--ui:'Inter',ui-sans-serif,system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,Menlo,monospace;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 15px/1.6 var(--ui);padding:0 16px 120px}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{display:grid;gap:30px;padding:88px 0 64px;border-bottom:1px solid var(--line)}
+.hero img{width:min(620px,100%);height:auto}
+.hero p{font:400 clamp(18px,1.8vw,22px)/1.45 var(--ui);color:var(--fg2);max-width:46ch;margin:0}
+.lab{font:500 11px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+section{display:grid;grid-template-columns:240px minmax(0,1fr);gap:32px;padding:60px 0;border-bottom:1px solid var(--line)}
+section h2{font:600 26px/1.15 var(--disp);letter-spacing:-.02em;margin:14px 0 12px}
+section .note{color:var(--mute);font-size:14px;margin:0;max-width:30ch}
+.body{display:grid;gap:14px;min-width:0}
+.pan{border-radius:10px;display:grid;place-items:center;padding:48px 28px;min-width:0;border:1px solid var(--line)}
+.pan img{max-width:100%;height:auto;display:block}
+.dark{background:var(--bg)} .light{background:#fff} .grey{background:#8a93a3}
+.grid{background:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/32px 32px,var(--bg)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.g5{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.row{display:flex;gap:20px;align-items:flex-end;flex-wrap:wrap}
+.cap,figcaption{font:400 12px/1.4 var(--mono);color:var(--mute)}
+figure{margin:0;display:grid;gap:10px;min-width:0}
+figure>img{width:100%;height:auto;display:block;border-radius:8px;border:1px solid var(--line)}
+table{border-collapse:collapse;font:400 13px/1.4 var(--mono);width:100%}
+td,th{padding:10px 12px 10px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top} th{color:var(--mute);font-weight:400}
+td:first-child{color:var(--fg);white-space:nowrap} td:last-child{color:var(--fg2);font-family:var(--ui)}
+.tw{overflow-x:auto}
+.sw{display:grid;grid-template-rows:96px auto auto auto;gap:4px}
+.sw i{border-radius:8px;border:1px solid #ffffff1a;margin-bottom:8px}
+.sw b{font:500 14px/1.3 var(--ui)} .sw span{font:400 12px/1.3 var(--mono);color:var(--fg2)} .sw em{font:400 12px/1.4 var(--ui);font-style:normal;color:var(--mute)}
+.bar{height:56px;border-radius:8px}
+.t1{font:700 clamp(40px,6vw,72px)/1.02 var(--disp);letter-spacing:-.025em;margin:0}
+.t1 em{font-style:normal;color:var(--cyan2)}
+.t2{font:400 clamp(18px,2vw,22px)/1.5 var(--ui);color:var(--fg2);margin:0;max-width:52ch}
+.t3{font:500 13px/1.6 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin:0}
+.icons{display:flex;gap:28px;align-items:flex-end;flex-wrap:wrap}
+.icons figure{justify-items:start}
+.icons figure>img{border:0;border-radius:0;max-width:100%}
+.circle{border-radius:50%!important}
+.do{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.do div{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.do h3{font:500 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;margin:0 0 10px}
+.do .y h3{color:var(--green)} .do .n h3{color:#f87171}
+.do ul{margin:0;padding-left:18px;color:var(--fg2);font-size:14px}
+blockquote{margin:0;padding:18px 22px;border-left:3px solid var(--cyan);background:var(--bg2);border-radius:0 10px 10px 0;color:var(--fg2)}
+blockquote b{color:var(--fg);font-weight:500}
+a{color:var(--cyan)}
+@media (max-width:820px){section{grid-template-columns:1fr;gap:18px}.g2,.g3,.do{grid-template-columns:1fr}.g5{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <span class="lab">Brand pack · 2026-11-27</span>
+  <img src="lumen8-lockup-dark.png" alt="LUMEN8 Sustainable Development" width="1000" height="272">
+  <p>The 3D LUMEN8 logo is the identity. Keep it, place it on the dark ground, and use the flat traces only where the texture cannot print.</p>
+</header>
+
+<section>
+  <div><span class="lab">01</span><h2>Primary logo</h2><p class="note">The 3D raster, exactly as on lumen8.ai. White on dark grounds, ink on light grounds.</p></div>
+  <div class="body">
+    <div class="g2">
+      <figure><div class="pan grid"><img src="lumen8-lockup-dark.png" alt="LUMEN8 lockup for dark grounds"></div><figcaption>lumen8-lockup-dark.png</figcaption></figure>
+      <figure><div class="pan light"><img src="lumen8-lockup-light.png" alt="LUMEN8 lockup for light grounds"></div><figcaption>lumen8-lockup-light.png</figcaption></figure>
+      <figure><div class="pan dark"><img src="lumen8-wordmark-dark.png" alt="LUMEN8 wordmark for dark grounds"></div><figcaption>lumen8-wordmark-dark.png</figcaption></figure>
+      <figure><div class="pan light"><img src="lumen8-wordmark-light.png" alt="LUMEN8 wordmark for light grounds"></div><figcaption>lumen8-wordmark-light.png</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div><span class="lab">02</span><h2>One colour</h2><p class="note">Flat SVGs traced from the 3D silhouettes. For print, embossing, foil, stamps and photos. Never as the screen logo when the 3D one fits.</p></div>
+  <div class="body">
+    <div class="g2">
+      <figure><div class="pan grey"><img src="lumen8-logo-mono-white.svg" alt="LUMEN8 one-colour white" style="width:100%"></div><figcaption>lumen8-logo-mono-white.svg</figcaption></figure>
+      <figure><div class="pan light"><img src="lumen8-logo-mono-black.svg" alt="LUMEN8 one-colour black" style="width:100%"></div><figcaption>lumen8-logo-mono-black.svg</figcaption></figure>
+      <figure><div class="pan dark"><img src="lumen8-wordmark-mono-white.svg" alt="LUMEN8 wordmark one-colour white" style="width:100%"></div><figcaption>lumen8-wordmark-mono-white.svg</figcaption></figure>
+      <figure><div class="pan light"><img src="lumen8-wordmark-mono-black.svg" alt="LUMEN8 wordmark one-colour black" style="width:100%"></div><figcaption>lumen8-wordmark-mono-black.svg</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div><span class="lab">03</span><h2>The 8</h2><p class="note">The last letter of the logo, used alone for icons and avatars. 3D wherever it is 64 px or larger; the flat trace below that.</p></div>
+  <div class="body">
+    <div class="g3">
+      <figure><div class="pan dark"><img src="lumen8-mark-dark.png" alt="3D 8 for dark grounds" style="height:150px;width:auto"></div><figcaption>lumen8-mark-dark.png</figcaption></figure>
+      <figure><div class="pan light"><img src="lumen8-mark-light.png" alt="3D 8 for light grounds" style="height:150px;width:auto"></div><figcaption>lumen8-mark-light.png</figcaption></figure>
+      <figure><div class="pan light"><img src="lumen8-mark-mono-black.svg" alt="Flat 8, black" style="height:150px;width:auto"></div><figcaption>lumen8-mark-mono-black.svg</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div><span class="lab">04</span><h2>Icons</h2><p class="note">The 3D 8 on #04060c. Rounded for the web and decks, square for stores, maskable with the 8 inside the safe circle.</p></div>
+  <div class="body">
+    <div class="icons">
+      <figure><img src="lumen8-app-icon.png" alt="App icon" width="200" height="200" style="width:200px;height:200px;"><figcaption>app icon 1024</figcaption></figure>
+      <figure><img src="png/icon-maskable-512.png" alt="Maskable icon" width="160" height="160" class="circle" style="width:160px;height:160px;"><figcaption>maskable 512 (circle crop)</figcaption></figure>
+      <figure><img src="png/apple-touch-icon-180.png" alt="Apple touch icon" width="120" height="120" style="width:120px;height:120px;border-radius:26px"><figcaption>apple-touch 180</figcaption></figure>
+      <figure><img src="marketing/avatar-400x400.png" alt="Avatar" width="120" height="120" class="circle" style="width:120px;height:120px;"><figcaption>avatar 400</figcaption></figure>
+      <figure><img src="png/favicon-48.png" alt="Favicon 48" width="48" height="48" style="width:48px;height:48px;"><figcaption>48</figcaption></figure>
+      <figure><img src="png/favicon-32.png" alt="Favicon 32" width="32" height="32" style="width:32px;height:32px;"><figcaption>32</figcaption></figure>
+      <figure><img src="png/favicon-16.png" alt="Favicon 16" width="16" height="16" style="width:16px;height:16px;"><figcaption>16</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div><span class="lab">05</span><h2>Colour</h2><p class="note">A near-black ground, cool whites, and cyan and blue for accents. No purple and no pink, by the site's own rule.</p></div>
+  <div class="body">
+    <div class="g5">
+      <div class="sw"><i style="background:#04060c"></i><b>Ground</b><span>#04060C</span><em>Site, app, social, icons</em></div>
+      <div class="sw"><i style="background:#070b14"></i><b>Ground 2</b><span>#070B14</span><em>Raised sections</em></div>
+      <div class="sw"><i style="background:#0b1020"></i><b>Panel</b><span>#0B1020</span><em>Cards and panels</em></div>
+      <div class="sw"><i style="background:#eaf0f8"></i><b>Ink</b><span>#EAF0F8</span><em>Main text on dark</em></div>
+      <div class="sw"><i style="background:#aab4c6"></i><b>Ink 2</b><span>#AAB4C6</span><em>Secondary text</em></div>
+      <div class="sw"><i style="background:#6f7b91"></i><b>Muted</b><span>#6F7B91</span><em>Labels, captions</em></div>
+      <div class="sw"><i style="background:#22d3ee"></i><b>Cyan</b><span>#22D3EE</span><em>Primary accent, links</em></div>
+      <div class="sw"><i style="background:#67e8f9"></i><b>Cyan 2</b><span>#67E8F9</span><em>Highlighted words</em></div>
+      <div class="sw"><i style="background:#3b82f6"></i><b>Blue</b><span>#3B82F6</span><em>Buttons, charts</em></div>
+      <div class="sw"><i style="background:#34d399"></i><b>Green</b><span>#34D399</span><em>Positive values, impact</em></div>
+    </div>
+    <span class="lab" style="margin-top:18px">Module pillars</span>
+    <div class="g5">
+      <div class="sw"><i style="background:#38bdf8"></i><b>Clean power</b><span>#38BDF8</span><em>Utility, Wind, Hydro, Geothermal</em></div>
+      <div class="sw"><i style="background:#2dd4bf"></i><b>Energy access</b><span>#2DD4BF</span><em>Village, Behavioural Twin</em></div>
+      <div class="sw"><i style="background:#4ade80"></i><b>Food, land, water</b><span>#4ADE80</span><em>Agri, Aqua, Hydroponics</em></div>
+      <div class="sw"><i style="background:#60a5fa"></i><b>Trade</b><span>#60A5FA</span><em>Telco, Marine, Supply Chain</em></div>
+      <div class="sw"><i style="background:#e2e8f0"></i><b>Intelligence</b><span>#E2E8F0</span><em>Portfolio, Jarvis</em></div>
+    </div>
+    <div class="g2" style="margin-top:6px">
+      <figure><div class="bar" style="background:linear-gradient(135deg,#22d3ee,#3b82f6)"></div><figcaption>Accent 135° · #22D3EE → #3B82F6</figcaption></figure>
+      <figure><div class="bar" style="background:linear-gradient(90deg,#22d3ee,#3b82f6 55%,#34d399)"></div><figcaption>Rule 90° · cyan → blue → green</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div><span class="lab">06</span><h2>Type</h2><p class="note">Space Grotesk for headlines, Inter for reading, JetBrains Mono for labels and data. All from Google Fonts, all OFL. The logo is artwork, never typed.</p></div>
+  <div class="body">
+    <p class="t1">Infrastructure for a <em>sustainable world.</em></p>
+    <span class="cap">Space Grotesk 700 / 600 · headlines</span>
+    <p class="t2">Lumen8 turns a point on a map into a project for clean power, energy access, food, water and connectivity: screened, designed, costed and financed on one engine.</p>
+    <span class="cap">Inter 400 / 500 · body and sub-lines</span>
+    <p class="t3">Clean power · Energy access · Food &amp; water · Connectivity</p>
+    <span class="cap">JetBrains Mono 500, tracked .18em, capitals · labels</span>
+  </div>
+</section>
+
+<section>
+  <div><span class="lab">07</span><h2>Social set</h2><p class="note">Rendered from HTML by marketing/render.py; the Facebook cover is the existing one.</p></div>
+  <div class="body">
+    <figure><img src="marketing/social-card-1200x630.png" alt="Social card"><figcaption>social-card-1200x630.png · Open Graph, posts</figcaption></figure>
+    <figure><img src="marketing/linkedin-profile-1584x396.png" alt="LinkedIn profile banner"><figcaption>linkedin-profile-1584x396.png · keep the lower left clear for the photo</figcaption></figure>
+    <figure><img src="marketing/linkedin-company-1128x191.png" alt="LinkedIn company cover"><figcaption>linkedin-company-1128x191.png</figcaption></figure>
+    <figure><img src="marketing/x-header-1500x500.png" alt="X header"><figcaption>x-header-1500x500.png</figcaption></figure>
+    <figure><img src="marketing/facebook-cover-1640x624.jpg" alt="Facebook cover"><figcaption>facebook-cover-1640x624.jpg</figcaption></figure>
+    <div class="g2">
+      <figure><img src="png/email-logo-dark-400w.png" alt="Email logo, dark"><figcaption>png/email-logo-dark-400w.png</figcaption></figure>
+      <figure><img src="png/email-logo-light-400w.png" alt="Email logo, light"><figcaption>png/email-logo-light-400w.png · used by marketing/email-signature.html</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div><span class="lab">08</span><h2>Name and voice</h2><p class="note">Full rules in MESSAGING.md.</p></div>
+  <div class="body">
+    <blockquote><b>Lumen8</b> in running text. <b>LUMEN8</b> only in the logo and in all-capitals labels. Descriptor: <b>Sustainable development platform</b>. Line: <b>Infrastructure for a sustainable world.</b></blockquote>
+    <div class="do">
+      <div class="y"><h3>Do</h3><ul>
+        <li>Use the 3D logo on #04060c or another dark, quiet ground.</li>
+        <li>Use the ink logo on white; the mono traces for print and photos.</li>
+        <li>Keep clear space of one upper-counter height of the 8 on every side.</li>
+        <li>Say what the engine does and name the data.</li>
+      </ul></div>
+      <div class="n"><h3>Don't</h3><ul>
+        <li>Redraw, retype, recolour, stretch, rotate or outline the logo.</li>
+        <li>Add glows or shadows beyond those in the artwork.</li>
+        <li>Mix in Ampowr, AmpiTOWER, HelioAtlas, HelioField, AgrosIQ or dBCAD.</li>
+        <li>Call a study "bankable", "certified" or "guaranteed".</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div><span class="lab">09</span><h2>Sizes</h2><p class="note">Smallest sizes before the logo stops reading.</p></div>
+  <div class="body tw">
+    <table>
+      <tr><th>Asset</th><th>Minimum</th><th>Note</th></tr>
+      <tr><td>Lockup (with descriptor)</td><td>160 px / 30 mm wide</td><td>Below that, use the wordmark</td></tr>
+      <tr><td>Wordmark</td><td>100 px / 20 mm wide</td><td>3D on screen; mono in print under 40 mm</td></tr>
+      <tr><td>The 8</td><td>16 px</td><td>Flat trace under 64 px</td></tr>
+    </table>
+  </div>
+</section>
+
+</div>
+</body>
+</html>
