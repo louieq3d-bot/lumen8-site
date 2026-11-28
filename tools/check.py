@@ -4,13 +4,15 @@
 Checks: every top-level page has a title, a description and a canonical that matches its own URL; every internal link
 and asset resolves to a file in the repo; every sitemap URL exists; every public page links the legal set in its footer;
 the legal pages never name Dutch law (owner rule, 2026-11-20); no retired or foreign brand name appears on a page
-(ESS-QA-07); the generated pages are up to date with tools/pages.py. With --require-seller, any
+(ESS-QA-07); the generated pages are up to date with tools/pages.py;
+tokens.css is loaded before site.css everywhere and assets/brand/lumen8/tokens.json mirrors it (--write-tokens refreshes it). With --require-seller, any
 "[pending registration: ...]" marker left on a page fails (use at launch, once the company is registered).
 
 Run from the repo root: python tools/check.py [--require-seller]
 """
 from __future__ import annotations
 
+import json
 import re
 import subprocess
 import sys
@@ -123,6 +125,35 @@ subprocess.run([sys.executable, str(ROOT / "tools" / "pages.py")], check=True, c
 for n, b in before.items():
     if (ROOT / n).read_bytes() != b:
         err(f"{n}: out of date with tools/pages.py (re-run it and commit)")
+
+# design tokens (Brand & Design step 4): tokens.css is the one place colours and sizes are set; every page loads it
+# before site.css; site.css never re-declares the theme blocks; assets/brand/lumen8/tokens.json mirrors tokens.css.
+def token_sets(css: str) -> dict:
+    out = {"night": {}, "day": {}}
+    for sel, body in re.findall(r"([^{}]+)\{([^}]*)\}", re.sub(r"/\*.*?\*/", "", css, flags=re.S)):
+        side = "day" if ('data-theme="light"]' in sel and ":is(" not in sel) else "night"
+        out[side].update((k.strip(), v.strip()) for k, v in re.findall(r"(--[a-z0-9-]+)\s*:\s*([^;]+)", body))
+    return out
+
+
+TOKENS_CSS, TOKENS_JSON = ROOT / "tokens.css", ROOT / "assets" / "brand" / "lumen8" / "tokens.json"
+if not TOKENS_CSS.is_file():
+    err("tokens.css missing")
+else:
+    sets = token_sets(TOKENS_CSS.read_text(encoding="utf-8"))
+    want = {"name": "Lumen8 design tokens",
+            "source": "tokens.css (lumen8-site root); do not edit by hand, run tools/check.py --write-tokens", **sets}
+    if "--write-tokens" in sys.argv:
+        TOKENS_JSON.write_text(json.dumps(want, indent=1) + "\n", encoding="utf-8")
+    elif not TOKENS_JSON.is_file() or json.loads(TOKENS_JSON.read_text(encoding="utf-8")) != want:
+        err("assets/brand/lumen8/tokens.json out of date with tokens.css (run tools/check.py --write-tokens)")
+    if re.search(r":root(\[data-theme=\"light\"\])?\s*\{[^}]*--(bg|ink|cyan)\s*:", (ROOT / "site.css").read_text(encoding="utf-8")):
+        err("site.css re-declares the theme tokens; they live in tokens.css")
+for page in PAGES:
+    s = page.read_text(encoding="utf-8")
+    i, j = s.find('href="/tokens.css"'), s.find('href="/site.css"')
+    if j != -1 and not (-1 < i < j):
+        err(f"{page.name}: loads site.css without tokens.css before it")
 
 if errors:
     print("check: FAIL")

@@ -1,0 +1,74 @@
+/* ============================================================
+   LUMEN8 · design tokens — the one place colours, type, motion and layout sizes are set.
+   Loaded before site.css on every page (<link rel="stylesheet" href="/tokens.css">).
+   Night (:root) is the default; day is :root[data-theme="light"]; the 3D stages keep the night set by day.
+   Machine-readable copy for the app and print: assets/brand/lumen8/tokens.json (tools/check.py keeps them equal).
+   ============================================================ */
+
+/* base: type, motion, layout */
+:root{
+  --bg:#04060c;
+  --bg-2:#070b14;
+  --bg-3:#0b1020;
+  --ink:#eaf0f8;
+  --ink-2:#aab4c6;
+  --muted:#6f7b91;
+  --line:rgba(255,255,255,.08);
+  --line-2:rgba(255,255,255,.14);
+  --panel:rgba(255,255,255,.028);
+  --panel-2:rgba(255,255,255,.05);
+  --cyan:#22d3ee;
+  --cyan-2:#67e8f9;
+  --amber:#3b82f6;
+  --amber-2:#93c5fd;
+  --blue:#3b82f6;
+  --blue-2:#60a5fa;
+  --violet:#cbd5e1; /* silver: the twin's identity. No purple anywhere on this site. */
+  --green:#34d399;
+  --rose:#2dd4bf; /* teal: the telecoms identity. No pink anywhere on this site. */
+  --font-d:'Space Grotesk',system-ui,sans-serif;
+  --font-b:'Inter',system-ui,sans-serif;
+  --font-m:'JetBrains Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --r:18px;
+  --gutter:clamp(20px,5vw,72px);
+  --max:1360px;
+}
+
+/* the pillar palette: five hues from the site's own family, legible on the dark */
+:root{--p-power:#38bdf8;--p-access:#2dd4bf;--p-land:#4ade80;--p-trade:#60a5fa;--p-intel:#e2e8f0}
+
+/* night: the page, and the 3D stages on the day page */
+:root,
+:root[data-theme="light"] :is(.hero,.pipe-stage,.hs-pin,.mod.full,.card.big,.proof,.prail,.pack-art,.mod .art:not(.stage)){
+  color-scheme:dark;
+  --bg:#04060c;--bg-2:#070b14;--bg-3:#0b1020;
+  --ink:#eaf0f8;--ink-2:#aab4c6;--muted:#6f7b91;
+  --line:rgba(255,255,255,.08);--line-2:rgba(255,255,255,.14);
+  --panel:rgba(255,255,255,.028);--panel-2:rgba(255,255,255,.05);
+  --cyan:#22d3ee;--cyan-2:#67e8f9;--amber:#3b82f6;--amber-2:#93c5fd;--blue:#3b82f6;--blue-2:#60a5fa;
+  --violet:#cbd5e1;--green:#34d399;--rose:#2dd4bf;
+  --bg-rgb:4,6,12;--pane-rgb:6,9,18;--fg-rgb:255,255,255;--sh-rgb:0,0,0;--sh-k:1;--lab-rgb:170,180,198;
+  --hi:#fff;--lead:#b6c0d2;--silver:#e2e8f0;--mint:#a7f3d0;--mint-2:#d1fae5;--ice:#bfdbfe;--grad-end:#6ee7b7;
+  --gc0:#a5f3fc;--gv0:#f8fafc;--gv1:#94a3b8;--gr0:#99f6e4;--on-accent:#03131a;
+  --p-power:#38bdf8;--p-access:#2dd4bf;--p-land:#4ade80;--p-trade:#60a5fa;--p-intel:#e2e8f0;
+  --elev:none;--elev-2:none;
+}
+
+/* day */
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#fbfcfe;--bg-2:#f3f6fa;--bg-3:#e9eef5;
+  --ink:#0b1324;--ink-2:#3d4a5f;--muted:#64728a;
+  --line:rgba(15,23,42,.09);--line-2:rgba(15,23,42,.16);
+  --panel:#fff;--panel-2:#fff;
+  --cyan:#0891b2;--cyan-2:#0e7490;--amber:#2563eb;--amber-2:#1d4ed8;--blue:#2563eb;--blue-2:#1d4ed8;
+  --violet:#64748b;--green:#059669;--rose:#0d9488;
+  --bg-rgb:251,252,254;--pane-rgb:255,255,255;--fg-rgb:15,23,42;--sh-rgb:15,23,42;--sh-k:.3;--lab-rgb:71,85,105;
+  --hi:#0b1324;--lead:#3d4a5f;--silver:#475569;--mint:#047857;--mint-2:#065f46;--ice:#1d4ed8;--grad-end:#059669;
+  --gc0:#0e7490;--gv0:#0f172a;--gv1:#64748b;--gr0:#0f766e;--on-accent:#fff;
+  --p-power:#0284c7;--p-access:#0d9488;--p-land:#16a34a;--p-trade:#2563eb;--p-intel:#475569;
+  --elev:0 1px 2px rgba(15,23,42,.04),0 8px 24px -14px rgba(15,23,42,.16);
+  --elev-2:0 2px 4px rgba(15,23,42,.04),0 22px 44px -22px rgba(15,23,42,.26);
+  --frame:clamp(8px,1.1vw,16px);--frame-r:clamp(18px,2vw,30px);--nav-h:72px;
+}
