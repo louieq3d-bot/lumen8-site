@@ -129,8 +129,15 @@ for n, b in before.items():
 # design tokens (Brand & Design step 4): tokens.css is the one place colours and sizes are set; every page loads it
 # before site.css; site.css never re-declares the theme blocks; assets/brand/lumen8/tokens.json mirrors tokens.css.
 def token_sets(css: str) -> dict:
-    out = {"night": {}, "day": {}}
-    for sel, body in re.findall(r"([^{}]+)\{([^}]*)\}", re.sub(r"/\*.*?\*/", "", css, flags=re.S)):
+    out = {"night": {}, "day": {}, "responsive": []}
+    css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+    media_block = r"@media([^{]*)\{((?:[^{}]*\{[^{}]*\})*[^{}]*)\}"
+    for media, inner in re.findall(media_block, css):          # screen-size overrides, kept apart from night and day
+        for sel, body in re.findall(r"([^{}]+)\{([^}]*)\}", inner):
+            out["responsive"].append({"media": media.strip(), "selector": sel.strip(), "tokens": dict(
+                (k.strip(), v.strip()) for k, v in re.findall(r"(--[a-z0-9-]+)\s*:\s*([^;]+)", body))})
+    css = re.sub(media_block, "", css)
+    for sel, body in re.findall(r"([^{}]+)\{([^}]*)\}", css):
         side = "day" if ('data-theme="light"]' in sel and ":is(" not in sel) else "night"
         out[side].update((k.strip(), v.strip()) for k, v in re.findall(r"(--[a-z0-9-]+)\s*:\s*([^;]+)", body))
     return out

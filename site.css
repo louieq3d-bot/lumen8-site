@@ -1214,9 +1214,6 @@ body::before{mix-blend-mode:normal;opacity:.03}
 :root[data-theme="light"] .pack-art{background-color:var(--bg);border-color:transparent;box-shadow:0 24px 48px -30px rgba(15,23,42,.6)}
 :root[data-theme="light"] .mod .art:not(.stage){background:radial-gradient(70% 60% at 50% 55%,rgba(59,130,246,.10),transparent 70%),var(--bg);border-color:transparent;
   box-shadow:0 24px 48px -30px rgba(15,23,42,.6)}
-@media (max-width:900px){
-  :root[data-theme="light"]{--nav-h:68px}
-}
 /* ---- finish: type that breaks where a reader would, labels a reader can read ---- */
 h1,h2,h3,h4,.statement h2 .l i,.cta h2{text-wrap:balance}
 p,.lead,.faq details p{text-wrap:pretty}

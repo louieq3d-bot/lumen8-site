@@ -33,10 +33,10 @@
   --r:18px;
   --gutter:clamp(20px,5vw,72px);
   --max:1360px;
-}
+}
 
 /* the pillar palette: five hues from the site's own family, legible on the dark */
-:root{--p-power:#38bdf8;--p-access:#2dd4bf;--p-land:#4ade80;--p-trade:#60a5fa;--p-intel:#e2e8f0}
+:root{--p-power:#38bdf8;--p-access:#2dd4bf;--p-land:#4ade80;--p-trade:#60a5fa;--p-intel:#e2e8f0}
 
 /* night: the page, and the 3D stages on the day page */
 :root,
@@ -53,7 +53,7 @@
   --gc0:#a5f3fc;--gv0:#f8fafc;--gv1:#94a3b8;--gr0:#99f6e4;--on-accent:#03131a;
   --p-power:#38bdf8;--p-access:#2dd4bf;--p-land:#4ade80;--p-trade:#60a5fa;--p-intel:#e2e8f0;
   --elev:none;--elev-2:none;
-}
+}
 
 /* day */
 :root[data-theme="light"]{
@@ -71,4 +71,9 @@
   --elev:0 1px 2px rgba(15,23,42,.04),0 8px 24px -14px rgba(15,23,42,.16);
   --elev-2:0 2px 4px rgba(15,23,42,.04),0 22px 44px -22px rgba(15,23,42,.26);
   --frame:clamp(8px,1.1vw,16px);--frame-r:clamp(18px,2vw,30px);--nav-h:72px;
-}
+}
+
+/* narrow screens, day: the nav bar is a little shorter */
+@media (max-width:900px){
+  :root[data-theme="light"]{--nav-h:68px}
+}
