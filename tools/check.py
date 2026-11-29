@@ -80,6 +80,33 @@ for name in LEGAL + ["studies.html"]:
     if DUTCH_LAW.search(visible(p.read_text(encoding="utf-8"))):
         err(f"{name}: names Dutch law")
 
+# The generated help centre (tools/help_pages.py): the same page checks, and never a draft or a [CHECK: ...] point.
+HELP = sorted((ROOT / "help").rglob("*.html")) if (ROOT / "help").is_dir() else []
+for page in HELP:
+    name = page.relative_to(ROOT).as_posix()
+    s = page.read_text(encoding="utf-8")
+    want = "https://lumen8.ai/" + (name[:-len("index.html")] if name.endswith("/index.html") else name)
+    m = re.search(r'<link rel="canonical" href="([^"]+)"', s)
+    if not m or m.group(1) != want:
+        err(f"{name}: canonical {m.group(1) if m else None!r} != {want!r}")
+    if not re.search(r'<meta name="description" content="[^"]{40,}"', s):
+        err(f"{name}: missing meta description")
+    for href in re.findall(r'(?:href|src)="(/[^"#]*)', s):
+        if not href.startswith("//") and not resolves(href):
+            err(f"{name}: broken internal link {href}")
+    if 'class="foot-legal"' not in s:
+        err(f"{name}: footer lacks the legal links")
+    v = visible(s)
+    if BANNED_BRANDS.search(v) or re.search(r"Amproteq|AmpiTOWER|AmpiLINK|AmpiScout", v, re.I):
+        err(f"{name}: forbidden brand name on a help page")
+    if "[CHECK" in v:
+        err(f"{name}: unreviewed [CHECK] point published (fix help-src, re-run tools/help_pages.py)")
+if HELP:
+    before_help = {p: p.read_bytes() for p in HELP}
+    subprocess.run([sys.executable, str(ROOT / "tools" / "help_pages.py")], check=True, capture_output=True)
+    for p, b in before_help.items():
+        if not p.is_file() or p.read_bytes() != b:
+            err(f"{p.relative_to(ROOT).as_posix()}: out of date with tools/help_pages.py (re-run it and commit)")
 sm = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
 for loc in re.findall(r"<loc>([^<]+)</loc>", sm):
     if not resolves(urlparse(loc).path or "/"):

@@ -1,0 +1,94 @@
+---
+title: "Tool: delete_site"
+description: "Delete a Lumen8 utility site when it has no queued or running jobs, while preserving designs that have already run."
+product: lumen8
+lang: en
+section: api
+slug: tool-delete-site
+status: review
+check_markers: 0
+source_commit: a7067f9b
+generated: 2026-11-28
+generator: MiniMax-M3 from code fact pack (review before publishing)
+---
+I'll rewrite the page, removing the unsupported `get_site` link and keeping everything else intact.
+
+DESCRIPTION: Delete a utility site, refused while a job on it is queued or running; already-run designs stay readable.
+
+# Tool: delete_site
+
+The `delete_site` operation removes a utility site from your organisation. It is refused while a job for the site is queued or running. Designs that have already run remain readable.
+
+## Method and path
+
+**DELETE** `/v1/sites/{site_id}`
+
+The same operation is available as the tool:
+
+**POST** `/v1/tools/delete_site`
+
+## Authentication and scope
+
+Include your API key on every request:
+
+```http
+Authorization: Bearer l8_live_…
+```
+
+You can also use:
+
+```http
+X-API-Key: l8_live_…
+```
+
+Required scope: `design:write`
+
+## Parameters
+
+| Name | In | Type | Required | Description |
+|---|---|---|---|---|
+| `site_id` | Path | String | Yes | Identifier of the site to delete. |
+
+For the tool endpoint, send `site_id` in the JSON request body.
+
+## Request example
+
+```bash
+curl -X DELETE \
+  -H "Authorization: Bearer $LUMEN8_KEY" \
+  "https://api.lumen8.ai/v1/sites/site_123"
+```
+
+Using the tool endpoint:
+
+```bash
+curl -X POST \
+  -H "Authorization: Bearer $LUMEN8_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"site_id":"site_123"}' \
+  "https://api.lumen8.ai/v1/tools/delete_site"
+```
+
+## Response example
+
+```json
+{
+  "site_id": "site_123",
+  "deleted": true
+}
+```
+
+## Errors
+
+| Code | Status | Meaning |
+|---|---:|---|
+| `SITE_BUSY` | 409 | A job for the site is queued or running. Cancel the listed jobs before deleting the site. |
+
+The `SITE_BUSY` message identifies the queued or running job IDs and asks you to cancel them first.
+
+## Related
+
+- [Tool: cancel_job](../api/tool-cancel-job.md)
+- [Tool: list_jobs](../api/tool-list-jobs.md)
+- [Manage API jobs](../api/manage-api-jobs.md)
+- [Handle API errors](../api/handle-api-errors.md)

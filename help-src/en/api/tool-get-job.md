@@ -1,0 +1,133 @@
+---
+title: "Tool: get_job"
+description: "Check the status and result of an asynchronous Lumen8 utility design or optimisation job."
+product: lumen8
+lang: en
+section: api
+slug: tool-get-job
+status: review
+check_markers: 1
+source_commit: a7067f9b
+generated: 2026-11-28
+generator: MiniMax-M3 from code fact pack (review before publishing)
+---
+# Tool: get_job
+
+Use `get_job` to check a design job started with `run_design`, `optimise_plant` or `run_batch`. It returns the job status and its result when the job has finished. You can also ask it to wait for completion instead of polling repeatedly.
+
+## What it does
+
+Asynchronous engine requests return a job. The job ends in one of four states:
+
+- `succeeded`: the job completed successfully.
+- `partial`: the results stand, but something is missing, such as failed drawings or an allowed degraded input.
+- `failed`: a stage that the results depend on failed or could not run.
+- `cancelled`: the job was cancelled.
+
+`done` is `true` for all four terminal states. Continue checking while `done` is `false`.
+
+For a failed job, `failed_stage` identifies the stage. When present, `result.design_id` is kept for inspection only.
+
+## Method and path
+
+**MCP (Streamable HTTP):**
+
+```text
+POST https://api.lumen8.ai/mcp
+```
+
+**REST:**
+
+```text
+GET /v1/jobs/{job_id}
+POST /v1/tools/get_job
+```
+
+`GET /v1/tools` lists each tool with its JSON schema. `GET /v1/openapi.json` provides the OpenAPI description.
+
+## Authentication and scope
+
+Send your API key on every request using either:
+
+```text
+Authorization: Bearer l8_live_…
+```
+
+or:
+
+```text
+X-API-Key: l8_live_…
+```
+
+The tool requires the `design:read` scope.
+
+A job must belong to the organisation that owns the API key. Jobs and designs are visible to keys in the same organisation and not to other organisations.
+
+## Parameters
+
+| Name | In | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| `job_id` | Tool-call body; REST path segment | string | Yes | Identifier of the job to retrieve. |
+| `wait_s` | Tool-call body; REST query string | number | No | Maximum time to block while waiting for the job, up to 55 seconds. |
+
+## Request example
+
+### REST job route
+
+```bash
+K="Authorization: Bearer $L8_KEY"
+
+curl -H "$K" \
+  "https://api.lumen8.ai/v1/jobs/job_…?wait_s=50"
+```
+
+### REST tool route
+
+```bash
+curl -H "$K" \
+  -H "Content-Type: application/json" \
+  -X POST "https://api.lumen8.ai/v1/tools/get_job" \
+  -d '{"job_id":"job_…","wait_s":50}'
+```
+
+## Response example
+
+A completed job may return:
+
+```json
+{
+  "job_id": "job_…",
+  "status": "succeeded",
+  "done": true,
+  "failed_stage": null,
+  "result": {
+    "design_id": "des_…"
+  }
+}
+```
+
+A job that is still running may return:
+
+```json
+{
+  "job_id": "job_…",
+  "status": "active",
+  "done": false,
+  "failed_stage": null,
+  "result": null
+}
+```
+
+[CHECK: the complete response schema for `get_job` is not stated in the available reference material. The examples show only fields named in the available documentation.]
+
+## Waiting efficiently
+
+Pass `wait_s` when you want the request to wait for the job to finish or for the wait period to end. This is the efficient way to poll and avoids repeated short requests. The maximum wait is 55 seconds.
+
+## Related
+
+- [Manage API jobs](../api/manage-api-jobs.md)
+- [Tool: run_design](../api/tool-run-design.md)
+- [Tool: optimise_plant](../api/tool-optimise-plant.md)
+- [Tool: list_jobs](../api/tool-list-jobs.md)
+- [Tool: cancel_job](../api/tool-cancel-job.md)
