@@ -109,7 +109,11 @@ def build():
             continue
         h1, body_html = hc.md_html(body, link)
         h1 = h1 or fm.get("title", slug)
-        desc = short(fm.get("description") or h1)
+        desc = fm.get("description") or ""
+        if len(desc) < 40:                                    # too thin for a meta description: first paragraph
+            first = re.sub(r"<[^>]+>", "", (re.search(r"<p>(.*?)</p>", body_html) or [None, h1])[1])
+            desc = (desc + " " + first).strip() if desc and not first.startswith(desc) else first
+        desc = short(desc)
         files[url_of(sec, slug)] = shell(url_of(sec, slug), short("%s | Lumen8 help" % h1, 70), desc, h1, html.escape(desc),
                                          body_html, "Help · " + SEC_LABEL.get(sec, sec))
         listing.setdefault(sec, []).append((h1, url_of(sec, slug), desc))
