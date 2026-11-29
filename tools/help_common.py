@@ -38,6 +38,11 @@ def load(src, langs):
         for f in sorted(glob.glob(os.path.join(src, lang, '*', '*.md'))):
             sec, name = f.replace('\\', '/').split('/')[-2:]
             fm, body = front(open(f, encoding='utf-8').read())
+            m = re.search(r'^DESCRIPTION:\s*(.+)\n', body, re.M)   # a stray generator line inside the body
+            if m:
+                body = body[:m.start()] + body[m.end():]
+                if not fm.get('description'):
+                    fm['description'] = m.group(1).strip()
             pages[(sec, name[:-3])] = (fm, body)
         out[lang] = pages
     return out

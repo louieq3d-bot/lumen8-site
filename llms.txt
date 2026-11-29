@@ -53,5 +53,5 @@ engineering design or an independent engineer's report.
 - [Tool: shading_report](https://lumen8.ai/help/api/tool-shading-report.html): Reference page for the shading_report tool, which returns a design's loss chain, horizon profile and near-shading method.
 - [Tool: update_site](https://lumen8.ai/help/api/tool-update-site.html): Rename a utility site or change its project currency without changing its boundary or existing design inputs.
 - [Tool: upload_weather](https://lumen8.ai/help/api/tool-upload-weather.html): Reference page for uploading, validating and using a custom hourly weather file in a Lumen8 utility design.
-- [Tool: validate_design](https://lumen8.ai/help/api/tool-validate-design.html): DESCRIPTION: Check a design request without running it — resolves every input, notes, expected run time and engine version in under a second.
+- [Tool: validate_design](https://lumen8.ai/help/api/tool-validate-design.html): Check a design request without running it — resolves every input, notes, expected run time and engine version in under a second.
 <!-- help:end -->

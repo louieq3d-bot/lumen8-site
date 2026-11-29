@@ -108,7 +108,6 @@
     <p class="lead">Delete a Lumen8 utility site when it has no queued or running jobs, while preserving designs that have already run.</p>
     <div class="doc-body">
 <p>I'll rewrite the page, removing the unsupported <code>get_site</code> link and keeping everything else intact.</p>
-<p>DESCRIPTION: Delete a utility site, refused while a job on it is queued or running; already-run designs stay readable.</p>
 <p>The <code>delete_site</code> operation removes a utility site from your organisation. It is refused while a job for the site is queued or running. Designs that have already run remain readable.</p>
 <h2 id="method-and-path">Method and path</h2>
 <p><b>DELETE</b> <code>/v1/sites/{site_id}</code></p>
