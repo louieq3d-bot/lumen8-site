@@ -101,6 +101,7 @@
     bar.setAttribute('role', 'dialog');
     bar.setAttribute('aria-live', 'polite');
     bar.setAttribute('aria-label', 'Cookies');
+    bar.setAttribute('data-nosnippet', ''); // keep the cookie question out of Google's search snippets
     bar.className = 'ph-consent';
     bar.style.cssText = 'position:fixed;z-index:2147483000;left:16px;right:16px;bottom:16px;max-width:520px;margin:0 auto;' +
       'background:#111827;color:#f9fafb;border-radius:12px;padding:14px 16px;box-shadow:0 8px 30px rgba(0,0,0,.25);' +
