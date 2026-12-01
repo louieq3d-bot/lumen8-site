@@ -5,11 +5,11 @@ product: lumen8
 lang: en
 section: troubleshooting
 slug: troubleshoot-unexpected-results
-status: review
-check_markers: 1
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Troubleshoot unexpected results
 
@@ -27,8 +27,8 @@ A stage that did not run does not produce a valid zero. Lumen8 displays an em da
 ## Check for assumptions
 
 1. Review the **ASSUMPTION REGISTER** for utility results or the **Evidence** tab for Grow results.
-2. Check each value’s basis: **Measured**, **Modelled**, **Derived**, **Prior**, **Literature**, **Assumed** or **Input**.
-3. Look for values marked **ASSUMED**, **VERIFY** or **NO BASIS**.
+2. Check each value’s basis: **MEASURED**, **MODELLED**, **DERIVED**, **PRIOR**, **LITERATURE**, **ASSUMED** or **INPUT**.
+3. Look for values marked **ASSUMED** or **NO BASIS**.
 4. Confirm that the assumption is acceptable for the question you are asking.
 5. Replace or verify material assumptions where applicable, then rebuild the result.
 
@@ -48,7 +48,6 @@ Examples of missing-stage warnings include:
 - **FINANCE stage did not run**
 - **Finance produced numbers but no gate could be evaluated**
 - **The layout stage never executed, so no cache figure here means anything**
-- **Yield stage produced no data for this chart**
 - **Part of the electrical data is missing, so some figures are shown as —**
 
 A chart or table cannot compensate for absent upstream data. Lumen8 does not replace a missing result with a plausible average.
@@ -58,7 +57,7 @@ A chart or table cannot compensate for absent upstream data. Lumen8 does not rep
 1. Look for the **Stale** banner in Grow results.
 2. Check whether the input changed after the last build.
 3. Review any warning that says edited outputs are not updated or will be discarded on the next run.
-4. Select **Build again** or re-run the affected workflow.
+4. Re-run the affected workflow.
 5. Confirm that the stale warning has cleared.
 
 In Grow, changing an input can invalidate selected stages. Until you rebuild, the displayed result may still represent the previous design.
@@ -116,7 +115,7 @@ Do not compare a bankable result with an indicative one as if they were equivale
 1. Save the current run or export the available evidence.
 2. Record the run hash, stage status, data grade and warnings.
 3. Check the troubleshooting guidance for missing or stale data, validation failures and unexpected results.
-4. If the issue remains, capture the visible warning and the stage that produced it before contacting support. [CHECK: the live product’s support channel and the information it requires are not specified.]
+4. If the issue remains, capture the visible warning and the stage that produced it before contacting support.
 
 ## Tips
 

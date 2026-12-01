@@ -1,29 +1,29 @@
 ---
 title: "/v1 (meta routes)"
-description: "Reference for the five authenticated Lumen8 Utility API meta routes for health, status, releases, tools and OpenAPI."
+description: "Reference for five authenticated Lumen8 Utility API meta routes for health, status, releases, tools and OpenAPI."
 product: lumen8
 lang: en
 section: api
 slug: rest-v1-meta-routes
 status: needs-review
-check_markers: 4
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # /v1 (meta routes)
 
-The live service exposes five `GET` routes under `/v1`. They describe the running Lumen8 utility engine, its service status, release history, available tools and OpenAPI definition. They do not take a request body.
+The live service exposes five `GET` routes under `/v1`, plus `GET /v1` itself. These routes describe the running Lumen8 utility engine, its service status, release history, available tools and OpenAPI definition. They do not take a request body.
 
 ## Method and path
 
-All API calls require authentication, including these meta routes. Use `Authorization: Bearer l8_live_…` or the `X-API-Key` header.
+Most `/v1` routes require authentication. Use `Authorization: Bearer l8_live_…` or the `X-API-Key` header. `GET /v1/health`, `GET /v1/status` and `GET /v1/changelog` do not require a key.
 
 | Route | Method | Authentication | Purpose |
 |---|---|---|---|
-| `/v1/health` | `GET` | Required | Liveness, engine version, job statistics, boot time and current server time |
-| `/v1/status` | `GET` | Required | Service status report: uptime, starts and the job failure rate over 24 hours |
-| `/v1/changelog` | `GET` | Required | The running engine version and release history |
+| `/v1/health` | `GET` | Not required | Liveness, engine version, job statistics, boot time and current server time |
+| `/v1/status` | `GET` | Not required | Service status report: uptime, starts and the job failure rate over 24 hours. This public route does not include the rate-limit headers. |
+| `/v1/changelog` | `GET` | Not required | The running engine version and release history. This public route does not include the rate-limit headers. |
 | `/v1/tools` | `GET` | Required | Available tools with their descriptions, scopes and JSON input schemas |
 | `/v1/openapi.json` | `GET` | Required | The generated OpenAPI document |
 
@@ -39,8 +39,8 @@ Returns the live state of the service.
 | `version` | string | Service version |
 | `engine` | string | Running engine version |
 | `jobs` | object | Job statistics |
-| `booted_at` | string | Service boot time in ISO 8601 [CHECK: unsourced figure] format |
-| `time` | string | Current server time in ISO 8601 [CHECK: unsourced figure] format |
+| `booted_at` | string | Service boot time |
+| `time` | string | Current server time |
 
 ### `GET /v1/status`
 
@@ -144,10 +144,9 @@ curl -H "$K" https://api.lumen8.ai/v1/openapi.json
 ## Errors
 
 - An unsupported path beginning with `/v1/` returns HTTP 404 with error code `NOT_FOUND`.
-- [CHECK: are all unsupported `/v1/` paths also documented to return HTTP 404 with error code `NOT_FOUND`?]
 - Errors carry a `request_id`.
-- Every response carries `X-Request-Id`, `X-RateLimit-Limit`, `X-RateLimit-Remaining`, `X-RateLimit-Reset` and `X-Lumen8-Engine`.
-- [CHECK: the exact error codes and HTTP status for a missing or invalid key on authenticated meta routes are not shown in the available reference.]
+- Every response carries `X-Request-Id` and `X-Lumen8-Engine`. Responses that pass through the rate limiter also carry `X-RateLimit-Limit`, `X-RateLimit-Remaining` and `X-RateLimit-Reset`. The public `/v1/status` and `/v1/changelog` routes do not include the rate-limit headers.
+- A missing or invalid API key returns HTTP 401 with error code `UNAUTHORIZED`.
 
 ## Tips
 

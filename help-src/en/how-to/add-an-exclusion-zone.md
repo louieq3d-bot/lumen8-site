@@ -5,11 +5,11 @@ product: lumen8
 lang: en
 section: how-to
 slug: add-an-exclusion-zone
-status: review
-check_markers: 5
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Add an exclusion zone
 
@@ -17,16 +17,16 @@ An exclusion zone marks an area inside a utility site as unavailable for the des
 
 ## Before you start
 
-1. [CHECK: is “Open the Utility workspace” the exact customer-facing instruction?]
+1. Open **UTILITY** on the left rail.
 2. Place a site pin or select an existing site.
-3. Draw or import the site boundary. [CHECK: whether an existing boundary is required before the exclusion tool becomes available]
+3. Draw or import the site boundary.
 4. In **BOUNDARY**, check the **No-build zone type**. You can use wetland, protected, archaeological, easement, watercourse, road, dwelling, powerline, steep, flood or custom.
 
 ## Draw a typed exclusion zone
 
 1. Select **DRAW NO-BUILD**.
 2. Select points inside the site boundary to outline the exclusion zone.
-3. Complete the ring. [CHECK: the exact command for completing a typed exclusion zone]
+3. Select **CLOSE RING**. You can also double-click or press **Enter** to close the ring.
 4. Review the zone type and its setback in **BOUNDARY**.
 
 The no-build type defines the required setback. For example, the wetland setback is 30 m and the dwelling setback is 50 m.
@@ -40,15 +40,15 @@ Lumen8 checks the exclusion zone against the site boundary. If a move would plac
 
 You can correct the geometry with **MOVE CORNERS**, **UNDO** and **REDO**.
 
-Hole punching is only available for a **Polygon** AOI. It is not valid for a **MultiPolygon** AOI.
+A hole must be cut from an existing **Polygon** boundary. **MultiPolygon** boundaries cannot contain holes.
 
 ## Review the design state
 
 1. Check the exclusion zone under **BOUNDARY**.
-2. Confirm that the zone type, setback and area are shown correctly. [CHECK: whether the exclusion-zone area is displayed in the interface]
+2. Confirm that the zone type, setback and area are shown correctly.
 3. Select **RUN DESIGN**.
 
-If you edit the boundary or exclusion zone after a run, the displayed design results remain provisional until the design is run again. [CHECK: the exact stale or provisional status shown for an edited exclusion zone]
+If you edit the boundary after a run, the notice says: “this boundary was drawn by hand. Capacity, cabling, yield and cost still describe the last SOLVED parcel. Re-run to update them.”
 
 ## If something goes wrong
 

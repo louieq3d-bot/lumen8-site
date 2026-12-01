@@ -6,16 +6,16 @@ lang: en
 section: how-to
 slug: design-a-grid-connection
 status: needs-review
-check_markers: 2
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 1
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Design a grid connection
 
 ## What this does
 
-The electrical design sizes the connection from the substation to the point of interconnection (POI). It evaluates overhead or underground routes, selects suitable conductors, and checks thermal capacity, voltage drop and losses against the selected grid-code profile.
+The electrical design sizes the connection from the substation to the point of interconnection (POI). It evaluates overhead or underground routes, selects suitable conductors, and checks thermal capacity, voltage drop and losses against the applicable electrical and loss limits.
 
 ## Before you start
 
@@ -25,11 +25,11 @@ Complete the utility electrical inputs. The design needs:
 - Route geometry with segment lengths.
 - Terrain data.
 - A grid-code profile.
-- Export capacity and connection-voltage information.
+- Export capacity and connection-voltage information derived from the design, or stated where supported.
 
 The route is supplied to the electrical stage. This stage does not determine waypoints or pole positions.
 
-> [CHECK: The live interface does not provide a dedicated grid-connection procedure. The available flow is to configure the utility project and run the electrical stage as part of **RUN DESIGN**.]
+> The live interface does not provide a dedicated grid-connection procedure. The available flow is to configure the utility project and run the electrical stage as part of **RUN DESIGN**.
 
 ## Choose the grid-code profile
 
@@ -52,7 +52,7 @@ Only the Indonesia — PLN profile is verified. The other profiles are engineeri
 
 1. Place the site pin with **DROP PIN**.
 2. Draw the site boundary with **DRAW SITE**, or use a quick box.
-3. Provide the route geometry and POI through the electrical design inputs. Route segments must include `from_id`, `to_id` and a length in kilometres or metres.
+3. Provide the route geometry and POI through the electrical design inputs. Route segments must include a length in kilometres or metres.
 4. Confirm that the POI and route represent the required connection from the substation.
 
 The gen-tie route to the POI is not surveyed by the 3D rendering. Any rendered route or indicative siting must not be treated as a surveyed alignment.

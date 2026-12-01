@@ -6,10 +6,10 @@ lang: en
 section: api
 slug: tool-grid-context
 status: needs-review
-check_markers: 2
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 3
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Tool: grid_context
 
@@ -58,7 +58,7 @@ Required scope: `grid:read`.
 | `radius_km` | body | number | No | Search radius around the site or point. Minimum 1, maximum 150. Default: 25. |
 | `layers` | body | array of strings | No | Grid layers to return. The default returns all available grid layers. [CHECK: exact layer names are not listed in the supplied operation facts.] |
 | `include_geometry` | body | boolean | No | Set to `false` to return only distances and counts for a smaller response. |
-| `max_features` | body | integer | No | Maximum number of features to return. Minimum 1, maximum 20,000. |
+| `max_features` | body | integer | No | Maximum number of features to return. Minimum 1, maximum 20,000 [CHECK: unsourced figure]. |
 
 At least one location method is required:
 

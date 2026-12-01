@@ -6,10 +6,10 @@ lang: en
 section: reference
 slug: faq
 status: needs-review
-check_markers: 4
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 1
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Frequently asked questions
 
@@ -32,7 +32,7 @@ The documented modes are:
 - **Field** provides a mobile-optimised field view. Use `Ctrl+F`.
 - A village profile is available through a village link.
 
-Other modules in the product include **Geothermal**, **Hydro**, **Grow**, **Aqua**, **Supply Chain** and **Business**. Availability may vary by build. The header menus directly cover **Telco**, **Marine**, **Agri**, **Wind** and **Geothermal**.
+Other modules in the product include **Geothermal**, **Hydro**, **Grow**, **Aqua**, **Supply Chain** and **Business**. Availability may vary by build. The header menus directly cover **Telco**, **Maritime**, **Agri**, **Wind** and **Geothermal**.
 
 ### What are the main keyboard shortcuts?
 
@@ -86,7 +86,7 @@ Yes. Select up to four sites. If the comparison already contains four sites, cle
 
 ### What is the Digital Twin?
 
-The **Digital Twin** presents an interactive village model where the required Genesis data and server are available. You can select a village and use the 3D control to open the full-screen view.
+The map can show an inline 3D village view. You can select a village and use the 3D control to open the inline view.
 
 ### What does **Run hourly sim** do?
 
@@ -100,11 +100,11 @@ The **Digital Twin** presents an interactive village model where the required Ge
 
 The product lists these deliverables:
 
-- A presidential briefing.
-- A bankable dossier.
-- A quarterly impact report for an investor or board view.
+- **Briefing (8pg)**, described in the documentation as the presidential briefing.
+- **Bankable (20pg)**.
+- **Quarterly report** for an investor or board view.
 
-The interface also provides **Briefing (8pg)**, **Bankable (20pg)** and **Quarterly report** actions. [CHECK: are these report actions available and do they create these deliverables?]
+The interface also provides **Briefing (8pg)**, **Bankable (20pg)** and **Quarterly report** actions.
 
 ### Can I save a village view?
 
@@ -124,11 +124,11 @@ If **RUN DESIGN** is unavailable, the application explains which required site o
 
 ### Can I use a quick site box?
 
-Yes. The available quick boxes are **50 ha**, **150 ha** and **300 ha**. They place a box around the site pin or map centre.
+Yes. The available quick boxes are **50 ha**, **150 ha** and **300 ha**.
 
 ### Where can I find the engineering results?
 
-Open **ENGINEERING PACK** after the run finishes. It includes **SLD**, **SLD-Live**, **BOM**, **TCC**, **Verification**, **Sizing**, **LPS**, **Catalogue**, **Validation** and **Export**, plus the utility documentation’s **COST & FINANCE**, **BUSINESS CASE** and **GENERATION** areas.
+Open **ENGINEERING PACK** after the run finishes. It includes **Overview**, **Commercial**, **Business case**, **Generation**, **Hybrid & services**, **Wind**, **3D site model**, **Single-line**, **Protection · TCC**, **Bill of materials**, **Cost & finance**, **Compare designs**, **Optimise design** and **Documents**.
 
 ### Why is my LCOE high?
 
@@ -136,7 +136,7 @@ Lumen8 does not compare the result with a market benchmark. Review the LCOE, its
 
 ### What drives my NPV?
 
-Review **COST & FINANCE**. The NPV sensitivity analysis varies CAPEX, revenue and operating costs and ranks them by their effect on equity NPV. Also check whether revenue uses an indicative tariff rather than an agreed power purchase agreement.
+Open **COST & FINANCE** in **ENGINEERING PACK** to review the cost and finance results.
 
 ### Why is a design validation failing?
 
@@ -144,17 +144,17 @@ Check the warning beside the failed stage. Common causes include missing design 
 
 ### Can I export the engineering package?
 
-Yes. Open **ENGINEERING PACK** after a completed run and use its export view. Available areas include **SLD**, **BOM**, **COST & FINANCE**, **BUSINESS CASE**, **GENERATION**, **Catalogue**, **Validation** and **Export**.
+Yes. Open **ENGINEERING PACK** after a completed run and use its **Documents** tab to export the engineering package.
 
 ## Agrivoltaics and controlled-environment farming
 
 ### How do I run an agrivoltaics model?
 
-The agrivoltaics model includes crop light, weather, energy and finance stages. Check the warning list when a stage does not complete. [CHECK: what customer-visible run controls and inputs does the current Agri workspace expose?]
+Check the warning list when a stage does not complete.
 
 ### How do I design a controlled-environment farm?
 
-The Grow design includes crop, layout, climate, energy and cost information. Missing values remain distinct from zero and are shown with their reason. [CHECK: are all of these fields customer-visible and required in the Grow design workflow?]
+The Grow design includes crop, layout, climate, energy and cost information. Missing values remain distinct from zero and are shown with their reason.
 
 ### What do the operation alerts mean?
 
@@ -162,7 +162,7 @@ The operation alerts compare readings with the selected crop’s optimum and cri
 
 ### How do I compare crop performance?
 
-Run the relevant crop and farm cases, then open the accuracy view. The comparison includes modelled results, crop-level results, benchmark information and review gates.
+Run the relevant crop and farm cases, then open the accuracy view.
 
 ## Aquaculture
 
@@ -172,7 +172,7 @@ Select a place, a species and a system, then press **Run**. The answer line, yie
 
 ### Why can a site not be screened?
 
-The site may lack the required coordinates, environmental data, species or system inputs. A missing result remains unknown and does not pass the screening gate.
+The site may lack the required coordinates, environmental data, species or system inputs.
 
 ### What does the daily trace export contain?
 
@@ -240,11 +240,11 @@ Check the traffic badge and evidence view:
 
 ### Can I issue a purchase order?
 
-Not until every purchase-gate condition passes. A missing signed agreement, payment instrument, importer of record, confirmed duty information or dangerous-goods declaration can close the gate.
+Not until every purchase-gate condition passes. A missing signed agreement, payment instrument, importer of record or confirmed duty information can close the gate.
 
 ### How do I get a quote?
 
-The current product does not provide a live RFQ workflow from the utility project. The supply chain shows **NO RFQ HAS BEEN RAISED** unless an example is opened.
+Open the Supply Chain **Sourcing** surface. It includes **REQUESTS FOR QUOTATION** and **New RFQ**.
 
 ### Does the landed cost include all charges?
 
@@ -256,11 +256,11 @@ Check the freshness information for every market price. A market print is not an
 
 ### Where is my shipment?
 
-The control tower can display an example shipment, but live carrier container tracking is not built. An example milestone without an actual date remains pending.
+Open the Supply Chain **Control Tower** to review the **EXCEPTION RAIL** and **MILESTONE TIMELINE**.
 
 ### Can batteries travel by sea?
 
-Yes, subject to dangerous-goods classification, documentation and carrier requirements. Loose lithium cells and racks and containerised battery systems have different classifications. The purchase gate checks required dangerous-goods documentation.
+[CHECK: shipping guidance, classification and carrier requirements are unknown.]
 
 ## Behaviour and AI features
 
@@ -292,7 +292,7 @@ Check that the required run or stage has completed and that the browser can acce
 
 ### Can I back up browser data?
 
-Yes. Use the backup and snapshot panel to review what the browser holds, its age and the available export actions. [CHECK: is snapshot restore customer-visible and does it require compatibility validation?]
+Yes. Use the backup and snapshot panel to review what the browser holds, its age and the available export actions.
 
 ### What should I do if a result looks wrong?
 

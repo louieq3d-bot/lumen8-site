@@ -1,21 +1,21 @@
 ---
 title: "Run an agrivoltaics model"
-description: "Run an agrivoltaics model and review crop light, weather calculations, output fidelity and source licensing."
+description: "Run an agrivoltaics model and review crop light, weather calculations, result fidelity and source licensing."
 product: lumen8
 lang: en
 section: how-to
 slug: run-an-agrivoltaics-model
 status: needs-review
-check_markers: 30
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 15
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Run an agrivoltaics model
 
 ## What this does
 
-The agrivoltaics model calculates crop light for a solar-array design and compares it with the crop's daily light needs. [CHECK: is this module visible to customers?]
+The agrivoltaics model calculates crop light for a solar-array design and compares it with the crop's daily light needs.
 
 The model includes source and licence records. Results can therefore identify the source behind a value and whether that source permits commercial use.
 
@@ -25,13 +25,13 @@ The model includes source and licence records. Results can therefore identify th
 - A crop from the crop library. Its record contains the light requirement and related source information.
 - A weather year for the model.
 - [CHECK: what are the default weather source and alternatives in the customer UI?]
-- [CHECK: what is the customer-visible entry point for the agrivoltaics model?]
+- Open the Agrivoltaics Studio.
 
 ## Steps
 
 ### 1. Open the agrivoltaics model
 
-1. Open the Agrivoltaics Studio. [CHECK: is this module visible to customers?]
+1. Open the Agrivoltaics Studio.
 2. Select the crop and site. [CHECK: is this combined selection step exposed in the customer UI?]
 
 ### 2. Select a crop
@@ -61,23 +61,22 @@ The model includes source and licence records. Results can therefore identify th
 3. [CHECK: is this weather stage visible to customers?]
 4. [CHECK: is this light stage visible to customers?]
 5. The model uses the same hourly sun as the photovoltaic yield calculation. The sun is taken at mid-hour apparent solar time.
-6. [CHECK: is there a customer-visible climate stage with temperature, humidity, light and enclosure-energy outputs?]
 
 ### 6. Review the light calculation
 
 1. Compare the crop's daily light integral requirement with the modelled light.
 2. Review the number of days below the requirement in each month.
-3. Review the monthly profile, which contains 12 months of crop and open-field daily light integral. [CHECK: is the monthly season field visible to customers?]
+3. Review the monthly profile, which contains 12 months of crop and open-field daily light integral.
 4. Review the representative days. They use the 21st of each month in the modelled weather year.
 5. Review the hourly zone series, which contains mean photosynthetically active radiation for each zone across the year.
 
 ### 7. Check the light engine
 
 1. T0 is the default calculation model. It uses a two-dimensional sky view factor under infinite periodic rows, beam-row shadowing and post-occlusion factors.
-2. T1 adds finite-parcel ray tracing, exact hourly sun calculations, Perez all-weather sky daylight coefficients and ground and module reflections. [CHECK: is T1 visible to customers?]
-3. [CHECK: are these T1 result fields visible to customers: maps, edges, broadband results, front plane-of-array irradiance and rear irradiance?]
-4. T1 refuses tracker and covered designs and returns `LIGHT_TIER_UNAVAILABLE`. [CHECK: is this exact customer-facing message shown?]
-5. [CHECK: is the T0/T1 engine selection visible to customers?]
+2. T1 adds finite-parcel ray tracing, exact hourly sun calculations, Perez all-weather sky daylight coefficients and ground and module reflections.
+3. Review the T1 maps, edges, broadband results, front plane-of-array irradiance and rear irradiance.
+4. T1 refuses tracker and covered designs and returns `LIGHT_TIER_UNAVAILABLE`.
+5. Select the T0 or T1 engine.
 
 ## Reading the fidelity of a result
 
@@ -100,7 +99,7 @@ The model includes source and licence records. Results can therefore identify th
 - **NASA POWER returned no data.** Try another source, year or site.
 - **Open-Meteo returned no data.** Try another source, year or site.
 - **This point is outside PVGIS-SARAH3 coverage.** Use NASA POWER or Open-Meteo.
-- **The weather clock does not match the sun.** The model may have too few sunny days to check the clock. [CHECK: is this exact customer-facing message shown?]
+- **The weather clock does not match the sun.** The model may have too few sunny days to check the clock.
 - **PVGIS printhorizon returned no usable horizon profile.** The run can continue, but the terrain horizon is unavailable and the far horizon is not modelled.
 - **T1 failed.** Review the T1 inputs and run again. [CHECK: is the default T0 result available after a T1 failure?]
 - **T1 light run cancelled.** The light job was stopped.
@@ -118,8 +117,8 @@ The model includes source and licence records. Results can therefore identify th
 
 ## Related
 
-- [Compare agrivoltaics designs](../how-to/compare-agrivoltaics-designs.md) [CHECK: is this related page available at this URL?]
-- [Export an agrivoltaics report](../how-to/export-an-agivoltaics-report.md) [CHECK: is this related page available at this URL?]
-- [Model crop growth](../how-to/model-crop-growth.md) [CHECK: is this related page available at this URL?]
-- [Run your first feasibility analysis](../getting-started/run-your-first-feasibility-analysis.md) [CHECK: is this related page available at this URL?]
-- [Troubleshoot unexpected results](../troubleshooting/troubleshoot-unexpected-results.md) [CHECK: is this related page available at this URL?]
+- [Compare agrivoltaics designs](../how-to/compare-agrivoltaics-designs.md)
+- [Compare agrivoltaics designs](../how-to/compare-agrivoltaics-designs.md)
+- [Model crop growth](../how-to/model-crop-growth.md)
+- [Run your first feasibility analysis](../getting-started/run-your-first-feasibility-analysis.md)
+- [Troubleshoot unexpected results](../troubleshooting/troubleshoot-unexpected-results.md)

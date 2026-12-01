@@ -5,11 +5,11 @@ product: lumen8
 lang: en
 section: api
 slug: tool-get-design
-status: review
-check_markers: 1
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 3
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Tool: get_design
 
@@ -41,7 +41,7 @@ The MCP and tool endpoints accept the same arguments.
 | `design_id` | body, path | string | yes | Identifies the design to read. The REST route expects it in the path. |
 | `section` | body, query | string | no | `summary` returns the KPI sheet by default. `inputs` returns what was applied. `stage` returns one stage's raw engine output. |
 | `stage` | body, query | string | No | Identifies the stage to return. Required when `section` is `stage`. Allowed values: `site`, `resource`, `terrain`, `layout`, `electrical`, `yield`, `storage`, `cost`, `finance`, `docs`. |
-| `max_bytes` | body | integer | no | Truncates a stage dump beyond this size. Minimum 1000, maximum 5000000 [CHECK: unsourced figure]. Default 200000. |
+| `max_bytes` | body | integer | no | Truncates a stage dump beyond this size. Minimum 1000 [CHECK: unsourced figure], maximum 5000000 [CHECK: unsourced figure]. Default 200000 [CHECK: unsourced figure]. |
 
 ## Request example
 

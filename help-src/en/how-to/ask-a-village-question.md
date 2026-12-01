@@ -5,11 +5,11 @@ product: lumen8
 lang: en
 section: how-to
 slug: ask-a-village-question
-status: review
-check_markers: 7
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 1
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Ask a village question
 
@@ -46,7 +46,7 @@ Review the tenure grade, forest class, permit pathway, FPIC complexity and time 
 
 ### Climate Risk
 
-Review the hazard composite, earthquake information, seismic zone and related hazard findings. The displayed seismic zone may not distinguish locations reliably. [CHECK: does the Insights panel include the earthquake score and other individual hazard scores?]
+Review the hazard composite, AAL, seismic zone and projected solar yield. The displayed seismic zone may not distinguish locations reliably.
 
 ### Grid Intel
 
@@ -85,8 +85,6 @@ Review composite need score, household counts, unelectrified households, system 
 - **Trunk run (longest designed feeder)**
 - **Whole designed backbone (all branches)**
 
-[CHECK: confirm the complete set of cards in the Village Summary and the exact fields shown under each development area.]
-
 ## Read modelled findings carefully
 
 Some information is modelled rather than measured.
@@ -94,7 +92,7 @@ Some information is modelled rather than measured.
 - **PLN Lisdes pick (modelled)** is a heuristic estimate. The model expects PLN’s Lisdes programme to reach the village, but it does not identify individual villages in the programme. Check PLN’s Roadmap Lisdes before committing.
 - **PLN runway (modelled)** estimates the remaining time before the modelled arrival. It is not a published project schedule for the village.
 - **AAL (annual avg loss)** is an annual-average-loss estimate based on hazard risk. It is not an insurance quotation.
-- Modelled income and affordability are not direct household measurements. [CHECK: what methodology does the Insights panel display for ability to pay?]
+- Modelled income and affordability are not direct household measurements.
 
 ## Review tenure and blockers
 
@@ -112,9 +110,9 @@ You can state the output you need in your question. Supported examples include:
 - A **Tenure Grade** table.
 - A **Risk Ranking** table.
 
-Request a three-paragraph briefing, metric table, ranking table, or another supported output. [CHECK: how do you request a single metric in the Insights panel?]
+Request a three-paragraph briefing, metric table, ranking table, or another supported output.
 
-For a risk ranking, the supported request asks for the five worst villages. [CHECK: does this ranking cover the compare list, all visible villages, or another scope?]
+For a risk ranking, the supported request searches for up to 50 villages and analyses the 5 worst by tenure and climate risk.
 
 ## If something goes wrong
 
@@ -122,7 +120,7 @@ For a risk ranking, the supported request asks for the five worst villages. [CHE
 - **Add 2+ villages to compare list first.** Add the required villages to the compare list before asking a comparison question.
 - **run sizing first.** Run system sizing before asking for an analysis that depends on the designed system.
 - **Requires selected village.** Select the village before requesting an analysis that needs village evidence.
-- If both village names are ambiguous, JARVIS reports that it could not resolve both names uniquely and asks for two exact names. [CHECK: is this error and guidance provided by the Insights panel or by JARVIS?]
+- If both village names are ambiguous, JARVIS reports that it could not resolve both names uniquely and asks for two exact names.
 
 ## Tips
 

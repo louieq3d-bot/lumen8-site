@@ -1,19 +1,19 @@
 ---
 title: "Export aquaculture results"
-description: "Export Aqua simulation results as a lender pack or other supporting files for technical, financial, risk and source review."
+description: "Export Aqua simulation results as a lender pack or supporting files for technical, financial, risk and source review."
 product: lumen8
 lang: en
 section: how-to
 slug: export-aquaculture-results
 status: needs-review
-check_markers: 10
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 3
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Export aquaculture results
 
-Export the results of an aquaculture simulation for analysis in a spreadsheet or lender review. Aqua Studio can produce a lender pack in PDF or XLSX format. It can also produce supporting exports for the Aqua dossier, site screening certificate, parametric cover, project workbook and site layout.
+Export the results of an aquaculture simulation for analysis in a spreadsheet or lender review. Aqua Studio can produce a lender pack in PDF or XLSX format. It can also produce supporting exports for the Aqua dossier, the site screening certificate, the parametric cover and the site layout.
 
 The lender pack follows the nine components of a feasibility study. It places debt analysis in the financial chapter and stress, failed-crop and downside analysis in the risk and de-risking chapter.
 
@@ -35,8 +35,6 @@ It is intended for screening and design conversations, not for financing, procur
 
 ## Export the daily trace CSV
 
-[CHECK: verify that the Export menu exposes a daily trace CSV option and label]
-
 1. Open the completed aquaculture project.
 2. Use **Export**.
 3. [CHECK: verify the customer-facing daily trace CSV option and selection path]
@@ -53,8 +51,6 @@ The CSV uses UTF-8 encoding and RFC 4180 formatting. It contains:
 
 ## Export the lender pack PDF
 
-[CHECK: verify the lender-pack PDF option and label in the Export menu]
-
 1. Open the completed aquaculture project.
 2. Use **Export**.
 3. [CHECK: verify the customer-facing lender-pack PDF selection path]
@@ -64,11 +60,9 @@ The lender pack follows nine feasibility-study components. The debt analysis is 
 
 Every value retains its basis. Unknown values are shown as **—** with a reason rather than as zero.
 
-[CHECK: verify the lender-pack chapter titles and contents against the exported PDF]
+The lender pack PDF follows nine feasibility-study components. Debt analysis sits in **Financial feasibility**, and stress, failed-crop and downside analysis sit in **Risk analysis and de-risking**.
 
 ## Export the lender pack XLSX
-
-[CHECK: verify the lender-pack XLSX option and label in the Export menu]
 
 1. Open the completed aquaculture project.
 2. Use **Export**.
@@ -84,36 +78,27 @@ The workbook contains these sheets:
 - **Stress**
 - **Feasibility**
 
-The debt schedule and cash flow include live formulas. The workbook requests a full formula recalculation when it opens in Excel or LibreOffice.
+The **Debt schedule** and **CFADS and DSCR** sheets include live formulas. The workbook requests a full formula recalculation when it opens in Excel or LibreOffice.
 
 ## Review technical details
-
-[CHECK: verify these fields and their section placement in the lender pack]
 
 The available Aqua result fields include:
 
 - **Species · system**
-- **Site class**
-- **Sea temperature**
 - **Water surface**
-- **Air temperature, rain**
-- **DO min (mg/L)**
-- **DOC max**
-- **Start DOY**
-- **Stock day**
 - **Unit area**
-- **Dry yield**
-- **Yield per m²**
-- **Biomass (kg)**
+- **DOC max**
+- **Stock day**
 - **Feed mode**
+- **Start DOY**
+- **Biomass (kg)**
+- **Yield per m²**
 - **Total served**
 - **Critical unmet**
 
 Where the run does not contain enough evidence, the export shows **not assessed** and gives the reason.
 
 ## Review financial details
-
-[CHECK: verify these financial fields in the lender-pack PDF]
 
 Aqua finance and lender outputs use fields including:
 
@@ -132,8 +117,8 @@ Aqua finance and lender outputs use fields including:
 - **Covenant DSCR**
 - **DSCR by loan year**
 - **LLCR excl. / incl. DSRA**
-- **IRR (fraction)**
 - **NPV (USD)**
+- **IRR (fraction)**
 - **Payback (years)**
 
 A project without debt shows **The project carries no debt on these terms.**
@@ -144,13 +129,8 @@ Revenue without an offtake contract is marked as market-exposed.
 
 ## Review risk and stress details
 
-[CHECK: verify these risk and stress fields in the lender pack]
-
 The lender pack includes stress, failed-crop and downside analysis. Aqua results also use fields including:
 
-- **Risk idx**
-- **Expected loss (technical)**
-- **Expected payout**
 - **Downside from the outbreak Monte Carlo**
 - **Critical unmet**
 - **PV share**
@@ -174,11 +154,11 @@ The Aqua dossier and lender pack include source attribution details such as:
 - commercial-use status;
 - source tier.
 
-The lender pack includes an attribution block. A result cannot be stamped bankable when an environmental source is not commercially permitted.
+The lender pack includes an attribution block. The Aqua dossier cannot be stamped bankable when an environmental source is not commercially permitted.
 
 ## Other Aqua exports
 
-Depending on the completed run, **Export** may also provide:
+Depending on the completed run, the Aqua export can also produce:
 
 - a site and layout GeoJSON;
 - the Aqua dossier PDF;
@@ -198,7 +178,7 @@ The GeoJSON contains the site as a Point. It includes layout units as Polygon fe
 
 ### The PDF will not build
 
-The PDF export requires jsPDF. If it is unavailable, Lumen8 returns an `EXPORT_LIB_MISSING` error.
+The lender pack PDF requires jsPDF. If it is unavailable, Lumen8 returns an `EXPORT_LIB_MISSING` error.
 
 ### The XLSX will not build
 

@@ -6,10 +6,10 @@ lang: en
 section: how-to
 slug: design-an-aquaculture-farm
 status: needs-review
-check_markers: 2
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Design an aquaculture farm
 
@@ -70,9 +70,7 @@ Aqua supports shrimp, finfish and seaweed species, including the species and far
 2. Enter the required **Units**.
 3. Enter **Unit area (m²)**.
 4. Enter **Depth (m)**.
-5. Review the resulting water area and farm layout.
-
-[CHECK: how the farm layout is reviewed or edited directly in the live interface is not specified.]
+5. Review the resulting water area.
 
 ## 5. Configure aeration
 
@@ -83,7 +81,7 @@ Aqua supports shrimp, finfish and seaweed species, including the species and far
 5. For automatic dissolved-oxygen control, enter **Aeration on set-point (mg L⁻¹)** and **Aeration off set-point (mg L⁻¹)**.
 6. For scheduled control, complete the 24 schedule entries.
 
-Aerator placement is calculated from the pond’s area and selected power. Ponds use evenly spaced aerators along the long side.
+Aerator placement is calculated per pond unit from that unit’s area and the selected power. For pond units, aerators sit along the unit’s long side at the fractions 1/(n+1), 2/(n+1), …, n/(n+1), where n is the number of aerators.
 
 ## 6. Configure the production cycle
 
@@ -115,7 +113,7 @@ Cycles are constrained by the culture period, preparation period and fallow peri
 4. Enter **FPV cover fraction**.
 5. Select **Power**. Available modes are grid, diesel, pv, pv+bess and hybrid.
 
-Unmet critical kilowatt-hours are a hard failure. Add grid, PV, battery or another available supply if the selected configuration cannot meet the critical load.
+Unmet critical kilowatt-hours are a hard failure. If the selected configuration cannot meet the critical load, change the **Power** mode or add capacity through **PV capacity (kWp)** or **Battery (kWh)**.
 
 ## 8. Prepare the simulation
 
@@ -148,7 +146,7 @@ Return to **DESIGN** and choose a system supported by the selected species.
 
 ### A cycle cannot be scheduled
 
-Aqua returns **NO FEASIBLE CYCLE** when the configured cycle falls outside the available calendar windows. Review **Max DOC**, preparation days, fallow days and **Cycles per year**.
+Review **Max DOC**, preparation days, fallow days and **Cycles per year**.
 
 ### The energy design fails
 
@@ -168,4 +166,4 @@ Run the farm before screening the site. Site compliance also depends on the comp
 - [Review aquaculture site suitability](../how-to/review-aquaculture-site-suitability.md)
 - [Review aquaculture 3D playback](../how-to/review-aquaculture-3d-playback.md)
 - [Export aquaculture results](../how-to/export-aquaculture-results.md)
-- [CHECK: confirm the related procedure page exists in the help centre](../how-to/assimilate-aquaculture-operations-data.md)
+- [Assimilate aquaculture operations data](../how-to/assimilate-aquaculture-operations-data.md)

@@ -1,15 +1,15 @@
 ---
 title: "Review supply chain evidence"
-description: "Inspect the corridor map, ledger provenance, agreements, shipment records and the purchase gates that control a buy in Supply Chain."
+description: "Review corridor orientation, provenance, agreements, shipments and purchase gates in Supply Chain."
 product: lumen8
 lang: en
 section: how-to
 slug: review-supply-chain-evidence
-status: review
-check_markers: 1
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Review supply chain evidence
 
@@ -17,7 +17,7 @@ The Supply Chain module keeps the paper behind every figure one click away. This
 
 ## What this does
 
-Supply Chain is a procurement pipeline with seven stages: **OVERVIEW**, **MARKET**, **CATALOGUE**, **SOURCING**, **ORDER ROOM**, **FREIGHT** and **CONTROL TOWER**. The corridor map shows where equipment comes from and where it lands. The ledger sheet opens behind any traceable figure. Agreement, tariff, tracking and shipment records each live in their own surface, and the purchase gate lists every reason a buy cannot proceed.
+Supply Chain is a procurement pipeline with seven stages: **OVERVIEW**, **MARKET**, **CATALOGUE**, **SOURCING**, **ORDER ROOM**, **FREIGHT** and **CONTROL TOWER**. The corridor map provides orientation: it shows factory and port nodes and lane arcs across the corridor. Clicking a traceable figure opens the ledger sheet on the right. Agreement, tariff, tracking and shipment records each live in their own surface, and the purchase gate lists every reason a buy cannot proceed.
 
 ## Before you start
 
@@ -25,11 +25,11 @@ Open Supply Chain from the **SUPPLY** entry on the module rail. The surface you 
 
 Before you start, note what the module currently holds:
 
-- 8 index series, 0 framework agreements, 52 equipment families in 13 categories, 30 manufacturers, 57 customs tariff lines, 15 freight lanes, 0 RFQs, 0 quotes, 0 orders, 0 shipments in transit.
+- 8 index series, 0 framework agreements, 52 equipment families in 13 categories, 30 manufacturers, 57 customs tariff lines and 15 freight lanes are the current pipeline counts. The RFQ, quote, order and in-transit counts reflect the worked example when it is on.
 - Every duty rate is unread and every LARTAS status is unknown.
 - No importer of record has been appointed, so the purchase gate stays shut.
 
-These counts read the seed files only, so they do not change while the worked example is on.
+These counts are live. The worked example changes the RFQ, quote, order and in-transit states.
 
 ## 1. Inspect the corridor map
 
@@ -52,9 +52,9 @@ These counts read the seed files only, so they do not change while the worked ex
 ## 3. Review agreements
 
 1. Open the **MARKET** surface and find **OUR AGREEMENTS**.
-2. Read the empty state: **NO FRAMEWORK AGREEMENT IS IN FORCE**. The agreements file is deliberately empty.
+2. Read the empty state: **NO FRAMEWORK AGREEMENT IS IN FORCE**. The agreements file is empty.
 3. In the same surface, read the two market questions kept apart: what the world charges today, and what your agreements charge. Because nothing has been countersigned, the second half is empty and that emptiness is the honest headline.
-4. Note what an agreement would contain once signed: benchmark plus spread, times any adjustment factors, times the exchange rate, with the countersigned document behind every term.
+4. Note what an agreement would contain once signed: benchmark plus spread, with any adjustments, and the countersigned document behind every term.
 5. Check the supplier cards for bankability. Each rubric row shows its citation and period, and a missing row looks missing rather than being averaged away. With no payment terms on file, every maker reads **No payment terms on file**.
 
 ## 4. Review shipment records
@@ -62,20 +62,21 @@ These counts read the seed files only, so they do not change while the worked ex
 1. Open the **CONTROL TOWER** surface.
 2. Read **AT A GLANCE**: **IN TRANSIT**, **EXCEPTIONS OPEN**, **DOCUMENTS MISSING** and **SPPB DAYS REMAINING**. Without a shipment each reads a dash.
 3. Read the **EXCEPTION RAIL**: late milestones, demurrage, the import-declaration window and the customs-release window. Without a shipment it says there are no exceptions because there is no shipment.
-4. Read the **MILESTONE TIMELINE**: thirteen milestones from Purchase Order issued to Site receipt, each with planned and actual dates. The route, not a populated story, is what you see when no shipment exists.
+4. Read the **MILESTONE TIMELINE**: thirteen milestones from Purchase Order issued to Site receipt. The on-screen subtitle says 14 steps, but the milestone ladder contains 13.
 5. Read the **DANGEROUS-GOODS DOCUMENT PACK**: the five mandatory documents for lithium sea cargo. It is not assessed without a shipment.
-6. Check container tracking. The tracker is built and idle for two reasons: a tracking key and a booked container are both missing, so there is no container number to track. Until a shipment is booked, the actual dates come from manual updates.
-7. Check the milestone ladder for the customs steps: the import declaration is expected within 3 days of the vessel's arrival, the customs release is treated as valid for 30 days from issue, and the release and site receipt are always manual — a carrier event is never read as either.
+6. Check container tracking. The tracker is built but idle. It needs a booked container and the associated tracking records, so there is no container number to track.
+7. Check **MILESTONE TIMELINE** for the planned and actual dates of each milestone.
+8. Check the milestone ladder for the import-declaration and customs-release steps, and review their planned and actual dates.
 
 ## 5. Review the gates that control a purchase
 
 1. Open the **ORDER ROOM** surface.
-2. Read the **PURCHASE GATE** section. The **ISSUE PURCHASE ORDER — BLOCKED** button is disabled, and the blocker list states each condition that has not cleared. The gate is a single check between an order and a payment to a factory, and it fails closed on eleven conditions.
-3. Read the blocker names as they appear on screen. Today it shows six blockers, including an unconfirmed regime, an unread rate, an unknown LARTAS status, a missing importer of record and absent signature. [CHECK: the exact blocker labels and count shown in the live build are not listed in the source material available for this guide.]
+2. Read the **PURCHASE GATE** section. The **ISSUE PURCHASE ORDER — BLOCKED** button is disabled, and the blocker list states each condition that has not cleared. The gate checks eleven conditions before a purchase can proceed. Today it shows six blockers.
+3. Read the blocker list under the **PURCHASE GATE**. The disabled **ISSUE PURCHASE ORDER — BLOCKED** button and the blocker codes show why a purchase cannot proceed.
 4. Read the **DUTY REGIME** cards: **MFN**, **ACFTA Form E**, **RCEP Form RCEP**, the PMK 66 capital-goods exemption and the **BKPM Master List**. They read **NOT ASSESSABLE** until an importer profile and an 8-digit HS line exist. The cards look clickable, but choosing one does not change anything yet.
 5. Read the **TAX STACK**: **Bea Masuk (BM)**, **BM rate applied**, **PPN (value-added tax)** and **PPN rate applied**. These are zero on every line today, because no tariff line has been read, so a landed total shown today leaves out import duty and PPN and is understated.
 6. Read the **PPh 22 — a credit, and never inside the landed total** card. It shows **WITHHELD AT THE PORT** with a **CREDITABLE** chip, and sits below the total rather than inside it.
-7. Read the customs table under the gate. Each line shows its requirement codes and the regime it needs; every rate cell is a dimmed dash.
+7. Read the customs table under the gate. Its columns are HS8, BTKI description, MFN, ACFTA, Licence and SNI; every rate cell is a dimmed dash.
 8. When every check has cleared, issuing the order assigns the purchase order number and moves the order to issued. Until then, the gate stays shut.
 
 ## If something goes wrong
@@ -89,7 +90,6 @@ These counts read the seed files only, so they do not change while the worked ex
 
 ## Tips
 
-- Hover a step on the pipeline bar to read the question that surface answers.
 - Use the **DATA** group in the header to reload the seed files. **Warnings** shows up to four data-loading warnings in a toast.
 - The pipeline bar's **SHOW EXAMPLE** toggle reads **EXAMPLE: ON** while active. The same toggle appears as **EXAMPLE** in the header.
 - Read the ledger sheet before quoting any number in a board paper. If it has no entry, it is not traceable.

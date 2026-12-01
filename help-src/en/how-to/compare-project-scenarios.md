@@ -6,10 +6,10 @@ lang: en
 section: how-to
 slug: compare-project-scenarios
 status: needs-review
-check_markers: 5
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 4
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Compare project scenarios
 
@@ -18,7 +18,7 @@ Lumen8 provides village comparisons and side-by-side portfolio analysis. This gu
 ## Before you start
 
 - Most village comparison tools require you to select a village first. If nothing is selected, the interface may display **Select a village first** or **No village selected**.
-- Household counts, unelectrified households and electrification percentage are sourced inputs. Peak sun hours and logistics multipliers are measured metrics.
+- Household counts, unelectrified households and electrification percentage are sourced inputs. Peak sun hours and logistics multipliers are shown with provenance; some related figures are modelled.
 - Household income, the Village Development Index and poverty figures are modelled.
 - For financial figures, run a system design for each village separately and compare the results under the same assumptions.
 - Bankability is shown in two forms:
@@ -62,11 +62,9 @@ You can also create a shortlist of up to 50 resolved villages. Open the side-by-
 6. Open an available chart large with the ⤢ button to zoom, download it as a PNG, or close it.
 7. Compare the selected site with the other demonstration sites using charts such as **CAPEX DISTRIBUTION BY SITE**, **LCOE BY SITE**, **IRR BY SITE** and **NPV, 25 YEARS**.
 
-[CHECK: Is the Portfolio cockpit Economics and Government content available as a customer-facing scenario comparison workflow?]
-
 ## Interpret the differences
 
-- **LCOE** shows the cost of a kilowatt-hour served. Compare it with the tariff the village pays. A project priced above the tariff does not cover its costs at that tariff.
+- **LCOE** shows the cost of a kilowatt-hour served. For a village financial model, compare LCOE with the tariff paid. A project priced above the tariff does not cover its costs at that tariff.
 - **IRR** and **NPV** depend on the financial assumptions used. Compare alternatives under the same assumptions.
 - **Ability to pay (ATP)** and **willingness to pay (WTP)** are modelled from provincial survey averages, topography and tier. They are not measured in the village.
 - **Annual average loss** is the climate-risk figure. Read it alongside the **CLIMATE** tab, where the climate composite and insurability grade are shown.

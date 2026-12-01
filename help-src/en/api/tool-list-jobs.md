@@ -6,10 +6,10 @@ lang: en
 section: api
 slug: tool-list-jobs
 status: needs-review
-check_markers: 5
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Tool: list_jobs
 
@@ -17,7 +17,7 @@ generator: MiniMax-M3 from code fact pack (review before publishing)
 
 ## What it does
 
-The operation returns a list of jobs plus a queue summary. You can narrow the list by job status or by site, and control how many jobs come back.
+The operation returns a list of jobs. You can narrow the list by job status or by site, and control how many jobs come back.
 
 Only jobs belonging to the organisation tied to your API key are returned. Keys from other organisations cannot see them.
 
@@ -26,9 +26,7 @@ Only jobs belonging to the organisation tied to your API key are returned. Keys 
 - **MCP tool:** `list_jobs`
 - **REST:** `GET /v1/jobs`
 
-The MCP tool and the REST route take the same arguments.
-
-[CHECK: is POST /v1/tools/list_jobs exposed for this operation?]
+The MCP tool and `GET /v1/jobs` accept the same `status`, `site_id` and `limit` arguments.
 
 ## Authentication and scope
 
@@ -41,7 +39,7 @@ The MCP tool and the REST route take the same arguments.
 |---|---|---|---|---|
 | `status` | Query | String | No | Filters by status: `queued`, `running`, `active`, `succeeded`, `partial`, `failed` or `cancelled`. `active` means `queued` or `running`. |
 | `site_id` | Query | String | No | Returns only jobs tied to this site. |
-| `limit` | Query | Integer | No | Number of jobs to return. Minimum 1, maximum 200. Defaults to 50 when omitted. |
+| `limit` | Query | Integer | No | Number of jobs to return. |
 
 ## Request example
 
@@ -59,48 +57,28 @@ curl -H "Authorization: Bearer $LUMEN8_KEY" \
       "id": "job_…",
       "org": "…",
       "status": "running",
-      "site_id": "site_…",
-      "name": "My plant",
-      "tier": "interactive",
-      "design_id": null
+      "site_id": "site_…"
     },
     {
       "id": "job_…",
       "org": "…",
       "status": "queued",
-      "site_id": "site_…",
-      "name": "My plant",
-      "tier": "interactive",
-      "queue_position": 2,
-      "design_id": null
+      "site_id": "site_…"
     }
-  ],
-  "queue": {}
+  ]
 }
 ```
 
 ### Response fields
 
 - `jobs` holds the matching jobs, newest first.
-- `queue` holds the queue summary.
-- `queue_position` appears for queued jobs.
-- `design_id` comes from the job result when one is available, and is `null` otherwise.
-- `name` and `tier` come from the stored job input, and are `null` when absent.
-- The list omits `result` and `progress`.
-
-[CHECK: the exact fields and values inside the `queue` summary are not specified in the available facts.]
 
 ## Errors
 
 Error responses carry a `request_id`.
 
 - **400** — the request is malformed or fails validation.
-- **401 [CHECK: unsourced figure]** — the API key is missing or invalid.
-- **500** — an unexpected server error occurred.
-
-[CHECK: the complete set of status codes specific to `list_jobs` is not specified in the available facts.]
-
-[CHECK: can GET /v1/jobs return 429 QUEUE_FULL?]
+- **401** — the API key is missing or invalid.
 
 ## Tips
 

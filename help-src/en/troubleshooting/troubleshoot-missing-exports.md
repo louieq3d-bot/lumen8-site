@@ -5,11 +5,11 @@ product: lumen8
 lang: en
 section: troubleshooting
 slug: troubleshoot-missing-exports
-status: review
-check_markers: 4
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 3
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Troubleshoot missing exports
 
@@ -56,9 +56,7 @@ Some writers need a file-writing library to be present in the page. When it is a
 | Spreadsheet | `JSZip missing from window` | The spreadsheet writer library did not load. Reload the page and try again. |
 | Spreadsheet | `JSZip is required to write .xlsx` | Reload the page and try again. |
 | Spreadsheet | `window.JSZip missing` | Reload the page and try again. |
-| Spreadsheet | `JSZip is required to build the XLSX` | Reload the page and try again for the aquaculture workbook. |
-
-[CHECK: is the exact label of the export control shown on each screen? The facts name **Export** but do not specify each per-format control label.]
+| Spreadsheet | `JSZip is required to build the XLSX` | Reload the page and try again for the **Workbook (XLSX)**. |
 
 ## Exports blocked by the browser
 
@@ -78,19 +76,17 @@ Some writers need a file-writing library to be present in the page. When it is a
 
 The Utility DXF writer runs in the browser and needs no second service. It creates an ASCII DXF R12 file. Other DXF export paths may differ.
 
-If you see `Genesis server offline`, that message may belong to an engineering DXF path that calls the Genesis backend. It does not, by itself, show that the Utility browser-based DXF writer is unavailable.
-
-[CHECK: the exact menu path to the DXF control on the Utility screen is not stated.]
+If you see `Genesis server offline`, that message may belong to an engineering DXF path that calls the Genesis backend. It does not, by itself, show that the Utility browser-based DXF writer is unavailable. [CHECK: the exact menu path to the DXF control is not stated.]
 
 ## If something goes wrong
 
 - `Export failed:` — the writer encountered an error. Read the detail that follows, fix the named missing input, then try again.
 - `PDF save failed:` — the document was built, but the browser refused the save. Allow downloads for the site and try again.
 - `The download failed` — the browser stopped the file. Check the download settings and try again.
-- `The browser could not read this file` — [CHECK: is this error specifically shown during export, and is re-importing a boundary or data file the supported remedy?]
+- `The browser could not read this file` — the browser could not read the file. [CHECK: the specific export action and the supported remedy are not stated.]
 - `Workbook could not be built.` — check the stage errors for missing inputs.
 - `Project storage is unavailable in this browser.` — export the run before reloading because it may not be recoverable afterwards.
-- `Audit log unavailable` or `Request log is not available from this app server.` — [CHECK: do these messages specifically indicate that an export completed, and are they specifically about a provenance trail?]
+- `Audit log unavailable` — [CHECK: whether this message indicates that an export completed and whether it is specifically about a provenance trail is not stated.]
 
 ## Related
 

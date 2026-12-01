@@ -5,11 +5,11 @@ product: lumen8
 lang: en
 section: how-to
 slug: use-ai-assisted-business-drafts
-status: review
-check_markers: 3
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Use AI-assisted business drafts
 
@@ -22,7 +22,7 @@ Treat AI outputs as drafts. Review them against the source data before using the
 1. Open the **Business** tab.
 2. Select the product business you want to review.
 3. Check whether the console is showing **Demo data** when you need synthetic figures.
-4. Open **AI copilot** to ask a question or review saved conversations.
+4. Open **AI copilot** to ask a question or review saved chat messages.
 
 ## Request an AI draft
 
@@ -32,7 +32,7 @@ You can request a draft from a section-specific AI action or from **AI copilot**
 2. Select the available draft action. Examples include **Compose with AI**, **Generate with AI**, **Draft reply with AI** and **Draft a win-back email**.
 3. Add context or instructions if the action provides an input field.
 4. Review the draft shown in the drawer.
-5. Copy or download the draft when it is suitable.
+5. Use the available copy or download action for the draft.
 
 For example, in the Marketing view, select **Compose with AI** to start an email draft. In the Retention view, select **Draft a win-back email** for an at-risk account.
 
@@ -42,8 +42,8 @@ In the AI copilot workspace's Reports card, select **Weekly business review** or
 
 1. Open **AI copilot**.
 2. Enter your question in **Ask anything about this business — Enter to send, Shift+Enter for a new line**.
-3. Press Enter to send; use Shift+Enter for a new line, or select the available **Ask AI… (Enter)** action.
-4. Select **Ask** next to an insight in the AI copilot feed to ask about that topic, or use **Ask AI** where that label is shown in other sections.
+3. Press Enter to send. Use Shift+Enter for a new line. The input is labelled **Ask AI… (Enter)**.
+4. Select **Ask AI ›** next to an insight in the AI copilot feed to ask about that topic, or use **Ask AI** where that label is shown in other sections.
 5. Read the response in the chat transcript.
 
 The chat transcript reads saved messages from the current product business and renders them newest-bottom, with the input below the thread.
@@ -56,9 +56,7 @@ Business sections can show an **AI insights** feed based on the current metrics 
 2. Find the **AI insights** strip or feed.
 3. Review the insight title, body, severity and supporting metric.
 4. Select **Ask AI** or **Ask** where that label is shown to investigate the insight further.
-5. Use **Open section** to review the underlying data. [CHECK: is "Open section" available in every section-specific AI insights strip, or only in the AI copilot workspace?]
-
-If the data has insufficient variation, the feed may show **No AI insights yet — once the dataset has more variation the rules engine will surface watchpoints here.**
+5. Use **Open section** to review the underlying data from an insight in the AI copilot feed.
 
 ## Review a draft or insight
 
@@ -77,17 +75,13 @@ For AI-generated reports, the interface may label the output as **Drafted from c
 
 The interface may show one of the following states.
 
-### **AI unavailable**
+### **AI model unavailable**
 
-If the copilot cannot respond, check the available AI model and agent configuration, then retry the request using the available action.
-
-If it says **AI unavailable — try again**, retry the request.
-
-If it says **AI unavailable — keep your draft**, continue working from the text already available on screen.
+If the copilot cannot reach the **AI model**, it answers from the **Rules engine**. Try the request again.
 
 ### **AI model unavailable**
 
-The available **AI model** setting and rules-only option are shown in AI settings. [CHECK: can users select and switch models, and where is that control exposed?]
+The chat response identifies the source as **AI model** or **Rules engine**. You can also use **Rules-only** in **AI settings**.
 
 ### **AI unavailable — wrote a placeholder reply**
 
@@ -99,11 +93,9 @@ If the response remains empty, continue with a manual draft.
 
 ### **AI could not draft a reply** or **AI draft failed**
 
-Review the request and try again. If a reply still cannot be produced, write it manually; the interface may offer **Copy** or a manual-copy instruction.
+Review the request and try again. If a reply still cannot be produced, write it manually.
 
 ### **Could not open AI copilot**
-
-[CHECK: is reopening AI copilot from the Business workspace the supported recovery path?]
 
 ## Tips
 

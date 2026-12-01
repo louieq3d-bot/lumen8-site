@@ -161,6 +161,8 @@ curl -H &quot;$K&quot; -H &quot;Content-Type: application/json&quot; -X POST \
 <div class="table-wrap"><table class="t"><thead><tr><th>Code</th><th>Meaning</th></tr></thead><tbody><tr><td><code>INVALID_DESIGN</code></td><td>The design failed a check the engine would apply. The message states which check failed.</td></tr><tr><td><code>ENGINE_ERROR</code></td><td>The engine could not check the design. HTTP 500.</td></tr><tr><td><code>QUEUE_FULL</code></td><td>HTTP 429 with <code>Retry-After</code>. Applies to queued work, not to this check.</td></tr></tbody></table></div>
 <h2 id="tips">Tips</h2>
 <ul><li>Run <code>validate_design</code> first on a new site or a changed design. It is faster than a full run and shows the resolved inputs, so you can see which defaults were applied.</li><li>Add <code>axes</code> to check an optimiser search instead of a single run. The response then reports <code>kind</code> as <code>optimise_plant</code>.</li><li>The site currency, area and administrative province come from the site record and are applied during the check, so the same design can resolve differently on two sites.</li></ul>
+<h2 id="related">Related</h2>
+<ul><li><a href="/help/api/handle-api-errors.html">Handle API errors</a></li></ul>
 
     </div>
   </div>

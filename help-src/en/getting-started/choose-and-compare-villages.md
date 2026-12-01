@@ -5,11 +5,11 @@ product: lumen8
 lang: en
 section: getting-started
 slug: choose-and-compare-villages
-status: review
-check_markers: 3
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 1
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Choose and compare villages
 
@@ -78,26 +78,25 @@ Use the dossier tabs to inspect the available evidence:
 - **MARITIME**
 - **AGRI**
 
-The **OVERVIEW** tab includes the recommended system, system sizing and related indicators. The remaining tabs present the economic, grid, climate, regulatory, telecommunications, maritime and agricultural intelligence for the selected village.
+The **OVERVIEW** tab is the default tab of the dossier. [CHECK: which cards the OVERVIEW tab shows]
 
-Select **Maps**, **Earth**, **OSM**, **Windy** or **Sentinel** in the dossier header to open the corresponding external source in a new tab.
+Select **Maps**, **Earth**, **Windy** or **Sentinel** in the dossier header to open the corresponding external source in a new tab.
 
 ## Bookmark a village
 
 1. Select a village.
-2. Select the star in the dossier header.
-3. Press **B** if you prefer the keyboard shortcut.
+2. Press **B** to bookmark the village.
 
 The village appears under **BOOKMARKS** with its unelectrified household count.
 
 ## Add villages to a comparison
 
 1. Select a village.
-2. Select the chart button in the dossier header, labelled **Add to compare (C)**.
+2. Select the compare control in the dossier header, labelled **Add to compare (C)**.
 3. Repeat this for each village you want to compare.
 4. Select **Open compare view** when the comparison contains villages.
 
-You can also press **C** to add the selected village. The comparison supports up to 8 villages.
+You can also press **C** to add the selected village.
 
 ## Interpret the map
 
@@ -168,9 +167,7 @@ Under **INTEL**, you can enable **Seismic (10y)** and **Logistics arcs**. Additi
 
 ## If something goes wrong
 
-- If **Map data not available** appears, refresh the page and check the local data service. [CHECK: the customer-facing recovery steps for this message are not specified.]
-- If **self-hosted tile server unreachable** appears, the map may not display its self-hosted tiles. [CHECK: the customer-facing recovery steps for this message are not specified.]
-- If the villages vanish or a region is missing, refresh the page. [CHECK: the cause and additional recovery steps are not specified.]
+- If the map shows that self-hosted tiles are unreachable, start the self-hosted tile service with `docker compose --profile tiles up -d`.
 - If a profile reports that political intelligence or land-rights baselines are still loading, close and reopen the panel after the baselines finish loading.
 - If a figure is modelled rather than sourced, read its provenance label before using it in a decision.
 

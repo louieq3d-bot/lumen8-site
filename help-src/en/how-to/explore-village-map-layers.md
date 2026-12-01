@@ -6,10 +6,10 @@ lang: en
 section: how-to
 slug: explore-village-map-layers
 status: needs-review
-check_markers: 1
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Explore village map layers
 
@@ -17,7 +17,7 @@ The Village energy map combines village data with optional intelligence overlays
 
 ## Before you start
 
-Open the Village energy map from the **DESA** module. Its address is `#/analyst`.
+Open the Village energy map from the **DESA** module. Its address is **Analyst** in the customer navigation.
 
 ## Switch the basemap
 
@@ -29,7 +29,7 @@ Open the Village energy map from the **DESA** module. Its address is `#/analyst`
    - **Streets**
    - **Topo**
    - **Light**
-4. Select **Close layers**, move the pointer away, or pin the panel to keep it open.
+4. Select **Close layers** to close it, move the pointer away to close it automatically, or pin the panel to keep it open.
 
 You can also use these shortcuts:
 
@@ -38,7 +38,7 @@ You can also use these shortcuts:
 - **T** switches to topography.
 - **D** switches to dark.
 
-Select **Street overlay** to show roads and road names on satellite imagery.
+Select **Street overlay** to show roads on satellite imagery.
 
 ## Enable intelligence layers
 
@@ -58,8 +58,6 @@ You can also use these shortcuts:
 - **H** toggles the heatmap.
 - **Shift+H** toggles the 3D hexagons.
 - **G** toggles the composite electrification score.
-- **N** toggles nighttime view.
-- **X** toggles the hazard composite.
 
 ## Filter mapped entities
 
@@ -86,16 +84,13 @@ The map, lists and charts update to match the filtered entities.
 5. Select **R** to reset the map to the national view.
 6. Select **Esc** to close the village profile.
 
-If the browser does not support WebGL, the map uses a simpler clustered view with the same village dots.
-
 ## If something goes wrong
 
-- If the map shows **Map data not available**, [CHECK: is refreshing the page the supported remedy for “Map data not available”?]
 - If a black basemap appears while map overlays remain visible, wait for the map to recover. The interface may show **Map GPU context lost — recovering…**.
 - If the map reports that self-hosted tiles are unreachable, start the tile service with `docker compose --profile tiles up -d`.
 - If villages are missing, select **Reset filters**, then refresh if needed.
 - If the map style has not finished loading, wait for **Style is not done loading** to clear.
-- If WebGL is unavailable, use the clustered fallback and avoid the inline 3D view.
+- If WebGL is unavailable, avoid the inline 3D view.
 
 ## Related
 

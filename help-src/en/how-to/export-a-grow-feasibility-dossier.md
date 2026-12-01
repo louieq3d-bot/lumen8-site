@@ -6,10 +6,10 @@ lang: en
 section: how-to
 slug: export-a-grow-feasibility-dossier
 status: needs-review
-check_markers: 3
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Export a grow feasibility dossier
 
@@ -21,22 +21,26 @@ Export offers these downloadable outputs from the same run:
 
 - **Feasibility dossier (PDF)** — the technical study. It covers the design, climate and light, water and nutrients, energy, production, yield accuracy, grower losses, costs, assumptions and sources.
 - **Full workbook (XLSX)** — all KPIs with their units and basis, monthly climate and light, hourly energy, bill of materials, operating costs, nutrients, yield and losses, assumptions and sources.
+- **Lender pack (PDF)** — debt sizing, DSCR, downside case and risks for a bank or fund.
+- **Lender pack (XLSX)** — cash flow, debt schedule and downside case as a workbook.
+- **Energy 8,760 hours (CSV)** — hourly load by class, supply by source, photovoltaic generation and battery state of charge.
 - **Bill of materials (CSV)** — the priced bill of materials as a CSV file.
-- **Methods document** — Markdown for reading, JSON for re-running and PDF for attachment. [CHECK: what exact Methods panel controls select Markdown, JSON and PDF, and can each be downloaded separately?]
-- **Download RFQ (XLSX)** — the request for quotation as an XLSX workbook.
+- **Project file (JSON)** — the whole run, to reopen or reproduce it elsewhere.
+
+The methods document is available separately as Markdown, JSON or PDF.
 
 ## Before you start
 
 - You need a completed run. If the run has not finished, the export options remain unavailable and the panel shows **No completed run yet**.
-- The design lives in the page address, so a copied link reopens the same farm.
+- The page address contains a serialised representation of the design, so a copied link can reopen the same farm.
 - Grow shows this disclaimer: **Indicative — every number is computed in your browser on one weather year. Not a permit-grade result.**
 
 ## Export the files
 
 1. Open **Grow** on the rail to reach the studio.
-2. Complete the setup steps: **Place**, **Crop**, **Environment**, **System**, **Add-ons** and **Build**.
+2. Complete the setup steps: **Place**, **Crops**, **Environment**, **System**, **Add-ons** and **Build**.
 3. After the build finishes, open **Results**.
-4. After opening **Results**, select the **Export** tab.
+4. After opening **Results**, press **Export** in the stepper to open the **Export** view.
 5. Select **Feasibility dossier (PDF)** to create the technical dossier. The file is named `lumen8-grow-dossier-<input_hash 8>.pdf`.
 6. Select **Full workbook (XLSX)** to create the spreadsheet. The file is named `lumen8-grow-workbook-<input_hash 8>.xlsx`.
 7. Select **Bill of materials (CSV)** to save the priced bill of materials as a CSV file.
@@ -82,8 +86,8 @@ You can export it as Markdown, JSON or PDF. A methods JSON file contains the ful
 
 ## If something goes wrong
 
-- **jsPDF is required to write the dossier PDF** — the PDF library is not available. Reload the studio and try the export again.
-- **window.JSZip missing** — the spreadsheet library is not available. Reload the studio and try the export again.
+- **jsPDF is required to write the dossier PDF** — the PDF/ZIP library is not loaded on this page.
+- **window.JSZip missing** — the PDF/ZIP library is not loaded on this page.
 - **Buku kerja tidak dapat disusun** — the workbook could not be built. Run **Build** again, then export it.
 - **Paket pemberi pinjaman tidak dapat disusun** — the lender pack could not be built. The lender analysis needs cash flow with positive revenue and an interest rate. Enter an interest rate or select an available programme, apply it and build again.
 - **A run must complete before its methods can be exported** — finish the build before exporting the methods document.
@@ -94,9 +98,8 @@ You can export it as Markdown, JSON or PDF. A methods JSON file contains the ful
 - Use the dossier PDF for a reader who needs the technical study.
 - Use the full workbook for a reviewer who needs to trace each KPI to its unit and basis.
 - Use the methods document when someone asks how a figure was produced.
-- Money in the dossier and full workbook appears in US dollars. [CHECK: is the lender pack workbook available from this Export view?]
+- Money in the dossier and full workbook appears in US dollars.
 - The first eight characters of the input hash identify the inputs used for the run in the file name. The full input hash also appears in the methods document.
-- [CHECK: are loaded harvest logs, sensor logs and quotes retained locally and clearable?]
 
 ## Related
 

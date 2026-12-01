@@ -6,10 +6,10 @@ lang: en
 section: api
 slug: tool-whoami
 status: needs-review
-check_markers: 5
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 3
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Tool: whoami
 
@@ -21,7 +21,7 @@ Use `whoami` to inspect the calling API key and its current activity. This opera
 
 **Tool endpoint:** `POST /v1/tools/whoami`
 
-**MCP:** `POST https://api.lumen8.ai/mcp`
+**MCP:** use the `whoami` tool through the MCP tools interface at `POST https://api.lumen8.ai/mcp`
 
 ## Authentication and scope
 
@@ -87,7 +87,7 @@ curl -X POST https://api.lumen8.ai/v1/tools/whoami \
 
 The `jobs` field is returned from the service’s job-status function. [CHECK: what exact fields are returned in the `jobs` object?]
 
-The `daily_runs` and `rate_per_min` fields are returned for the calling key. [CHECK: are these fields the configured per-key limits?]
+The `daily_runs` and `rate_per_min` fields are returned for the calling key. The `daily_runs` and `rate_per_min` fields are the configured per-key limits.
 
 ## Returned information
 
@@ -96,15 +96,15 @@ The `daily_runs` and `rate_per_min` fields are returned for the calling key. [CH
 - **Permissions:** scopes assigned to the key.
 - **Daily run allowance:** the `daily_runs` field.
 - **Request rate:** the `rate_per_min` field.
-- **Today’s usage:** total calls and successful billable runs for the current day.
+- **Today’s usage:** total calls and successful billable runs recorded for the current day.
 - **Jobs:** the value returned from the service’s job-status function.
-- **Webhook secret:** the organisation’s webhook secret, used to sign webhook payloads.
+- **Webhook secret:** the organisation’s webhook secret.
 - **Engine version:** the engine version serving the request.
 
 ## Errors
 
 - An invalid or missing API key is rejected by the authentication layer. [CHECK: exact HTTP status and error code for authentication failures.]
-- Requests outside the configured service limits may return HTTP 429. [CHECK: exact error code and rate-limit behaviour for this operation.]
+- Requests outside the configured service limits may return HTTP 429. The exact error code and rate-limit behaviour for this operation are not specified.
 
 ## Related
 

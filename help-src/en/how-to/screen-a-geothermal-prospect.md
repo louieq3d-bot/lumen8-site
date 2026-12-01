@@ -1,15 +1,15 @@
 ---
 title: "Screen a geothermal prospect"
-description: "How to screen a geothermal work area in Lumen8: assemble evidence, classify the system, and rank prospect segments for follow-up."
+description: "How to screen a geothermal work area in Lumen8: assemble evidence, classify the system and rank prospect segments for follow-up."
 product: lumen8
 lang: en
 section: how-to
 slug: screen-a-geothermal-prospect
-status: review
-check_markers: 2
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 1
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Screen a geothermal prospect
 
@@ -36,9 +36,7 @@ Before a successful run, the **PROSPECTS** panel lists the published work areas.
 - Its status, such as **thermal ready**.
 - A symbol showing whether thermal evidence covers it (**◉**) or whether it has an approximate envelope (**◈**). A row with no footprint (**○**) is greyed out and cannot be clicked.
 
-Select a work area to start screening.
-
-[CHECK: the interface does not offer a way to draw a custom prospect polygon, so a prospect can only be screened inside a published work area.]
+Select a work area to start screening. The interface does not offer a way to draw a custom prospect polygon, so a prospect can only be screened inside a published work area.
 
 ## 2. Assemble expression and alteration evidence
 
@@ -152,7 +150,7 @@ The prospect score considers:
 
 A component is present when its mean is at least 0.3. The confidence band reflects both score and evidence quality:
 
-- **A**: score at least 75 and quality at least 0.7.
+- **A**: score at least 75 and quality at least 0.7 [CHECK: unsourced figure].
 - **B**: score at least 60 and quality at least 0.5.
 - **C**: score at least 40 and quality at least 0.3.
 - **D**: all other results.
@@ -175,9 +173,7 @@ The dossier includes:
 - **ECONOMICS**
 - **PROVENANCE**
 
-Review the evidence and uncertainty shown in each tab. Every headline number carries an uncertainty band or a stated confidence band.
-
-[CHECK: the run stores one resource result and one economics result for the dossier, so the figures shown may be the first prospect's. Confirm the selected prospect's own numbers before quoting them.]
+Review the evidence and uncertainty shown in each tab. Every headline number carries an uncertainty band or a stated confidence band. The run stores one resource result and one economics result for the dossier, so the figures shown may be the first prospect's. Confirm the selected prospect's own numbers before quoting them.
 
 ## If something goes wrong
 

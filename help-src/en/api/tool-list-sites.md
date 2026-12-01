@@ -5,11 +5,11 @@ product: lumen8
 lang: en
 section: api
 slug: tool-list-sites
-status: review
+status: needs-review
 check_markers: 1
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Tool: list_sites
 
@@ -32,13 +32,13 @@ Authentication is required for every API call. Use either:
 - `Authorization: Bearer l8_live_…`
 - `X-API-Key`
 
-The required scope is `design:read`.
+The route requires a valid API key; no additional scope is stated for this operation.
 
 ## Parameters
 
 | Name | In | Type | Required | Description |
 |---|---|---|---|---|
-| `limit` | Query | Integer | No | Maximum number of sites to return. Allowed range: 1–200. When omitted, the service uses 50. |
+| `limit` | Query | Integer | No | Maximum number of sites to return. [CHECK: the validation range and default value are unknown.] |
 
 Unknown query parameters are not defined for this operation.
 
@@ -76,8 +76,7 @@ The operation returns a `sites` array. Each item is a site view. The schema does
 
 ## Errors
 
-- An invalid `limit` returns a validation error because the value must be an integer from 1 to 200.
-- Authentication failures and requests without the `design:read` scope are refused. [CHECK: exact error codes and response bodies are not specified.]
+- Authentication failures return HTTP 401 with the error code `UNAUTHORIZED` and a message stating that the API key is missing or invalid.
 
 ## Related
 

@@ -6,10 +6,10 @@ lang: en
 section: getting-started
 slug: get-started-with-lumen8
 status: needs-review
-check_markers: 3
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Get started with Lumen8
 
@@ -17,9 +17,7 @@ Lumen8 is a browser-first decision platform for rural electrification across 8,4
 
 ## Before you start
 
-Open Lumen8 through your organisation's deployment. [CHECK: whether a hosted deployment is provided to customers]
-
-For a local deployment, the full stack runs at `http://localhost:8787/`. The full stack supports the 3D twin and engineering exports. The static-only entry point does not support these features.
+For a local deployment, the static server runs at `http://localhost:8787/`. The full stack uses the static server on port `8787` and the Genesis backend on port `8613`. The full stack supports the 3D twin and engineering exports. The static-only entry point does not support these features.
 
 ## Opening Lumen8
 
@@ -78,11 +76,11 @@ The header **SYSTEMS** chip polls the status endpoint once a minute. It turns am
 
 ## Navigating the main views
 
-Lumen8 provides these primary views:
+Lumen8 provides these main map views. Other product workspaces are available from the module rail and the Platform wheel. Mission Control is not on the module rail; open it with `Ctrl+M`, from the command palette, or through JARVIS.
 
 | View | Purpose |
 |---|---|
-| `#/analyst` | Default four-panel analyst workspace |
+| `#/analyst` | Village energy map |
 | `#/mission` | Full-screen Mission Control cockpit |
 | `#/field` | Mobile-optimised field view |
 | `#/village/:id` | Village profile for the selected village |
@@ -114,26 +112,11 @@ Press `/` to focus search. Its placeholder is **Search village / province / lat,
 
 Village search matches village names. Province names are also matched, so entering a province name is the quickest way to filter the screen.
 
-[CHECK: are regency, household range, unelectrified range, minimum peak sun hours and bounding-box filters available in the current visible search UI?]
-
-Exact village matches appear first. A misheard name returns the closest real names and marks them as fuzzy matches. Because village names can repeat across provinces, several results may match. Check how many there are and which provinces and regencies they belong to before choosing one.
-
 In the Utility workspace, the place search accepts a pasted `lat, lon` coordinate and offers **Go to lat, lon**.
 
 ## Using the command palette
 
 Press `Ctrl+K` to open the command palette. It provides one place to reach products, map layers, panels and actions.
-
-Available actions include:
-
-- Opening a product by name.
-- Switching the basemap.
-- Toggling villages, grid, irradiance and roads.
-- Opening a detail panel on a tab.
-- Opening the economics, engineering, Genesis or roadmap panels.
-- Focusing a village or clearing the selection.
-
-[CHECK: whether the command palette lists all of these actions in the current build]
 
 You can also ask JARVIS to perform supported actions by voice or command.
 

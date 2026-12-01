@@ -5,11 +5,11 @@ product: lumen8
 lang: en
 section: api
 slug: api-overview
-status: review
-check_markers: 1
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Utility agent API overview
 
@@ -47,9 +47,7 @@ X-API-Key: …
 
 Per key, `daily_runs` counts billable `run_design` and `optimise_plant` calls per UTC day (default 200), and `rate_per_min` is the default 60.
 
-## Scopes and organisation
-
-[CHECK: the API facts do not list the named scopes returned by `whoami`.]
+## Organisation
 
 Each key belongs to an organisation. Jobs, sites and designs are scoped to that organisation, and keys from another organisation cannot see them.
 
@@ -75,7 +73,7 @@ Each key belongs to an organisation. Jobs, sites and designs are scoped to that 
 
 **Versioning.** Every design records `engine.release` and `engine.commit`. Pass `engine_version` to refuse a silent change; the request returns HTTP 409 if the server runs another engine.
 
-**Limits.** Indonesia (PLN) only — a boundary outside Indonesia is refused. Site area is accepted between 0.5 and 5,000 hectares.
+**Limits.** Indonesia (PLN) only — a boundary outside Indonesia is refused.
 
 ## Operations
 
@@ -228,10 +226,10 @@ The `design` object is entirely optional. Omitted fields take the engine default
 
 ## If something goes wrong
 
-- **A design fails at a stage.** Read `failed_stage` and the error code on the job. Stages after the failure carry no numbers.
+- **A design fails at a stage.** Read `failed_stage` and the error code on the job. When present, `result.design_id` is kept for inspection.
 - **A run reports `SHADING_LOCAL`.** The cluster ray-caster was not reachable, so near shading used the analytic view factor.
 - **A run reports `SATELLITE_UNAVAILABLE`.** The weather fell back to ERA5. Set `resource.ghi_kwh_m2_yr` if you have a trusted annual figure.
-- **A job returns `partial`.** The numbers stand but something is missing. Check `summary.cost.unpriced_scope` and the job warnings.
+- **A job returns `partial`.** The numbers stand but something is missing. Check the job warnings and any reported unpriced scope in `summary.cost.unpriced_scope`.
 - **A design refuses to start.** Run `validate_design` to see every check the engine would make, with the resolved inputs.
 
 ## Related

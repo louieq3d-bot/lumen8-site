@@ -5,15 +5,15 @@ product: lumen8
 lang: en
 section: how-to
 slug: export-a-geothermal-prospect-dossier
-status: needs-review
-check_markers: 3
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: review
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
-# Export a geothermal prospect dossier
+# Review and export a geothermal prospect dossier
 
-Geothermal screening helps you assess a work area and review a ranked prospect. You can inspect geological evidence, resource estimates, economics, confidence and provenance in the prospect dossier. [CHECK: is this module visible to customers?]
+Geothermal screening helps you assess a work area and review a ranked prospect. You can inspect geological evidence, resource estimates, economics, confidence and provenance in the prospect dossier.
 
 > [!IMPORTANT]
 > Geothermal results are screening estimates, not reserve statements. In the current build, only Tangkuban Perahu has the thermal evidence needed to complete a screening run. Other work areas will usually stop with `EVIDENCE_UNAVAILABLE`.
@@ -51,7 +51,7 @@ The **RESOURCE** tab presents:
 - **P10 (OPTIMISTIC)** in MWe
 - A **Monte Carlo MWe histogram** with dashed P lines
 - The SNI 13-6171-1999 parameter set
-- A **Tornado** chart showing which input moves the result most
+- A **Tornado** chart showing which input moves the result most; it may be empty after a screening run
 
 P90 is the conservative case and P10 is the optimistic case under the product’s stated Indonesian convention. These are modelled capacities, not proven reserves.
 
@@ -80,10 +80,10 @@ The dossier contains these tabs:
 
 Review the available evidence under the relevant tabs:
 
-- **THERMAL** shows per-scene thermal persistence, acquisition details and available heat-flow points.
-- **STRUCTURE** shows lineament orientation and density statistics.
+- **THERMAL** shows per-scene thermal persistence and acquisition details; heat-flow points are unavailable because there is no IHFC registry.
+- **STRUCTURE** shows a 16-bin lineament rose diagram and density statistics; the rose groups pixels by direction from the grid centre and does not show a measured fault strike.
 - **ALTERATION** shows optical evidence layers with acquisition, cloud and quality information.
-- **DEFORMATION** shows deformation evidence where available.
+- **DEFORMATION** usually shows no deformation evidence because Sentinel-1 InSAR is absent; any displayed figures are unitless 0-to-1 memberships, not deformation measurements.
 
 The **CROSS-SECTION** tab presents the conceptual reservoir top, thickness, temperature and area. A section line is not drawn in the available build, so the visible section remains unavailable.
 
@@ -91,7 +91,7 @@ The **CROSS-SECTION** tab presents the conceptual reservoir top, thickness, temp
 
 Drill targeting is calculated in the eighth screening stage. In the current build, the computed drill targets and value-of-information results are not surfaced in the dossier.
 
-[CHECK: is this module visible to customers?] A complete export containing drill targets, sections, polygons and accompanying documentation is not reachable in the current build.
+A combined export containing drill targets, sections, polygons and accompanying documentation is not reachable in the current build, although the code for it exists.
 
 ### Economics and confidence
 
@@ -105,7 +105,7 @@ The **ECONOMICS** tab presents:
 - Plant selection based on resource temperature
 - Exploration, production and injection well counts
 
-The risked **NPV** combines the P90, P50 and P10 cases with the prospect’s **p(success)**. A confidence band of C corresponds to a `p(success)` of 0.45. This is a modelled confidence value, not a measured drilling-success rate.
+The risked **NPV** weights the P90, P50 and P10 cases, then multiplies the result by the prospect’s **p(success)**. A confidence band of C corresponds to a `p(success)` of 0.45. This is a modelled confidence value, not a measured drilling-success rate.
 
 Use the run banner as the source of truth for the run’s headline result. In the current build, every prospect dossier can show the first prospect’s resource and economics because the run keeps one result of each for the dossier.
 
@@ -118,15 +118,15 @@ Use the run banner as the source of truth for the run’s headline result. In th
 
 The **PROVENANCE** tab provides **EXPORT LEDGER**, which downloads the provenance ledger as JSON. It is the only reachable export in this build.
 
-[CHECK: is this module visible to customers?] A reachable PDF dossier export control is not exposed in the current build. Do not use a generic **Export** action unless it appears beside the relevant document in your live interface.
+A reachable PDF dossier export control is not exposed in the current build. Do not use a generic **Export** action unless it appears beside the relevant document in your live interface.
 
 ## Review the caveats
 
 Before relying on the results, confirm that the live output states that:
 
 - It is a screening estimate, not a reserve statement.
-- It is a desk study built from open data and modelled assumptions.
-- It is not a survey, engineering design or quotation.
+- The exported PDF dossier describes itself as a desk study built from open data and modelled assumptions.
+- The exported PDF dossier states that it is not a survey, not an engineering design and not a quotation.
 - **BLIND** means the build has no supplied manifestation data. It is not a confirmed surface-expression finding.
 - The available map does not draw geothermal prospect markers, work-area outlines or composite rasters.
 - The cross-section line is not drawn in the current build.

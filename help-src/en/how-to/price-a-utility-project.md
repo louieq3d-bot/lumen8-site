@@ -1,15 +1,15 @@
 ---
 title: "Price a utility project"
-description: "Learn how Lumen8 assigns rates to design quantities to produce a utility bill of quantities, CAPEX estimate and finance inputs."
+description: "Learn how Lumen8 rates design quantities to produce a utility bill of quantities, CAPEX estimate and finance inputs."
 product: lumen8
 lang: en
 section: how-to
 slug: price-a-utility-project
 status: needs-review
-check_markers: 4
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Price a utility project
 
@@ -19,7 +19,7 @@ This process does not replace supplier quotations. It uses public cost benchmark
 
 ## Before you start
 
-1. Run a utility design. The **Cost** stage runs as stage 8 of the ten-stage pipeline. [CHECK: is the Cost stage unavailable until the preceding design stages complete?]
+1. Run a utility design. The **Cost** stage runs as stage 8 of the ten-stage pipeline.
 2. Confirm that the site country and project currency are set. Lumen8 does not apply a default country or currency.
 3. Review the design outputs for missing information. Missing design data can leave lines unpriced or carried as allowances.
 4. Open **ENGINEERING PACK** after the run finishes.
@@ -36,7 +36,7 @@ The **Cost** stage builds the BoQ from the preceding design stages. It can inclu
 - **Dual-axis tracker structure**
 - **Fixed-tilt mounting structure**
 - **Single-axis tracker structure**
-- **Mechanical & electrical installation (incl. pile driving, commissioning)** [CHECK: is this line always included as a priced BoQ item?]
+- **Mechanical & electrical installation (incl. pile driving, commissioning)**
 - **Access / service road**
 - **Cable trench**
 - **Cable trench (excavation)**
@@ -51,7 +51,7 @@ The **Cost** stage builds the BoQ from the preceding design stages. It can inclu
 - **Initial spare parts**
 - **Crane mobilisation and primary lifts**
 - **Construction all-risk insurance**
-- **Grid connection charge** (or a per-kW grid connection allowance where applicable)
+- **Grid connection charge** when the gen-tie is not costed because no length is set; otherwise, the gen-tie and HV bays are priced from the design
 - **DC capacity (Wdc)**
 - **BESS energy (pack/BMS/enclosure/thermal/fire)**
 - **BESS power (PCS/switchgear/controls)**
@@ -100,10 +100,10 @@ After rates are assigned, the priced BoQ is consolidated into CAPEX. The estimat
 Some costs are handled outside the CAPEX total, including decommissioning (net of salvage), financing fees, VAT (PPN) on construction, and working capital. Other costs may be held in the finance calculation rather than the CAPEX estimate, including:
 
 - **Debt service reserve account (initial funding)**
-- **Grid connection (wind-side, substation reinforcement excluded)** [CHECK: confirm whether this is a finance-held cost outside CAPEX for the selected rate set]
-- **Owner's permitting (environmental permit, licences, grid studies)**
 
-Network-upgrade or connection fees may also be excluded where they are not included in the selected rates.
+**Owner's permitting (environmental permit, licences, grid studies)** is an **Owner**-category BoQ line priced through its own rate. The development benchmark already includes benchmark permitting; use this line for quoted extras.
+
+When the gen-tie and HV bays are priced from the design, PLN network-upgrade or connection fees, if any, are not included.
 
 ## Lines that may remain unpriced
 
@@ -111,23 +111,23 @@ Some lines require information that the current design does not provide. Lumen8 
 
 Common examples include:
 
-- **MV step-up transformer (inverter stations)**: if the electrical stage does not publish an inverter count, the transformer kVA may be estimated from AC capacity at a specified power factor plus an oversize allowance; pricing can still depend on other required inputs.
+- **MV step-up transformer (inverter stations)**: if the electrical stage does not publish an inverter count, the transformer kVA may be estimated from AC capacity; pricing can still depend on other required inputs.
 - **MV cable**: no cable schedule or sized collector cable is available.
 - **Substation**: no high-voltage level is supplied.
 - **BESS energy (pack/BMS/enclosure/thermal/fire)**: no recognisable energy capacity is available.
 - **BESS power (PCS/switchgear/controls)**: no recognisable power capacity is available.
 - **CCTV camera**, **Met station** and **SCADA system**: in the current cost database these are quantity-only lines with no bundled citable unit-cost benchmark.
-- **Gen-tie length NOT SET — not costed** (when the gen-tie length is unavailable)
+- **Gen-tie not costed: no length is set** (when the gen-tie length is unavailable)
 
-The engineering pack distinguishes these cases from genuine zero quantities. For example, pile quantity is zero when no piles are set out in the layout and no grading sheet has reached the BoQ.
+The BoQ returns warnings alongside the priced items and metrics. Pile quantity is zero when no piles are set out in the layout and no grading sheet reached the BoQ.
 
 ## Review the result
 
 1. Open **BILL OF MATERIALS** to review every quantity and its assigned rate.
-2. Check for lines marked **not estimated** or **not priced**.
+2. Check the BoQ for lines without an assigned rate and review any quoted explanations for those lines.
 3. Review any allowance. An allowance is not the same as a supplier quotation.
 4. Open **COST & FINANCE** to review CAPEX and the applicable finance metrics, including LCOE and, where applicable, LCOS, LLCR and PLCR. LCOS is blank for a solar-only plant and warns when a battery is present but discharged nothing.
-5. Use **Compare** to compare estimates. [CHECK: does Compare compare the estimate with another completed design?]
+5. Use **COMPARE DESIGNS** to compare estimates with other completed designs.
 
 ## Tips
 
@@ -157,7 +157,7 @@ The BoQ uses public benchmarks and calculated quantities. It does not include ev
 
 ### A later finance change does not appear to update
 
-Open **COMMERCIAL**, change the required input and press **Apply**. The finance stage reruns and refreshes the engineering pack. Until it is applied, **BUSINESS CASE** shows **NOT THIS RUN**.
+Open **COMMERCIAL**, change the required input and press **Apply**. The design reruns and refreshes the engineering pack. Until it is applied, **BUSINESS CASE** shows **NOT THIS RUN**.
 
 ## Related
 

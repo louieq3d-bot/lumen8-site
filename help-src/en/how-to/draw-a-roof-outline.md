@@ -5,11 +5,11 @@ product: lumen8
 lang: en
 section: how-to
 slug: draw-a-roof-outline
-status: review
-check_markers: 1
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Draw a site boundary
 
@@ -53,7 +53,7 @@ Boundary changes are checked for ring closure, winding order, self-intersection,
 
 Every import is validated before it is accepted. Imported boundaries must use polygon geometry and valid coordinate values. Shapefiles must contain supported polygon geometry and should include coordinate-system information.
 
-If a KMZ or zipped Shapefile import reports that JSZip is unavailable, return to the workspace after it has loaded. [CHECK: how do you confirm that JSZip is loaded in the live interface?]
+If a KMZ or zipped Shapefile import reports that JSZip is unavailable, return to the workspace after it has loaded.
 
 ## Close and validate the boundary
 
@@ -70,7 +70,7 @@ A valid boundary does not guarantee that a design will run. The design can still
 
 - **A boundary needs at least 3 distinct corners**: add more points before closing it.
 - **A hole must lie inside the site boundary**: move the hole or undo the change that moved it outside.
-- **Draft ring edges cross**: undo a vertex or finish the boundary elsewhere.
+- **That move would make the boundary cross itself**: undo the move or adjust the boundary before running the design.
 - **Ring edges self-intersect**: correct the crossed edges before running the design.
 - **No Polygon/MultiPolygon geometry found**: choose a file containing supported polygon geometry.
 - **This shapefile has no .prj, so it declares no coordinate system.**: confirm the imported coordinates are in the expected longitude and latitude range before using the boundary.

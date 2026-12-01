@@ -1,19 +1,19 @@
 ---
 title: "Issue a purchase order"
-description: "Check documents and payment milestones, clear the purchase gate, issue a purchase order, and review its acknowledgement state."
+description: "Check purchase gate blockers, issue a purchase order and confirm the issued order state and PO number."
 product: lumen8
 lang: en
 section: how-to
 slug: issue-a-purchase-order
 status: needs-review
-check_markers: 3
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Issue a purchase order
 
-A purchase order authorises buying from a supplier and is the last step before payment under the order’s payment milestones. Lumen8 issues one only when its purchase gate is open. The gate checks the required order fields, agreements, payment schedule, payment instruments, and importer profile.
+A purchase order authorises buying from a supplier. Payment follows under the order’s payment milestones and their chosen instruments. An order can be issued only when its purchase gate is open. The purchase gate checks 11 conditions: signed commercial agreements, document status, payment milestones and instruments, payment schedule validity, customs data, importer profile, dangerous-goods documentation and quote validity.
 
 This guide covers the Order Room checks, the blocker list, the **Issue purchase order** action, and the resulting acknowledgement state.
 
@@ -21,13 +21,13 @@ This guide covers the Order Room checks, the blocker list, the **Issue purchase 
 
 - Open the Supply chain module. Its pipeline bar runs from **OVERVIEW** through **CONTROL TOWER**. The Order Room is step 4.
 - Make sure the order has been assembled. The Order Room describes it as coming from upstream supply, landed, and contract inputs.
-- Make sure an importer profile is available. Without one, the gate reports: *Importer profile is missing — pass ctx.importer to evaluateGate()*.
+- Make sure an importer profile is available. If it is missing, the order issuance check reports: *Importer profile is missing — pass ctx.importer to evaluateGate()*.
 - Check the worked-example banner before reading any figure. When the example is on, every surface carries the badge **EXAMPLE** and the message: “Every figure below is illustrative — quote prices are demonstration only, not a market reading”. Example quotes have expired; do not treat an example figure as a market price.
-- To switch the example off, use **TURN EXAMPLE OFF** in the banner, **EXAMPLE: ON** in the pipeline bar, or **EXAMPLE** in the header.
+- To switch the example off, use **TURN EXAMPLE OFF** in the banner. The pipeline bar shows **EXAMPLE: ON** while active, and the header **EXAMPLE** group contains the **Example** button.
 
 ## Check the purchase gate
 
-The purchase gate evaluates the required order, agreement, payment, and importer checks. It returns either an open or closed result. A closed gate does not throw. It returns the reasons as a structured blocker list.
+The purchase gate evaluates the required order, agreement, payment, customs and importer checks. When it is closed, **PURCHASE GATE** shows the blocker list.
 
 ### Commercial documents
 
@@ -46,13 +46,12 @@ The payment schedule must contain milestones and be internally consistent. Each 
 
 - If no milestones are defined: *No payment milestones defined — call buildSchedule() to create one*
 - If no milestone has a payment instrument: *No payment instrument selected on any milestone*
-- The schedule must carry a total as a Money value with a three-letter ISO-4217 currency. No locale default is permitted.
 
 Supported milestone instruments and conditions include:
 
 - Sight draft against B/L, invoice, packing list, CoO
 - Usance draft (60 days from B/L) against conforming documents
-- TT — the most common payment method in trade
+- **TT — the most common payment method**
 - Against B/L telex release / shipping documents
 - Released 30 days after acceptance or warranty start
 - Released after 12-month warranty / final acceptance
@@ -60,30 +59,19 @@ Supported milestone instruments and conditions include:
 
 ### Order fields
 
-The order must contain the following required fields:
+To build an order, provide these required fields: **project_ref**, **supplier_id**, **port**, **currency**, **incoterm**, **lines**, **documents**, **landed** and **payment_schedule**. Set **incoterm** to EXW, FOB, CIF, DAP or DDP; provide at least one line; and use empty arrays for **documents**, **landed** and **payment_schedule** when there is no data yet.
 
-- **project_ref**
-- **supplier_id**
-- **port**
-- **currency**
-- **incoterm**, set to EXW, FOB, CIF, DAP or DDP
-- **lines**, with at least one line
-- **documents**, using an empty array when there are no documents yet
-- **landed**, using an empty array when there is no landed cost yet
-- **payment_schedule**, using an empty array when there is no schedule yet
-
-**ctx.importer** is also required. Its confidence must be `sourced` to clear the gate.
+An importer profile is also required. The gate requires it to have `sourced` confidence to clear the check.
 
 Quote lines must agree on currency before an order can be built from a quote. Otherwise, the system returns *quote lines disagree on currency*.
 
 ## Review the Order Room
 
 1. Open the Supply chain module and select **ORDER ROOM** on the pipeline bar.
-2. Check the header chips. **GATE** shows closed until the checks pass, while **BLOCKERS** counts the open reasons.
-3. Review **LANDED COST**. Each row shows the component, its share of landed cost, the amount and a ledger marker. Without an order, the surface states that no landed cost has been assembled. [CHECK: is this landed-cost card visible with current seed data, and is the omission of duty and VAT disclosed?]
-4. Review **TAX STACK**. It shows Bea Masuk, the BM rate, PPN and the PPN rate. Where the source data is unread, the lines are refused rather than estimated.
-5. Check the commercial documents and payment milestones.
-6. Review the blocker list in **PURCHASE GATE** and resolve each blocker.
+2. Check the **GATE** header chip. It shows closed until the checks pass. Review the blocker list in **PURCHASE GATE**.
+3. Review **LANDED COST**. Without an order, the surface states that no landed cost has been assembled. With the example, the table shows the component, its share of landed cost, the amount and a ledger marker.
+4. Review **TAX STACK**. It shows Bea Masuk, the BM rate, PPN and the PPN rate when computable. Where the source data is unread, the landed assembler keeps the line, records a warning, and leaves Bea Masuk, PPN and PPh 22 at zero rather than estimating them.
+5. Review the blocker list in **PURCHASE GATE** and resolve each blocker.
 
 ## Issue the purchase order
 
@@ -95,17 +83,14 @@ Quote lines must agree on currency before an order can be built from a quote. Ot
 ## Review the issued order
 
 1. Confirm that the order state has moved to `issued` and that it has a PO number. Before issuance, a draft may be labelled **DRAFT — not reviewed** or **DRAFT v2 — not reviewed**.
-2. Review the factory acknowledgement status. The available state is **PO acknowledged by factory**.
-3. [CHECK: how is the PO acknowledged by factory, and is the acknowledgement status customer-visible?]
-4. [CHECK: is the payment milestone list visible on the issued order?]
 
 ## If something goes wrong
 
-- **The gate remains closed.** Review the blocker list in **PURCHASE GATE**. It lists each reason rather than one general summary.
-- **The importer profile is missing.** No importer profile was supplied to the gate. The action reports: *Importer profile is missing — pass ctx.importer to evaluateGate()*.
-- **There are no payment milestones.** Build the schedule, then confirm that it is internally consistent and that each milestone has a payment instrument.
-- **The quote lines disagree on currency.** Correct the currency mismatch before building the order.
-- **A document is marked “not signed — strict render refused”.** Strict rendering refuses an unsigned document. A draft carries a watermark.
+- **The gate is closed.** Review the blocker list in **PURCHASE GATE**. It lists each reason rather than one general summary.
+- **Importer profile is missing — pass ctx.importer to evaluateGate()**
+- **No payment milestones defined — call buildSchedule() to create one**
+- **issuePurchaseOrder: quote lines disagree on currency**
+- **not yet signed — strict render refused**
 
 ## Related
 

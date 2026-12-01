@@ -13,6 +13,7 @@
   <url><loc>https://lumen8.ai/refunds.html</loc><lastmod>2026-11-27</lastmod><priority>0.2</priority></url>
   <url><loc>https://lumen8.ai/imprint.html</loc><lastmod>2026-11-27</lastmod><priority>0.2</priority></url>
   <!-- help:begin -->
+  <url><loc>https://lumen8.ai/help/api/handle-api-errors.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://lumen8.ai/help/api/tool-create-site.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://lumen8.ai/help/api/tool-delete-site.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://lumen8.ai/help/api/tool-export-design.html</loc><lastmod>2026-11-28</lastmod></url>
@@ -20,6 +21,9 @@
   <url><loc>https://lumen8.ai/help/api/tool-update-site.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://lumen8.ai/help/api/tool-upload-weather.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://lumen8.ai/help/api/tool-validate-design.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://lumen8.ai/help/getting-started/run-your-first-feasibility-analysis.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://lumen8.ai/help/how-to/assess-geothermal-economics.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://lumen8.ai/help/how-to/assimilate-aquaculture-operations-data.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://lumen8.ai/help/how-to/calculate-landed-equipment-cost.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://lumen8.ai/help/how-to/compare-crop-performance.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://lumen8.ai/help/how-to/configure-a-utility-project.html</loc><lastmod>2026-11-28</lastmod></url>
@@ -27,13 +31,21 @@
   <url><loc>https://lumen8.ai/help/how-to/design-a-utility-layout.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://lumen8.ai/help/how-to/draw-a-berth-layout.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://lumen8.ai/help/how-to/explore-a-behavioural-twin.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://lumen8.ai/help/how-to/export-a-geothermal-prospect-dossier.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://lumen8.ai/help/how-to/export-a-utility-engineering-package.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://lumen8.ai/help/how-to/export-an-agrivoltaics-report.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://lumen8.ai/help/how-to/import-a-site-boundary.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://lumen8.ai/help/how-to/investigate-a-maritime-port.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://lumen8.ai/help/how-to/model-crop-growth.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://lumen8.ai/help/how-to/navigate-in-three-dimensions.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://lumen8.ai/help/how-to/review-aquaculture-site-suitability.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://lumen8.ai/help/how-to/review-hydro-accuracy.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://lumen8.ai/help/how-to/review-utility-metrics.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://lumen8.ai/help/how-to/run-a-portfolio-analysis.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://lumen8.ai/help/how-to/size-a-battery-storage-system.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://lumen8.ai/help/how-to/size-a-grow-farm-system.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://lumen8.ai/help/how-to/track-an-equipment-shipment.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://lumen8.ai/help/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://lumen8.ai/help/troubleshooting/troubleshoot-missing-or-stale-data.html</loc><lastmod>2026-11-28</lastmod></url>
   <!-- help:end -->
 </urlset>

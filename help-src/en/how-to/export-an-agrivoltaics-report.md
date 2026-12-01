@@ -6,10 +6,10 @@ lang: en
 section: how-to
 slug: export-an-agrivoltaics-report
 status: review
-check_markers: 5
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Export an agrivoltaics report
 
@@ -17,14 +17,14 @@ Export an agrivoltaics run as a report that records what produced its numbers, w
 
 ## Before you start
 
-1. Run an agrivoltaics model so there are results to export. [CHECK: how to select the export format is not stated.]
-2. Make sure the run has completed. [CHECK: whether partial runs can be exported is not stated.]
+1. Run an agrivoltaics model so there are results to export.
+2. Make sure the run has completed.
 
 ## Export the report
 
 1. Open the agrivoltaics workspace for the completed run.
 2. Select **Export**.
-3. Choose the report format. [CHECK: available formats and exact labels are not stated.]
+3. Choose the report format.
 4. Review the model note before downloading. The report states: **“This file is generated software output. It is not a certification, a valuation or professional engineering advice.”**
 5. Download the report.
 
@@ -96,7 +96,7 @@ PDF charts use vector graphics rather than canvas screenshots. They remain sharp
 
 ### The `.xlsx` export cannot be written
 
-**“JSZip is required to write .xlsx”** means that JSZip is not available to the export writer. [CHECK: the supported way to install or load JSZip in the live browser is not stated.]
+**“JSZip is required to write .xlsx”** means that JSZip is not available to the export writer.
 
 ### A value is missing
 
@@ -104,7 +104,7 @@ Check the basis and model note. A missing value should remain **“n/a”** with
 
 ### The export does not reflect the expected run
 
-Check the run hash, computed-at time, engine versions, tier stamp, sources and attribution in the export’s provenance section. [CHECK: the procedure for rerunning a stale agrivoltaics model is not stated.]
+Check the run hash, computed-at time, engine versions, tier stamp, sources and attribution in the export’s provenance section.
 
 ## Related
 

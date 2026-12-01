@@ -6,22 +6,22 @@ lang: en
 section: how-to
 slug: build-a-hydro-cost-model
 status: needs-review
-check_markers: 8
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Build a hydro cost model
 
 ## What this does
 
-The **COST** step turns the design cards in your hydro run into a BOQ take-off, a CAPEX band and an annual OPEX estimate. It also records the basis for each figure and identifies lines that remain unpriced.
+The **COST** step turns the design cards in your hydro run into a BOQ take-off, a CAPEX band and an annual OPEX estimate. It records the basis for CAPEX and OPEX and identifies lines that remain unpriced.
 
-The take-off and CAPEX band are separate. The band is engineering judgement. The BOQ requires a valid rate book before it can become a priced total. [CHECK: how pricing is initiated in the customer-facing product]
+The take-off and CAPEX band are separate. The band is engineering judgement. The BOQ requires a valid rate book before it can become a priced total.
 
 ## Before you start
 
-- Complete the **SCHEME** stage so the component design cards contain take-off quantities. [CHECK: is the COST step visible to customers?]
+- Complete the **SCHEME** stage so the component design cards contain take-off quantities.
 - Check the run for **ASSUMED** values and warnings. These are modelled defaults, not measured or quoted values.
 - Confirm that positive, finite installed capacity and head values are available if you need a CAPEX band.
 
@@ -30,7 +30,7 @@ The take-off and CAPEX band are separate. The band is engineering judgement. The
 1. **Complete the scheme design.**  
    Run the **SCHEME** stage before cost assessment. It designs the weir, waterway and powerhouse and attaches take-off quantities to component cards.
 
-   If the screen shows **“No quantities: no design card in the scheme carries a take-off.”**, the scheme does not contain the quantities needed for pricing. [CHECK: how the live product exposes the SCHEME stage to customers]
+   If the screen shows **“No quantities: no design card in the scheme carries a take-off.”**, the scheme does not contain the quantities needed for pricing.
 
 2. **Review the BOQ take-off.**  
    The take-off merges the BOQ lines from components in the scheme’s declared order. This keeps the audit trail reproducible.
@@ -53,7 +53,7 @@ The take-off and CAPEX band are separate. The band is engineering judgement. The
    For the methods that are in scope for the run, the mid is the geometric mean of their midpoints, and the low and high are the minimum and maximum of their ranges. If high divided by low is greater than 3, the run raises **CAPEX_BAND_WIDE**.
 
 4. **Check whether the BOQ is priced.**  
-   These labels are supported by the cost model: [CHECK: are these cost outputs visible to customers?]
+   These labels are supported by the cost model:
    - **BOQ by component**
    - **BOQ per kW**
    - **BOQ total (bottom-up)**
@@ -65,7 +65,7 @@ The take-off and CAPEX band are separate. The band is engineering judgement. The
    If the rate book cannot be read, the run may show **“Quantities cover every component, but this run has no priced BOQ (rate book not loaded)”**.
 
 5. **Check the XLSX engineering pack.**  
-   In the XLSX engineering pack, BOQ amounts use live `qty × rate` formulas with cached engine values. Totals use SUM formulas. Editing a rate therefore updates the calculated CAPEX. [CHECK: is the XLSX engineering pack visible to customers?]
+   In the XLSX engineering pack, BOQ amounts use live `qty × rate` formulas with cached engine values. Totals use SUM formulas. Editing a rate therefore updates the calculated CAPEX.
 
 6. **Review the OPEX estimate.**  
    **Operating cost** shows annual OPEX. **OPEX as share of CAPEX** shows the corresponding percentage.
@@ -95,10 +95,10 @@ The take-off and CAPEX band are separate. The band is engineering judgement. The
 ## If something goes wrong
 
 - **“data/hydro/rates.json missing or unreadable”**  
-  The rate book could not be read, so no line can be priced and the total remains a floor. [CHECK: how rates should be added or updated in the live interface]
+  The rate book could not be read, so no line can be priced and the total remains a floor.
 
 - **“No quantities: no design card in the scheme carries a take-off”**  
-  Complete the **SCHEME** stage and rerun the cost assessment. [CHECK: is the COST step visible to customers?]
+  Complete the **SCHEME** stage and rerun the cost assessment.
 
 - **“capexBand needs positive finite installed_kW and head_m”**  
   The CAPEX band needs positive, finite installed capacity and head values. Complete the design basis before rerunning the cost assessment.
@@ -110,7 +110,7 @@ The take-off and CAPEX band are separate. The band is engineering judgement. The
   Confirm that the design provides valid installed capacity and head values, then rerun the cost assessment.
 
 - **“data/hydro/rates.json missing or unreadable: empty body”**  
-  The rate book is present but empty. [CHECK: how the live product restores or rebuilds an empty rate book]
+  The rate book is present but empty.
 
 - **“fallback design, no quantities”**  
   The run uses a fallback design without a take-off, so there are no quantities to price.

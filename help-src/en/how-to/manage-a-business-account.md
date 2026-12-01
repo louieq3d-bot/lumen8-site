@@ -6,10 +6,10 @@ lang: en
 section: how-to
 slug: manage-a-business-account
 status: needs-review
-check_markers: 11
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 8
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Manage a business account
 
@@ -17,7 +17,7 @@ Lumen8 Business provides an **Accounts** view for creating, finding, filtering a
 
 ## Before you start
 
-[CHECK: is the Business tab visible to customers?] The Business console is described as an owner-facing workspace. Confirm that you can open it before you begin.
+The Business console is an owner-facing workspace. Confirm that you can open it before you begin.
 
 ## Open an account
 
@@ -61,13 +61,9 @@ The **At risk** group includes accounts with health below 50.
 
 ## Manage contacts
 
-The Business dataset includes contacts, but the supported **Accounts** view details do not establish that contacts can be opened, edited or saved there.
-
 [CHECK: is contact management visible to customers?]
 
 ## Track service activity
-
-The Business dataset includes account-related information, but the supported view facts do not confirm that a service-activity history is exposed for each selected account.
 
 [CHECK: is per-account service activity visible to customers?]
 
@@ -91,7 +87,7 @@ Select an at-risk account in the **Retention** view to navigate to it in the **A
 
 ## Use AI-assisted account information
 
-Select **Ask AI** to request an AI-assisted account brief.
+Select **Account brief** to request one-line statuses for your top 5 accounts and the account most at risk, with source numbers.
 
 [CHECK: what information does the account brief include?]
 
@@ -100,7 +96,7 @@ AI actions available elsewhere in the Business console include:
 - **Brief on this deal**
 - **Ask AI: why did traffic change?**
 - **Draft a win-back email**, which prepares a win-back email for a selected at-risk account
-- **Drafting a payment reminder…**, which produces an AI-drafted payment reminder
+- **Drafting a payment reminder…**, which produces an AI-drafted payment reminder in the **Collections** view
 
 If an AI action is unavailable or fails, the interface may show messages such as:
 
@@ -109,8 +105,6 @@ If an AI action is unavailable or fails, the interface may show messages such as
 - **AI could not draft a reply**
 
 Write the response manually in these cases.
-
-[CHECK: is rules-based account information visible to customers?]
 
 ## Export account data
 
@@ -139,8 +133,6 @@ The export contains the filtered account rows.
 ### The AI brief is unavailable
 
 Select **Ask AI** again. If the AI remains unavailable, review the available account details and notes manually.
-
-[CHECK: is rules-based account information visible to customers?]
 
 ### The export does not match what you see
 
