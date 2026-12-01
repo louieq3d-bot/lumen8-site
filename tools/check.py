@@ -22,7 +22,7 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = sorted(p for p in ROOT.glob("*.html"))
 REDIRECT_STUBS = {"agrivoltaics.html"}  # noindex redirect stubs to heliofield.io
-PRIVATE = {"investors.html"}  # gated investor room, disallowed in robots.txt: no canonical required
+PRIVATE = {"investors.html", "404.html"}  # investor room and the 404 page (both noindex): no canonical required
 LEGAL = ["legal.html", "terms.html", "privacy.html", "dpa.html", "subprocessors.html", "refunds.html", "imprint.html"]
 BANNED_BRANDS = re.compile(r"SonoAtlas|Deep Time|Ampowr|Helioflux", re.I)
 DUTCH_LAW = re.compile(r"Dutch law|laws? of the Netherlands|Netherlands law|courts? (of|in) Amsterdam", re.I)
@@ -38,6 +38,11 @@ def visible(text: str) -> str:
     text = re.sub(r"(?s)<(script|style)\b.*?</\1>", " ", text)
     text = re.sub(r"(?s)<!--.*?-->", " ", text)
     return re.sub(r"<[^>]+>", " ", text)
+
+
+def lf_bytes(p: Path) -> bytes:
+    """File bytes with CRLF folded to LF: a Windows checkout (core.autocrlf) has CRLF, the generators write LF."""
+    return p.read_bytes().replace(b"\r\n", b"\n")
 
 
 def resolves(href: str) -> bool:
@@ -104,10 +109,10 @@ for page in HELP:
     if "[CHECK" in v:
         err(f"{name}: unreviewed [CHECK] point published (fix help-src, re-run tools/help_pages.py)")
 if HELP:
-    before_help = {p: p.read_bytes() for p in HELP}
+    before_help = {p: lf_bytes(p) for p in HELP}
     subprocess.run([sys.executable, str(ROOT / "tools" / "help_pages.py")], check=True, capture_output=True)
     for p, b in before_help.items():
-        if not p.is_file() or p.read_bytes() != b:
+        if not p.is_file() or lf_bytes(p) != b:
             err(f"{p.relative_to(ROOT).as_posix()}: out of date with tools/help_pages.py (re-run it and commit)")
 sm = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
 for loc in re.findall(r"<loc>([^<]+)</loc>", sm):
@@ -120,10 +125,10 @@ if not (ROOT / "llms.txt").is_file():
     err("llms.txt missing")
 
 # generated pages must match their generator (someone edited the HTML instead of tools/pages.py)
-before = {n: (ROOT / n).read_bytes() for n in LEGAL + ["studies.html"] if (ROOT / n).is_file()}
+before = {n: lf_bytes(ROOT / n) for n in LEGAL + ["studies.html", "404.html"] if (ROOT / n).is_file()}
 subprocess.run([sys.executable, str(ROOT / "tools" / "pages.py")], check=True, capture_output=True)
 for n, b in before.items():
-    if (ROOT / n).read_bytes() != b:
+    if lf_bytes(ROOT / n) != b:
         err(f"{n}: out of date with tools/pages.py (re-run it and commit)")
 
 # design tokens (Brand & Design step 4): tokens.css is the one place colours and sizes are set; every page loads it

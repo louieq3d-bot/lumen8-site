@@ -505,6 +505,31 @@ service</a> and the statement of work.</p>
 """, legal=False, extra_ld=[faq_ld, svc_ld], scripts='<script src="/lead-form.js" defer></script>\n')
 
 
+def not_found_page() -> str:
+    """404.html: GitHub Pages serves it for any missing path, so every link is root-absolute and it is never indexed."""
+    page = render(
+        "404.html", "Page not found — Lumen8", "This page does not exist on lumen8.ai. Find the modules, studies and help centre from here.", "Page not found",
+        "The address may be mistyped, or the page has moved.", """
+<p>Try one of these instead:</p>
+<ul>
+<li><a href="/">Home</a>: what Lumen8 does</li>
+<li><a href="/modules.html">Modules</a>: the fourteen modules</li>
+<li><a href="/utility-scale.html">Utility scale</a> and <a href="/rural-electrification.html">rural electrification</a></li>
+<li><a href="/studies.html">Feasibility studies</a>: request a study</li>
+<li><a href="/help/">Help centre</a>: guides and API reference</li>
+</ul>
+""", legal=False)
+    page = page.replace('<meta name="robots" content="index,follow">', '<meta name="robots" content="noindex,follow">')
+    page = re.sub(r'<link rel="canonical"[^>]*>\n', '', page)
+    page = re.sub(r'<meta property="og:url"[^>]*>\n', '', page)
+    page = re.sub(r'<script type="application/ld\+json">.*?</script>', '', page, flags=re.S)
+    page = page.replace('<span class="eyebrow">Feasibility studies</span>', '<span class="eyebrow">Error 404</span>')
+    return page.replace(f'<p class="doc-updated">Updated {UPDATED}</p>\n', '')
+
+
+PAGES["404.html"] = not_found_page()
+
+
 def main() -> None:
     for name, text in PAGES.items():
         (ROOT / name).write_text(text, encoding="utf-8", newline="\n")
