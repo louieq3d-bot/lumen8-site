@@ -1,15 +1,15 @@
 ---
 title: "Screen a hydroelectric site"
-description: "Rank river reaches, pin a site, read screening evidence on the map, and run a hydrology analysis for the selected catchment."
+description: "Rank river reaches, pin a site, read screening evidence on the map and run a hydrology analysis for the selected catchment."
 product: lumen8
 lang: en
 section: how-to
 slug: screen-a-hydroelectric-site
 status: needs-review
 check_markers: 2
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Screen a hydroelectric site
 
@@ -64,13 +64,13 @@ Hover over map features to inspect the available evidence. The tooltips cover ri
 
 - Treat a first screening run as planning evidence, not a commitment.
 - Keep the **Map legend** open while comparing reaches so that each marker and colour has a clear meaning.
-- Review the active flow sources before relying on the result. A source that cannot be queried becomes a warning rather than stopping the complete ensemble.
+- Review the active flow sources before relying on the result. A source that cannot be queried becomes a warning. If every source fails, the ensemble is built from RiverATLAS-only data and the flow grade is **E**.
 
 ## If something goes wrong
 
 - **Click a river here to begin** or **no river exists**: there is no usable reach at the current map view. Move the map or select another reach.
 - **no fetch implementation available**: this source could not be queried in the current runtime. Check the connection or try another source.
-- **missing data**: the source returned no usable information for the selected point.
+- **missing data**: the feature has no usable data.
 - **Style is not done loading**: the layer styling has not finished. Wait, then inspect the feature again.
 - **Open a run first**: no run is available for the requested operation. Pin a site and start the analysis first.
 - The flow grade is **E**: the flow evidence has low confidence. Review the available sources and follow the Flow step’s measurement guidance.

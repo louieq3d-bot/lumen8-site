@@ -6,10 +6,10 @@ lang: en
 section: how-to
 slug: size-a-battery-storage-system
 status: review
-check_markers: 1
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Size a battery storage system
 
@@ -58,10 +58,8 @@ You can give the battery an operating opportunity in either of these ways:
 2. Open **COMPARE DESIGNS**.
 3. Sweep one or two design settings, up to 24 variants.
 4. Rank the variants using an objective. **Minimise LCOE** is the default objective.
-5. Open **OPTIMISE DESIGN** to search the design space instead of running a fixed sweep. The search can include **BESS power** and **BESS energy**, subject to its pipeline-run budget.
+5. Open **OPTIMISE DESIGN** to search the design space instead of running a fixed sweep. The search can include **BESS power** and **BESS duration**, subject to its pipeline-run budget.
 6. Review each result and its findings. A design is labelled **certified** only when no single change improves the best design.
-
-[CHECK: are BESS power, BESS energy, and BESS duration all available as comparison-matrix variants?]
 
 ## If something goes wrong
 

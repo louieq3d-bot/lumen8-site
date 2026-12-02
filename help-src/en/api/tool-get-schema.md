@@ -1,18 +1,17 @@
 ---
-title: "Tool: get_schema"
+title: "get_schema: get the utility design schema"
 description: "Reference for the get_schema tool, which returns the complete Lumen8 utility design schema or one design sub-object."
 product: lumen8
 lang: en
 section: api
 slug: tool-get-schema
-status: review
-check_markers: 4
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
-# Tool: get_schema
-
+# get_schema: get the utility design schema
 ## What it does
 
 `get_schema` returns the JSON schema for the design object accepted by `run_design`, `optimise_plant` and `validate_design`.
@@ -23,19 +22,13 @@ You can request the complete schema or one sub-object. This is useful when the t
 
 **REST:** `POST /v1/tools/get_schema`
 
-**MCP:** Exposed through the Lumen8 MCP tool registry; invoke the `get_schema` tool.
-
 ## Authentication and scope
 
-Send your API key in the `Authorization` header:
+Send your API key in the **Authorization** header:
 
 ```text
-Authorization: Bearer l8_live_…
+Authorization: Bearer $LUMEN8_KEY
 ```
-
-You can also use the `X-API-Key` header.
-
-[CHECK: the required scope for this operation is not stated.]
 
 ## Parameters
 
@@ -83,7 +76,7 @@ When `part` is supplied, the response contains the selected sub-object:
 }
 ```
 
-This example shows the response structure. It does not reproduce every field in the `bess` schema. [CHECK: use the live response for the complete selected sub-object.]
+This example shows the response structure. It does not reproduce every field in the `bess` schema.
 
 When `part` is omitted, the response contains the complete design schema:
 
@@ -117,17 +110,11 @@ When `part` is omitted, the response contains the complete design schema:
 }
 ```
 
-The `properties` object above is a representative selection, not the complete design schema. [CHECK: retrieve the complete schema without `part` for every supported field and description.]
-
-## Errors
-
-Errors include a `request_id`.
-
-[CHECK: confirm the exact status and response body for an invalid `part`.]
+The `properties` object above is a representative selection, not the complete design schema.
 
 ## Related
 
-- [Tool: run_design](../api/tool-run-design.md)
-- [Tool: optimise_plant](../api/tool-optimise-plant.md)
-- [Tool: validate_design](../api/tool-validate-design.md)
+- [run_design](../api/tool-run-design.md)
+- [optimise_plant](../api/tool-optimise-plant.md)
+- [validate_design](../api/tool-validate-design.md)
 - [Use the Lumen8 API](../api/use-the-api.md)

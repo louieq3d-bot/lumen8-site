@@ -6,10 +6,10 @@ lang: en
 section: how-to
 slug: navigate-in-three-dimensions
 status: review
-check_markers: 2
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Navigate in three dimensions
 
@@ -33,7 +33,6 @@ A selected village can also open its inline 3D extrusion while **Shift** is held
 - In the Genesis twin, select **BACK TO 2D ←**.
 - Close the 3D panel with its close control.
 - Use **Esc** to close the open panel.
-- To leave an inline map view, return to the standard map view. [CHECK: what is the exact control for leaving the inline 3D village extrusion?]
 
 ## Orbit and zoom
 
@@ -55,7 +54,7 @@ Use the available mouse or touch controls to orbit and zoom. Some views also pro
 
 - For an aquaculture result, select **Full screen** to open the full-bleed playback.
 - For a Genesis village twin, select **ENTER 3D TWIN →** from the review stage.
-- For Grow, open **Results**, then select **3D farm** and use its available full-screen control. [CHECK: what is the exact label and entry path for the Grow full-screen control?]
+- For Aqua, open **Results**, then select **3D view** and use **Full screen** to open the full-bleed playback.
 
 ## Recover from graphics failures
 

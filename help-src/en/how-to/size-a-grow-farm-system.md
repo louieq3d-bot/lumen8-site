@@ -1,19 +1,19 @@
 ---
 title: "Size a grow farm system"
-description: "Size a Grow farm from hourly energy demand through equipment, costs, financing metrics and supporting engineering outputs."
+description: "Size a Grow farm from hourly energy demand through engineering outputs, costs and financing metrics."
 product: lumen8
 lang: en
 section: how-to
 slug: size-a-grow-farm-system
-status: needs-review
-check_markers: 2
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: review
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Size a grow farm system
 
-Sizing a farm in Lumen8 Grow starts with your design: the site, crops and shares, enclosure, cover, screen, vents, lights, hydroponic systems and add-ons. The engine calculates hourly energy demand and supply, sizes electrical equipment, provides engineering sizing for HVAC and pumps, produces a bill of materials with quantities, prices the bill against the rate book, and calculates financing metrics.
+Sizing a farm in Lumen8 Grow starts with your design: the site, crops and shares, enclosure, cover, screen, vents, lights, hydroponic systems and add-ons. The model calculates hourly energy demand and supply, provides engineering sizing for HVAC and pumps, produces a bill of materials with quantities, prices the bill against the rate book, and calculates financing metrics.
 
 Every result is **Indicative**. Grow computes on one weather year in your browser. It supports design decisions, but it is not a quote or a permit-grade result.
 
@@ -28,7 +28,7 @@ Complete these design steps:
 - **Add-ons**: select the equipment and systems your design needs.
 - **Build**: run the model.
 
-The **Build** action remains unavailable until the earlier steps are complete.
+The **Build** step lists any missing inputs and enables the **Build** action when the run is ready.
 
 ## How the system is sized
 
@@ -62,7 +62,7 @@ The supply model dispatches available equipment in this order:
 
 The model keeps a proportional record of solar-origin energy held in the battery for the solar-share calculation.
 
-Solar is automatically sized at 50 percent of the farm’s annual electricity demand. Battery storage is automatically sized at four hours of mean load.
+Battery storage is automatically sized at four hours of mean load.
 
 ### 3. Resilience and power cuts
 
@@ -96,7 +96,7 @@ The pricer reads a rate book containing:
 - Source.
 - Status.
 
-The core calculates money in US dollars and converts local rates using the rate book’s exchange rate. If the selected rate band is unavailable, it uses the typical rate.
+The core calculates money in US dollars and converts local rates by dividing them by the rate book's `fx_per_usd` value. If the selected rate band is unavailable, it uses the typical rate.
 
 The **Cost** tab shows:
 
@@ -104,7 +104,7 @@ The **Cost** tab shows:
 - Priced and unpriced lines.
 - Capital cost by category.
 - Capital cost per square metre.
-- Operating cost by category. [CHECK: is operating cost displayed on the Cost tab?]
+- Operating cost by category.
 
 A missing rate is never treated as zero. The affected line is named as unpriced, and the displayed total covers only the priced items.
 
@@ -120,7 +120,7 @@ The **Business** tab includes:
 - Cost per kilogram.
 - Tornado sensitivity results.
 
-The **Financing** tab contains the lender case, including senior debt sizing, the amortisation schedule, the debt service reserve account and coverage ratios.
+The **Financing** tab contains the lender case.
 
 The **Confidence** tab shows the Monte Carlo range for NPV, including P10, P90 and the probability of a positive NPV.
 
@@ -167,7 +167,7 @@ Without a quoted share, the estimate falls back to Class 5.
 8. Wait for the stages to finish. They cover site, weather, enclosure, light, climate, crop, suitability, system, nutrient, water, plumbing, loads, supply, cost, finance, market, resilience, plan, risk, lender, engineering and evidence.
 9. Open **Energy** to review hourly demand by class and hourly supply.
 10. Open **Engineering** to review design-day conditions, HVAC peaks, the electrical schedule, pump selection and wind pressure.
-11. Open **Cost** to review the bill of materials, priced and unpriced lines, and capital costs. [CHECK: is operating cost displayed on the Cost tab?]
+11. Open **Cost** to review the bill of materials, priced and unpriced lines, and capital costs.
 12. Open **Business** and **Financing** to review NPV, IRR, payback, DSCR and the lender case.
 13. Open **Confidence** to review the Monte Carlo NPV range.
 
@@ -188,7 +188,7 @@ Open the blocked step in the stepper. The reason for the block is shown on hover
 
 ### A cost line is unpriced
 
-Open the **Cost** tab and review the named unpriced items. The total includes only priced items and remains indicative. Where the interface allows it, enter your own price.
+Open the **Cost** tab and review the named unpriced items. The total includes only priced items and remains indicative.
 
 ### NPV is negative
 

@@ -29,7 +29,7 @@ The map must be at zoom 13 or closer. A berth side must measure between 200 metr
 1. Choose **RECTANGLE** or **FREE POLYGON** in the drawing bar.
 2. For a rectangle, drag the boundary across the berth.
 3. For a free polygon, click each corner. Double-click or press Enter to close the shape. Press Escape to cancel.
-4. Press **SNAP —** if OpenStreetMap provides the quay bearing. The rectangle will then be square to the quay.
+4. Press **SNAP —** if open map data provides the quay bearing. The rectangle will then be square to the quay.
 5. Press **CLEAR** to remove the current drawing.
 6. Accept the boundary to open the 3D berth twin.
 
@@ -39,7 +39,7 @@ A free polygon accepts up to eleven corners. The tool refuses a boundary that fa
 
 Review the quay face, quay bearing, quay elevation and water side in the berth twin.
 
-- **OBSERVED** means the orientation came from OpenStreetMap coastline or quay geometry.
+- **OBSERVED** means the orientation came from open map coastline or quay geometry.
 - **INFERRED** means no suitable OSM quay geometry was available.
 - If the scene shows buildings in the water or the ship on land, use **FLIP WATER SIDE** and place the ship again.
 

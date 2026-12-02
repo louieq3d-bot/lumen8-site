@@ -7,25 +7,21 @@ section: how-to
 slug: model-utility-energy-yield
 status: needs-review
 check_markers: 1
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Model utility energy yield
 
 The Yield stage estimates annual generation for a utility-scale solar design. It combines hourly resource data with the selected module, mounting structure, terrain, electrical design and loss assumptions. It then transposes irradiance onto the module plane and applies the modelled losses.
 
-The built-in Utility yield path does not currently wire the separate bifacial rear-irradiance model into production runs, so bifacial rear gain is not expected in the result.
+The built-in Utility yield path enables the bifacial rear-irradiance model by default. It uses the module from `design.yield.module` when supplied, or matches the catalogue by the layout's module wattage.
 
 ## Before you start
 
 Complete the Site, Resource, Terrain, Layout and Electrical stages. The yield calculation needs a site, hourly weather, a solved layout and the electrical design.
 
-Choose the fidelity tier before running the design:
-
-- **INTERACTIVE** uses a 3-year archive, a coarse terrain lattice and an analytic shading factor.
-- **STANDARD** uses a 10-year archive, a finer terrain lattice and ray-cast near shading when the solver fleet is reachable.
-- **BANKABLE** uses a 25-year archive, ray-cast near shading and simulated annual exceedance. It does not accept a flat-ground terrain fallback.
+Choose the fidelity tier before running the design.
 
 Changing a tier does not recompute the design. Select **RUN DESIGN** again.
 
@@ -38,13 +34,13 @@ Changing a tier does not recompute the design. Select **RUN DESIGN** again.
 5. Review **Yield** in **PIPELINE STAGES**.
 6. Review the generation results under **ENERGY** and the calculation under **LOSS CHAIN**.
 
-The stage simulates one year, hour by hour. If an earlier stage fails, Yield does not run. The result records the failing stage and its error rather than showing a zero output.
+The stage uses 8,760 hourly samples for **INTERACTIVE** and **STANDARD**, and 525,600 one-minute samples for **BANKABLE**. [CHECK: whether the documented tier-to-sampling mapping is exposed in the live customer interface.] If an earlier stage fails, Yield does not run. The result records the failing stage and its error rather than showing a zero output.
 
 ## Understand the hourly weather input
 
-The Resource stage supplies an hourly record containing global horizontal irradiance, direct normal irradiance, diffuse horizontal irradiance, air temperature and wind.
+The Resource stage supplies an hourly weather record. The yield calculation checks that the irradiance components are complete and finite.
 
-The primary archive is Open-Meteo ERA5. PVGIS can provide the same reanalysis through another provider when the primary archive refuses the request. This is an availability fallback, not independent corroboration. Known offline sites use a baked weather record.
+For live weather retrieval, PVGIS-SARAH3/TMY is the first-ranked resource source, followed by NASA POWER and Open-Meteo ERA5. The product may use a fallback provider or a baked site record when a live archive is unavailable. A refused archive may trigger a fallback to another source or a baked site record. Known offline sites use a baked weather record.
 
 For each hour, the yield calculation:
 
@@ -52,7 +48,7 @@ For each hour, the yield calculation:
 2. Converts the weather timestamps into the site’s standard time.
 3. Evaluates solar position using longitude and equation-of-time corrections.
 4. Transposes global horizontal irradiance onto the tilted or tracking module plane.
-5. The separate bifacial model calculates direct, diffuse and ground-reflected irradiance at the rear plane when invoked for integration or validation; it is not currently wired into the built-in production yield path.
+5. The separate bifacial model calculates direct, diffuse and ground-reflected irradiance at the rear plane and is enabled by default in the built-in production yield path.
 6. Applies module and system losses.
 7. Converts the resulting DC output to AC output and checks inverter clipping.
 
@@ -81,7 +77,7 @@ Some catalogue values are indicative rather than measured for the relevant condi
 
 ## Understand the separate bifacial model
 
-A separate bifacial model estimates the irradiance reaching the rear face of a tilted collector above a diffusely reflecting ground using an infinite-row view-factor approach. This model is not currently wired into production runs, so bifacial rear gain is not expected in the built-in yield result.
+A separate bifacial model estimates the irradiance reaching the rear face of a tilted collector above a diffusely reflecting ground using an infinite-row view-factor approach. This model is enabled by default in production runs.
 
 The calculation combines:
 
@@ -92,22 +88,20 @@ The calculation combines:
 - Direct, diffuse and reflected-light components.
 - The module’s bifaciality and rear irradiance mismatch assumptions.
 
-For a tracker, the separate model applies the equivalent-angle approach to the direct, sky and ground components. It supports caller-supplied front-plane-of-array and rear-irradiance functions for integration and validation. [CHECK: are these integration and validation functions exposed in the customer workflow?]
-
-The published validation cases are separate from production runs and do not currently pass, so the bifacial result should not be treated as validated.
+For a tracker, the separate model applies the equivalent-angle approach to the direct, sky and ground components. It supports caller-supplied front-plane-of-array and rear-irradiance functions for integration and validation.
 
 ## Review the ordered loss chain
 
 The loss chain applies the modelled stages in sequence. A rising bar indicates a gain; the other bars show losses. The stage order includes:
 
-- **GHI to POA transposition**
+- **GHI → POA transposition**
 - **Horizon (far-field obstruction)**
 - **Near shading (row-to-row + obstacles)**
 - **Shading electrical loss per strings**
 - **Incidence angle modifier (ASHRAE)**
 - **Soiling derate**
 - **Spectral mismatch**
-- **Low-irradiance DC inefficiency**
+- **Irradiance level (low-light DC inefficiency)**
 - **Cell temperature derate**
 - **Module quality (flash-test binning)**
 - **Light-induced degradation (year 1)**
@@ -122,11 +116,9 @@ The loss chain applies the modelled stages in sequence. A rising bar indicates a
 - **Plant availability**
 - **Curtailment (operator setpoint + grid constraint)**
 
-Near shading uses a ray-cast result on **STANDARD** and **BANKABLE** when available. It falls back to an analytic infinite-row factor and identifies that method.
+Shading can affect the beam component, while the separate electrical effect represents the mismatch caused by unequal string current.
 
-Shading can affect the beam component, while the separate electrical effect represents the mismatch caused by unequal string current. The product may use a cited band for the electrical fraction when a full substring electrical calculation is unavailable.
-
-The default cell-temperature model uses the validated Faiman model. Its treatment of cell temperature is separate from the bifacial rear-irradiance model.
+The default cell-temperature model uses the Faiman model. Its treatment of cell temperature is separate from the bifacial rear-irradiance model.
 
 ## Check the generation metrics
 
@@ -134,13 +126,9 @@ Under **ENERGY**, review:
 
 - **Annual energy (MWh/yr)**: AC energy delivered over the simulated year.
 - **Specific yield (kWh/kWp)**: annual AC energy divided by installed DC capacity.
-- **Performance ratio (%)**: annual AC energy divided by annual plane-of-array irradiation multiplied by DC nameplate capacity at standard test conditions.
-
-The performance ratio does not include the transposition gain.
+- **Performance ratio (%)**: uses the PVsyst PR definition based on front plane-of-array irradiation and monofacial performance.
 
 The metrics dock shows **P90 GENERATION** only when a multi-year exceedance was produced. Otherwise, it shows **ANNUAL GENERATION** with the note **P50 · single year**.
-
-On **INTERACTIVE**, the exceedance values equal the single simulated year and must not be presented as a real P90. On **STANDARD**, P90 is estimated from annual sunshine variation. On **BANKABLE**, each archive year is simulated and the exceedance quantile is calculated from those results.
 
 ## If something goes wrong
 
@@ -158,11 +146,11 @@ Check that the weather file contains finite GHI, DNI and DHI values. Also check 
 
 ### The resource grade is D
 
-A D resource means that a lender-grade P90 should not be quoted from that resource. A single-source dimension, poor cross-source agreement or an implausible diffuse fraction can cause this result.
+A single-source dimension can cap the resource grade at C. Poor cross-source agreement or an implausible diffuse fraction can also affect the grade.
 
 ### Bifacial gain is absent
 
-The built-in Utility yield path does not currently wire the separate bifacial rear-irradiance model into production runs, so bifacial rear gain is not expected in the result.
+The built-in Utility yield path enables the bifacial rear-irradiance model by default. It uses the module from `design.yield.module` when supplied, or matches the catalogue by the layout's module wattage.
 
 ## Related
 

@@ -1,5 +1,5 @@
 ---
-title: "Tool: shading_report"
+title: "shading_report: get a design's shading losses"
 description: "Reference page for the shading_report tool, which returns a design's loss chain, horizon profile and near-shading method."
 product: lumen8
 lang: en
@@ -11,8 +11,7 @@ source_commit: a7067f9b
 generated: 2026-11-28
 generator: MiniMax-M3 from code fact pack (review before publishing)
 ---
-# Tool: shading_report
-
+# shading_report: get a design's shading losses
 The `shading_report` tool returns the loss chain from irradiance to grid for a completed utility design. It also reports the applied far-horizon skyline, the local terrain horizon, tracking information, and the method used to model near shading.
 
 ## Method and path
@@ -82,7 +81,7 @@ MCP and direct tool calls use the same argument:
   },
   "tracking": null,
   "horizon": {
-    "source": "PVGIS printhorizon",
+    "source": "…",
     "applied": true,
     "max_deg": 10,
     "azimuth_convention": "compass, 0 = north, 90 = east",
@@ -132,7 +131,7 @@ When ray tracing is available, its beam shadow replaces the view-factor beam. Ot
 - sampled horizon angles;
 - the associated energy loss.
 
-If no far horizon was fetched, the response can state that the far horizon was not fetched because PVGIS was unavailable or the design predates it.
+If no far horizon was fetched, the response can state that the far horizon was not fetched because the horizon service was unavailable or the design predates it.
 
 ### Local terrain horizon
 
@@ -153,7 +152,7 @@ The `pvsyst_dae` export provides the 3D table and terrain scene for an independe
 
 ## Related
 
-- [Tool: export_design](../api/tool-export-design.md)
-- [Tool: get_design](../api/tool-get-design.md)
+- [export_design](../api/tool-export-design.md)
+- [get_design](../api/tool-get-design.md)
 - [Use the Lumen8 API](../api/use-the-api.md)
 - [Handle API errors](../api/handle-api-errors.md)

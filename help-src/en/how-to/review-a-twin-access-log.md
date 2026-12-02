@@ -1,15 +1,15 @@
 ---
 title: "Review a twin access log"
-description: "Inspect scoped fleet access, redaction status, rollups and the hash-chained activity log in the Lumen8 twin workspace."
+description: "Inspect scoped fleet access, redaction status, rollups and the chained activity log in the Lumen8 twin workspace."
 product: lumen8
 lang: en
 section: how-to
 slug: review-a-twin-access-log
 status: needs-review
-check_markers: 19
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 6
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Review a twin access log
 
@@ -21,7 +21,7 @@ The **FLEET** view includes a **view as** control. It lets you inspect a scoped 
 
 ## Before you start
 
-- Open the Behavioural Twin workspace from the **TWIN** module. [CHECK: Is the customer-visible workspace label “Digital Twin,” “Behavioural Twin,” or “TWIN”?]
+- Open the twin workspace from the **Digital Twin** module.
 - Open **FLEET**.
 - [CHECK: What access level is required to use **view as**?]
 
@@ -33,39 +33,39 @@ The **FLEET** view includes a **view as** control. It lets you inspect a scoped 
 4. Check which twins remain visible in the scoped view.
 5. Look for **Nothing in scope.** if the selected scope has no eligible records.
 
-The underlying fleet data is served as static files.
+The scoped fleet view is filtered in your browser.
 
 ## Check redaction status
 
-1. Review the records shown under the selected scope. [CHECK: Does the scoped FLEET view support side-by-side comparison with the operator view?]
-2. [CHECK: Which household-level or restricted fields are visible in the scoped FLEET records?]
+1. Review the records shown under the selected scope.
+2. Check the visible columns in the scoped FLEET rows: village name and province, households, state, ‖r‖ and months running.
 3. Confirm that the advisory scope state is visible above the data rather than hidden in a tooltip.
 
-The product does not state the exact field-level redaction rules in the available guidance. [CHECK: Which fields are redacted for each scope?]
+The scoped FLEET view shows a note naming the number of twins outside the scope without naming them, and states that household identifiers, personas, memories and transcripts are redacted whatever the grant.
 
 ## Review scoped rollups
 
 1. Review **ATTENTION** to see which twins want a human today.
 2. Review **RESIDUAL DISTRIBUTION** to compare residual norms against the 0.18 trust threshold.
 3. Review **PROVINCE COHORTS** for grouped twin, household, median residual norm and trust information.
-4. Review **PROGRAMME ROLLUP** for the programme summary. [CHECK: Does the **view as** scope also apply to **PROGRAMME ROLLUP**?]
+4. Review **PROGRAMME ROLLUP** for the programme summary. The in-scope rollup is recomputed from the twins in scope.
 5. Check the stated coverage. A rollup only covers twins within scope and does not estimate the omitted villages.
 
 ## Inspect the hash-chained activity log
 
 1. Open **Access log**.
-2. Review the recorded activity. [CHECK: Does each access-log entry display its associated scope?]
+2. Review the recorded activity.
 3. Inspect the chain information shown for each entry. [CHECK: Is the previous hash-chain link displayed in each customer-visible access-log entry?]
 4. Check the recording information. [CHECK: Does each access-log entry show when the view was recorded?]
 5. [CHECK: Does selecting the same **view as** scope again create a new access record?]
 
-The log is self-asserted and hash-chained. [CHECK: Does the access log visibly verify its own sequence, or is that only an internal property?] It does not independently enforce who may access the data.
+The log is self-asserted and records each access as a chained entry. [CHECK: Does the access log visibly verify its own sequence, or is that only an internal property?] It does not independently enforce who may access the data.
 
 ## Interpret the access state
 
-- **Recording this view…** and **Recording…** indicate the recording state. [CHECK: Do they specifically indicate that an access entry is being written?]
-- **Not recorded.** is the visible status when an entry has not been recorded. [CHECK: Does it mean no access record was created?]
-- **Nothing in scope.** is the visible status for an empty scope. [CHECK: Does it mean the selected scope has no eligible records?]
+- **Recording this view…** indicates that the access-log card is pending while the view is being recorded.
+- **Not recorded.** means the view was not recorded. Treat it as unlogged.
+- **Nothing in scope.** means no grant covers any twin.
 - **No twins in scope, so there is no rollup to show.** indicates that no twins are available for the rollup.
 - **Scope enforcement is advisory** means the visible fleet view is filtered in the browser.
 - **Recording this view…** appears while the activity is being recorded.
@@ -79,10 +79,7 @@ The log is self-asserted and hash-chained. [CHECK: Does the access log visibly v
 
 ## If something goes wrong
 
-- If the view says **Not recorded.**, repeat the scoped view and check the **Access log** again. [CHECK: What should you do if the entry is still absent?]
-- If the scoped view contains no records, check the selected scope. [CHECK: What causes the scoped view to contain no records?]
-- If a restricted field appears to be missing, do not assume it was redacted. Check the visible redaction state. [CHECK: Where is the field-level redaction status shown?]
-- If the access log does not show its expected chain information, record the visible state before reporting the issue. [CHECK: What does it mean when the access log does not verify, and what recovery steps should be taken?]
+- If the access log does not show its expected chain information, record the visible state before reporting the issue.
 
 ## Related
 

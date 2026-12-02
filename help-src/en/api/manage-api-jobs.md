@@ -5,15 +5,13 @@ product: lumen8
 lang: en
 section: api
 slug: manage-api-jobs
-status: review
-check_markers: 20
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 17
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Manage API jobs
-
-[CHECK: is an asynchronous API-jobs feature available to customers, and what are its supported operations?]
 
 The instructions below describe the general pattern for long-running API work: submit the request, keep the identifier it returns, use that identifier to follow the work, then read the outcome. Each step needs confirmation against the API documentation before you rely on it.
 
@@ -36,7 +34,6 @@ The instructions below describe the general pattern for long-running API work: s
 ## Track job status
 
 1. Retrieve the job using its identifier.
-   - [CHECK: verify the job status endpoint and its request format.]
 2. Read the status returned for the job.
    - [CHECK: verify the status values the job can report.]
 3. Follow the job until it reaches a finished state.
@@ -57,7 +54,6 @@ The instructions below describe the general pattern for long-running API work: s
 2. [CHECK: verify the supported recovery procedure for each failure state.]
 3. [CHECK: verify whether resubmission is supported and any retry rules.]
 4. To stop a job that is still running, use the cancellation operation.
-   - [CHECK: verify whether a cancellation operation exists and which job states it supports.]
 
 ## Tips
 

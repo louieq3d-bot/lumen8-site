@@ -1,15 +1,15 @@
 ---
 title: "Compare agrivoltaics designs"
-description: "Compare agrivoltaics array configurations using area-weighted crop-light impact and other exported metrics with their assumptions and provenance."
+description: "Compare agrivoltaics designs using annual PAR reduction, supporting light outputs and exported metric provenance."
 product: lumen8
 lang: en
 section: how-to
 slug: compare-agrivoltaics-designs
 status: needs-review
 check_markers: 0
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Compare agrivoltaics designs
 
@@ -19,18 +19,16 @@ Use this guide to compare agrivoltaics designs with different array configuratio
 
 - Run each agrivoltaics model before comparing its results.
 - Use comparable site, weather and crop inputs where possible. Otherwise, differences may reflect the inputs rather than the array configuration.
-- Check the light engine used by each run. The available engines are **T0** and **T1**, and their assumptions should be reviewed before treating their results as equivalent.
+- Check the light engine used by each run. The default engine is **T0**; **T1** is available only when its host capability and design requirements are met. Review each engine’s assumptions before treating their results as equivalent.
 - Check the crop-light impact metric and relevant model provenance.
 - Note whether each layout provides an array/open-area split. If it does not, the whole cropped area is assigned to the array zones.
 
 ## Compare crop-light impact
 
-1. Open the agrivoltaics workspace.
-2. Run the first design and record its area-weighted crop-light impact.
-3. Run the second design with the same site, weather and crop inputs. Change only the array configuration you want to test.
-4. Compare the **Area-weighted annual PAR reduction over the array zones (reference excluded)** value for each run.
-5. Check whether each result is based on the **T0 interior** model or the **T1** light model.
-6. Review the result notes for limits that affect interpretation. These may include:
+1. Compare the **Area-weighted annual PAR reduction over the array zones (reference excluded)** value for each run.
+2. Check the modelling basis and model notes for each result.
+3. Check whether each result is based on the **T0 interior** model or on a **T1** run that completed.
+4. Review the result notes for limits that affect interpretation. These may include:
    - **No `edge` zone: T0 cannot resolve finite-parcel edges and no validated correction exists.**
    - **No rows: every cell is open field.**
    - **The layout carried no array/open area split, so the whole cropped area was assigned to the array zones.**
@@ -45,38 +43,30 @@ For each design, review the light outputs that help explain the crop-light impac
 
 - **Mean daily DLI over the zone**
 - **Under the modules**
-- **Open field: the reference by definition**
-- **Outer rows / row ends**
+- **Open field (reference; cropped land outside the array)**
+- **Outer rows / row ends** (a defined zone label; T0 does not form this zone)
 - **Inter-row gap**
-- The monthly light profile
-- Representative-day light, where calculated
-- The hourly zone profile
+- **profile_monthly**
+- **rep_days**
+- **hourly_zone**
 
 Check the modelling basis shown with each value. It can be **Measured**, **Modelled**, **Derived**, **Prior**, **Literature**, **Assumed** or **Input**. Missing values appear as **n/a** with their reason and are not treated as zero.
 
 ## Compare other exported metrics
 
-1. Export the agrivoltaics results for each design.
-2. Open the exports and compare the same metrics in both files.
-3. Review the metric groups included in the agrivoltaics export, including:
-   - Crop light and energy results
-   - Water and nutrient results
-   - Energy results
-   - Yield results
-   - Accuracy results
-   - Assumptions
-4. Confirm that each metric has a recorded basis and unit.
-5. For any missing metric, use **n/a** and the stated reason. Do not treat missing data as zero or as a failed design.
-6. Review the provenance in each export. It records the tier stamp, run hash, computation time, engine versions, sources and attribution.
-7. Review the tier stamp recorded in each export; exports are available at the interactive tier.
+1. Review the agrivoltaics export content for each design.
+2. Compare the same metrics in the exports.
+3. Confirm that each metric has a recorded basis and unit.
+4. For any missing metric, use **n/a** and the stated reason. Do not treat missing data as zero or as a failed design.
+5. Review the provenance in each export. It records the tier stamp, run hash, computation time, engine versions, sources and attribution.
+6. Review the tier stamp recorded in each export; exports are available at the interactive tier.
 
 ## Interpret the comparison
 
 - Treat the crop-light result as an area-weighted annual comparison over the array zones, with the open-field reference excluded.
 - Use **Mean daily DLI over the zone** to understand typical daily light exposure.
 - Use **Under the modules** and **Open field** to distinguish modelled light within the array from the unshaded reference.
-- Use monthly and representative-day results to identify seasonal differences between configurations.
-- Review energy, water, nutrient and yield metrics alongside crop light. A change in crop-light impact may also affect wider system results.
+- Review energy and crop metrics alongside crop light. Review the assumptions and missing-data reasons for each metric.
 - Record the modelling basis, assumptions, engine version and missing-data reasons with the comparison.
 
 ## Tips
@@ -87,14 +77,6 @@ Check the modelling basis shown with each value. It can be **Measured**, **Model
 - If one design has no rows, compare it with open field rather than interpreting its array-zone value as a conventional row layout.
 - If T0 reports no `edge` zone, do not interpret it as evidence that finite-parcel edge effects are zero.
 - The export is generated software output. It is not a certification, valuation or professional engineering advice.
-
-## If something goes wrong
-
-- **No crop-light impact is shown:** confirm that the run completed. Check the export and model notes for missing inputs or unsupported engine conditions, and verify that the layout and design contain the inputs required by the selected T0 or T1 engine.
-- **An array-zone result is n/a:** check whether the layout gives that zone an area and whether the layout contains rows.
-- **The designs use different crop-light engines:** compare them cautiously and label the T0 and T1 results separately.
-- **A value differs from the source model:** check the export provenance, engine versions and assumptions. Do not replace a missing export value with zero.
-- **The comparison appears inconsistent:** verify that both runs used the same crop, site and weather inputs.
 
 ## Related
 

@@ -1,5 +1,5 @@
 ---
-title: "Tool: update_site"
+title: "update_site: rename a site or change its currency"
 description: "Rename a utility site or change its project currency without changing its boundary or existing design inputs."
 product: lumen8
 lang: en
@@ -11,8 +11,7 @@ source_commit: a7067f9b
 generated: 2026-11-28
 generator: MiniMax-M3 from code fact pack (review before publishing)
 ---
-# Tool: update_site
-
+# update_site: rename a site or change its currency
 The `update_site` operation changes a site's **name** or project **currency**. It requires the `design:write` scope.
 
 The operation does not change the site boundary. To change the boundary, upload a new site. Designs that have already run keep their existing inputs.
@@ -103,8 +102,8 @@ Validation errors also apply to unknown fields, invalid currency values, and nam
 
 ## Related
 
-- [Tool: get_site](../api/tool-get-site.md)
-- [Tool: list_sites](../api/tool-list-sites.md)
-- [Tool: delete_site](../api/tool-delete-site.md)
+- [get_site](../api/tool-get-site.md)
+- [list_sites](../api/tool-list-sites.md)
+- [delete_site](../api/tool-delete-site.md)
 - [Use the Lumen8 API](../api/use-the-api.md)
 - [Handle API errors](../api/handle-api-errors.md)

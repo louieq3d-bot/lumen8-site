@@ -5,11 +5,11 @@ product: lumen8
 lang: en
 section: troubleshooting
 slug: troubleshoot-api-connectivity
-status: review
+status: needs-review
 check_markers: 4
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Troubleshoot API connectivity
 

@@ -1,15 +1,15 @@
 ---
 title: "Assimilate aquaculture operations data"
-description: "Add daily aquaculture observations to update the Aqua Digital Twin and use the resulting state for harvest and oxygen forecasts."
+description: "Add daily aquaculture observations, update the Aqua Digital Twin and use the resulting state for harvest and oxygen forecasts."
 product: lumen8
 lang: en
 section: how-to
 slug: assimilate-aquaculture-operations-data
 status: review
-check_markers: 2
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Assimilate aquaculture operations data
 
@@ -24,13 +24,15 @@ You need:
 - The stocking date, number stocked, and seed weight.
 - At least one daily log row with a date.
 
-The fixed CSV template is:
+The current CSV columns are:
 
 ```csv
-date, abw_g sample, do_mgl, t_c, feed_kg
+date, abw_g, abw_n, mort_n, feed_kg, do_am_mgl, do_pm_mgl, t_c, ph, sal_ppt, tan_mgl, partial_kg, note
 ```
 
-Other supported log fields include dissolved oxygen, salinity, water temperature, feed, mortality, partial harvest, and notes. Every field except `date` and `doc` may be absent.
+Use **Download template** to obtain the template.
+
+Supported log fields include the date, ABW weight and count, mortality, feed, morning and afternoon dissolved oxygen, water temperature, pH, salinity, TAN, partial harvest, and note. Every field except the date may be absent.
 
 ## Add daily observations
 
@@ -38,10 +40,9 @@ Other supported log fields include dissolved oxygen, salinity, water temperature
 
 1. Open the Aqua studio and select **Digital Twin**.
 2. Select the saved **Farm** and the pond that received the observations.
-3. Select **Upload CSV**.
-4. Select **Choose CSV**, then choose the farm log file.
-5. Check that the file contains a `date` column and at least one data row.
-6. Review the measured values and daily residual indicators.
+3. Select **Choose CSV**, then choose the farm log file.
+4. Check that the file contains a `date` column and at least one data row.
+5. Review the measured values and daily residual indicators.
 
 Legacy monitor headers are accepted. In particular, `do_mgl` is treated as the morning dissolved oxygen measurement.
 
@@ -66,7 +67,7 @@ The parser reports when the pasted text is empty, lacks a `date` column, or has 
    - **Feed (kg)**
    - **Dead counted**
    - **Partial harvest (kg)**
-4. Select **Add today’s row**.
+4. Select **Add row** to save the row.
 
 Every row requires a date. If your project already contains stocking density and pond area, the number stocked and seed weight can be prefilled. Check these values before saving.
 
@@ -89,7 +90,7 @@ If the selected pond has no log, the twin remains unavailable because there is n
 ### Review harvest timing
 
 1. Open **Kapan panen**.
-2. Review **Twin P50**, **Margin P50**, **Revenue P50**, and the harvest-day chart.
+2. Review **Revenue P50**, **Margin P50**, **Margin P10**, and the harvest-day chart.
 3. Review the error range before using the forecast.
 4. Compare the forecast with the current biomass shown in the twin.
 
@@ -106,9 +107,7 @@ The forecast also needs suitable market information. If there is no price curve 
 
 The alert uses the pond’s oxygen budget for each particle. It starts from the biomass in the updated twin, so it does not run before a log has established the state.
 
-The alert pauses when forecast weather is unavailable. It also needs the pond depth and area to calculate the oxygen budget. If the project has no site coordinates, the alert cannot run.
-
-[CHECK: is the twin forecast backed by Open-Meteo’s free tier?]
+The alert uses Open-Meteo’s free tier for forecast weather and pauses when forecast weather is unavailable. It also needs the pond depth and area to calculate the oxygen budget. If the project has no site coordinates, the alert cannot run.
 
 ## Handle missing observations
 
@@ -122,7 +121,7 @@ The twin adjusts its assumptions when fields are absent:
 - If the species has no feed table, growth is stepped at full ration.
 - If minimum water temperature or species energetics are missing, growth cannot be stepped.
 
-These conditions are visible in **Run notes** and the forecast warnings.
+These conditions are shown in **Data quality** and the forecast warnings.
 
 ## If something goes wrong
 
@@ -139,7 +138,7 @@ Use **Download template** to obtain the current CSV template.
 
 ### The twin needs a project
 
-Save the project and select it again. [CHECK: the exact control for selecting the saved project is not specified.]
+Save the project and select it in the **Farm (saved project)** picker.
 
 ### The forecast has not started
 

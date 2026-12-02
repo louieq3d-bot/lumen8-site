@@ -1,5 +1,5 @@
 ---
-title: "Tool: delete_site"
+title: "delete_site: delete a solar site from your organisation"
 description: "Delete a Lumen8 utility site when it has no queued or running jobs, while preserving designs that have already run."
 product: lumen8
 lang: en
@@ -15,8 +15,7 @@ I'll rewrite the page, removing the unsupported `get_site` link and keeping ever
 
 DESCRIPTION: Delete a utility site, refused while a job on it is queued or running; already-run designs stay readable.
 
-# Tool: delete_site
-
+# delete_site: delete a solar site from your organisation
 The `delete_site` operation removes a utility site from your organisation. It is refused while a job for the site is queued or running. Designs that have already run remain readable.
 
 ## Method and path
@@ -88,7 +87,7 @@ The `SITE_BUSY` message identifies the queued or running job IDs and asks you to
 
 ## Related
 
-- [Tool: cancel_job](../api/tool-cancel-job.md)
-- [Tool: list_jobs](../api/tool-list-jobs.md)
+- [cancel_job](../api/tool-cancel-job.md)
+- [list_jobs](../api/tool-list-jobs.md)
 - [Manage API jobs](../api/manage-api-jobs.md)
 - [Handle API errors](../api/handle-api-errors.md)

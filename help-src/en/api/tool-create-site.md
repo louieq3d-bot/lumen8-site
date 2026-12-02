@@ -1,5 +1,5 @@
 ---
-title: "Tool: create_site"
+title: "create_site: create a solar site from a boundary file"
 description: "Create an Indonesian solar and battery site from a KMZ, KML or GeoJSON land boundary."
 product: lumen8
 lang: en
@@ -11,8 +11,7 @@ source_commit: a7067f9b
 generated: 2026-11-28
 generator: MiniMax-M3 from code fact pack (review before publishing)
 ---
-# Tool: create_site
-
+# create_site: create a solar site from a boundary file
 Creates a site from a land boundary for a solar project with optional battery storage. The operation returns a `site_id`, site area, administrative location, boundary details and the nearest grid context.
 
 The site centre must be inside Indonesia. The boundary area must be between 0.5 and 5,000 hectares.
@@ -146,6 +145,6 @@ Features other than the selected boundary are retained as possible design exclus
 
 - [Use the Lumen8 API](../api/use-the-api.md)
 - [Import a site boundary](../how-to/import-a-site-boundary.md)
-- [Tool: grid_context](../api/tool-grid-context.md)
-- [Tool: run_design](../api/tool-run-design.md)
-- [Tool: optimise_plant](../api/tool-optimise-plant.md)
+- [grid_context](../api/tool-grid-context.md)
+- [run_design](../api/tool-run-design.md)
+- [optimise_plant](../api/tool-optimise-plant.md)

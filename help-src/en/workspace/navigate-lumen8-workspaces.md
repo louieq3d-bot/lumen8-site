@@ -6,10 +6,10 @@ lang: en
 section: workspace
 slug: navigate-lumen8-workspaces
 status: needs-review
-check_markers: 26
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Navigate Lumen8 workspaces
 
@@ -23,18 +23,18 @@ The **Platform** tab presents a product wheel and a card for each product. The w
 - **Behavioral Twin** for household and community behaviour.
 - **Utility** for utility-scale solar and storage design.
 - **Telco** for tower sites, tariffs and lead screening.
-- **Maritime** for vessel traffic, berth calls and shore power.
+- **Marine** for vessel traffic, berth calls and shore power.
 - **Agri** for field boundaries and agricultural indicators.
-- **Agrivoltaics** for crop, climate and energy modelling. [CHECK: is this workspace label and capability summary visible to customers?]
-- **Grow** for controlled-environment crop design. [CHECK: is this workspace label and capability summary visible to customers?]
-- **Aqua** for aquaculture design, simulation and market analysis. [CHECK: is this workspace label and capability summary visible to customers?]
-- **Hydro** for catchment analysis, scheme design and finance. [CHECK: is this workspace label and capability summary visible to customers?]
+- **Agrivoltaics** for crop, climate and energy modelling.
+- **Grow** for hydroponics and greenhouses.
+- **Aqua** for aquaculture design, simulation and market analysis.
+- **Hydro** for catchment analysis, scheme design and finance.
 - **Geothermal** for prospect screening and economics.
-- **Wind** for wind resource, turbine siting and energy yield. [CHECK: is this workspace label and capability summary visible to customers?]
+- **Wind** for wind resource, turbine siting and energy yield.
 - **Supply Chain** for sourcing, landed cost, purchase orders and shipments.
-- **Finance** for project funding, lender matching and investment analysis. [CHECK: is this workspace label and capability summary visible to customers?]
-- **Portfolio** for portfolio cockpit views. [CHECK: is this workspace label and capability summary visible to customers?]
-- **Jarvis** for voice, commands, conversations and product navigation. [CHECK: is this workspace label and capability summary visible to customers?]
+- **Finance** for project funding, lender matching and investment analysis.
+- **Portfolio** for portfolio cockpit views.
+- **Jarvis** for voice, commands, conversations and product navigation.
 
 Select a product in the wheel or its card to open that workspace. The selected product appears in the large central diorama, with its category, description and key capabilities beside it.
 
@@ -63,25 +63,11 @@ Some products provide their own header menu rows:
 - **Wind**
 - **Geothermal**
 
-Each product menu keeps its controls in two rows. [CHECK: the exact controls shown in each product menu are not described.]
-
 ## Find and open major tools
 
 Press **Ctrl+K** to open the **command palette**. Use it to access major tools and modules. Jarvis can also open products, run studies and answer questions in natural language.
 
 Press **/** to focus search.
-
-Common product tools include:
-
-- **Village** study and engineering workflows. [CHECK: are these command-palette command names and groupings confirmed?]
-- **Agrivoltaics** modelling, comparison and reporting. [CHECK: are these command-palette command names and groupings confirmed?]
-- **Grow** design, crop growth, energy, finance and reporting. [CHECK: are these command-palette command names and groupings confirmed?]
-- **Aqua** farm design, simulation, validation and export. [CHECK: are these command-palette command names and groupings confirmed?]
-- **Hydro** screening, design, cost, finance and reporting. [CHECK: are these command-palette command names and groupings confirmed?]
-- **Geothermal** screening, economics and dossier export. [CHECK: are these command-palette command names and groupings confirmed?]
-- **Maritime** port investigation, berth design, operations and business case. [CHECK: are these command-palette command names and groupings confirmed?]
-- **Supply Chain** sourcing, landed cost, purchase orders, shipping and evidence. [CHECK: are these command-palette command names and groupings confirmed?]
-- **Behavioral Twin** and **Finance** analysis tools. [CHECK: are these command-palette command names and groupings confirmed?]
 
 ## Work with the map and detail panel
 
@@ -92,7 +78,7 @@ Many map-based workspaces share a map area and a detail panel.
 3. Press **Esc** to close the open detail panel or other panel.
 4. Select **Skip to detail panel** or **Skip to map** to move directly between these areas.
 
-The village detail panel provides the **OVERVIEW**, **ECONOMICS**, **INTELLIGENCE**, **GRID**, **CLIMATE**, **REGULATORY**, **TELCO**, **MARITIME** and **AGRI** tabs.
+The village detail panel provides the **OVERVIEW**, **ECONOMICS**, **INTEL**, **GRID**, **CLIMATE**, **REGULATORY**, **TELCO**, **MARITIME** and **AGRI** tabs.
 
 Some workspaces open supporting tools in modal dialogs rather than in the main detail panel. These include comparison, engineering, finance and export tools.
 
@@ -111,16 +97,7 @@ The Village workspace also provides filters, bookmarks and layer controls. You c
 
 ## Compare records and open supporting tools
 
-The Village workspace provides a compare control and a **Compare Villages · side-by-side** dialog. [CHECK: is record comparison available in every workspace, and is this control behaviour customer-visible?]
-
-Other useful shortcuts include:
-
-- **B** for bookmarks.
-- **C** for compare.
-- **P** for PDF.
-- **?** for help.
-
-[CHECK: the exact availability and behaviour of these shortcuts within each workspace are not described.]
+The Village workspace provides a compare control and a **Compare Villages · side-by-side** dialog.
 
 ## Use System status
 
@@ -146,13 +123,13 @@ Open **My work** on Home to review:
 - Engineering runs stored on the server.
 - A starting point for a new study.
 
-**My work** reads from browser and server storage rather than sample data. An empty section explains how to add an item.
+**My work** reads from browser and server storage. Empty sections explain how to add an item.
 
 ## Tips
 
 - Use the **command palette** when you know the tool but not its product location.
 - Use **Home → My work** to return to recent work.
-- Check **SOURCE** and **DATA** before interpreting data in the Agri workspace.
+- Check **DATA** before interpreting data in the Agri workspace.
 - Check **System** when a product is unavailable or shows stale information.
 - Press **Esc** to close an open detail panel or other panel.
 
@@ -162,12 +139,12 @@ Open **My work** on Home to review:
 - If a village-specific tool is unavailable, select a village first and reopen the tool.
 - If figures or layers look stale, check **Home → System**, then review the source freshness shown by the relevant workspace.
 - If you cannot find a saved item, check **My work** for the corresponding section and its empty-state guidance.
-- If a keyboard shortcut does not work, open the command palette. [CHECK: is the command palette an available fallback for every keyboard shortcut?]
+- If a keyboard shortcut does not work, use the command palette to find the corresponding tool.
 
 ## Related
 
-- [Get started with Lumen8](../getting-started/get-started-with-lumen8.md) [CHECK: verify this documentation link target.]
-- [Choose and compare villages](../getting-started/choose-and-compare-villages.md) [CHECK: verify this documentation link target.]
-- [Explore village map layers](../how-to/explore-village-map-layers.md) [CHECK: verify this documentation link target.]
-- [Ask a village question](../how-to/ask-a-village-question.md) [CHECK: verify this documentation link target.]
-- [Use JARVIS voice and commands](../how-to/use-jarvis-voice-and-commands.md) [CHECK: verify this documentation link target.]
+- [Get started with Lumen8](../getting-started/get-started-with-lumen8.md)
+- [Choose and compare villages](../getting-started/choose-and-compare-villages.md)
+- [Explore village map layers](../how-to/explore-village-map-layers.md)
+- [Ask a village question](../how-to/ask-a-village-question.md)
+- [Use JARVIS voice and commands](../how-to/use-jarvis-voice-and-commands.md)

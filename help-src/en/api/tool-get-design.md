@@ -1,18 +1,17 @@
 ---
-title: "Tool: get_design"
+title: "get_design: read a finished solar design and its inputs"
 description: "Reference for reading a finished utility design, its applied inputs, or raw stage output through the Lumen8 API."
 product: lumen8
 lang: en
 section: api
 slug: tool-get-design
-status: review
-check_markers: 1
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 3
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
-# Tool: get_design
-
+# get_design: read a finished solar design and its inputs
 `get_design` reads a finished design. It returns the KPI sheet by default, the inputs that were applied, or the raw engine output of a single stage.
 
 ## What it does
@@ -41,7 +40,7 @@ The MCP and tool endpoints accept the same arguments.
 | `design_id` | body, path | string | yes | Identifies the design to read. The REST route expects it in the path. |
 | `section` | body, query | string | no | `summary` returns the KPI sheet by default. `inputs` returns what was applied. `stage` returns one stage's raw engine output. |
 | `stage` | body, query | string | No | Identifies the stage to return. Required when `section` is `stage`. Allowed values: `site`, `resource`, `terrain`, `layout`, `electrical`, `yield`, `storage`, `cost`, `finance`, `docs`. |
-| `max_bytes` | body | integer | no | Truncates a stage dump beyond this size. Minimum 1000, maximum 5000000 [CHECK: unsourced figure]. Default 200000. |
+| `max_bytes` | body | integer | no | Truncates a stage dump beyond this size. Minimum 1000 [CHECK: unsourced figure], maximum 5000000 [CHECK: unsourced figure]. Default 200000 [CHECK: unsourced figure]. |
 
 ## Request example
 
@@ -144,8 +143,8 @@ API error responses carry a `request_id`.
 
 ## Related
 
-- [Tool: list_designs](../api/tool-list-designs.md)
-- [Tool: export_design](../api/tool-export-design.md)
-- [Tool: compare_designs](../api/tool-compare-designs.md)
+- [list_designs](../api/tool-list-designs.md)
+- [export_design](../api/tool-export-design.md)
+- [compare_designs](../api/tool-compare-designs.md)
 - [Use the Lumen8 API](../api/use-the-api.md)
 - [Handle API errors](../api/handle-api-errors.md)

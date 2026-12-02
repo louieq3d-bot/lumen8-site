@@ -1,15 +1,15 @@
 ---
 title: "Design a hydroelectric scheme"
-description: "How to configure the intake, powerhouse, headrace, penstock and other scheme elements in the Hydro 3D build studio, then read the design checks."
+description: "How to place the intake, powerhouse, forebay and weir in the Hydro build studio, then read the design checks and construction programme."
 product: lumen8
 lang: en
 section: how-to
 slug: design-a-hydroelectric-scheme
-status: review
-check_markers: 2
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Design a hydroelectric scheme
 
@@ -19,14 +19,16 @@ This page covers the design controls in the studio. For the wider method — cat
 
 ## What this does
 
-The studio shows your designed scheme in true scale on the terrain of the catchment. Each structure sits on the frame anchored at the site origin, the intake. The river channel, canal bench, structure pads and roads are carved into the terrain so the works read as built rather than floating.
+The studio shows your designed scheme in true scale on the terrain of the catchment. Each structure is placed from the design and plan layout in the local frame anchored at the site origin.
+
+The river channel, canal bench, structure pads and roads are carved into the terrain so the works read as built rather than floating.
 
 Four drag handles ride over the scheme: **intake**, **powerhouse**, **forebay** and **weir**.
 
 ## Before you start
 
-- The scheme must have solved the design stages. If the studio shows **Site not solved yet** or **No run bound to the studio yet**, the run has no site or scheme to draw yet. [CHECK: what the user must do to bind a run to the studio is not stated in the source.]
-- The run needs a digital elevation model for the terrain. Without one, the studio draws parts on a straight line with flat ground and flags the world as **indicative: true**.
+- The scheme must have solved the design stages. If the studio shows **Site not solved yet** or **No run bound to the studio yet**, the run has no site or scheme to draw yet.
+- The studio uses the catchment digital elevation model when the run has one. Without one, the terrain is drawn as flat ground.
 - Access roads are not designed yet. They are drawn along the valley and up to the forebay.
 
 ## Configure the scheme
@@ -41,29 +43,25 @@ The studio is the **BUILD** stage of the hydro stepper. It builds the world in t
 - Drag the **powerhouse** handle. It snaps to the river in the same way.
 - The two handles report their distance along the river as a chainage.
 
-The design requires the intake and the powerhouse to sit between 200 m and 6 km apart, measured along the river, with the powerhouse downstream of the intake. If the studio cannot reach the powerhouse side with a contour route, it reports that no usable route exists.
+The design requires the powerhouse to sit downstream of the intake, at least 200 m further along the river. If the studio cannot reach the powerhouse side with a contour route, it reports that no contour route reaches the powerhouse side.
 
 ### 3. Place the forebay
 
 The **forebay** handle moves freely on the terrain. It is the regulating tank between the headrace and the penstock: it settles and stores water so the penstock sees a near-steady head, and gives the penstock inlet the submergence that keeps air out of the steel.
 
-Its volume is sized from the design flow over 120 seconds, and its footprint is a simple rectangle with length and width in roughly a 3:1 ratio. The final geometry follows the routed headrace and the excavation cutters.
+Its volume is sized from the design flow over 120 seconds, and its footprint is a simple rectangle with length and width in roughly a 3:1 ratio.
 
 ### 4. Set the weir
 
 The **weir** handle is a vertical drag: a pixel movement is converted to metres. It is clamped to the 0.5 m to 15 m range, which is the same hard cap the design validation enforces.
 
-The weir inspector shows the dimensioned section, the stability table and the water profile. You can nudge three rows from the inspector and each edit is forwarded to the design controller:
-
-- **weir height**
-- **weir crest** elevation
-- **weir type**
+The weir inspector shows the dimensioned section. You can change **Weir height**, **Weir crest elevation** and **Weir type**. The stability table is not available yet, so the inspector shows the section without it.
 
 The three weir types are **ogee**, **broad-crested** and **gabion**.
 
 ### 5. Read the design checks
 
-Every component carries a status and a set of checks. A check passes or fails against the rule set that owns the numeric limits, so the same limit reads identically on the answer card, the evidence drawer and the construction pack.
+Each design component carries a status and a set of checks. A check passes or fails against the design rule set that owns the numeric limits.
 
 Things the checks watch include:
 
@@ -71,7 +69,7 @@ Things the checks watch include:
 - headrace slope, held between 1/2000 and 1/500
 - MV line voltage drop, against a 5 % ceiling with a warning above 3 %
 - powerhouse floor, held above the Q100 tailwater
-- weir height and reservoir volume, both refused above their large-dam thresholds
+- weir height and reservoir volume, both refused above 15 m and 500,000 m³
 
 ### 6. Work with the labels and the section board
 
@@ -83,7 +81,7 @@ The section board at the bottom of the studio shows the longitudinal section. Yo
 
 The time dock gives the world one clock with two modes.
 
-**CONSTRUCTION** shows the programme as a five-lane chart with a playhead. You can play, pause, change speed, and drag or click to scrub to a month. The world rebuilds to that month, and each structure appears as its build progress advances. Tasks include mobilisation and site camp, river diversion and cofferdam, weir, sluice and fish pass, intake and desander, headrace canal, penstock pipe erection, penstock anchors and saddles, powerhouse civil works, turbines and generators, switchyard and grid line, access roads and clearing, notice to proceed, wet commissioning and first power, grid connection and commercial operation.
+**CONSTRUCTION** shows the programme as a five-lane chart with a playhead. You can play, pause, change speed, and drag or click to scrub to a month. The world rebuilds to that month, and each structure appears as its build progress advances. Tasks are grouped under **Site**, **Headworks**, **Waterway**, **Powerhouse** and **Grid · COD**.
 
 **OPERATION** runs the assumed typical year, with the flow ordered by season. It shows the flow area, the design-flow line, the turbine share and spill, with a day playhead. Turn on **Day/night** and the sun runs a day per step, so village lights come on at night.
 
@@ -91,18 +89,18 @@ Keyboard control works while the stage or the dock has focus: Space plays and pa
 
 ### 8. Set the terrain look
 
-The terrain tile has three looks: **landcover** using land-cover classes, **satellite** with imagery draped over the model, and **relief** as neutral clay for reading the landform. Imagery and the higher-resolution terrain are optional upgrades; if they cannot be fetched, the studio keeps the catchment DEM and says so on screen.
+Imagery can be draped over the terrain and used as the default ground unless you have already chosen another ground.
 
 ## Tips
 
-- Give the studio a run with a solved site first. A run with no plan layout places parts on a straight line with flat ground, and the labels flag the headrace section as indicative.
+- Give the studio a run with a solved site first. The labels flag the headrace section as indicative when it has not been solved.
 - Read the scheme on the section board before you drag in 3D. The section drag moves the same handles as the 3D handles.
 - Leave the river handles near the river. Free movement of the intake or powerhouse breaks the chainage that the design and the energy stage read.
 
 ## If something goes wrong
 
 - **Site not solved yet** — the run has no site. Complete the earlier stages before opening the studio.
-- **No run bound to the studio yet** — the studio has no run to draw. [CHECK: the binding action is not described in the source.]
+- **No run bound to the studio yet** — the studio has no run to draw.
 - **the scheme could not be laid out in 3D** — the world could not be built for this run. Check the stage status and the error the design returned.
 - **Headrace section not solved: drawn at an indicative size** — the headrace has not been solved, so the canal or pipe is drawn at an indicative size.
 - **access roads are not designed yet — drawn along the valley and up to the forebay** — roads are drawn, not designed.

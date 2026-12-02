@@ -1,15 +1,15 @@
 ---
 title: "Optimize a utility design"
-description: "Vary technical, financial and external assumptions, sweep or search the design space, and rank the resulting utility design metrics."
+description: "Explore utility-scale solar and battery design alternatives, compare results and assess sensitivity to technical, financial and external assumptions."
 product: lumen8
 lang: en
 section: how-to
 slug: optimize-a-utility-design
 status: needs-review
 check_markers: 0
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Optimize a utility design
 
@@ -72,15 +72,13 @@ Use a sweep when you want to compare a small set of controlled alternatives.
 5. Run the sweep.
 6. Review the ranked variants and their metrics.
 
-The comparison matrix holds 24 or more iterations. It sorts on any objective, metric or composite score, computes geometry differences between two iterations, and can promote an iteration to baseline, with one canonical baseline at a time and the previous baseline preserved.
-
 ## Run a search
 
 Use a search when you want the tool to explore a broader design space.
 
 1. Open **ENGINEERING PACK**.
 2. Select **OPTIMISE DESIGN**.
-3. Choose up to five design variables, such as:
+3. Choose up to six design variables, such as:
    - **Ground coverage ratio**
    - **DC/AC ratio**
    - **Mounting structure**
@@ -91,13 +89,7 @@ Use a search when you want the tool to explore a broader design space.
 6. Start the search.
 7. Review the best design found and the evidence for its verdict.
 
-The search uses three stages:
-
-1. A full-factorial search while the grid remains within its configured cap.
-2. Latin hypercube sampling up to the configured default limit.
-3. An RBF surrogate with local refinement up to the configured maximum.
-
-The default run budget is 32 pipeline runs. A verdict is **certified** only when no single-step change improves the best design.
+The default run budget is 32 pipeline runs. A verdict is reported as **no single change improves it** when no single change improved the best design.
 
 ## Compare the resulting metrics
 
@@ -131,7 +123,7 @@ If a result changes several drivers together, each joint perturbation is attribu
 
 - **Budget exhausted before the neighbourhood closed**: the search did not complete its planned refinement. Review the best result found and increase the budget if needed.
 - **No feasible design to polish**: the current results did not provide a feasible starting point for local refinement.
-- **No improver found** or **no single-step change improves it**: no tested single change improved the selected objective.
+- **No improver found** or **no single change improves it**: no tested single change improved the selected objective.
 - **Training needs at least 3 evaluated iterations**: the surrogate cannot be trained until there are enough evaluated iterations.
 - **Nothing scored**: no candidate produced a usable score.
 - **None produced a usable Equity IRR**: the candidates did not produce a usable equity-return result.

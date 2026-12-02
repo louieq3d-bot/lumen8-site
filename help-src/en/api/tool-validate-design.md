@@ -1,5 +1,5 @@
 ---
-title: "Tool: validate_design"
+title: "validate_design: validate design inputs before a run"
 description: ""
 product: lumen8
 lang: en
@@ -11,8 +11,7 @@ source_commit: a7067f9b
 generated: 2026-11-28
 generator: MiniMax-M3 from code fact pack (review before publishing)
 ---
-# Tool: validate_design
-
+# validate_design: validate design inputs before a run
 DESCRIPTION: Check a design request without running it — resolves every input, notes, expected run time and engine version in under a second.
 
 ## What it does
@@ -115,8 +114,8 @@ A request the engine would refuse returns the same envelope with `valid` set to 
 
 ## Related
 
-- [Tool: run_design](../api/tool-run-design.md)
-- [Tool: optimise_plant](../api/tool-optimise-plant.md)
+- [run_design](../api/tool-run-design.md)
+- [optimise_plant](../api/tool-optimise-plant.md)
 - [Use the Lumen8 API](../api/use-the-api.md)
 - [Handle API errors](../api/handle-api-errors.md)
 - [Troubleshoot design validation failures](../troubleshooting/troubleshoot-design-validation-failures.md)

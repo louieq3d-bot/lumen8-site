@@ -1,68 +1,57 @@
 ---
 title: "Track an equipment shipment"
-description: "Record and track shipment milestones from production and gate-out through customs release and site receipt."
+description: "Review the 13-step shipment milestone ladder from purchase order and deposit through site receipt."
 product: lumen8
 lang: en
 section: how-to
 slug: track-an-equipment-shipment
-status: needs-review
+status: review
 check_markers: 0
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Track an equipment shipment
 
-The Supply Chain Control Tower records and displays shipment milestones from production and gate-out through vessel arrival, customs release and site receipt.
+The Supply Chain Control Tower displays the canonical 13-step milestone ladder from **Purchase Order issued** and **Deposit paid** through **Site receipt**.
 
 ## Before you start
 
-You need a shipment record. A shipment requires an order identifier (`order_id`), a port of loading (`pol`), and a port of discharge (`pod`). A container list is optional, but if present it must be an array.
+A shipment record requires an order identifier (`order_id`), a port of loading (`pol`), and a port of discharge (`pod`). A container list is optional, but if present it must be an array.
 
 ## Open the Control Tower
 
 1. Open **SUPPLY**.
 2. Select **CONTROL TOWER**.
 3. Review **AT A GLANCE** for the current shipment count and state.
-4. Review **EXCEPTION RAIL** for late milestones, customs holds and other shipment exceptions.
+4. Review **EXCEPTION RAIL** for late milestones, vessel demurrage, the import-declaration window and the customs-release window.
 
 Without a shipment, the Control Tower shows no shipment-specific milestones or exceptions.
 
 ## Record production and gate-out milestones
 
-1. Create or select the shipment.
-2. Add a milestone event with:
-   - A recognised event code
-   - The event location
-   - The event date and time in ISO format
-   - The reporting source
-3. Add milestones such as:
-   - **Production start**
-   - **Ex-works (goods ready)**
-   - **Gate out full**
-   - **Gate out empty**
-   - **Gate out to consignee**
-   - **Bill of Lading issued**
-
-The shipment timeline can include these event types:
+The shipment timeline includes these event types:
 
 - **planned**: a milestone expected from the plan
 - **present**: a recorded event
-- **regression**: an event that moves the shipment backwards
-- **complete**: an event that completes the relevant stage
+- **regression**: a recorded event flagged as a regression
 
-Each event requires a non-empty code and location, plus a valid ISO datetime. Manual events also require the person reporting the event and a parseable receipt time.
-
-## Record container and terminal movements
-
-1. Add the relevant container number to the shipment.
-2. Confirm that each container has a type.
-3. Set the out-of-gauge status when it applies.
-4. Add the container or gate events in sequence.
+Each event requires a valid source kind, a non-empty code and location, and a valid ISO datetime. Manual events also require the person reporting the event and a parseable receipt time.
 
 Recognised milestones include:
 
-- **Gate in at terminal**
+- **Production start**
+- **Ex-works (goods ready)**
+- **Gate out full**
+- **Gate out empty**
+- **Gate out to consignee**
+- **Bill of Lading issued**
+
+## Review container and terminal movements
+
+The shipment timeline recognises these carrier-event names:
+
+- **Gate-in at terminal**
 - **Gate in full**
 - **Gate in empty**
 - **Gate in at origin port**
@@ -73,13 +62,9 @@ Recognised milestones include:
 - **container available for pickup**
 - **vgm received**
 
-Repeated events are absorbed. The timeline records that the event was already seen rather than adding the same milestone twice.
+Repeated events are absorbed. The timeline records **event absorbed — already seen** rather than adding the same milestone twice.
 
-## Record vessel movements
-
-1. Add events for loading, departure and arrival.
-2. Include the location for each event.
-3. Record transshipment events where applicable.
+## Review vessel movements
 
 The supported vessel milestones include:
 
@@ -99,12 +84,7 @@ The supported vessel milestones include:
 - **discharged from vessel at transshipment port**
 - **discharged from vessel at destination port**
 
-## Record arrival and customs release
-
-1. Add the vessel arrival event at the destination port.
-2. Add the customs release milestone when release is confirmed.
-3. Review any customs hold and its release separately.
-4. Check the import declaration and customs-release windows in **EXCEPTION RAIL**.
+## Review arrival and customs release
 
 The relevant milestones include:
 
@@ -114,13 +94,11 @@ The relevant milestones include:
 - **customs hold release**
 - **carrier release**
 
-The **EXCEPTION RAIL** lists free time, the import-declaration window and the customs-release window.
+The **EXCEPTION RAIL** lists late milestones, vessel demurrage, the import-declaration window and the customs-release window.
 
 ## Confirm site receipt
 
-1. Add the **Site receipt** milestone after the goods arrive at the project site.
-2. Record the receiving location and time.
-3. Confirm that the timeline records **Site receipt**.
+The timeline records **Site receipt** after the goods arrive at the project site.
 
 Until this event is recorded, the Control Tower continues to show that no site receipt has been recorded.
 
@@ -133,7 +111,6 @@ For lithium sea cargo, review the dangerous-goods document pack. The dangerous-g
 - **Shipper-signed dangerous-goods declaration**
 - **CSC plate + classification-society statement (containerised system)**
 - **Maritime transport-condition appraisal (accredited inspector)**
-- **Pre-shipment inspection**
 
 The shipping checks require a state-of-charge declaration for UN3480 or UN3536 sea carriage under IMDG Code amendment 42-24. For UN3536 sea carriage under IMDG Code Amendment 42-24, the state-of-charge ceiling is 30%.
 
@@ -146,7 +123,7 @@ The verification fails closed when:
 - The signature header is missing
 - The signature is not a 64-character hexadecimal HMAC-SHA256 digest
 - No webhook secret is configured
-- The payload does not contain the expected tracking data
+- The payload does not contain `webhook_notification` or `transport_event` data
 
 A valid event is then normalised and checked for source kind, datetime, code and location. Invalid events do not enter the timeline.
 
@@ -161,11 +138,8 @@ The current milestone ladder contains 13 steps, although the Control Tower subti
 
 ## If something goes wrong
 
-- **No shipment is shown**: check that the order contains `order_id`, `pod` and `pol`. If containers are present, confirm that they are in an array.
-- **An event is rejected**: confirm that the code, location and datetime are present and use an ISO datetime.
-- **A carrier event is rejected**: confirm that the webhook signature is based on the raw request body and that the signature header is present.
-- **A duplicate event is ignored**: this is expected. The timeline records that the event was already seen.
-- **The shipment appears to move backwards**: review events marked **regression** in the timeline.
+- **NO EXCEPTIONS — BECAUSE THERE IS NO SHIPMENT**: check that the order contains `order_id`, `pod` and `pol`. If containers are present, confirm that they are in an array.
+- **event absorbed — already seen**: this is expected when a repeated event is received.
 
 ## Related
 

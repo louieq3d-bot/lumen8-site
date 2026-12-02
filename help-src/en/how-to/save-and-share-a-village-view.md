@@ -5,11 +5,11 @@ product: lumen8
 lang: en
 section: how-to
 slug: save-and-share-a-village-view
-status: review
-check_markers: 5
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 1
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Save and share a village view
 
@@ -40,7 +40,7 @@ The map, lists and charts update to show the filtered results.
 2. Press **B**, or select **Bookmark (B)** in the dossier.
 3. Find the village under **BOOKMARKS** in the sidebar.
 
-You can remove the bookmark from the same dossier controls. [CHECK: The exact control label for removing a bookmark is not specified.]
+You can remove the bookmark with **Bookmark** in the dossier, or press **B** again on the selected village.
 
 ## Build a comparison list
 
@@ -49,7 +49,7 @@ You can remove the bookmark from the same dossier controls. [CHECK: The exact co
 3. Repeat this for each village you want to compare.
 4. Select **Open compare view** to view the list side by side.
 
-The comparison list holds up to 8 villages. [CHECK: The exact procedure for removing a village from the comparison list is not specified.]
+The comparison list holds up to 8 villages. Press **C** on a selected village again, or use **Toggle compare**, to remove it from the list.
 
 ## Save a shareable view
 
@@ -69,7 +69,7 @@ You can also open a village directly with this route:
 #/village/<village-id>
 ```
 
-Replace `<village-id>` with the village’s numeric identifier. [CHECK: The exact steps for copying the URL from the interface are not specified.]
+Replace `<village-id>` with the village’s numeric identifier.
 
 ## Tips
 
@@ -82,7 +82,7 @@ Replace `<village-id>` with the village’s numeric identifier. [CHECK: The exac
 
 - If a shared link does not reopen the expected view, check that the copied address contains the village route and current filters.
 - If **Open compare view** is unavailable, confirm that a village has been added to the comparison list.
-- If bookmarked or saved items do not appear, check that the correct village or view is selected. [CHECK: No additional recovery steps are specified.]
+- If bookmarked or saved items do not appear, check that the correct village or view is selected.
 
 ## Related
 

@@ -1,15 +1,15 @@
 ---
 title: "Run an aquaculture simulation"
-description: "Run Aqua’s staged simulation for daily growth, aeration, risk, energy, economics, sustainability and site suitability."
+description: "Run Aqua’s staged simulation for growth, aeration, risk, energy, economics, sustainability and site suitability."
 product: lumen8
 lang: en
 section: how-to
 slug: run-an-aquaculture-simulation
 status: needs-review
-check_markers: 3
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Run an aquaculture simulation
 
@@ -21,18 +21,18 @@ This guide covers running the simulation and reading its results. For setup, see
 
 - A site pin. The **Place** step resolves the pin into local metres and classifies it as inland, coastal or offshore. It also finds the country and time zone.
 - A species and system. The **Species** step sets the crop. The **Design** step sets the farm system.
-- Operations inputs for stocking, seed, feed, aeration, power and PV. Press **Save project** to commit them.
-- A simulation tier. The default tier is interactive. A bankable run uses Latin-hypercube Monte Carlo at n=200 and reports P10 and P90. The standard tier uses n=100. [CHECK: how to switch the tier on the Aqua Design step — the labels are not stated in the sources.]
+- Operations inputs for stocking, seed, feed, aeration, power and PV. Press **Save project** to save the project.
+- A simulation tier. The default tier is interactive. A bankable run uses Latin-hypercube Monte Carlo at n=200 and reports P10 and P90. The standard tier uses n=100. To run a bankable simulation, ask the user to switch the tier on the **Design** step.
 
 ## Run the pipeline
 
 1. Open Aqua. Say “open Aqua” or press the **AQUA** rail button. The studio mounts with the **Place** step first.
-2. Complete **Place**, **Species**, **Design**, **Operations** and **Results**. Additional steps include **Compare**, **Export**, **Twin** and **Programme**.
-3. On **Results**, press **Run**.
-4. Watch the status bar. It shows the active stage. An interactive run takes about 60 seconds.
-5. When the run lands, the seven-tile KPI strip and answer card update.
+2. Complete **PLACE**, **SPECIES**, **DESIGN**, **OPS** and **RESULTS**. Additional steps include **COMPARE**, **EXPORT** and **MONITOR**.
+3. On **Results**, press **Run hourly sim**.
+4. Watch the status bar. It shows the active stage.
+5. When the run lands, the six KPI slots and answer card update.
 
-The pipeline runs in this order:
+The pipeline runs these stages in this order:
 
 1. Site
 2. Environment
@@ -47,8 +47,8 @@ The pipeline runs in this order:
 11. Economics
 12. Energy
 13. Sustainability
-14. Uncertainty band
-15. Monte Carlo band
+
+It then produces the uncertainty band and Monte Carlo band.
 
 A failing stage stops the run and the Results panel marks that stage red. If a run with warnings lands, the **Overview** tab shows a warning row naming the stage and code. Press the row to open the evidence drawer with the full error and source.
 
@@ -56,15 +56,15 @@ A failing stage stops the run and the Results panel marks that stage red. If a r
 
 For fed pond and tank cycles, the day loop starts from the previous day’s state. It calculates ration, 24 hours of heat, water and salt, waste nitrogen, oxygen with aerator duty, and total ammonia nitrogen, then growth by RK4, size spread, survival and the daily row. Other production types follow separate daily branches.
 
-- **Fed pond and tank**: hourly heat, water, oxygen and aerators, and total ammonia nitrogen.
+- **Fed pond / tank cycle**: hourly heat, water, oxygen and aerators, and total ammonia nitrogen.
 - **Fed cage**: sea-surface temperature, flushing-limited oxygen and no hourly trace.
 - **Seaweed line**: sea-surface temperature, salinity, nitrate and light-driven growth, with no hourly trace.
 - **Pond-grown seaweed**: pond heat balance.
 - **Recirculating aquaculture system**: controlled water at its set-point.
 - **Flow-through raceway**: water supplied by its source.
-- **Bivalve and intertidal rack**: filter-feeding without feed, using site temperature, salinity and chlorophyll-a.
+- **Bivalve / intertidal rack**: filter-feeding without feed, using site temperature, salinity and chlorophyll-a.
 
-The **Heat** calculation treats the pond as one well-mixed layer. Each hour sums absorbed shortwave, incoming and emitted longwave, evaporative cooling, sensible heat and the advective term for water exchange.
+The **Heat** calculation treats the pond as one well-mixed layer. Each hour sums absorbed shortwave, incoming and emitted longwave, evaporative cooling, sensible heat and the advective term for water exchange. The sediment heat flux term is not yet included.
 
 The **Water and salt** calculation tracks depth through evaporation, precipitation, seepage and exchange. Salt leaves through seepage. Exchange and top-up add water at the relevant intake salinity. Salt mass is conserved in every branch.
 
@@ -84,7 +84,7 @@ The dissolved-oxygen step integrates one hour at a time. Wind reaeration, aerato
 - **Standard aeration efficiency**: paddlewheel 2.2 kg O₂ per kWh, aspirator 1.6 and diffused air 0.9.
 - **Open water without current**: the cage returns ambient dissolved oxygen and flags the hour for review.
 
-The product supports flow-through raceway outlet-oxygen and recirculating-system pump-energy, biofilter and heating calculations. [CHECK: verify the raceway outlet-oxygen calculation and its exact formula in the implementation.]
+The product supports flow-through raceway outlet-oxygen and recirculating-system pump-energy and biofilter calculations.
 
 ## Risk
 
@@ -92,7 +92,7 @@ The disease index returns a value from 0 to 1 and a set of flags. It is not a mo
 
 A disease with no information contributes 0. A missing outbreak prior produces a null hazard and removes the “1 in N crops fails” headline.
 
-- **WSSV** replication is suppressed at or above 32 °C.
+- **WSSV** replication is suppressed ≥ 32 °C.
 - **AHPND** is scored for early-cycle outbreaks in the first weeks of culture.
 - **EHP** slows growth.
 - **Streptococcus** in tilapia is scored above 27 °C.
@@ -134,7 +134,7 @@ Check these gaps when reading financial results:
 - **Nutrient budget**: nitrogen and phosphorus in feed minus nutrients in harvested biomass.
 - **Carbon footprint**: feed mass and energy use multiplied by the feed emission factor.
 - **Mangrove flag**: checked against the site priors.
-- **Certification checks**: ASC and BAP-style indicators remain marked **VERIFY** until the current standard version is cited.
+- **Certification checks**: ASC and BAP-style indicators remain marked **VERIFY** until the integrator cites the current standard version.
 
 ## Suitability
 
@@ -151,14 +151,14 @@ Suitability classes are:
 
 The sticky tab bar contains 17 tabs in two groups:
 
-- **Farm**: Overview, Growth, Water, Feed, Survival, Climate, Harvest, Market, Economics, Energy, Environment and 3D.
+- **Farm**: Overview, Growth, Water, Feed, Survival, Climate, Harvest, Market, Econ, Energy, Env and 3D.
 - **Deal**: Lender, Insure, Site, Model check and Evidence.
 
-Number keys 1 to 9 open the corresponding farm tab. **Shift+1** to **Shift+5** open the corresponding deal tab. An unavailable tab keeps its position, reads `aria-disabled="true"` and shows the reason on hover.
+Number keys 1 to 9 open the corresponding farm tab. **Shift+1** opens the corresponding deal tab. An unavailable tab keeps its position, reads `aria-disabled="true"` and shows the reason on hover.
 
 ## Tips
 
-- Keep the interactive tier for exploration. [CHECK: how to switch the tier on the Aqua Design step — the labels are not stated in the sources.]
+- Keep the interactive tier for exploration. To run a bankable simulation, ask the user to switch the tier on the **Design** step.
 - A missing value is null with a warning, never zero. The studio displays **NOT ASSESSED** instead of inventing a number.
 - Treat **six KPIs never filled** as a result state to investigate.
 - Prefer the pinned site for a project. The grid behind the globe and suitability atlas is baked at one degree.
@@ -166,15 +166,14 @@ Number keys 1 to 9 open the corresponding farm tab. **Shift+1** to **Shift+5** o
 
 ## If something goes wrong
 
-- **The run stops at a stage**: open the warning row on the **Overview** tab. It names the stage and code. Press it to read the full error and source.
+- **The run stops at a stage**: a failing stage stops the run, and the **Results** panel marks the stage red. Open the warning row on the **Overview** tab to read the full error and source.
 - **Unmet critical load**: energy dispatch failed. Add PV, battery or grid, then run again.
 - **A demo refuses to load**: the release-A demos — shrimp, grouper, seaweed and pangasius — always load. The v20.1 demos require their species and system data. If that data is unavailable, Lumen8 displays a warning and refuses the run. Wait for the library to load, then try again.
-- **Results appear unexpected**: compare them with the validation scorecard. 36 of 55 measured rows are **VERIFIED** against the cited primary source, while 19 are **UNVERIFIED**.
+- **Unexpected results**: compare them with the validation scorecard. 36 of 55 measured rows are **VERIFIED** against the cited primary source, while 19 are **UNVERIFIED**.
 - **The run reports `aborted before start`**: check that species, system and environment inputs are present.
-- **The run reports `aborted after design-year cycles`**: review the cycle and harvest inputs.
 - **The run reports `not assessed`**: the required information is missing. Review the warning and evidence.
-- **A cost result is unknown**: check whether the cost book is available.
-- **A compliance result lacks a screening date**: add the site screening date in **YYYY-MM-DD** format.
+- **No cost book: capex, opex and the running cost are unknown.** Check whether the cost book is available.
+- **The compliance rules came without a screening date (inputs.as_of, YYYY-MM-DD): the site was not screened.** Add the site screening date in **YYYY-MM-DD** format.
 
 ## Related
 

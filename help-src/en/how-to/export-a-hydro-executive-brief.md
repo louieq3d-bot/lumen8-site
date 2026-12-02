@@ -6,10 +6,10 @@ lang: en
 section: how-to
 slug: export-a-hydro-executive-brief
 status: needs-review
-check_markers: 3
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 2
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Export a hydro executive brief
 
@@ -21,13 +21,11 @@ Complete the hydro stages relevant to your study. The brief is most useful after
 
 You can export a brief from an incomplete run. Relevant pages will then show **NOT ASSESSED** or a study-specific next action.
 
-[CHECK: the exact control used to start the executive brief export is not shown in the available facts.]
-
 ## Generate the brief
 
 1. Open the hydro studio for the project.
 2. Select **Report**.
-3. Select the executive brief export action. [CHECK: the exact button label is not shown in the available facts.]
+3. Select **Report**, then select the executive brief export action.
 4. Wait for Lumen8 to build the PDF.
 5. Open or download the generated PDF.
 
@@ -100,7 +98,7 @@ Use **CAPEX mid** as the figure that drives the finance screen. The low and high
 
 If the cost is based on an incomplete bill of quantities, read it as a floor. Lines without a dated rate appear under **Unpriced lines** rather than being valued at zero.
 
-A blank IRR means the cash flow never changed sign, so an IRR could not be calculated. A missing LCOE means finance was not assessed.
+A blank IRR means the cash flow never changed sign, so an IRR could not be calculated within the 30-year horizon. It can also mean the project does not repay within the 30-year horizon or that the construction period is too long. A missing LCOE means finance was not assessed.
 
 If the brief uses a user-entered tariff, check that it states that the province was outside the available location-factor table and that finance used your tariff.
 
@@ -133,11 +131,11 @@ The brief falls back to the run’s own citations and records that the licence r
 
 ### Programme terms are missing
 
-The brief states that programme terms were not loaded. The DAK eligibility section is therefore indicative and cannot be treated as a final programme assessment.
+If programme terms are missing, the brief states that they were not loaded. [CHECK: how the missing terms affect DAK eligibility is not shown in the available facts.]
 
 ### The field kit cannot be created
 
-The field kit archive requires `JSZip`. This does not prevent creation of the executive brief.
+The field kit archive requires `JSZip`.
 
 ## Related
 

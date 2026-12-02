@@ -1,5 +1,5 @@
 ---
-title: "Tool: upload_weather"
+title: "upload_weather: upload a custom hourly weather file"
 description: "Reference page for uploading, validating and using a custom hourly weather file in a Lumen8 utility design."
 product: lumen8
 lang: en
@@ -11,8 +11,7 @@ source_commit: a7067f9b
 generated: 2026-11-28
 generator: MiniMax-M3 from code fact pack (review before publishing)
 ---
-# Tool: upload_weather
-
+# upload_weather: upload a custom hourly weather file
 ## What it does
 
 `upload_weather` accepts an hourly weather file for a site. It supports TMY3, SAM CSV, Solargis CSV, PVsyst CSV, PVsyst MET and generic CSV files.
@@ -147,8 +146,8 @@ Unknown fields are rejected by the request validator.
 
 ## Related
 
-- [Tool: run_design](../api/tool-run-design.md)
-- [Tool: validate_design](../api/tool-validate-design.md)
-- [Tool: get_schema](../api/tool-get-schema.md)
+- [run_design](../api/tool-run-design.md)
+- [validate_design](../api/tool-validate-design.md)
+- [get_schema](../api/tool-get-schema.md)
 - [Use the API](../api/use-the-api.md)
 - [Handle API errors](../api/handle-api-errors.md)

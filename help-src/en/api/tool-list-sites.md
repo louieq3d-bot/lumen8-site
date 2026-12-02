@@ -1,18 +1,17 @@
 ---
-title: "Tool: list_sites"
+title: "list_sites: list the sites your organisation created"
 description: "Lists the sites created by your organisation, newest first, with an optional limit for the number returned."
 product: lumen8
 lang: en
 section: api
 slug: tool-list-sites
-status: review
+status: needs-review
 check_markers: 1
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
-# Tool: list_sites
-
+# list_sites: list the sites your organisation created
 ## What it does
 
 `list_sites` returns the sites created by the organisation associated with your API key. The results are ordered newest first.
@@ -32,13 +31,13 @@ Authentication is required for every API call. Use either:
 - `Authorization: Bearer l8_live_…`
 - `X-API-Key`
 
-The required scope is `design:read`.
+The route requires a valid API key; no additional scope is stated for this operation.
 
 ## Parameters
 
 | Name | In | Type | Required | Description |
 |---|---|---|---|---|
-| `limit` | Query | Integer | No | Maximum number of sites to return. Allowed range: 1–200. When omitted, the service uses 50. |
+| `limit` | Query | Integer | No | Maximum number of sites to return. [CHECK: the validation range and default value are unknown.] |
 
 Unknown query parameters are not defined for this operation.
 
@@ -76,13 +75,12 @@ The operation returns a `sites` array. Each item is a site view. The schema does
 
 ## Errors
 
-- An invalid `limit` returns a validation error because the value must be an integer from 1 to 200.
-- Authentication failures and requests without the `design:read` scope are refused. [CHECK: exact error codes and response bodies are not specified.]
+- Authentication failures return HTTP 401 with the error code `UNAUTHORIZED` and a message stating that the API key is missing or invalid.
 
 ## Related
 
 - [Use the Lumen8 API](../api/use-the-api.md)
-- [Tool: create_site](../api/tool-create-site.md)
-- [Tool: get_site](../api/tool-get-site.md)
-- [Tool: update_site](../api/tool-update-site.md)
-- [Tool: delete_site](../api/tool-delete-site.md)
+- [create_site](../api/tool-create-site.md)
+- [get_site](../api/tool-get-site.md)
+- [update_site](../api/tool-update-site.md)
+- [delete_site](../api/tool-delete-site.md)

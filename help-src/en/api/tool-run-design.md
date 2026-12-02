@@ -1,18 +1,17 @@
 ---
-title: "Tool: run_design"
+title: "run_design: run a solar and battery plant design"
 description: "Run a complete utility-scale PV and battery design for an existing site through an asynchronous Lumen8 API job."
 product: lumen8
 lang: en
 section: api
 slug: tool-run-design
-status: review
-check_markers: 2
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
-# Tool: run_design
-
+# run_design: run a solar and battery plant design
 The `run_design` operation runs the complete utility-scale design workflow for one site. It covers site resolution, weather, terrain, layout, electrical design, energy yield, storage, cost, finance and drawings.
 
 The operation is asynchronous. It returns a job immediately, or waits for the job inline when you set `wait_s`. An interactive-tier run typically takes about 15–40 seconds.
@@ -26,10 +25,6 @@ The operation is asynchronous. It returns a job immediately, or waits for the jo
 **REST**
 
 `POST /v1/tools/run_design`
-
-The REST resource route uses a site identifier beginning with `site_` followed by one or more letters or numbers:
-
-`POST /v1/sites/site_[A-Za-z0-9]+/designs`
 
 ## Authentication and scope
 
@@ -75,7 +70,7 @@ The `design` object accepts these fields:
 | `module` | object | No | Custom module datasheet. |
 | `inverter` | object | No | Custom inverter datasheet. |
 | `structure` | object | No | Custom mounting structure. |
-| `dc_target_mwp` | number | No | Cap on installed DC capacity in MW. If omitted, the design packs the land. |
+| `dc_target_mwp` | number | No | DC capacity target in MW. |
 | `ac_capacity_mw` | number | No | Inverter AC capacity target in MW. |
 | `dc_ac_ratio` | number | No | DC-to-AC ratio. |
 | `gcr` | number | No | Ground coverage ratio used to set row pitch. |
@@ -86,14 +81,14 @@ The `design` object accepts these fields:
 | `lv_station_kva` | number | No | String-inverter LV/MV transformer station rating ceiling. |
 | `bess` | object | No | Battery settings. `power_mw: 0` means solar only. |
 | `firm` | object | No | Firm grid-delivery commitment. Requires `mw`. |
-| `load` | object | No | Captive or contracted on-site load. It needs a battery. [CHECK: does the API explicitly require `bess.power_mw > 0` when `load` is supplied?] |
+| `load` | object | No | Captive or contracted on-site load. It needs a battery. |
 | `grid_connection` | object | No | Grid connection, route and high-voltage substation settings. |
 | `cost` | object | No | Land, rates, lump sums, regional factors and other cost settings. |
 | `resource` | object | No | Weather source, annual irradiance targets and scaling settings. |
 | `finance` | object | No | Tariff, PPA, debt, tax, operating and risk settings. |
 | `terrain` | object | No | Survey terrain, exclusions and fallback settings. |
 | `layout_options` | object | No | Row rotation, facilities and related layout settings. |
-| `site_hazards` | object | No | Flood, wind, soil, seismic and lightning checks. |
+| `site_hazards` | object | No | Separate hazard checks and warnings for flood depth, basic wind speed, soil class, peak ground acceleration and lightning density. |
 
 ## Request example
 
@@ -119,9 +114,7 @@ curl -X POST "https://api.lumen8.ai/v1/tools/run_design" \
 
 ## Response example
 
-[CHECK: The complete job-response schema and exact field names for each summary metric are not included in the supplied facts.]
-
-A successful result includes a design identifier and a summary containing MWp, MWac, P50 MWh, performance ratio, losses, battery throughput, CAPEX, LCOE, IRR and warnings. Read the warnings because they identify inputs that remain indicative.
+A successful result includes a design identifier and a summary of results and warnings. Read the warnings because they identify inputs that remain indicative.
 
 ## Job outcomes
 
@@ -142,8 +135,7 @@ A finished job has one of these statuses:
 - `OUT_OF_MEMORY`: the job exceeded its process memory limit.
 - `STALLED`: the job made no progress for 8 minutes and failed after one retry.
 - `QUEUE_FULL`: the queue limit was reached. The response is HTTP 429 and includes `Retry-After`.
-- `UNAVAILABLE`: the job could not be submitted. A `retry_after_s` value may be included.
-- `ENGINE_ERROR`: validation failed inside the engine. This is an HTTP 500 response.
+- `ENGINE_ERROR`: the engine reported an error.
 
 Validation errors are returned as HTTP 400 and are not queued.
 
@@ -151,7 +143,7 @@ Validation errors are returned as HTTP 400 and are not queued.
 
 Send an `Idempotency-Key` header or an `idempotency_key` body field to make retries safe. The same key and request return the same job within 24 hours. Reusing the key with a different request returns `IDEMPOTENCY_CONFLICT`.
 
-When a job finishes, Lumen8 posts it to `callback_url`. The request includes:
+When a job finishes, Lumen8 posts it to `callback_url`. You can also use `webhook_url` as an argument. The request includes:
 
 ```http
 X-Lumen8-Signature: t=<unix>,v1=<hex HMAC-SHA256 of "<t>.<body>">
@@ -161,8 +153,8 @@ The signature is keyed with the webhook secret returned by `whoami`.
 
 ## Related
 
-- [Tool: create_site](../api/tool-create-site.md)
-- [Tool: validate_design](../api/tool-validate-design.md)
-- [Tool: get_job](../api/tool-get-job.md)
-- [Tool: cancel_job](../api/tool-cancel-job.md)
-- [Tool: get_design](../api/tool-get-design.md)
+- [create_site](../api/tool-create-site.md)
+- [validate_design](../api/tool-validate-design.md)
+- [get_job](../api/tool-get-job.md)
+- [cancel_job](../api/tool-cancel-job.md)
+- [get_design](../api/tool-get-design.md)

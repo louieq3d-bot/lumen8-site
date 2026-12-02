@@ -6,10 +6,10 @@ lang: en
 section: reference
 slug: glossary
 status: needs-review
-check_markers: 1
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Glossary
 
@@ -21,7 +21,7 @@ generator: MiniMax-M3 from code fact pack (review before publishing)
 
 ## B
 
-**Bankable**: A result that has passed the product’s evidence and readiness gates. It is not simply a favourable score.
+**Bankable**: A letter grade for how financeable a project looks, based on LCOE, IRR and NPV. It is not a lender’s rating.
 
 **Benchmark**: A reference used to compare a result with an alternative, standard or expected value.
 
@@ -35,7 +35,7 @@ generator: MiniMax-M3 from code fact pack (review before publishing)
 
 **Constraint**: A limit that a proposed design must remain within.
 
-**Counterfactual**: A comparison showing what the model estimates would have happened in the same village without the microgrid, using identical personas and sampler seeds.
+**Counterfactual**: A comparison showing what would have happened in the same village without the microgrid.
 
 ## D
 
@@ -43,7 +43,7 @@ generator: MiniMax-M3 from code fact pack (review before publishing)
 
 **Design year**: The year used to model weather, demand and system performance.
 
-**Digital Twin**: A spatial and engineering representation of the physical project. In Lumen8, the engineering digital twin models the physical mini-grid and can include terrain, buildings and infrastructure.
+**Digital Twin**: A 3D digital-twin view of a selected village. **Genesis** runs the satellite-to-3D pipeline that detects buildings, designs the low-voltage network and builds a 3D village. The **Behavioural Twin** is a separate product that simulates how people in electrified villages behave.
 
 **Dispatch**: The allocation of available energy among demand, storage, export and other available supply during a modelled period.
 
@@ -87,8 +87,6 @@ generator: MiniMax-M3 from code fact pack (review before publishing)
 
 **LCOE**: **LCOE** means Levelised Cost of Energy. It is a way of expressing the total cost of energy over a project’s life in a comparable unit.
 
-**Level of detail**: The level of technical and spatial detail represented by a model or drawing.
-
 **Literature**: A value supported by a published source rather than a project-specific measurement.
 
 **Load**: The amount of electricity consumed by a system, building, farm, port or other facility.
@@ -99,13 +97,13 @@ generator: MiniMax-M3 from code fact pack (review before publishing)
 
 **Measured**: A value observed from equipment or records.
 
-**Microgrid**: A local electricity system that can operate with or without a connection to the wider grid.
+**Microgrid**: A local electricity system.
 
 **Modelled**: A value produced by a calculation or simulation.
 
-**Module**: A distinct part of Lumen8 used for a particular product, model or workflow.
+**Module**: A distinct group of Lumen8 functionality organised around a particular product, model or workflow.
 
-**Monte Carlo simulation**: A method that tests many possible outcomes by repeatedly varying uncertain inputs. It helps show the distribution and likelihood of results.
+**Monte Carlo**: A method that tests many possible outcomes by repeatedly varying uncertain inputs. It helps show the distribution and likelihood of results.
 
 ## N
 
@@ -113,15 +111,15 @@ generator: MiniMax-M3 from code fact pack (review before publishing)
 
 ## P
 
-**P50 and P90**: P50 and P90 are outcome levels used in energy analysis. P50 represents the median modelled outcome. P90 represents an outcome with a higher confidence level. [CHECK: the exact confidence convention is not stated for the Lumen8 screens.]
+**P50 and P90**: P50 and P90 are the 50th and 90th percentile outcomes. P50 represents the median outcome; P90 represents an outcome exceeded by 90 percent of cases.
 
-**Payback period**: The time needed for cumulative project cash flows to recover the initial investment.
+**Simple payback**: CAPEX ÷ (yearly revenue − yearly O&M), shown in years as “>50 y” when longer.
 
 **POI**: A point of interface where an electrical system connects to a wider network or adjacent electrical infrastructure.
 
 **Portfolio**: A collection of projects, villages, farms, ports or other assets reviewed together.
 
-**Prior**: A value carried from an earlier stage or model input.
+**Prior**: An evidence basis for a value carried from a prior source or model input.
 
 **Provenance**: Information about where a value came from and how it was produced.
 
@@ -141,15 +139,11 @@ generator: MiniMax-M3 from code fact pack (review before publishing)
 
 **Site**: The physical location being assessed or modelled.
 
-**Site boundary**: The geographic area included in a project or analysis.
-
 **Slope**: The gradient of the ground at a site. It can affect layout, construction, equipment choice, earthworks and cost.
 
 **Solar resource**: The amount of solar energy available at a location over a defined period.
 
 **Storage**: A battery system that stores electricity for later use. Lumen8 can size storage against project requirements such as autonomy days when solar is unavailable.
-
-**System capacity**: The maximum or rated amount of power or energy that a system can accommodate or supply under its defined conditions.
 
 ## T
 
@@ -163,7 +157,7 @@ generator: MiniMax-M3 from code fact pack (review before publishing)
 
 **Traceability**: The ability to connect a result or figure to its source, calculation and stated assumptions.
 
-**Twin**: A behavioural simulation that tracks selected indicators over time and compares observed values with its own projections.
+**Behavioural Twin**: A separate product on the **TWIN** module rail that simulates how people in electrified villages behave.
 
 ## U
 
@@ -173,7 +167,7 @@ generator: MiniMax-M3 from code fact pack (review before publishing)
 
 **Weather year**: A specific year of weather data used as the basis for a simulation.
 
-**WebGL**: A browser graphics technology used for interactive 3D views. Some views require WebGL2; when the required renderer or context cannot be created, Lumen8 may report that the 3D view cannot be displayed.
+**WebGL**: A browser graphics technology used for interactive 3D views. When the required renderer or context cannot be created, Lumen8 may report that the 3D view cannot be displayed.
 
 **Wind rose**: A diagram that shows the frequency and strength of winds from different directions.
 

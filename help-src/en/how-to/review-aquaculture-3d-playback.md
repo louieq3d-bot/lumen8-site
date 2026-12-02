@@ -7,9 +7,9 @@ section: how-to
 slug: review-aquaculture-3d-playback
 status: needs-review
 check_markers: 3
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Review aquaculture 3D playback
 
@@ -17,16 +17,16 @@ The Aqua 3D playback presents a simulated farm in an interactive results stage. 
 
 ## Before you start
 
-Run the aquaculture simulation before opening the 3D playback. If a run is unavailable, select **3D** to see the 2D farm plan instead. The full playback requires WebGL.
+Run the aquaculture simulation before opening the 3D playback. If the run is unavailable, open the **3D** tab to see the 2D farm plan instead. The full playback requires WebGL.
 
 ## Open the 3D farm
 
 1. Open Aqua from the **AQUA** rail button.
 2. Complete the required project steps and run the simulation.
 3. Open step 5 **Results**.
-4. Select **3D** in the **Farm** tab group, select **3D Build** in the header, or select **Full screen** to open the playback.
+4. Select **3D** in the **Farm** tab group, select **3D Build** in the header to open the 3D tab on the **Results** step, or select **Full screen** to open the full-bleed stage.
 
-The playback opens in the results stage. Select **Full screen** to open the full-bleed 3D stage.
+The playback provides a full-bleed stage through **Full screen**.
 
 The available farm view depends on the selected system. It may show a pond, tank or biofloc farm, cage, seaweed farm, raceway, recirculating aquaculture system, rack, or bivalve longline.
 
@@ -34,7 +34,7 @@ The available farm view depends on the selected system. It may show a pond, tank
 
 1. Select **View ▾** in the playback stage.
 2. Use the popover to choose a camera preset.
-3. Use **Layers** in the same popover to show or hide stage layers.
+3. Use the popover to show or hide stage layers.
 4. Select **Collapse the chart rail** or **Expand the chart rail** to resize the results area.
 5. Select **Enter full screen** to open the expanded in-app theatre stage.
 
@@ -62,7 +62,7 @@ If your browser has reduced motion enabled, the 3D harvest effect is skipped and
 ## Tips
 
 - Use **View ▾** to change the camera without leaving the playback.
-- Use **Layers** to focus on the farm structures and environmental context relevant to your review.
+- Use the popover to focus on the farm structures and environmental context relevant to your review.
 - The **Diel 24 h** scrubber is useful for checking hourly conditions without running another simulation.
 - Select **Replay the harvest sequence** when you want to review the harvest presentation again.
 

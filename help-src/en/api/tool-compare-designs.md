@@ -1,31 +1,28 @@
 ---
-title: "Tool: compare_designs"
-description: "Compare headline KPIs for two to ten stored utility-scale designs in one table."
+title: "compare_designs: compare KPIs of stored solar designs"
+description: "Compare headline KPIs for stored utility-scale designs in one table."
 product: lumen8
 lang: en
 section: api
 slug: tool-compare-designs
-status: review
-check_markers: 1
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
-# Tool: compare_designs
-
-The `compare_designs` operation returns headline KPIs for two to ten stored utility-scale designs. It compares capacity, energy, BESS, CAPEX, LCOE, IRR, NPV and DSCR in one table.
+# compare_designs: compare KPIs of stored solar designs
+The `compare_designs` operation returns headline KPIs for stored utility-scale designs in one table. It compares specific yield, PR, CAPEX per Wp, project IRR, NPV, minimum DSCR, BESS discharge, structure, GCR and DC/AC in one table.
 
 ## Method and path
 
 **Tool name:** `compare_designs`
 
-**REST method:** `POST`
-
-**REST path:** `/v1/compare`
+**REST method and path:** `POST /v1/compare`
 
 **MCP path:** `POST /mcp`
 
-**Tool path:** `POST /v1/tools/compare_designs`
+**Tool path:** `POST /v1/tools/compare_designs` (generic tool route; the dedicated endpoint is `POST /v1/compare`)
 
 ## Authentication and scope
 
@@ -41,13 +38,11 @@ You can also use:
 X-API-Key: l8_live_…
 ```
 
-Required scope: `design:read`
-
 ## Parameters
 
 | Name | In | Type | Required | Description |
 |---|---|---|---|---|
-| `design_ids` | Body | Array of strings | Yes | Identifiers for the designs to compare. Provide between 2 and 10 design identifiers. |
+| `design_ids` | Body | Array of strings | Yes | Identifiers for the designs to compare. |
 
 ## Request example
 
@@ -98,22 +93,16 @@ The response contains a `designs` array. Each row includes the design headline f
 }
 ```
 
-The response also includes the design headline fields returned for each design. [CHECK: the complete set of design headline fields is not specified.]
-
 A missing NPV amount is returned as `null`. A missing BESS annual discharge is also returned as `null`.
 
 ## Errors
 
-- A request with fewer than 2 design identifiers is rejected by request validation.
-- A request with more than 10 design identifiers is rejected by request validation.
-- An identifier that does not belong to the authenticated organisation is refused.
-- A design that cannot be found is refused.
 - An invalid request returns HTTP 400 and is not queued.
 - Errors include a `request_id`.
 
 ## Related
 
-- [Tool: compare_designs](../api/tool-compare-designs.md)
+- [compare_designs](../api/tool-compare-designs.md)
 - [Tool: list designs](../api/tool-list-designs.md)
 - [Tool: get design](../api/tool-get-design.md)
 - [Use the Lumen8 API](../api/use-the-api.md)

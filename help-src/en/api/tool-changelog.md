@@ -1,18 +1,17 @@
 ---
-title: "Tool: changelog"
+title: "changelog: see the engine version and what changed"
 description: "Reference page for the `changelog` tool, which returns the running engine version, runnable releases and what changed in each release."
 product: lumen8
 lang: en
 section: api
 slug: tool-changelog
-status: review
+status: needs-review
 check_markers: 2
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
-# Tool: changelog
-
+# changelog: see the engine version and what changed
 The `changelog` tool reports the engine that is running now and what changed in each release that moves results. Every design records the release that produced it, so you can compare a stored design against the current engine.
 
 ## What it does
@@ -75,8 +74,8 @@ Built from the response shape only:
 
 ## Related
 
-- [Tool: get_schema](../api/tool-get-schema.md)
-- [Tool: whoami](../api/tool-whoami.md)
-- [Tool: run_design](../api/tool-run-design.md)
-- [Tool: rerun_design](../api/tool-rerun-design.md)
+- [get_schema](../api/tool-get-schema.md)
+- [whoami](../api/tool-whoami.md)
+- [run_design](../api/tool-run-design.md)
+- [rerun_design](../api/tool-rerun-design.md)
 - [/v1 (meta routes)](../api/rest-v1-meta-routes.md)

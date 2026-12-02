@@ -6,10 +6,10 @@ lang: en
 section: how-to
 slug: use-jarvis-voice-and-commands
 status: needs-review
-check_markers: 1
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Use JARVIS voice and commands
 
@@ -21,7 +21,7 @@ JARVIS uses several inputs for voice:
 
 - A self-hosted recogniser is preferred.
 - The browser's own recognition is a fallback.
-- An offline recogniser is available through the local laptop microphone route.
+- An offline Vosk recogniser is available through the laptop microphone route at `/api/jarvis/listen`.
 
 Voice processing may require microphone access. If the browser blocks access, allow the microphone for `127.0.0.1` in its permission prompt or site controls, then try again.
 
@@ -41,8 +41,7 @@ Useful text requests include:
 - "take me to maritime"
 - "open the village map"
 - "read the screen"
-- "summarise what I am looking at"
-- "compare two villages first, and I'll keep that evidence in focus for the next question."
+- "what am I looking at?"
 - "select a village"
 - "look it up online"
 
@@ -66,7 +65,7 @@ For example, you can say:
 - "rotate it thirty degrees"
 - "show me 3 pm"
 
-The command ribbon shows what JARVIS heard and what action it performed.
+The command ribbon shows what JARVIS heard and the action it proposed or performed.
 
 ## Control browser recognition
 
@@ -78,7 +77,7 @@ Choose **Self-hosted** recognition when available. This route uses the self-host
 
 ### Use browser recognition
 
-Choose **Browser recognition**. The interface warns that audio is sent to the browser vendor. If browser recognition is unavailable, typed commands and spoken responses remain available.
+Choose **Browser recognition**. The interface warns that audio is sent to the browser vendor.
 
 ### Use the offline laptop microphone
 
@@ -97,8 +96,6 @@ If the microphone cannot be opened:
 - Say **Stop**, **Shut up**, **Be quiet**, **Enough**, **Hold on**, **Wait**, **Pause** or **Cancel** to stop it.
 - Say **Go on**, **Continue** or **Carry on** to resume.
 - A new request spoken over JARVIS replaces the current response.
-- Say **Forget my voice** to stop recognising only your voice.
-- Say **Only my voice** to restrict spoken commands to your voice.
 
 JARVIS ignores its own voice when it is picked up by the microphone.
 
@@ -111,13 +108,11 @@ You can navigate with typed or spoken requests.
 Say or type:
 
 - "take me to maritime"
-- "go to the Agri PV module"
 - "open the village map"
 - "take me to the Aquaculture studio"
-- "open the supply chain module"
 - "go home"
 
-JARVIS opens the named product and follows its registered module route.
+JARVIS opens the named product through its registered router mode or module entry point.
 
 ### Use a product step or view
 
@@ -126,7 +121,6 @@ Ask for the named step, tab or view. For example:
 - "go to step eight"
 - "open the economics tab"
 - "open the twin fleet view"
-- "open the dossier"
 - "go to the 3D view"
 
 If a view is inside a step, JARVIS first reaches the step and then opens the view.
@@ -142,7 +136,6 @@ Press **Ctrl+M** to open Mission Control from anywhere in the app.
 Ask JARVIS to:
 
 - "read the screen"
-- "summarise what I am looking at"
 - "what am I looking at?"
 - "select a village"
 - "select a random site"
@@ -151,7 +144,7 @@ Ask JARVIS to:
 - "run the design"
 - "show economics"
 
-JARVIS gives visible controls temporary handles, such as `c1`, `c2` and `c3`. You can refer to a control by its handle or by the words shown on it.
+JARVIS gives visible controls temporary handles, such as `c1`, `c2` and `c3`, for that screen reading.
 
 Screen-changing actions proposed by the language engine require your confirmation. A deterministic command that directly expresses your instruction can run without a separate model-generated confirmation.
 
@@ -168,7 +161,7 @@ Respond with **Yes** when prompted. JARVIS then uses the search results as the b
 
 ### I did not catch a command
 
-Wait until the offline microphone indicator appears, then speak again. You can also type the command.
+Wait until the microphone indicator shows that listening is active, then speak again. You can also type the command.
 
 ### The microphone is blocked
 
@@ -193,7 +186,7 @@ Stop JARVIS and repeat the request with the module, step or control name. JARVIS
 ## Related
 
 - [Ask a village question](../how-to/ask-a-village-question.md)
-- [Compare project scenarios](../how-to/compare-project-scenarios.md) [CHECK: is this help-centre page available and supported?]
+- [Compare project scenarios](../how-to/compare-project-scenarios.md)
 - [Explore village map layers](../how-to/explore-village-map-layers.md)
 - [Navigate Lumen8 workspaces](../workspace/navigate-lumen8-workspaces.md)
 - [Troubleshoot missing or stale data](../troubleshooting/troubleshoot-missing-or-stale-data.md)

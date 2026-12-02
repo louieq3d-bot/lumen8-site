@@ -1,18 +1,17 @@
 ---
-title: "Tool: grid_context"
+title: "grid_context: map the power network around a site"
 description: "Reference for retrieving power-network context around a Lumen8 site or coordinate as GeoJSON data for mapping and network analysis."
 product: lumen8
 lang: en
 section: api
 slug: tool-grid-context
 status: needs-review
-check_markers: 2
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 3
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
-# Tool: grid_context
-
+# grid_context: map the power network around a site
 The `grid_context` operation returns power-network information around a site or coordinate. It provides a GeoJSON `FeatureCollection` for map overlays, including the predicted Gridfinder medium-voltage network, OSM substations, plants and high-voltage lines, WRI power plants, and provincial PLN RUPTL plans.
 
 It also returns:
@@ -58,7 +57,7 @@ Required scope: `grid:read`.
 | `radius_km` | body | number | No | Search radius around the site or point. Minimum 1, maximum 150. Default: 25. |
 | `layers` | body | array of strings | No | Grid layers to return. The default returns all available grid layers. [CHECK: exact layer names are not listed in the supplied operation facts.] |
 | `include_geometry` | body | boolean | No | Set to `false` to return only distances and counts for a smaller response. |
-| `max_features` | body | integer | No | Maximum number of features to return. Minimum 1, maximum 20,000. |
+| `max_features` | body | integer | No | Maximum number of features to return. Minimum 1, maximum 20,000 [CHECK: unsourced figure]. |
 
 At least one location method is required:
 
@@ -118,6 +117,6 @@ The response also includes distances to the nearest medium-voltage line, substat
 
 - [Use the Lumen8 API](../api/use-the-api.md)
 - [Handle API errors](../api/handle-api-errors.md)
-- [Tool: create_site](../api/tool-create-site.md)
-- [Tool: list_sites](../api/tool-list-sites.md)
-- [Tool: get_site](../api/tool-get-site.md)
+- [create_site](../api/tool-create-site.md)
+- [list_sites](../api/tool-list-sites.md)
+- [get_site](../api/tool-get-site.md)

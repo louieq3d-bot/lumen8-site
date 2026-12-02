@@ -1,15 +1,15 @@
 ---
 title: "Review grow operation alerts"
-description: "Learn to interpret optimum and critical alert bands, compare sensor readings with the design, and review harvest logs in Grow."
+description: "Learn to interpret alert bands, compare sensor readings with the design and review harvest logs in Grow."
 product: lumen8
 lang: en
 section: how-to
 slug: review-grow-operation-alerts
 status: needs-review
-check_markers: 5
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 2
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Review grow operation alerts
 
@@ -38,11 +38,9 @@ Alert severity can include:
 
 - **info**: the measurement is inside the optimum band but is worth recording.
 - **warn**: the measurement has left the optimum band but remains within the critical band.
-- **crit**: the measurement is outside the critical band. [CHECK: the exact severity label and full guidance for a measurement outside the critical band are not shown in the supplied facts.]
+- **crit**: the measurement is outside the critical band.
 
 The limits are built from the crop's thermal, humidity, carbon dioxide and light values, together with the recipe's electrical conductivity and pH. Where a crop value is unavailable, Grow fills the band from a frozen default and marks the limit's provenance accordingly.
-
-[CHECK: are each alert's sensor, measured value, and applicable band visible to customers?]
 
 A warning does not mean the crop has already suffered loss. It means the measurement has left the optimum band.
 
@@ -132,7 +130,7 @@ The harvest parser reports errors such as:
 - **farmFactor: expected_weekly_kg missing**
 - **farmFactor: epoch_ms is not finite**
 
-If the crop is not present in the crop library, Grow reports **crop name not in library**. [CHECK: are these crop names accepted aliases by the harvest-log parser?] The names seen in the interface include **bok choy**, **hot pepper**, **pak choi**, **sweet pepper** and **water spinach**.
+If the crop is not present in the crop library, Grow reports **crop name not in library**. The harvest-log parser accepts these aliases case-insensitively: **bok choy** and **pak choi** for **Pak choi**, **water spinach** for **Kangkung**, **sweet pepper** and **capsicum** for **Sweet pepper**, and **hot pepper** for **Chilli**.
 
 ## If something goes wrong
 

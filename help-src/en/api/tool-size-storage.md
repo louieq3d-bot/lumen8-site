@@ -1,18 +1,17 @@
 ---
-title: "Tool: size_storage"
+title: "size_storage: size battery storage for a solar site"
 description: ""
 product: lumen8
 lang: en
 section: api
 slug: tool-size-storage
-status: review
-check_markers: 1
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 2
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
-# Tool: size_storage
-
+# size_storage: size battery storage for a solar site
 DESCRIPTION: Find the smallest battery that meets a firm block at a target availability, using a finished design's own hourly PV yield.
 
 ## What it does
@@ -48,9 +47,9 @@ The scope for this tool is `design:read`. It reads a design that belongs to your
 |---|---|---|---|---|
 | `design_id` | body | string | yes | The finished design to size against. Its own hourly PV and cost lines are used. |
 | `firm` | body | object | yes | Firm-delivery commitment: the MW the plant must put on the grid, and the window it must do it in. See the fields below. |
-| `target_availability` | body | number | yes | Availability to hit, between 0.5 and 1. For example 0.95. |
+| `target_availability` | body | number | yes | Availability to hit, between 0.5 and 1. For example 0.95 [CHECK: unsourced figure]. |
 | `power_mw` | body | number | no | Battery power. Default is 1.1 × the firm MW, so the battery's own auxiliaries come off its output. Minimum 0.1. |
-| `pv_scales` | body | array of numbers | no | PV oversize factors to test. Defaults to 1, 1.25, 1.5 and 2. Between 1 and 6 items, each between 0.5 and 4. |
+| `pv_scales` | body | array of numbers | no | PV oversize factors to test. Defaults to 1, 1.25 [CHECK: unsourced figure], 1.5 and 2. Between 1 and 6 items, each between 0.5 and 4. |
 | `max_mwh` | body | number | no | Largest battery to consider. Minimum 1. Default is 24 hours at the given power. |
 | `export_limit_mw` | body | number | no | Grid export limit in MW. Minimum 0.1. |
 | `round_trip_eff_pct` | body | number | no | AC-to-AC round trip efficiency at the battery MV terminals. Between 50 and 100. |
@@ -117,14 +116,13 @@ The response is built from the tool's own fields. The exact row keys the engine 
 - **400 `INVALID_DESIGN`** — the design could not be sized against. The engine's own code and message are returned.
 - **400** on schema failure: a missing required field, an unknown field, or a value outside the stated minimum and maximum.
 - **404** if the `design_id` is not found in your organisation.
-- **409** if `engine_version` names a release the server is not running. [CHECK: whether `engine_version` is accepted by this tool's request schema.]
 
 A design that has not finished its run cannot be sized against. Run it first with `run_design` and confirm the job has finished.
 
 ## Related
 
-- [Tool: run_design](../api/tool-run-design.md)
-- [Tool: get_design](../api/tool-get-design.md)
-- [Tool: validate_design](../api/tool-validate-design.md)
+- [run_design](../api/tool-run-design.md)
+- [get_design](../api/tool-get-design.md)
+- [validate_design](../api/tool-validate-design.md)
 - [Use the Lumen8 API](../api/use-the-api.md)
 - [Handle API errors](../api/handle-api-errors.md)

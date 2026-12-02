@@ -1,5 +1,5 @@
 ---
-title: "Tool: export_design"
+title: "export_design: export drawings, 3D models and data files"
 description: "Export drawings, 3D models and data files from a finished utility-scale design through the Lumen8 API."
 product: lumen8
 lang: en
@@ -11,8 +11,7 @@ source_commit: a7067f9b
 generated: 2026-11-28
 generator: MiniMax-M3 from code fact pack (review before publishing)
 ---
-# Tool: export_design
-
+# export_design: export drawings, 3D models and data files
 Use `export_design` to download files from a finished design. It returns engineering drawings, layout data, a 3D scene, bills of quantities, cash-flow data and reports.
 
 ## Method and path
@@ -145,8 +144,8 @@ The operation returns an error if:
 
 ## Related
 
-- [Tool: get_design](../api/tool-get-design.md)
-- [Tool: list_catalog](../api/tool-list-catalog.md)
-- [Tool: list_designs](../api/tool-list-designs.md)
+- [get_design](../api/tool-get-design.md)
+- [list_catalog](../api/tool-list-catalog.md)
+- [list_designs](../api/tool-list-designs.md)
 - [Use the Lumen8 API](../api/use-the-api.md)
 - [Handle API errors](../api/handle-api-errors.md)

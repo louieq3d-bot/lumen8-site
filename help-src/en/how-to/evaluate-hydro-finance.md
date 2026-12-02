@@ -1,23 +1,23 @@
 ---
 title: "Evaluate hydro finance"
-description: "Review debt, DSCR, NPV, IRR, tariffs, funding and lender-view assumptions on the hydro finance screen."
+description: "Review debt, DSCR, NPV, IRR, tariffs, funding and lender-view assumptions in the hydro finance workspace."
 product: lumen8
 lang: en
 section: how-to
 slug: evaluate-hydro-finance
 status: needs-review
-check_markers: 2
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+check_markers: 0
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Evaluate hydro finance
 
-Hydro finance gives you a screening view of debt, funding, tariffs, cash flow and risk analysis for a hydro run. The release-A finance screen is a screening tool, not a lender-ready bankable model.
+Hydro finance gives you a view of debt, funding, tariffs, cash flow and risk analysis for a hydro run. The hydro finance workspace uses the production finance model to rebuild annual cash flow, debt, DSCR, NPV and IRR when inputs change.
 
 ## Before you start
 
-[CHECK: verify whether the release-A finance screen applies the priced BOQ and the CAPEX-band fallback]
+The finance inputs use the priced BOQ total when every line is priced, and fall back to the CAPEX band midpoint otherwise.
 
 For off-grid cases, the village is the offtaker. There is no PPA revenue to lend against, so the funding stack and lender case can differ from a grid-connected scheme.
 
@@ -54,7 +54,7 @@ For off-grid cases, the village is the offtaker. There is no PPA revenue to lend
    - **Debt tenor incl. grace (yr)**
    - **Grace (yr, interest capitalised)**
    - **Debt sculpting**
-5. Check the interest rate and repayment structure under **Interest rate** and **Annuity payment (USD/yr)**.
+5. Check **Interest rate** under the finance inputs. If you export the finance workbook, review **Annuity payment (USD/yr)** there.
 6. If **Debt sculpting** is shown, confirm that the selected structure is consistent with the project cash flow.
 
 An off-grid case can have no lending case because the village consumes the electricity and provides no PPA revenue.
@@ -67,17 +67,17 @@ An off-grid case can have no lending case because the village consumes the elect
 4. If **IRR, equity** is blank, check whether the cash flow changes sign within the model's search range. The screen may report that the equity IRR could not be located.
 5. Check **Discount rate**, **Tariff mode**, energy assumptions and CAPEX before interpreting a negative result.
 
-[CHECK: verify whether the customer-visible finance screen rebuilds and recalculates cash flow, DSCR, NPV and IRR]
+The customer-visible **FINANCE** workspace rebuilds the finance model and recalculates the cash flow, DSCR, NPV and IRR when inputs change.
 
 ## Check tariffs
 
 1. Read **Tariff (VALUE: schedule FINANCE priced)** to see the tariff used by the finance model.
 2. Check **Tariff mode**.
-3. For a regulated grid-connected case, review the year bands, location factor and any step-down shown in the finance results.
-4. For a user-supplied tariff, confirm that the entered **Tariff, USD per kWh** value is correct.
+3. For a regulated grid-connected case, select a province with an available location factor.
+4. For a user-supplied tariff, select **Custom PPA** and confirm that **Custom year-1 price** is correct.
 5. Check **Annual tariff escalation** and any **Step-down price** and **Step-down year (custom)**.
 
-If the province has no published location factor, the screen uses the tariff you entered. The dossier should flag this basis.
+If the province has no published location factor, the screen reports that the location factor was not extracted. For a user-supplied tariff, select **Custom PPA** and enter **Custom year-1 price**. The dossier should flag the basis.
 
 ## Review funding and grants
 
@@ -93,7 +93,7 @@ The DAK Energi assessment is indicative. Programme terms must be loaded from the
 ## Review the least-cost comparison
 
 1. Check **Least-cost basis**.
-2. Compare hydro cost per served kWh with the **PV+BESS (platform sizing)** or **PV + BESS (Lisdes cost engine)** comparison where available.
+2. Compare hydro cost per served kWh with the **PV + BESS (Lisdes cost engine)** comparison where available.
 3. Read the least-cost verdict and its basis.
 4. If the comparison cannot be made, review the reason. It may be that the hydro case has no cost per served kWh or that the scheme serves no households at the reference demand.
 
@@ -104,7 +104,7 @@ Hydro surplus is not treated as sold energy in this comparison.
 1. Check the tariff basis and confirm whether it is regulated or user-supplied.
 2. Review the **Energy case**, including **Energy P50** and **Energy P90**.
 3. Confirm **Flow spread**, **CAPEX band**, construction delay and FX assumptions under **Run risk**.
-4. Check that assumptions without run evidence are labelled **ASSUMED**.
+4. Check that key assumptions are labelled **ASSUMED**.
 5. Review the **P50 DSCR covenant** and **P90 DSCR covenant**.
 6. Check **CAPEX before contingency (USD)**, **CAPEX contingency (fraction)**, **OPEX escalation**, **Operating horizon**, **Construction period**, **Debt tenor** and **Interest rate**.
 7. Run **Run risk** to review the seeded Monte Carlo results, including the effect of flow, CAPEX, delay and FX.
@@ -118,15 +118,15 @@ Review the stated reason. Common checks include finite P50 and P90 energy, a val
 
 ### There is no target tariff
 
-Open **Tariff, USD per kWh** and enter the applicable tariff, or select a province with an available location factor. See the pricing page for current commercial terms where relevant.
+Open **Tariff mode**, select **Custom PPA**, and enter **Custom year-1 price**. For a regulated grid-connected case, select a province with an available location factor. See the pricing page for current commercial terms where relevant.
 
 ### Firm P90 is zero
 
 The conservative flow may be below the minimum operating flow after environmental flow is deducted. Check the flow grade, environmental flow and unit minimum-flow requirements.
 
-### The finance result is screening-grade
+### The finance result needs review
 
-Do not treat it as a lender-ready result. Review the missing inputs, assumptions and warnings. The bankable model is implemented, but the release-A screen uses the simpler screening finance model; it is not a lender-ready result.
+Do not use a result with missing inputs, assumptions or warnings without review. The production **FINANCE** workspace uses the implemented finance model.
 
 ### The CAPEX appears too low
 

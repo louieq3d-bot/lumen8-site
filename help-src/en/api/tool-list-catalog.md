@@ -1,18 +1,17 @@
 ---
-title: "Tool: list_catalog"
-description: "Reference page for retrieving Lumen8 utility design catalogue data by section or as one assembled object."
+title: "list_catalog: list modules, inverters and other catalogue data"
+description: "Retrieve Lumen8 utility design catalogue data by section or as one assembled object."
 product: lumen8
 lang: en
 section: api
 slug: tool-list-catalog
-status: review
-check_markers: 2
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 1
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
-# Tool: list_catalog
-
+# list_catalog: list modules, inverters and other catalogue data
 This operation returns catalogue data used by the Lumen8 utility design engine. It provides sections for modules, inverters, structures, optimiser axes, objectives, tiers, battery storage strategies, defaults and export formats.
 
 You can request one catalogue section or omit `section` to receive all catalogue sections returned by the service. Use the returned identifiers when calling `run_design` or `optimise_plant`.
@@ -68,8 +67,6 @@ curl -X POST \
 
 ## Response example
 
-[CHECK: is the exact catalogue response shape documented in the live service?]
-
 The operation returns an object containing the requested section. If `section` is omitted, it returns the assembled catalogue object.
 
 ## Errors
@@ -82,7 +79,7 @@ Every response includes an `X-Request-Id` header. Errors also include `request_i
 
 ## Related
 
-- [Tool: run_design](../api/tool-run-design.md)
-- [Tool: optimise_plant](../api/tool-optimise-plant.md)
+- [run_design](../api/tool-run-design.md)
+- [optimise_plant](../api/tool-optimise-plant.md)
 - [Use the Lumen8 API](../api/use-the-api.md)
 - [Handle API errors](../api/handle-api-errors.md)

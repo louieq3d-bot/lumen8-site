@@ -5,23 +5,21 @@ product: lumen8
 lang: en
 section: how-to
 slug: build-a-utility-digital-twin
-status: review
-check_markers: 12
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 1
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Build a utility digital twin
 
-The Utility-scale designer runs a ten-stage design. After a run finishes, **ENGINEERING PACK** becomes available. A utility 3D scene is also part of the product, but its customer access and displayed plan elements are not confirmed. [CHECK: is the utility 3D scene visible to customers, and where is it opened? What plan elements appear in it?]
+The Utility-scale designer runs a ten-stage design. After a run finishes, **ENGINEERING PACK** becomes available. Open **ENGINEERING PACK**, then select **3D SITE MODEL**. The model is based on the solved plant layout and its view buttons are **WHOLE SITE**, **ARRAY**, **SUBSTATION**, **BESS** and **GEN-TIE**.
 
 ## Before you start
 
 - A site must be defined before you can run the design.
 - Place a site pin with **DROP PIN**, draw a boundary with **DRAW SITE**, or use one of the quick boxes: **□ 50 ha**, **□ 150 ha** or **□ 300 ha**.
 - A design run must finish before **ENGINEERING PACK** becomes available.
-- [CHECK: is the 3D utility scene built from the solved layout?]
-- [CHECK: does the utility twin require a backend service? The port 8613 dependency is documented for Genesis only.]
 
 ## 1. Open the site and run the design
 
@@ -50,23 +48,15 @@ Use **EDIT LAYOUT** to review the solved design. [CHECK: does **EDIT LAYOUT** su
 
 ## 3. Open and generate the 3D scene
 
-[CHECK: what control opens the utility 3D scene, and what exact label does it use?]
-
-[CHECK: what exact status text and progress wording appear while the utility scene is building?]
-
-[CHECK: what exact label or badge confirms that the utility 3D scene is live?]
+Open **ENGINEERING PACK** after the run, then select **3D SITE MODEL**.
 
 ## 4. Inspect the scene
 
-The utility scene includes an orbit camera and a directional sun light. [CHECK: does the utility 3D scene use the Genesis ground-anchored camera, or its own orbit camera? The Genesis bindings for **W**, **A**, **S**, **D**, **Q** and **E**, including the Shift speed rule, are documented for Genesis only.]
+The utility scene uses its own orbit camera and a directional sun light. The view buttons are **WHOLE SITE**, **ARRAY**, **SUBSTATION**, **BESS** and **GEN-TIE**.
 
-[CHECK: is **F** a framing shortcut in the utility twin? It is documented for the Genesis twin only.]
-
-Use the available scene controls to inspect the model. [CHECK: which zoom, pan, orbit and framing controls are exposed to customers in the utility twin?]
+Use the available scene controls to inspect the model.
 
 ## 5. Switch between 2D and 3D views
-
-[CHECK: what controls let you open the utility 3D scene from the 2D plan and return to the plan from 3D?]
 
 In the 2D plan, **EDIT LAYOUT** remains available after a run. **CLEAR** removes the pin, boundary and results.
 
@@ -83,7 +73,6 @@ In the 2D plan, **EDIT LAYOUT** remains available after a run. **CLEAR** removes
   - "Place a site pin first — click anywhere on the map".
   - "Draw a site boundary, or use the 50 / 150 / 300 ha quick box".
 - If the status line shows **Run stopped at STAGE: reason**, the run stopped at the named stage.
-- [CHECK: does a hard reload fix missing render dependencies in the utility twin? This guidance is documented for the Genesis twin only.]
 - If the 3D scene is unavailable, see [Troubleshoot generation and 3D errors](../troubleshooting/troubleshoot-generation-and-3d-errors.md).
 
 ## Related

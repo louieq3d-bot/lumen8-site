@@ -1,18 +1,17 @@
 ---
-title: "Tool: get_job"
+title: "get_job: check the status and result of a design job"
 description: "Check the status and result of an asynchronous Lumen8 utility design or optimisation job."
 product: lumen8
 lang: en
 section: api
 slug: tool-get-job
-status: review
-check_markers: 1
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 2
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
-# Tool: get_job
-
+# get_job: check the status and result of a design job
 Use `get_job` to check a design job started with `run_design`, `optimise_plant` or `run_batch`. It returns the job status and its result when the job has finished. You can also ask it to wait for completion instead of polling repeatedly.
 
 ## What it does
@@ -39,7 +38,7 @@ POST https://api.lumen8.ai/mcp
 **REST:**
 
 ```text
-GET /v1/jobs/{job_id}
+GET /v1/jobs/job_[A-Za-z0-9]+
 POST /v1/tools/get_job
 ```
 
@@ -56,10 +55,8 @@ Authorization: Bearer l8_live_…
 or:
 
 ```text
-X-API-Key: l8_live_…
+X-API-Key: your API key
 ```
-
-The tool requires the `design:read` scope.
 
 A job must belong to the organisation that owns the API key. Jobs and designs are visible to keys in the same organisation and not to other organisations.
 
@@ -67,7 +64,7 @@ A job must belong to the organisation that owns the API key. Jobs and designs ar
 
 | Name | In | Type | Required | Description |
 | --- | --- | --- | --- | --- |
-| `job_id` | Tool-call body; REST path segment | string | Yes | Identifier of the job to retrieve. |
+| `job_id` | Tool-call body; REST path segment | string | Yes | Identifier of the job to retrieve. The REST path requires the `job_` prefix. |
 | `wait_s` | Tool-call body; REST query string | number | No | Maximum time to block while waiting for the job, up to 55 seconds. |
 
 ## Request example
@@ -111,23 +108,23 @@ A job that is still running may return:
 ```json
 {
   "job_id": "job_…",
-  "status": "active",
+  "status": "[CHECK: what status value does the live job response use while it is running?]",
   "done": false,
   "failed_stage": null,
   "result": null
 }
 ```
 
-[CHECK: the complete response schema for `get_job` is not stated in the available reference material. The examples show only fields named in the available documentation.]
+The complete response schema for `get_job` is not stated. The available documentation identifies terminal `status` values, `done`, `failed_stage`, and `result.design_id` when present.
 
 ## Waiting efficiently
 
-Pass `wait_s` when you want the request to wait for the job to finish or for the wait period to end. This is the efficient way to poll and avoids repeated short requests. The maximum wait is 55 seconds.
+Pass `wait_s` when you want the request to wait for the job to finish or for the wait period to end. This is the efficient way to poll and avoids repeated short requests. [CHECK: what is the maximum wait for `get_job`?]
 
 ## Related
 
 - [Manage API jobs](../api/manage-api-jobs.md)
-- [Tool: run_design](../api/tool-run-design.md)
-- [Tool: optimise_plant](../api/tool-optimise-plant.md)
-- [Tool: list_jobs](../api/tool-list-jobs.md)
-- [Tool: cancel_job](../api/tool-cancel-job.md)
+- [run_design](../api/tool-run-design.md)
+- [optimise_plant](../api/tool-optimise-plant.md)
+- [list_jobs](../api/tool-list-jobs.md)
+- [cancel_job](../api/tool-cancel-job.md)

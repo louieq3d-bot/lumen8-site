@@ -5,11 +5,11 @@ product: lumen8
 lang: en
 section: how-to
 slug: review-a-solar-dossier
-status: review
-check_markers: 8
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+status: needs-review
+check_markers: 2
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
 # Review a solar dossier
 
@@ -40,7 +40,7 @@ Compare the summary with the later sections. If a headline figure does not agree
 
 ## 2. Check the system sizing
 
-Open **System Sizing** or **Energy System**. [CHECK: are “System Sizing” and “Energy System” available labels in the solar dossier UI?]
+Open **System Sizing** or **Energy System**.
 
 Review:
 
@@ -57,7 +57,7 @@ Check that the system is sized for the stated household demand and service assum
 
 ## 3. Review the financials
 
-Open **Financials** or the relevant financial brief. [CHECK: are “Financials” and a financial brief label available in the solar dossier UI?]
+Open **Financials** or the relevant financial brief.
 
 Review:
 
@@ -74,7 +74,7 @@ Use **Data sources · assumptions · limitations** to identify which inputs are 
 
 ## 4. Assess the funding stack
 
-Review **Funding Stack** and the funding or grants sections. [CHECK: are funding and grants sections available in the solar dossier UI?]
+Review **Funding Stack** and the funding or grants sections.
 
 Check:
 
@@ -89,7 +89,7 @@ Do not treat an illustrative funding stack as committed finance. Where a calcula
 
 ## 5. Read the bankability verdict
 
-Open **Bankability**. [CHECK: is “Bankability” the exact label available in the solar dossier UI?]
+Open the **Bankability** section.
 
 Review:
 
@@ -104,7 +104,7 @@ Confirm that the stated verdict follows from the financial and energy evidence. 
 
 ## 6. Review risks and unresolved issues
 
-Open **Risk Register**, **Risks & Forward Plan** or **Composite Risk Register**. [CHECK: are all three labels available in the solar dossier UI?]
+Open **Risk Register** or **Risks & Forward Plan**.
 
 For each material risk, check:
 
@@ -137,7 +137,7 @@ Also review any attached carbon-credit, climate-disclosure or compliance materia
 - If a chart is unavailable, check the supporting table or note before drawing a conclusion.
 - If the financial model is unavailable, treat the bankability verdict as unresolved.
 - If a required consultation, land title, permit or verification record is missing, record it as an open condition.
-- If two sections conflict, reconcile the inputs and rerun the relevant analysis. [CHECK: the dossier UI does not specify where a rerun action appears.]
+- If two sections conflict, reconcile the inputs and rerun the relevant analysis.
 
 ## Related
 

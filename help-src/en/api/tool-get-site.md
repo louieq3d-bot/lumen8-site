@@ -1,18 +1,17 @@
 ---
-title: "Tool: get_site"
+title: "get_site: get a site with its boundary GeoJSON"
 description: "Retrieve one owned utility site with its boundary GeoJSON and uploaded extra placemarks."
 product: lumen8
 lang: en
 section: api
 slug: tool-get-site
-status: review
+status: needs-review
 check_markers: 2
-source_commit: a7067f9b
-generated: 2026-11-28
-generator: MiniMax-M3 from code fact pack (review before publishing)
+source_commit: ade65a8f9
+generated: 2026-12-01
+generator: MiniMax-M3, [CHECK] points resolved against the production code (review before publishing)
 ---
-# Tool: get_site
-
+# get_site: get a site with its boundary GeoJSON
 The `get_site` operation returns one utility site, including its boundary GeoJSON and any extra placemarks—lines or points—from the uploaded file.
 
 ## Method and path
@@ -94,14 +93,14 @@ The response schema is not provided in full. The operation adds the site’s bou
 
 ## Errors
 
-The operation does not return the site if the identifier is missing, invalid, or the site is not owned by the organisation associated with the API key. [CHECK: The exact HTTP status and error code for these cases are not provided.]
+The operation does not return the site if the identifier is missing, invalid, or the site is not owned by the organisation associated with the API key. An unknown tool returns HTTP 404 with `UNKNOWN_TOOL`; requests without a valid API key return HTTP 401 with `UNAUTHORIZED`. [CHECK: The exact HTTP status and error code for a missing, invalid, or organisation-mismatched site identifier are not provided.]
 
 API errors include a `request_id`. Responses also include `X-Request-Id`, rate-limit headers, and `X-Lumen8-Engine`.
 
 ## Related
 
-- [Tool: list_sites](../api/tool-list-sites.md)
-- [Tool: create_site](../api/tool-create-site.md)
-- [Tool: update_site](../api/tool-update-site.md)
-- [Tool: delete_site](../api/tool-delete-site.md)
+- [list_sites](../api/tool-list-sites.md)
+- [create_site](../api/tool-create-site.md)
+- [update_site](../api/tool-update-site.md)
+- [delete_site](../api/tool-delete-site.md)
 - [Use the Lumen8 API](../api/use-the-api.md)
