@@ -1,0 +1,120 @@
+{
+ "title": "Energy Access Glossary | Lumen8",
+ "meta_description": "Clear definitions for 25 energy access and mini-grid terms. Compare planning, technology, finance and delivery options with consistent language.",
+ "h1": "Energy access glossary",
+ "answer_first": "An energy access glossary explains the terms used to plan and compare electricity services for communities without reliable grid access. This hub links 25 focused definitions covering mini-grids, service levels, tariffs, grid extension, finance, impact and feasibility studies.",
+ "sections": [
+  {
+   "h2": "How to use this energy access glossary",
+   "answer": "Use these definitions when comparing grid extension, standalone systems and mini-grids. Each entry gives a concise meaning and links to a focused explanation. Start with the required service and demand, then review technology, cost, finance and delivery risk before selecting an option.",
+   "body_md": "The glossary is a reference for project teams, developers, public authorities and financiers working on electricity access. It does not select a technology or approve a project. It gives you consistent language for framing the decision.\n\nA useful review follows this order:\n\n1. Define the required energy service and demand.\n2. Compare grid extension, a mini-grid and standalone systems.\n3. Check yield, losses, storage, tariffs and operating assumptions.\n4. Review funding requirements, risk and sensitivity.\n5. Plan field evidence, stakeholder work and the next study stage.\n\nFor a structured brief, see the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/). Lumen8 also offers [solar and mini-grid feasibility studies](/studies.html)."
+  },
+  {
+   "h2": "Energy access and service terms",
+   "answer": "Energy access terms describe the service, demand and impacts of supplying electricity to households and businesses. They cover service tiers, productive use, grid densification and least-cost electrification. These definitions help teams set scope before comparing mini-grids with other supply options.",
+   "body_md": "- **[3T region](/glossary/3t-region/)** — Indonesian shorthand for disadvantaged, frontier and outermost regions (daerah tertinggal, terdepan, terluar), often prioritised for electrification.\n- **[ARPU](/glossary/arpu-mini-grid/)** — Average revenue expected per electricity user or connection over a stated period.\n- **[Capacity factor](/glossary/capacity-factor/)** — Actual energy output compared with the maximum possible output over the same period.\n- **[Energy access tier](/glossary/energy-access-tier/)** — A service level used to describe the energy capability available to a household or business.\n- **[Grid densification](/glossary/grid-densification/)** — Reinforcement or extension of an electricity network to serve more demand or improve service.\n- **[Grid emission factor](/glossary/grid-emission-factor/)** — Emissions associated with electricity supplied by a grid, used as an emissions baseline.\n- **[Least-cost electrification](/glossary/least-cost-electrification/)** — Selection of the least-cost suitable electrification option for each settlement or area.\n- **[Multi-tier framework](/glossary/multi-tier-framework/)** — A way to classify electricity services by capability rather than a single connection threshold.\n- **[Onshore power supply](/glossary/onshore-power-supply/)** — Electricity supplied from shore to a vessel while it is berthed.\n- **[Productive use of energy](/glossary/productive-use-of-energy/)** — Energy used in production, commerce or services rather than only household consumption.\n- **[Solar home system](/glossary/solar-home-system/)** — A small standalone solar system, usually with storage, serving lighting or other limited loads."
+  },
+  {
+   "h2": "Mini-grid and power system terms",
+   "answer": "Mini-grid terms describe the assets, operating model and performance of a local electricity network. They cover microgrids, solar and storage, export limits, power supply and uncertainty ranges. Use them to compare system scope and read technical assumptions consistently.",
+   "body_md": "- **[CAPEX per connection](/glossary/capex-per-connection/)** — Capital cost divided by the number of connections served.\n- **[Export cap](/glossary/export-cap/)** — The maximum electricity that may be exported from a system or site.\n- **[Microgrid](/glossary/microgrid/)** — A local electrical network with generation and, where needed, controllable storage connected to a defined load area.\n- **[Mini-grid](/glossary/mini-grid/)** — A local electricity system that distributes power to homes, businesses or public services, often including generation and storage.\n- **[P50–P90](/glossary/p50-p90/)** — A range of probability-based outcomes used to express uncertainty in an estimate.\n- **[PLTMH](/glossary/pltmh/)** — Indonesian abbreviation for a micro-hydro power plant (pembangkit listrik tenaga mikro hidro).\n- **[PLTS](/glossary/plts/)** — Indonesian abbreviation for a solar power plant (pembangkit listrik tenaga surya), including village solar mini-grids.\n- **[RUPTL](/glossary/ruptl/)** — PLN's electricity supply business plan for Indonesia (rencana usaha penyediaan tenaga listrik), used for grid and programme planning."
+  },
+  {
+   "h2": "Finance, impact and delivery terms",
+   "answer": "Finance and impact terms turn a technical plan into a fundable programme. They cover LCOE, debt service, grants, subsidies and avoided emissions. These definitions clarify what a model includes and which assumptions still need evidence before a decision or financing review.",
+   "body_md": "- **[Avoided emissions](/glossary/avoided-emissions/)** — Emissions estimated not to occur because a cleaner service replaces a more emissions-intensive source.\n- **[DSCR](/glossary/dscr/)** — Debt service coverage ratio, a measure of cash available to meet scheduled debt payments.\n- **[LCOE](/glossary/lcoe/)** — Levelised cost of energy, expressed per unit of electricity delivered.\n- **[Minimum subsidy tender](/glossary/minimum-subsidy-tender/)** — A competitive funding process that awards support against defined delivery requirements.\n- **[Performance-based grant](/glossary/performance-based-grant/)** — Funding linked to verified results rather than activity alone.\n- **[Results-based financing](/glossary/results-based-financing/)** — Finance provided against agreed, measured outcomes."
+  },
+  {
+   "h2": "25 glossary terms at a glance",
+   "answer": "This DefinedTermSet lists 25 glossary pages with a one-line gloss and direct link. The terms cover energy access, mini-grid design, finance and project delivery, giving planners a consistent vocabulary when comparing electricity supply options and reviewing study assumptions.",
+   "body_md": "| Term | One-line gloss |\n|---|---|\n| [3T region](/glossary/3t-region/) | Indonesian shorthand for disadvantaged, frontier and outermost regions. |\n| [ARPU](/glossary/arpu-mini-grid/) | Average revenue expected per electricity user or connection. |\n| [Avoided emissions](/glossary/avoided-emissions/) | Emissions estimated not to occur because a cleaner source replaces another source. |\n| [Capacity factor](/glossary/capacity-factor/) | Actual output compared with the maximum possible output over a period. |\n| [CAPEX per connection](/glossary/capex-per-connection/) | Capital cost allocated across the number of connections served. |\n| [DSCR](/glossary/dscr/) | Cash available for scheduled debt payments relative to those payments. |\n| [Energy access tier](/glossary/energy-access-tier/) | A defined level of energy service available to a household or business. |\n| [Export cap](/glossary/export-cap/) | The maximum electricity that may be exported from a system or site. |\n| [Grid densification](/glossary/grid-densification/) | Network reinforcement or extension that increases capacity or service coverage. |\n| [Grid emission factor](/glossary/grid-emission-factor/) | The emissions associated with electricity supplied by a particular grid. |\n| [Least-cost electrification](/glossary/least-cost-electrification/) | The lowest-cost suitable electrification option for a place. |\n| [LCOE](/glossary/lcoe/) | The lifetime cost of energy divided by discounted energy delivered. |\n| [Microgrid](/glossary/microgrid/) | A local network serving a defined area, commonly with generation and storage. |\n| [Mini-grid](/glossary/mini-grid/) | A local electricity distribution system using generation, often with storage. |\n| [Minimum subsidy tender](/glossary/minimum-subsidy-tender/) | A competitive process for assigning support against delivery requirements. |\n| [Multi-tier framework](/glossary/multi-tier-framework/) | A classification of energy services by capability and affordability. |\n| [Onshore power supply](/glossary/onshore-power-supply/) | Electricity supplied to a vessel from an onshore installation while berthed. |\n| [P50–P90](/glossary/p50-p90/) | Probability-based estimate ranges used to describe uncertainty. |\n| [Performance-based grant](/glossary/performance-based-grant/) | Grant funding linked to verified project results. |\n| [PLTMH](/glossary/pltmh/) | Indonesian abbreviation for a micro-hydro power plant. |\n| [PLTS](/glossary/plts/) | Indonesian abbreviation for a solar power plant, including village solar mini-grids. |\n| [Productive use of energy](/glossary/productive-use-of-energy/) | Energy used for production, commerce or services. |\n| [Results-based financing](/glossary/results-based-financing/) | Finance linked to agreed and measured outcomes. |\n| [RUPTL](/glossary/ruptl/) | PLN's electricity supply business plan for Indonesia. |\n| [Solar home system](/glossary/solar-home-system/) | A small standalone solar system for limited household or small-business loads. |"
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is the difference between a microgrid and a mini-grid?",
+   "a": "Both terms describe local electricity networks, and the labels often overlap. In this glossary, a microgrid refers to the broader network concept, while a mini-grid commonly refers to a local system serving a defined community or site. Confirm the generation, storage, distribution and load boundary used in each study."
+  },
+  {
+   "q": "What is P50 in mini-grid planning?",
+   "a": "P50 is the median outcome of a modelled result: half of the modelled outcomes fall below it and half above it. P90 represents a more conservative outcome under the same model. The [P50–P90 definition](/glossary/p50-p90/) explains why studies report uncertainty as a range rather than one value."
+  },
+  {
+   "q": "How should a project team use this glossary?",
+   "a": "Use it to align service needs, technology, demand, tariffs, finance and risk before comparing options. For a site or programme, turn the definitions into a documented method, assumptions and data list. The [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/) shows how to structure that work."
+  },
+  {
+   "q": "Can Lumen8 prepare a mini-grid feasibility study?",
+   "a": "Yes. Lumen8 offers pre-feasibility screens, feasibility studies and programme plans for utility-scale solar and storage, mini-grids and rural electrification programmes. Each study names its data sources and assumptions. The [feasibility studies page](/studies.html) explains the available tiers."
+  },
+  {
+   "q": "What should a lender or investor check first in a mini-grid study?",
+   "a": "Check the demand evidence, energy model, losses, sizing logic, cost build-up, tariff assumptions, funding stack, sensitivity analysis and risk register. A planning study is not a detailed engineering design or an independent engineer’s report. The [least-cost electrification planning guide](/guides/least-cost-electrification-planning/) provides the option-selection context."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "How to use this energy access glossary"
+  },
+  {
+   "anchor": "solar and mini-grid feasibility studies",
+   "url": "/studies.html",
+   "where": "How to use this energy access glossary"
+  },
+  {
+   "anchor": "P50–P90 definition",
+   "url": "/glossary/p50-p90/",
+   "where": "What is P50 in mini-grid planning?"
+  },
+  {
+   "anchor": "least-cost electrification planning guide",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "What should a lender or investor check first in a mini-grid study?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The glossary hub lists 25 term pages with one-line glosses and links.",
+   "source": "pack"
+  },
+  {
+   "claim": "Energy access terms include multi-tier frameworks, productive use, grid densification and least-cost electrification.",
+   "source": "pack"
+  },
+  {
+   "claim": "Mini-grid terms include microgrids, solar and storage, export limits, power supply and P50–P90 uncertainty ranges.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 provides pre-feasibility screens, feasibility studies and programme plans for utility-scale solar and storage, mini-grids and rural electrification programmes.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every study names its data sources and assumptions and is governed by the terms of service and statement of work.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 results are planning and feasibility estimates, not a detailed engineering design or an independent engineer's report.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 offers fixed-price feasibility studies with a scoping call, statement of work, study, delivery and review process.",
+   "source": "pack"
+  },
+  {
+   "claim": "RUPTL 2025-2034 is PLN's plan; it sets the village-electrification ratio to 100 percent by 2029.",
+   "source": "pack (Desa energy map Methods/Limits)"
+  }
+ ],
+ "id": "l8-012",
+ "url": "/glossary/",
+ "lang": "en",
+ "type": "hub"
+}

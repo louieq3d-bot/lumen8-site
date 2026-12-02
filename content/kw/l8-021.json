@@ -1,0 +1,193 @@
+{
+ "title": "Solar Power for Telecom Towers | Lumen8",
+ "meta_description": "Screen telecom tower sites for solar and battery systems that replace diesel, with site fit, load, tariff, carbon and lead outputs.",
+ "h1": "Solar power for telecom towers",
+ "answer_first": "Lumen8 screens telecom tower sites for solar-plus-battery systems that can replace grid or diesel supply. Each site gets a fit score, modelled load, tariff context, solar assessment, diesel-displacement carbon model and lead information. The module is live. Its scores and site inputs are screening estimates, so shortlisted towers still need field verification and detailed study.",
+ "sections": [
+  {
+   "h2": "What Lumen8 screens for telecom towers",
+   "answer": "Lumen8 evaluates mapped tower sites as candidates for solar-plus-battery power. The screen covers modelled electricity demand, tariff class, grid quality, solar conditions and tenant information. A fit score from 0 to 100 sorts sites into grades A, B, C or D. The result helps programme teams focus field review on towers with the strongest screening case.",
+   "body_md": "Telecom operators, tower companies and infrastructure developers can open the Telco module and review tower sites on a map. Search, owner and fit-grade filters help narrow the list. Sites are ranked so teams can choose where field review is likely to be most useful before anyone travels.\n\nA selected tower opens a site intelligence panel with:\n\n- the anchor mobile operator and other tenants;\n- modelled site load in kilowatts and kilowatt-hours per month;\n- the PLN tariff class and modelled monthly power bill;\n- solar resource and the case for solar-plus-battery supply;\n- a diesel-displacement carbon model for the site;\n- lead clustering and lead status;\n- an exportable site file.\n\nThe fit score is a weighted sum of seven parts. It is a screening rank, not an engineering or investment verdict. Grade A is 75 or higher. Grade B is 55 to 74. Grade C is 35 to 54. Grade D is below 35.\n\nAcross the current data, tariff class and grid quality come from provincial priors rather than site records, so a site's grade mostly reflects those modelled inputs plus its tenant count."
+  },
+  {
+   "h2": "From tower screening to a diesel replacement case",
+   "answer": "Each tower starts with a modelled 24-hour load curve and tariff context. Lumen8 then brings the solar case, diesel-displacement carbon model and cluster information into the same review. The output helps operators and developers identify sites worth investigating. It does not treat a screening score as proof of technical or financial feasibility.",
+   "body_md": "A remote tower can rely on a diesel generator for part or all of its power. The Telco module identifies sites where a grid-connected, hybrid or standalone solar system deserves closer investigation.\n\nThe module uses a 24-hour load model rather than a single annual demand total. That distinction matters when assessing a battery. Daytime solar may serve part of the load, while the battery must cover the remaining hours. The dossier keeps load, tariff class, solar and carbon together so reviewers can test the operating logic against the same evidence.\n\nLead clustering adds a programme view. Sites can be grouped into bundles for pipeline review. The module also supports a qualified-lead board, tender feed and anomaly detection. These tools help identify candidate sites and check records before a tender or investment plan.\n\nThe intended users are:\n\n- mobile network operators building a diesel-replacement pipeline;\n- tower companies assessing clusters they own or manage;\n- solar developers looking for a screened pipeline of sites;\n- infrastructure funds and lenders reviewing commercial context before commissioning detailed work.\n\nFor the decision sequence behind grid extension, standalone supply and hybrid design, read the [telecom tower solar hybrid guide](/guides/telecom-tower-solar-hybrid/)."
+  },
+  {
+   "h2": "What the telecom tower module produces",
+   "answer": "The module produces a ranked site pipeline and a 14-tab dossier for each selected tower. The dossier covers tenancy, power, tariff, solar, finance screening, battery context, backhaul, lead status, news, provenance, evaluation and export. Portfolio tools support news, evaluation, anomaly detection, comparison and export.",
+   "body_md": "The opening screen gives programme teams a map, a ranked site list and filters. Select a tower to open its site intelligence panel, then choose **OPEN FULL DOSSIER (14 TABS)** for the full review.\n\nThe dossier supports four practical tasks:\n\n1. **Define the opportunity.** Review tenancy, operator relationships, load, tariff class and the site's solar profile.\n2. **Test the operating case.** Compare the current power arrangement with the case for solar-plus-battery supply and diesel displacement.\n3. **Build the pipeline.** Cluster sites, qualify leads, detect anomalies and prepare a tender feed.\n4. **Hand over the evidence.** Export the site file for technical, procurement or investment review.\n\nThe module also includes portfolio tools for news, evaluation, anomaly detection, comparison and export. These tools help teams maintain a pipeline after the first screen. They do not turn modelled inputs into field measurements.\n\nA tower proposal still needs current tariff confirmation, verified demand data, equipment quotations, site inspection and project-specific engineering. Lumen8's [feasibility study service](/studies.html) covers the step after screening."
+  },
+  {
+   "h2": "What is measured, modelled and limited",
+   "answer": "The tower registry combines clustered public cell records, mapped tower structures and a small number of open knowledge-base entries. Tariff class, grid quality, sunshine and load are filled by the data bake rather than observed at each site. Owner data mainly identifies the dominant mobile operator rather than the legal asset owner. Treat each fit grade as a screening result.",
+   "body_md": "The tower registry holds 34,371 tower sites (Lumen8 platform, November 2026), from a data bake dated 6 July 2026. Most sites are clustered from public cell records, the rest are mapped tower structures and a handful of open knowledge-base entries. The registry is useful for finding candidates, but its coverage and metadata need checking before an investment decision.\n\nThe limits matter when using the module:\n\n- **Tariff and grid quality are modelled.** The bake fills these fields from provincial priors. They do not confirm the bill or connection at each tower.\n- **Load is modelled.** It comes from tenant count and radio technology, not a meter.\n- **Ownership is incomplete.** The Owner field usually names the dominant mobile operator. It does not reliably establish the tower's legal owner.\n- **Some records need checking.** About 1,000 rows have no province, and many sit outside Indonesia.\n- **Several panels are placeholders.** Parts of the tariff, lead, battery and finance-screening views contain fixed text or placeholder content.\n- **Some controls do not produce results.** The cluster and sun controls do not draw. The grid control turns sites grey. The 5G filter returns no sites.\n- **The 3D Site Twin is not available in this build.** Its control opens an empty dossier.\n- **The tower detector is a demo.** It has no model installed and draws random demonstration boxes.\n- **The carbon-credit figure is unsafe to quote.** It is set a thousand times above its stated price.\n\nUse the map to find candidates. Use the dossier to see what is known and what is modelled. Then verify shortlisted sites and commission detailed study."
+  },
+  {
+   "h2": "How to move from screening to a study",
+   "answer": "Choose the next step based on the decision you need. Use the map and fit grade for the first screen, the dossier for commercial review, and a feasibility study for detailed sizing and finance. Field verification comes before procurement. Lumen8 also offers fixed-price studies with pre-feasibility screens, feasibility studies and programme plans.",
+   "body_md": "For a single tower, open the full dossier and review load, tariff, tenancy, solar potential, carbon and lead status. If the site matters but the data is weak, commission a site survey and metering exercise before design.\n\nFor a fleet, use clustering and anomaly detection to build a consistent pipeline. Group sites with a common owner or procurement route. Export the site files for technical advisers, lenders and EPC teams.\n\nFor investment or programme approval, move from screening to a feasibility study. Lumen8's study service includes:\n\n- **Pre-feasibility screen:** one site or one district. Typical time: 2 to 3 weeks.\n- **Feasibility study:** one site or a cluster. Typical time: 4 to 8 weeks.\n- **Programme plan:** a country, province or funding programme. Typical time: 6 to 12 weeks.\n\nPrice: **Fixed price per study, set in the statement of work after a scoping call. Billed by milestone.**\n\nThe process starts with a 30-minute scoping call. It then moves through the statement of work, the study, and delivery and review. Every study names its data sources and assumptions. Study results are planning and feasibility estimates. They are not a detailed engineering design or an independent engineer's report."
+  },
+  {
+   "h2": "Where solar, grid and hybrid fit",
+   "answer": "The right supply route depends on the tower's load, grid access and operating objective. Grid extension, a standalone solar system and a solar-battery hybrid each carry different cost, resilience and operating logic. The telecom tower solar hybrid guide sets out the decision sequence and the questions to test before detailed design.",
+   "body_md": "A diesel-heavy tower may look attractive on paper, but the operating case depends on site conditions. The guide covers the path from screening through to system design and procurement review.\n\nFor the wider platform, see [Lumen8 modules](/modules.html). For programme-scale village systems, see [rural electrification planning](/rural-electrification.html)."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "Can solar power replace diesel at telecom towers?",
+   "a": "Solar-plus-battery can be a suitable option at some towers, but the Lumen8 screen does not prove it is feasible. The module reviews modelled load, tariff class, grid quality, solar conditions and tenancy. A shortlisted site still needs verified demand, current energy prices, field inspection, system design and a project-specific financial model."
+  },
+  {
+   "q": "What does the telecom tower fit score mean?",
+   "a": "The fit score is a screening rank from 0 to 100 based on a weighted sum of seven parts. Grade A is 75 or higher, Grade B is 55 to 74, Grade C is 35 to 54 and Grade D is below 35. It helps teams prioritise field review. It is not a lender's opinion, engineering approval or site assessment."
+  },
+  {
+   "q": "Does Lumen8 use metered electricity data for telecom towers?",
+   "a": "No. Tower load is modelled from tenant count and radio technology. Tariff class and grid quality are also filled by the data bake rather than observed at each site. Treat them as screening inputs. Verify current bills, connection conditions and demand before procurement or investment decisions."
+  },
+  {
+   "q": "What does the full telecom tower dossier include?",
+   "a": "The 14-tab dossier covers tenancy, power, tariff, solar, finance screening, battery context, RF coverage, backhaul, lead status, news, provenance, evaluation and export. Some panels contain fixed text or placeholders in the current build, so reviewers should check the underlying data and not treat every displayed element as a final calculation."
+  },
+  {
+   "q": "Can Lumen8 group telecom sites into procurement clusters?",
+   "a": "Yes. The module supports lead clustering and a qualified-lead board. Portfolio tools also include anomaly detection and comparison. This helps organise a pipeline and prepare tender feeds. The current build also has display limitations, including cluster controls that do not draw, so reviewers should check the dossier and exported data."
+  },
+  {
+   "q": "How do I move from tower screening to a feasibility study?",
+   "a": "Use the Telco module to identify and rank candidates, then review each full dossier. Request a feasibility study for the shortlisted site or cluster. Lumen8's study process starts with a 30-minute scoping call and a statement of work that fixes the scope, deliverables, dates, milestones and fixed price."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "telecom tower solar hybrid guide",
+   "url": "/guides/telecom-tower-solar-hybrid/",
+   "where": "From tower screening to a diesel replacement case"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "What the telecom tower module produces"
+  },
+  {
+   "anchor": "Lumen8 modules",
+   "url": "/modules.html",
+   "where": "Where solar, grid and hybrid fit"
+  },
+  {
+   "anchor": "rural electrification planning",
+   "url": "/rural-electrification.html",
+   "where": "Where solar, grid and hybrid fit"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 screens telecom tower sites for solar-plus-battery power and ranks their fit.",
+   "source": "pack"
+  },
+  {
+   "claim": "The fit score runs from 0 to 100 and uses a weighted sum of seven parts.",
+   "source": "pack"
+  },
+  {
+   "claim": "Fit grades are A, B, C and D.",
+   "source": "pack"
+  },
+  {
+   "claim": "Grade A is 75 or higher, Grade B is 55 to 74, Grade C is 35 to 54 and Grade D is below 35.",
+   "source": "pack"
+  },
+  {
+   "claim": "The module includes a 24-hour load model, tariff context, solar assessment and diesel-displacement carbon model.",
+   "source": "pack"
+  },
+  {
+   "claim": "The module includes lead clustering, a qualified-lead board, tender feed and anomaly detection.",
+   "source": "pack"
+  },
+  {
+   "claim": "A full site dossier has 14 tabs.",
+   "source": "pack"
+  },
+  {
+   "claim": "The dossier includes tenancy, power, tariff, solar, bankability, BESS, RF coverage, backhaul, lead, news, provenance, evaluation and export.",
+   "source": "pack"
+  },
+  {
+   "claim": "The tower registry contains 34,371 sites from data baked on 6 July 2026.",
+   "source": "pack"
+  },
+  {
+   "claim": "The registry uses OpenCellID, OpenStreetMap and Wikidata.",
+   "source": "pack"
+  },
+  {
+   "claim": "Tariff class, grid quality, sunshine and load are modelled or filled by the bake.",
+   "source": "pack"
+  },
+  {
+   "claim": "Owner data mainly identifies the dominant mobile operator rather than the tower owner.",
+   "source": "pack"
+  },
+  {
+   "claim": "About 1,000 tower rows have no province, and many lie outside Indonesia.",
+   "source": "pack"
+  },
+  {
+   "claim": "Several dossier panels contain fixed text or placeholder content.",
+   "source": "pack"
+  },
+  {
+   "claim": "The cluster and sun controls do not draw, the grid control turns sites grey, and the 5G filter returns no sites.",
+   "source": "pack"
+  },
+  {
+   "claim": "The 3D Site Twin control opens an empty dossier in this build.",
+   "source": "pack"
+  },
+  {
+   "claim": "The tower detector has no model installed and draws random demo boxes.",
+   "source": "pack"
+  },
+  {
+   "claim": "The carbon-credit revenue figure is set a thousand times above its stated price and must not be quoted.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 offers pre-feasibility screens, feasibility studies and programme plans.",
+   "source": "pack"
+  },
+  {
+   "claim": "Typical study times are 2 to 3 weeks, 4 to 8 weeks and 6 to 12 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study price is fixed per study, set in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The study process includes a 30-minute scoping call, statement of work, study, and delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 results are planning and feasibility estimates rather than detailed engineering design or an independent engineer's report.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Telco module is live.",
+   "source": "pack"
+  }
+ ],
+ "id": "l8-021",
+ "url": "/telecom.html",
+ "lang": "en",
+ "type": "money"
+}

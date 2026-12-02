@@ -1,0 +1,142 @@
+{
+ "title": "Solar Farm Site Selection Criteria | Lumen8",
+ "meta_description": "Screen solar farm sites using irradiance, land, slope, grid distance, constraints and access before detailed feasibility work.",
+ "h1": "Solar Farm Site Selection Criteria",
+ "answer_first": "Solar farm site selection criteria should test irradiance, usable land, slope, grid distance, project constraints and access. Lumen8’s utility-scale studio applies these checks from the site boundary through resource, terrain, layout, electrical design, yield, storage, cost, finance and documents. The result is planning-grade, not a detailed engineering design.",
+ "sections": [
+  {
+   "h2": "What are the main solar farm site selection criteria?",
+   "answer": "The main criteria are irradiance, usable land, slope, grid distance, project constraints and access. Review resource quality and consistency alongside the boundary, exclusions, setbacks, terrain and construction routes. Lumen8 records the screening inputs and unresolved warnings so technical, finance and investment teams can review the same evidence.",
+   "body_md": "Use this checklist during utility-scale solar site screening:\n\n| Criterion | Screening question | Evidence to retain |\n|---|---|---|\n| Irradiance | Is the solar resource strong and consistent enough to justify further work? | Resource source, period and assumptions |\n| Land | Can the boundary hold the plant, roads, substations and construction areas? | Boundary, exclusions, setbacks and tenure issues |\n| Slope | How do elevation, slope and aspect affect layout, earthworks and access? | Terrain source and any stated fallback |\n| Grid distance | Where is the credible connection point, and what connection distance applies? | Map, connection assumption and export limit |\n| Constraints | Which environmental, social, planning, land or construction issues may affect the site? | Named requirement, owner and open issue |\n| Access | Can construction equipment, cables and maintenance teams reach and serve the site? | Route evidence, seasonal limits and assumptions |\n\nThe order of these checks can change with the project. A resource-rich site may still be weak if it lacks buildable land, access or a feasible grid connection. A less attractive resource may merit further review when the site has better land and delivery conditions.\n\nLumen8’s [utility-scale solar and storage studio](/utility-scale.html) can record exclusion zones, setbacks and access from a boundary. It then uses terrain, resource, layout and electrical inputs to develop the concept. The result remains a planning product unless qualified engineers complete and approve the required detailed design."
+  },
+  {
+   "h2": "How do you screen a utility-scale solar site?",
+   "answer": "Screen a utility-scale solar site in stages. Start with the boundary, resource, terrain, exclusions, setbacks and access. Compare viable layouts and electrical options. Then test hourly yield, storage needs, cost and finance against explicit assumptions. Lumen8 records each pipeline stage and flags gaps so the shortlist can be reviewed before detailed design or financing work.",
+   "body_md": "A practical screen has four layers.\n\n### 1. Define the land\n\nProvide a KML, GeoJSON or shapefile, or draw the boundary in the studio. Record:\n\n- no-build areas and exclusion zones;\n- setbacks required by the stated grid code or design assumption;\n- access points and internal roads;\n- the intended capacity or layout constraint;\n- grid code, jurisdiction and currency.\n\n### 2. Test resource and terrain\n\nThe Lumen8 utility-scale design pipeline uses irradiance and meteorology from a forty-year reanalysis, with the clock stated explicitly. Elevation, slope and aspect drive earthworks and row spacing. If the terrain model cannot support a detailed result, Lumen8 reports a flat-ground fallback rather than presenting it as measured terrain.\n\n### 3. Develop the plant concept\n\nLumen8 places module tables, inverter stations, internal roads and perimeter fencing within the boundary. It then develops a single-line diagram, cable schedule, protection coordination and earthing study. Storage dispatch is simulated against the stated export cap and tariff shape rather than assumed.\n\n### 4. Test cost and finance\n\nThe final screening pass includes an itemised bill of materials, levelised cost, net present value and returns. An indicative tariff must not be presented as a negotiated price. Review [solar feasibility study planning](/guides/solar-feasibility-study/) before treating screening outputs as investment decisions."
+  },
+  {
+   "h2": "How much irradiance does a solar farm need?",
+   "answer": "There is no single irradiance threshold that makes a solar farm suitable. Resource quality must be considered with land, slope, grid distance, constraints and access. Lumen8 reports the solar resource used in each run and explains the hourly loss chain, but its results remain planning estimates. A lender or independent engineer may require a separate resource study and site-specific validation.",
+   "body_md": "Solar farm screening should not stop at annual irradiance. Review the hourly profile, seasonality, temperature, and the assumptions used to convert resource into plant output. Compare those inputs with layout, losses and export limits.\n\nLumen8’s utility-scale studio reports hourly yield with losses bridged from gross to net. It also reports probabilistic yield at P50 through P99 where the current run supports those outputs. The data behind each result should remain visible in the review file.\n\nIf you compare the site with an independent solar resource dataset, record the publisher, version and year beside every figure you take from it.\n\nThe aim of screening is to identify credible candidates for further work. It is not to replace on-site measurement, detailed yield modelling, grid studies or engineering review."
+  },
+  {
+   "h2": "How should land, slope and access be checked?",
+   "answer": "Check whether the boundary can hold the plant, its roads, substations and construction areas. Review elevation, slope and aspect because they influence layout and earthworks. Confirm how crews, equipment and maintenance teams will reach the site. Lumen8 records exclusion zones, setbacks and access, then reports any flat-ground fallback instead of hiding a terrain data gap.",
+   "body_md": "### Land\n\nA large boundary is not automatically a usable site. Map exclusion zones, setbacks, access roads and the area required for module tables, inverter stations, internal roads, fencing and substations. Record unresolved land or tenure issues outside the spatial model so they remain visible to reviewers.\n\n### Slope\n\nSlope affects row spacing, layout, access and earthworks. Lumen8 uses elevation, slope and aspect in its terrain stage. Where detailed terrain is unavailable, the output must be labelled with the fallback.\n\n### Access\n\nAccess is both a delivery issue and an operating issue. Record the route for construction, cable and transformer movements, and the ongoing maintenance approach. The studio solves access from supplied inputs, but the project team must confirm the real-world route and its constraints.\n\nFor a structured method, compare this screening pass with the [utility-scale design workflow](/utility-scale.html). That workflow develops the boundary into layout, electrical, yield, cost, finance and document outputs for review."
+  },
+  {
+   "h2": "What grid and project constraints should be checked?",
+   "answer": "Check the nearest credible connection point, export limit, grid-code requirements and the status of required studies. Also screen environmental, social, planning, land and construction constraints before the site enters a shortlist. Lumen8 states grid code and currency explicitly, simulates storage dispatch against the export cap, and lists uncleared warnings in its review output.",
+   "body_md": "Grid screening should distinguish what is known from what still needs confirmation.\n\n| Criterion | Screening question | Evidence to retain |\n|---|---|---|\n| Grid distance | What connection point is available, and how far is it from the proposed point of connection? | Map and stated assumption |\n| Export limit | What operating limit must the design respect? | Source, date and status |\n| Grid code | Which jurisdiction and code apply? | Named code and jurisdiction |\n| Storage | Does the export cap and tariff shape support the proposed dispatch? | Dispatch assumptions and warnings |\n| Land | Are tenure, boundaries and rights confirmed? | Source and unresolved issues |\n| Environment and social | Which surveys, consultations or restrictions may affect the site? | Named requirement and owner |\n| Construction | Are routes, seasonal limits and local restrictions recorded? | Route evidence and assumptions |\n\nLumen8 states that grid-code limits are verified against primary text only for Indonesia and that seven other profiles are approximations in the underlying product documentation. Any site-specific conclusion therefore needs review against the applicable primary source. Do not describe a screened site as approved for construction or investment without that review.\n\nThis screen concerns a utility-scale plant connection. For community energy access decisions, use the [least-cost electrification planning guide](/guides/least-cost-electrification-planning/) only when the question concerns village electrification rather than the solar plant."
+  },
+  {
+   "h2": "What should a solar farm site shortlist contain?",
+   "answer": "A useful shortlist records each site’s boundary, resource basis, land constraints, slope, access, grid context, excluded areas and unresolved warnings. It should also preserve comparable design, cost and finance outputs from the same assumptions. Lumen8 keeps the inputs and outputs in one dossier so technical, finance and investment teams can review the same evidence.",
+   "body_md": "For every shortlisted site, include:\n\n1. Boundary file and excluded areas.\n2. Resource source, period and stated assumptions.\n3. Terrain source and any fallback used.\n4. Proposed layout and electrical concept.\n5. Hourly energy result and loss chain.\n6. Itemised cost basis and regional cost assumptions.\n7. Finance inputs, including any indicative tariff.\n8. Grid assumptions, export constraints and uncleared warnings.\n9. Access route and delivery constraints.\n10. Environmental, social, land and planning items still open.\n\nKeep screening and final investment review separate. A shortlisted site is a candidate for the next study. It is not a financeable commitment.\n\nLumen8 can provide a fixed-price [feasibility study](/studies.html) with a statement of work, milestone schedule, named data sources and assumptions. The study can include design, yield, storage, cost, finance, risks and data files. Those outputs are planning and feasibility estimates, not a detailed engineering design or an independent engineer’s report."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What are the six key solar farm site selection criteria?",
+   "a": "The six core criteria are irradiance, usable land, slope, grid distance, project constraints and access. Review each during early screening. A strong solar resource does not overcome a site that lacks buildable land, a plausible connection, manageable terrain or a practical construction route. Keep unresolved assumptions visible in the shortlist."
+  },
+  {
+   "q": "How do you choose the best site for a utility-scale solar project?",
+   "a": "Compare viable candidates under the same assumptions. Test the boundary, resource, terrain, exclusions, access, layout, yield, grid constraints, cost and finance. Lumen8 records the pipeline stages and their assumptions. The resulting rank is a screening decision that still needs technical, legal and financial review."
+  },
+  {
+   "q": "Is a high irradiance value enough to approve a solar farm site?",
+   "a": "No. Irradiance is one screening input. Land, slope, grid distance, constraints and access can prevent a well-lit site from becoming a workable project. Detailed yield modelling, grid studies, land review and engineering work may still be required. Treat Lumen8 output as planning-grade until those reviews are complete."
+  },
+  {
+   "q": "Does Lumen8 provide an engineering-ready solar farm design?",
+   "a": "Lumen8 provides a reviewable utility-scale design and engineering pack, including layout, electrical concept, yield, storage, cost, finance and exportable files. It remains planning-grade and is not a detailed engineering design or an independent engineer’s report. The project still needs appropriate professional and regulatory reviews before construction."
+  },
+  {
+   "q": "What should happen after a site passes initial screening?",
+   "a": "Develop the site through a structured feasibility study. Review the boundary, resource, layout, electrical design, hourly yield, storage, CAPEX, OPEX, finance and risk assumptions. Compare alternative designs, clear warnings and document missing inputs. Lumen8 can quote a fixed price after a scoping call and bill the work by milestone."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "utility-scale solar and storage studio",
+   "url": "/utility-scale.html",
+   "where": "What are the main solar farm site selection criteria?"
+  },
+  {
+   "anchor": "solar feasibility study planning",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "How do you screen a utility-scale solar site?"
+  },
+  {
+   "anchor": "utility-scale design workflow",
+   "url": "/utility-scale.html",
+   "where": "How should land, slope and access be checked?"
+  },
+  {
+   "anchor": "least-cost electrification planning guide",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "What grid and project constraints should be checked?"
+  },
+  {
+   "anchor": "feasibility study",
+   "url": "/studies.html",
+   "where": "What should a solar farm site shortlist contain?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8's utility-scale studio runs ten pipeline stages: Site, Resource, Terrain, Layout, Electrical, Yield, Storage, Cost, Finance and Docs.",
+   "source": "pack"
+  },
+  {
+   "claim": "The utility-scale studio reports a fourteen-tab engineering pack and exports layouts, single-line diagrams and schedules as DXF and civil surfaces as LandXML.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 uses irradiance and meteorology from a forty-year reanalysis and states the clock explicitly.",
+   "source": "pack"
+  },
+  {
+   "claim": "Elevation, slope and aspect drive earthworks and row spacing, while a flat-ground fallback is reported rather than silently assumed.",
+   "source": "pack"
+  },
+  {
+   "claim": "The studio solves exclusion zones, setbacks and access from the supplied site boundary.",
+   "source": "pack"
+  },
+  {
+   "claim": "Storage dispatch is simulated against the export cap and tariff shape rather than assumed.",
+   "source": "pack"
+  },
+  {
+   "claim": "Interactive, Standard and Bankable are the three fidelity modes; Bankable records assumptions and lists uncleared warnings.",
+   "source": "pack"
+  },
+  {
+   "claim": "The utility-scale studio states that grid-code limits are verified against primary text only for Indonesia and that seven other profiles are approximations.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 feasibility studies are planning and feasibility estimates, not a detailed engineering design or an independent engineer's report.",
+   "source": "pack"
+  },
+  {
+   "claim": "Feasibility study pricing is fixed per study, set in the statement of work after a scoping call, and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Lumen8 feasibility-study process uses a scoping call, statement of work, study, and delivery and review.",
+   "source": "pack"
+  }
+ ],
+ "id": "l8-016",
+ "url": "/guides/solar-farm-site-selection/",
+ "lang": "en",
+ "type": "guide"
+}

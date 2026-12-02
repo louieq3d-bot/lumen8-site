@@ -1,0 +1,113 @@
+{
+ "title": "Grid Emission Factor Indonesia: Sourced Table | Lumen8",
+ "meta_description": "Indonesia's grid emission factor from the IFI default dataset, with Southeast Asian and African comparisons, the method behind it and the caveats.",
+ "h1": "Grid emission factor Indonesia: sourced factors, method and caveats",
+ "answer_first": "There is no single Indonesian grid emission factor: the value depends on the year, grid boundary and method. The IFI default dataset (version 2.0, July 2019) gives Indonesia a combined-margin factor of 637 gCO2/kWh for firm generation and 677 gCO2/kWh for intermittent sources such as solar and wind.",
+ "sections": [
+  {
+   "h2": "Why one Indonesian grid emission factor is not enough",
+   "answer": "Indonesia’s grid emission factor is not one national constant. It can vary by publication year, grid boundary and calculation method. A reproducible avoided-emissions result must identify all three and show the publisher’s source. Without that information, two calculations can use different factors and reach different totals.",
+   "body_md": "A grid emission factor converts electricity consumption into an emissions estimate. Its unit, scope and method determine what the result means. Before using one, record:\n\n- **Publisher and publication year.** This identifies the source and the information vintage.\n- **Grid boundary.** Name the national system, an island grid, another regional system or a separated grid.\n- **Calculation basis.** State whether it is an average, marginal or another derived factor.\n- **CO2e boundary.** State whether the factor covers power generation only or also upstream fuel-cycle emissions.\n- **Data year.** Record the generation or consumption year represented by the factor, where stated by the publisher.\n\nThese checks make the result reproducible. They also prevent a factor for one grid or period from being applied without explanation to another.\n\nFor the wider method, see [how to calculate avoided emissions](/guides/avoided-emissions-calculation/). To connect the carbon result with project economics, see [the carbon impact page](/carbon-impact.html)."
+  },
+  {
+   "h2": "The method behind the table",
+   "answer": "Every value in the table is copied unchanged from one published dataset: the IFI Dataset of Default Grid Factors, version 2.0, dated July 2019, published on the UNFCCC website. Its factors are combined margins of an operating margin and a build margin, in grams of CO2 per kWh. Nothing is averaged, converted or rolled forward.",
+   "body_md": "The international financial institutions' technical working group on GHG accounting (IFI TWG) keeps a common dataset of default grid emission factors that its members use as the default basis of their GHG accounting ([IFI dataset v2.0, 2019](https://unfccc.int/sites/default/files/resource/Harmonized_Grid_Emission_factor_data_set.pdf)).\n\nHow the factors are built, according to the working group's method note ([IFI TWG, version 01.1, January 2022](https://unfccc.int/sites/default/files/resource/IFITWG_Methodological_approach_to_common_dataset.pdf)):\n\n1. **Combined margin.** Each factor combines an **operating margin** (the existing power plants whose output a project would reduce) and a **build margin** (the future plants whose construction a project could affect).\n2. **Two columns.** The dataset gives one factor for firm energy (for example hydro, geothermal and energy efficiency) and one for intermittent energy (for example solar and wind), because the two weight the margins differently.\n3. **National boundary.** The factors apply to electricity generation in a country and do not consider interconnections with neighbouring countries.\n4. **Unit and scope.** Grams of CO2 per kWh. The dataset is CO2 only, not CO2e.\n\nHow this page uses them:\n\n1. Values are copied exactly as published, with the dataset version and date.\n2. No value is converted, averaged or carried to a later year.\n3. Where a newer official factor exists for the project's grid, it takes precedence, and the table says which factor a study used.\n\nLumen8 studies name their data sources and assumptions. The platform's carbon ledger records avoided emissions against the diesel or grid baseline being replaced and includes embodied emissions in the same site-level dossier. These are planning and feasibility estimates, not an independent engineer's report."
+  },
+  {
+   "h2": "Sourced grid emission factors: Indonesia and comparison countries",
+   "answer": "Indonesia's default factor is 637 gCO2/kWh for firm generation and 677 gCO2/kWh for intermittent solar and wind, from the IFI dataset version 2.0 (July 2019). The table adds comparison countries from the same dataset so values share one method and one vintage. Each is a national combined margin, not an island or regional factor.",
+   "body_md": "| Country (national grid) | Firm energy, gCO2/kWh | Intermittent energy (solar, wind), gCO2/kWh | Basis | Source |\n|---|---:|---:|---|---|\n| Indonesia | 637 | 677 | Combined margin | IFI dataset v2.0, July 2019 |\n| Malaysia | 470 | 551 | Combined margin | IFI dataset v2.0, July 2019 |\n| Philippines | 489 | 543 | Combined margin | IFI dataset v2.0, July 2019 |\n| Thailand | 390 | 428 | Combined margin | IFI dataset v2.0, July 2019 |\n| Timor-Leste | 630 | 732 | Combined margin | IFI dataset v2.0, July 2019 |\n| Vietnam | 356 | 385 | Combined margin | IFI dataset v2.0, July 2019 |\n| Kenya | 317 | 478 | Combined margin | IFI dataset v2.0, July 2019 |\n| Nigeria | 395 | 477 | Combined margin | IFI dataset v2.0, July 2019 |\n\nSource: [The IFI Dataset of Default Grid Factors, v2.0 (July 2019)](https://unfccc.int/sites/default/files/resource/Harmonized_Grid_Emission_factor_data_set.pdf).\n\n**How to read the table.** Use the intermittent column for a solar or wind project and the firm column for hydro, geothermal or energy efficiency, as the dataset labels them. These are national factors from a 2019 dataset. Indonesia's islands run largely separate grids, so a national factor may not represent an island system, and grid mix has changed since 2019: in 2024 Indonesia still relied on fossil fuels for 82% of its electricity ([Ember, 2024](https://ember-energy.org/countries-and-regions/indonesia/)). State the dataset and its date beside every result. These distinctions are analytical safeguards, not compliance claims."
+  },
+  {
+   "h2": "Caveats that can change the result",
+   "answer": "The year, grid boundary, calculation method and CO2e scope can each change the result. Imported electricity and later grid development may also affect how a factor applies. State every choice beside the calculation. Do not present a grid emission factor as a certification, approval or registry determination.",
+   "body_md": "**1. Keep the data year with the factor.** A factor tied to an earlier generation or consumption period should not be presented as current without explanation. The study should identify the project period and the factor period.\n\n**2. Match the grid boundary.** A national factor may not represent an island grid, a separated system or a specific operator area. Use a regional factor when one is available and verified.\n\n**3. State the method.** Average and marginal factors answer different questions. The calculation must say whether the project changes total electricity consumption, dispatch or both.\n\n**4. State the CO2e boundary.** Generation-only and full fuel-cycle figures cover different emissions. Keep the publisher’s scope rather than treating the figures as interchangeable.\n\n**5. Record imports and system changes.** Later changes to generation capacity may affect the baseline. The IFI factors do not consider interconnections with neighbouring countries, so imported electricity is outside their boundary.\n\n**6. Keep the claim within scope.** A grid emission factor is an accounting input. It does not certify a project, approve a methodology or determine eligibility for a registry.\n\nFor the project-side method, see [the solar feasibility study guide](/guides/solar-feasibility-study/)."
+  },
+  {
+   "h2": "How to use a grid factor in an avoided-emissions calculation",
+   "answer": "Use the factor once at the stated boundary and keep the audit trail. Multiply avoided grid electricity in kWh by the factor, convert to tonnes, and show the factor, dataset, year, geography and method beside the result. For example, 1 GWh of solar output at 677 gCO2/kWh is 677 tCO2 a year.",
+   "body_md": "1. State avoided grid consumption in kWh for each relevant period.\n2. Select a factor that matches the project geography, period and calculation method.\n3. Record the publisher, publication year, data year, unit, CO2e boundary and source URL.\n4. Calculate the emissions result without rounding away material differences.\n5. Report gross and attributed figures separately when the calculation makes that distinction.\n6. Check the result against the project’s energy balance and state any residual uncertainty.\n\n**Lumen8 approach.** The platform’s carbon layer produces avoided emissions per site against the diesel or grid baseline that the asset replaces. It also tracks embodied emissions by component and the year when the two cross. Every figure stays linked to its stated source.\n\nThe full calculation sequence is in [how to calculate avoided emissions](/guides/avoided-emissions-calculation/)."
+  },
+  {
+   "h2": "Where to check for newer or local factors",
+   "answer": "The IFI dataset is a 2019 national default. For a project in a specific Indonesian system, check whether the Ministry of Energy and Mineral Resources (ESDM) has published a factor for that interconnected system, and use datasets such as Ember for the current generation mix. Open the original source and record its URL before using any figure.",
+   "body_md": "The checking list is:\n\n- **IFI Dataset of Default Grid Factors:** the harmonised default used by international financial institutions; check whether a version newer than 2.0 (July 2019) has been published.\n- **Ministry of Energy and Mineral Resources (ESDM), Directorate General of Electricity:** national guidance on electricity-sector greenhouse gas accounting and any published factor for the interconnected system that the project feeds.\n- **PLN:** electricity supply, sales and system statistics for the system concerned.\n- **International Energy Agency:** national electricity and emissions statistics, under its own licence terms.\n- **Ember:** open electricity generation and emissions data by country and year.\n\nEach factor used in a study must identify its own publisher, year and URL. Where a national figure and a system-level figure differ, show both and say which one the calculation used.\n\nFor rural electrification projects that require village screening, see [rural electrification planning](/rural-electrification.html). For the cost and impact side of the analysis, use [the carbon impact page](/carbon-impact.html)."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is the grid emission factor for Indonesia?",
+   "a": "The IFI default dataset (version 2.0, July 2019) gives Indonesia a national combined-margin factor of 637 gCO2/kWh for firm generation and 677 gCO2/kWh for intermittent solar and wind. It is a 2019 national default, so check for a newer or system-level factor and state the source beside the result."
+  },
+  {
+   "q": "Which Indonesian grid emission factor should I use for an avoided-emissions claim?",
+   "a": "Choose the factor whose grid boundary, data year and method match the calculation: for solar or wind, the IFI intermittent column, unless a newer official factor for the project's grid exists. State the publisher and full source beside the result. Do not use another country's factor for an Indonesian project."
+  },
+  {
+   "q": "Does an Indonesian grid emission factor include upstream fuel-cycle emissions?",
+   "a": "Not in the IFI dataset: its factors are grams of CO2 per kWh, built from power-plant combustion, so upstream fuel-cycle emissions and other greenhouse gases are outside it. If a study needs a full fuel-cycle or CO2e figure, it must use a source that states that scope and keep the two apart."
+  },
+  {
+   "q": "Why does my avoided-emissions result differ from another study?",
+   "a": "Check the factor, year, grid boundary, method and CO2e scope first. Studies may also define avoided electricity or attributed emissions differently. Put these fields side by side before changing the calculation. A different result does not automatically mean either study is wrong."
+  },
+  {
+   "q": "Can a grid emission factor certify a project?",
+   "a": "No. It is an input to an emissions calculation. It does not certify a project, approve a methodology or establish registry eligibility. A lender may also appoint an independent engineer to review the project before financial close."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "how to calculate avoided emissions",
+   "url": "/guides/avoided-emissions-calculation/",
+   "where": "Why one Indonesian grid emission factor is not enough"
+  },
+  {
+   "anchor": "the carbon impact page",
+   "url": "/carbon-impact.html",
+   "where": "Why one Indonesian grid emission factor is not enough"
+  },
+  {
+   "anchor": "the solar feasibility study guide",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "Caveats that can change the result"
+  },
+  {
+   "anchor": "rural electrification planning",
+   "url": "/rural-electrification.html",
+   "where": "Where to verify the primary sources"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 carbon accounting records avoided emissions against the diesel or grid baseline being replaced, tracks embodied emissions by component and reports the year when the two cross.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 studies name their data sources and assumptions and are planning and feasibility estimates rather than an independent engineer's report.",
+   "source": "pack"
+  },
+  {
+   "claim": "IFI Dataset of Default Grid Factors v2.0 (July 2019): combined margin gCO2/kWh, firm / intermittent: Indonesia 637/677, Malaysia 470/551, Philippines 489/543, Thailand 390/428, Timor-Leste 630/732, Vietnam 356/385, Kenya 317/478, Nigeria 395/477.",
+   "source": "https://unfccc.int/sites/default/files/resource/Harmonized_Grid_Emission_factor_data_set.pdf (IFI TWG, 2019)"
+  },
+  {
+   "claim": "The IFI default factors are combined margins of an operating margin and a build margin and do not consider interconnections with neighbouring countries.",
+   "source": "https://unfccc.int/sites/default/files/resource/IFITWG_Methodological_approach_to_common_dataset.pdf (IFI TWG AHG-001 v01.1, January 2022)"
+  },
+  {
+   "claim": "In 2024 Indonesia relied on fossil fuels for 82% of its electricity.",
+   "source": "https://ember-energy.org/countries-and-regions/indonesia/ (Ember, 2024 data)"
+  }
+ ],
+ "id": "l8-019",
+ "url": "/data/grid-emission-factors/",
+ "lang": "en",
+ "type": "data-study"
+}

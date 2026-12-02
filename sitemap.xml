@@ -48,9 +48,11 @@
   <url><loc>https://lumen8.ai/help/troubleshooting/troubleshoot-missing-or-stale-data.html</loc><lastmod>2026-11-28</lastmod></url>
   <!-- help:end -->
   <!-- site_pages:begin -->
+  <url><loc>https://lumen8.ai/carbon-impact.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://lumen8.ai/compare/electrification-planning-tools/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://lumen8.ai/compare/homer-pro-alternative/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://lumen8.ai/compare/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/data/grid-emission-factors/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://lumen8.ai/data/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://lumen8.ai/data/indonesia-unelectrified-villages/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://lumen8.ai/glossary/3t-region/</loc><lastmod>2026-12-02</lastmod></url>
@@ -80,6 +82,7 @@
   <url><loc>https://lumen8.ai/guides/grid-extension-vs-mini-grid/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://lumen8.ai/guides/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://lumen8.ai/guides/least-cost-electrification-planning/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/guides/micro-hydro-site-assessment/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://lumen8.ai/guides/mini-grid-demand-assessment/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://lumen8.ai/guides/mini-grid-feasibility-study/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://lumen8.ai/guides/mini-grid-feasibility-study/terms-of-reference/</loc><lastmod>2026-12-02</lastmod></url>
@@ -88,6 +91,13 @@
   <url><loc>https://lumen8.ai/guides/mini-grid-sizing/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://lumen8.ai/guides/mini-grid-tariffs/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://lumen8.ai/guides/productive-use-of-energy/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/guides/solar-battery-sizing-export-cap/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/guides/solar-farm-site-selection/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/guides/solar-feasibility-study/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/insights/dares-nigeria/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/insights/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/insights/mission-300/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/mini-grids.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://lumen8.ai/modules/agriculture.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://lumen8.ai/modules/aqua.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://lumen8.ai/modules/geothermal.html</loc><lastmod>2026-12-02</lastmod></url>

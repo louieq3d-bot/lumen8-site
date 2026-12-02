@@ -1,0 +1,129 @@
+{
+ "title": "Battery Sizing for Solar Export Limits | Lumen8",
+ "meta_description": "Size a solar plant battery around an export cap: calculate the surplus, reduce clipping and shape output, with a worked example and checklist.",
+ "h1": "Battery sizing for a solar plant with an export limit",
+ "answer_first": "Size the battery around the export cap, not solar peak alone. Calculate the surplus that exceeds the permitted export, then set charging and discharging rules for the periods that matter. Compare clipping, revenue, cost and degradation across cases. The result is planning-grade and needs review against site-specific grid rules and detailed engineering.",
+ "sections": [
+  {
+   "h2": "What does an export cap change in battery sizing?",
+   "answer": "An export cap limits the power a solar plant can send to the grid at any moment. A battery can absorb surplus production and discharge it later, but it cannot raise the permitted export level or bypass a limit that applies throughout the period. Sizing therefore starts with the export rule, the useful delivery window and the value of energy that would otherwise be clipped.",
+   "body_md": "An export cap sets the plant’s grid-delivery limit. Solar production can be higher than that limit, so the system must decide what to do with the surplus.\n\nThere are three possible responses:\n\n- **Clip solar output:** reduce generation when the plant would exceed the cap.\n- **Store surplus:** charge the battery from available excess and discharge it within the permitted window.\n- **Combine both:** use the battery in the most valuable periods and clip the residual surplus it cannot absorb.\n\nThe battery is therefore a **shaping tool**, not a solution to every export restriction. If the rule limits total exported energy over a longer period, moving energy between hours may not create room to export more.\n\nFor planning, record:\n\n- the limit in MW and its measurement point;\n- whether the limit applies at each instant, over settlement periods or across a longer window;\n- any seasonal or daily variation;\n- whether grid charging is allowed;\n- export, import and curtailment charges; and\n- technical limits at the grid connection.\n\nThese details determine whether storage adds value. A battery may reduce clipping, support a higher-value tariff period or meet a connection obligation. It cannot exceed the physical or contractual export limit.\n\nSee the [export cap definition](/glossary/export-cap/) for the core term."
+  },
+  {
+   "h2": "How should I calculate the energy a battery needs to absorb?",
+   "answer": "Use the same time step for solar output, grid limits and dispatch. Calculate surplus power as solar output minus permitted export in each interval, then integrate the positive surplus to estimate usable stored energy. Adjust for charging losses, state-of-charge limits, degradation and reserves. Finally, check that the battery has enough power to discharge during each useful window.",
+   "body_md": "Use the same time step for solar output, grid limits and dispatch. Hourly modelling is a practical starting point for planning. Where the connection rules use settlement periods or seasonal limits, mirror those intervals as well.\n\nFor each interval:\n\n1. **Calculate surplus power**\n\n   `surplus power = solar output − permitted export`\n\n2. **Keep only positive surplus**\n\n   Values below zero represent export headroom. They may support charging from another source if permitted, but they are not solar surplus.\n\n3. **Estimate usable energy**\n\n   Integrate positive surplus power over time, then adjust for:\n\n   - battery charging losses;\n   - usable depth of discharge;\n   - minimum state of charge;\n   - battery availability and degradation assumptions;\n   - conversion or auxiliary loads; and\n   - any required reserve.\n\n4. **Check the discharge window**\n\n   Energy capacity alone does not define a battery. The charging power must cover the largest surplus, and in each discharge interval the battery can only fill the export headroom left by solar:\n\n   `charging power needed ≥ largest positive surplus`\n\n   `battery discharge ≤ permitted export − solar output`\n\n   At each interval:\n\n   `grid export = solar output + battery discharge − battery charge`\n\n   The final export must remain within the applicable limit.\n\nA common planning mistake is to size on annual surplus. This can overstate useful storage when much of the surplus occurs outside the period when export is valuable or permitted."
+  },
+  {
+   "h2": "What does a worked sizing example look like?",
+   "answer": "An illustrative example: a plant producing 10 MW for 4 midday hours against an 8 MW export cap has 2 MW of surplus each hour, or 8 MWh before losses. The battery then needs at least 2 MW of charging power and more than 8 MWh of nameplate energy once charging losses and state-of-charge limits are added. A real study replaces these round numbers with hourly site data.",
+   "body_md": "**Illustrative example (round numbers, not an engine run).** Solar output is 10 MW for 4 midday hours and the export cap is 8 MW:\n\n- surplus each hour = 10 MW − 8 MW = 2 MW;\n- surplus over the window = 2 MW × 4 h = 8 MWh before losses;\n- minimum charging power = 2 MW;\n- nameplate energy = 8 MWh plus an allowance for charging losses, the minimum state of charge and degradation.\n\nThe battery can discharge that energy later only into export headroom. In evening hours with no solar the whole 8 MW cap is free, so the limit is the battery's own power rating: at 2 MW, delivering 8 MWh takes 4 hours (8 MWh ÷ 2 MW).\n\nA reproducible site example needs four inputs:\n\n| Input | Purpose |\n|---|---|\n| Hourly solar generation | Establishes when output exceeds the export limit |\n| Grid export profile | Establishes available headroom and permitted delivery windows |\n| Dispatch rules | Defines charging priority, discharge windows and reserve behaviour |\n| Cost and technical assumptions | Converts energy and power requirements into a candidate system |\n\nThe calculation sequence is:\n\n| Step | Calculation | Planning output |\n|---|---|---|\n| 1 | Compare solar output with permitted export in every interval | Surplus and unused export headroom |\n| 2 | Convert usable surplus into battery energy requirements | Required usable battery energy |\n| 3 | Compare target discharge with export headroom | Required battery power |\n| 4 | Apply charging losses, state-of-charge limits and reserves | Gross battery capacity and power |\n| 5 | Repeat over the full period | Clipping, battery throughput and usable discharge |\n| 6 | Compare alternatives | No-storage, minimum clipping and larger shaping cases |\n\nThe [utility-scale solar and storage workflow](/utility-scale.html) sizes the battery against the export cap and the tariff shape and simulates dispatch; Lumen8 labels storage dispatch as maturing. A Lumen8 study replaces the illustrative numbers above with the site's own hourly profile, export rule and dispatch assumptions."
+  },
+  {
+   "h2": "Should the battery reduce clipping or preserve revenue?",
+   "answer": "Choose the primary objective before sizing. A clipping-reduction battery absorbs surplus whenever charging is available and economically justified. A revenue-shaping battery reserves energy for periods where discharge creates more value, even if some solar output is clipped. These objectives can conflict, so every case should use the same solar project, export profile, tariff and assessment period.",
+   "body_md": "Build at least three cases:\n\n| Case | Purpose | Main question |\n|---|---|---|\n| No storage | Establish the baseline | How much energy is clipped or curtailed? |\n| Minimum clipping battery | Remove the surplus that can be stored | What energy and power are needed to reduce clipping? |\n| Revenue-shaping battery | Move energy into selected periods | Does the added value justify extra capacity and degradation? |\n\nCompare each case on the same basis:\n\n- energy exported;\n- solar clipped or curtailed;\n- battery charge and discharge;\n- battery throughput;\n- additional capital cost;\n- operating cost;\n- replacement assumptions;\n- export or import charges; and\n- revenue under the stated tariff.\n\nThe decision metric may be present value, payback or another approved project measure. State the assessment period, discount rate and price basis. Do not compare a battery case that uses a user-entered commercial price with a no-storage case that still uses an indicative reference price.\n\nThe result should show whether the battery:\n\n- reduces clipping;\n- changes export timing;\n- creates additional revenue;\n- adds cost and replacement exposure; and\n- creates a larger risk than it removes.\n\nThis is a planning comparison, not an investment recommendation."
+  },
+  {
+   "h2": "How should degradation, duration and power be handled?",
+   "answer": "Degradation, duration and power answer different design questions. Energy capacity determines how much usable energy the battery can hold. Duration describes discharge at a stated power. Power determines how quickly it can charge, discharge and respond. Include degradation across the assessment period, replacement timing, operating temperature, depth of discharge and conversion losses where they affect the result.",
+   "body_md": "Use separate battery requirements:\n\n- **Energy requirement:** usable storage needed after losses, state-of-charge limits and reserves.\n- **Power requirement:** maximum charge, discharge and response rate required by the dispatch profile.\n- **Duration:** the time needed to deliver the required power at the relevant operating point.\n\nDo not use one duration assumption for every project. The useful duration depends on the export profile, tariff shape, grid rules, operating policy and reserve requirement. A battery that meets an energy target may still fail a fast ramp, frequency or fault-duty requirement.\n\nFor planning, check:\n\n1. initial and end-of-period usable capacity;\n2. annual capacity fade assumptions;\n3. replacement year and cost treatment;\n4. usable depth of discharge;\n5. round-trip efficiency and auxiliary consumption;\n6. operating temperature effects; and\n7. whether warranty, augmentation or replacement assumptions are included.\n\nThe [utility-scale design workflow](/utility-scale.html) includes storage dispatch as a developing feature. Treat its output as a planning case. Detailed protection, control, fire-safety, civil and grid-connection design still require qualified engineers.\n\nSee the [solar feasibility study guide](/guides/solar-feasibility-study/) for where storage fits within the wider study process."
+  },
+  {
+   "h2": "What should a buyer request from a solar battery sizing study?",
+   "answer": "Ask for the input profile, export rule, dispatch logic, battery assumptions, clipping comparison and sensitivity results. The study should show how results change with export limits, tariffs, load, degradation and charging permissions. It should separate measured data, modelled estimates and stated assumptions. The buyer needs enough detail to challenge the sizing and decide whether deeper engineering is justified.",
+   "body_md": "A useful sizing study includes:\n\n### Required inputs\n\n- hourly solar generation profile;\n- applicable export cap and its measurement rules;\n- site load, if export is affected by behind-the-meter consumption;\n- charging permissions;\n- tariff and charging assumptions;\n- battery technical and degradation assumptions;\n- relevant grid and operating constraints.\n\n### Required outputs\n\n- surplus generation by interval;\n- clipped energy with and without storage;\n- required usable energy and power;\n- charge, discharge and idle profile;\n- battery throughput and state-of-charge profile;\n- cost and revenue comparison against the no-storage case;\n- sensitivity cases; and\n- warnings for missing or modelled inputs.\n\nAsk the analyst to explain the dispatch logic in plain language. Which intervals charge? Which discharge? Is there a reserve floor? What happens when the battery is full? Does the system export to the grid, serve site load or both?\n\nThe deliverable should also say where the results stop. Planning-grade sizing does not replace detailed electrical design, protection coordination, grid-code review, safety engineering or an independent engineer’s report.\n\nLumen8 feasibility studies follow a scoping call, statement of work, study, delivery and review process. [Request a study](/studies.html#request) to define the site, export limits and decision the analysis must support."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "Can a battery increase solar export above the grid limit?",
+   "a": "No. The battery changes when power is exported, not the maximum export permitted by the grid or contract. It can absorb surplus solar output and later discharge within the allowed limit. If the limit restricts total energy over a longer period, time shifting may not create additional export capacity."
+  },
+  {
+   "q": "What is the difference between clipping and battery curtailment?",
+   "a": "Solar clipping reduces active generation when the plant would exceed its export limit. Battery curtailment prevents a full or constrained battery from charging or discharging. Both reduce useful output, but for different reasons. A study should report each separately so the buyer can see whether the battery is full, the grid is constrained or the asset is unavailable."
+  },
+  {
+   "q": "How do I choose battery power and energy capacity?",
+   "a": "Estimate surplus solar energy in every interval, adjust for charging losses, state-of-charge limits and reserves, then compare usable energy with available export headroom. Check that the battery can deliver the required discharge power during each useful window. Duration should follow from the energy and power requirements rather than lead the sizing."
+  },
+  {
+   "q": "Should the battery always be sized to eliminate all solar clipping?",
+   "a": "No. Eliminating all clipping may require a larger and more expensive battery than the project can justify. Compare a no-storage case, a minimum clipping-reduction case and a revenue-shaping case. The right size depends on tariff shape, export rules, demand, battery cost, degradation, operating policy and the value assigned to stored energy."
+  },
+  {
+   "q": "Does grid charging belong in the battery sizing model?",
+   "a": "Only if the grid rules and project case allow it. Grid charging lets the battery cycle on days without solar surplus, but it adds cost, emissions, market exposure and operational complexity. Model it separately from solar charging so the buyer can see which part of the battery value depends on purchased power."
+  },
+  {
+   "q": "Is a simulation result an engineering design?",
+   "a": "No. A simulation supports planning and sizing decisions, but it is not a detailed engineering design, a grid-connection assessment or an independent engineer’s report. Final battery selection should follow site-specific electrical, protection, structural, fire-safety, controls, warranty and grid-connection review."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "export cap definition",
+   "url": "/glossary/export-cap/",
+   "where": "What does an export cap change in battery sizing?"
+  },
+  {
+   "anchor": "utility-scale solar and storage workflow",
+   "url": "/utility-scale.html",
+   "where": "What worked example does the Lumen8 engine produce?"
+  },
+  {
+   "anchor": "solar feasibility study guide",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "How should degradation, duration and power be handled?"
+  },
+  {
+   "anchor": "Request a study",
+   "url": "/studies.html#request",
+   "where": "What should a buyer request from a solar battery sizing study?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 is a geospatial planning engine and feasibility-study service for clean power and energy access.",
+   "source": "pack"
+  },
+  {
+   "claim": "The utility-scale workflow includes storage dispatch linked to the export cap and tariff shape.",
+   "source": "pack"
+  },
+  {
+   "claim": "The utility-scale design runs ten stages, including storage, cost, finance and documents.",
+   "source": "pack"
+  },
+  {
+   "claim": "The utility-scale engineering pack has 14 tabs and includes technical, financial and document outputs.",
+   "source": "pack"
+  },
+  {
+   "claim": "A study follows a scoping call, statement of work, study, delivery and review process.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 results are planning and feasibility estimates rather than detailed engineering designs or independent engineer reports.",
+   "source": "pack"
+  },
+  {
+   "claim": "An export cap may be fixed, time-varying or network-based.",
+   "source": "general engineering method (no figure)"
+  },
+  {
+   "claim": "Battery sizing requires interval-based calculation of surplus power, usable energy, required power, dispatch and clipping.",
+   "source": "general engineering method (no figure); worked example is illustrative arithmetic, recomputed 2026-12-02"
+  }
+ ],
+ "id": "l8-017",
+ "url": "/guides/solar-battery-sizing-export-cap/",
+ "lang": "en",
+ "type": "guide"
+}

@@ -1,0 +1,184 @@
+{
+ "title": "DARES Nigeria Mini-Grid Guide | Lumen8",
+ "meta_description": "A practical guide to DARES Nigeria, mini-grid results-based financing and the evidence needed before commissioning a feasibility study.",
+ "h1": "DARES Nigeria mini-grid financing, explained",
+ "answer_first": "DARES (Distributed Access through Renewable Energy Scale-up) is a US$750 million World Bank IDA credit to Nigeria, approved on 14 December 2023, that funds private solar hybrid mini-grids and standalone solar. Mini-grid developers win subsidy through a minimum subsidy tender or claim performance-based grants per new connection or as a share of CAPEX.",
+ "sections": [
+  {
+   "h2": "What is the DARES Nigeria programme?",
+   "answer": "DARES is the Nigeria Distributed Access through Renewable Energy Scale-up project, financed by a US$750 million IDA credit approved on 14 December 2023 and run with the Rural Electrification Agency (REA). Its objective is to increase electricity access for households and small businesses through private-sector-led distributed renewable generation: mini-grids, standalone solar and technical assistance.",
+   "body_md": "DARES builds on the World Bank-financed Nigeria Electrification Project. When the World Bank approved it, it said DARES aims to give over 17.5 million Nigerians new or improved electricity access and to replace more than 280,000 petrol and diesel generator sets, and expects to mobilise over US$1 billion of private capital ([World Bank, 2023](https://www.worldbank.org/en/news/press-release/2023/12/15/nigeria-to-expand-access-to-clean-energy-for-17-5-million-people)).\n\nThe project has three components ([World Bank status report, March 2026](https://documents1.worldbank.org/curated/en/099032426141528151/pdf/P179687-0d8efbe7-7adc-443a-926a-0a3ebfb9914d.pdf)):\n\n1. Solar hybrid mini-grids for economic development.\n2. Standalone solar systems for households, small businesses and agribusinesses.\n3. Technical assistance.\n\nFor a mini-grid developer, this changes the planning question. The team must define:\n\n1. The site and system concept.\n2. The service and beneficiary targets.\n3. The evidence needed to verify delivery.\n4. The process for claiming payment after verification.\n5. The risks carried during construction and connection.\n\nThe programme's public figures must be read at the correct level. A project financing amount is not an award available to one developer, and a programme target is not a promised result for any one mini-grid.\n\n**Planning-grade note:** this guide explains how to assess programme fit. It does not provide a financing decision, legal opinion, detailed engineering design or independent engineer's report. Lumen8 has no role in DARES.\n\nPrimary sources:\n\n- [World Bank project page for DARES Nigeria (P179687)](https://projects.worldbank.org/en/projects-operations/project-detail/P179687)\n- [World Bank project appraisal document, November 2023](https://documents1.worldbank.org/curated/en/099112923130036443/pdf/BOSIB055491e4e0bc0b3ec051772c00f67f.pdf)\n- [Rural Electrification Agency DARES page](https://nep.rea.gov.ng/dares.html)"
+  },
+  {
+   "h2": "How does results-based financing work for mini-grids?",
+   "answer": "Results-based financing pays for agreed outcomes after verification. For a mini-grid, an agreement may define connections, service delivery or another measurable result. The developer needs a costed design, beneficiary definition, reporting method and agreement on what happens when delivery falls short. These are planning conditions, not evidence of an award.",
+   "body_md": "The payment logic differs from a conventional grant paid before construction. Under results-based financing, a payment claim follows delivery and verification.\n\nA mini-grid proposal should answer four questions:\n\n1. **What will be built?** Define the site, technology, capacity and service standard.\n2. **Who will be served?** State the households, businesses or institutions that qualify as beneficiaries.\n3. **How will delivery be shown?** Identify metering, service records, verification arrangements and reporting cadence.\n4. **Who carries underperformance risk?** Record how the agreement allocates delays, shortfalls and failed verification.\n\nA workable energy balance does not complete the assessment. The study must also show that the promised result can be measured, verified and paid.\n\nFor feasibility work, the deliverables should cover:\n\n- Design assumptions and demand evidence.\n- Equipment, installation, logistics and operating costs.\n- Tariff and affordability scenarios.\n- Beneficiary and connection targets.\n- Verification requirements.\n- Payment timing and working-capital effects, where terms are known.\n- Risks to construction, service delivery and verification.\n\nLumen8 has no role in DARES. This guidance helps developers test whether a proposed project may fit published programme requirements."
+  },
+  {
+   "h2": "What financing instruments does DARES Nigeria use?",
+   "answer": "DARES funds mini-grids through two routes. A minimum subsidy tender selects the developer that needs the lowest subsidy for a prepared portfolio of sites. A performance-based grant programme, run by REA on a rolling basis, pays per new customer connection for isolated mini-grids and a percentage of CAPEX for interconnected ones.",
+   "body_md": "According to the project appraisal document ([World Bank, November 2023](https://documents1.worldbank.org/curated/en/099112923130036443/pdf/BOSIB055491e4e0bc0b3ec051772c00f67f.pdf)), the mini-grid component has two investment sub-components:\n\n| Route | IDA funding | How the subsidy is set | What it pays for |\n|---|---|---|---|\n| 1.1 Minimum Subsidy Tender | US$215 million | Competitive: the developer needing the lowest subsidy wins | Three pipelines: isolated mini-grids, interconnected mini-grids and solar rooftops in Lagos |\n| 1.2 Performance Based Grants | US$195 million | Administratively set, on a rolling basis | Per new customer connection (isolated, up to 1 MW) or a percentage of CAPEX (interconnected) |\n\nTogether these make up the US$410 million of IDA funding for mini-grids; private developers are expected to finance the rest of the capital cost. The appraisal document also says eligible projects must have minimum commercial or productive loads. Standalone solar is funded separately, through performance-based grants paid on independently verified outputs.\n\n“Results-based” describes the payment logic. It does not, by itself, describe the full funding stack. Before using any figure in a model, confirm the current call or contract with REA:\n\n| Item to confirm | Why it matters | Source to use |\n|---|---|---|\n| Route (tender or grant) | Decides whether the subsidy is bid or pre-set | Current REA call documents, dated |\n| Grant rate per connection or share of CAPEX | Sets the funding gap and the developer's equity | Current REA call or grant agreement, dated |\n| Beneficiary or connection definition | Converts the agreement into a delivery target | Applicable REA call, dated |\n| Verification method | Defines the evidence required for a payment claim | Signed agreement and REA guidance, dated |\n| Payment schedule | Affects project cash flow and working capital | Signed contract, dated |\n\nDo not treat a programme financing amount as the amount available to one project."
+  },
+  {
+   "h2": "What does DARES mean for a mini-grid feasibility study?",
+   "answer": "A DARES-aligned feasibility study must test the full delivery case, not only the engineering. It should cover the site, system concept, costs, tariff, affordability, beneficiaries, verification route and payment-related risks. Every result should remain planning-grade, with named sources, assumptions and unresolved warnings. A study supports the funding decision but does not secure finance.",
+   "body_md": "A programme-facing study must connect the technical design to the payment result. A conventional engineering model may leave out the beneficiary definition, evidence trail or delay risk that determines whether payment can be claimed.\n\n### Design and cost\n\n- Site boundary, demand basis and resource assumptions.\n- Solar, storage and balance-of-system concept.\n- CAPEX and OPEX build-ups with a clear cost basis.\n- Construction, logistics, spares and replacement assumptions.\n\n### Service and beneficiaries\n\n- Households, businesses and public facilities to be connected.\n- Load assumptions for each connection class.\n- Service standard and expected availability.\n- Process for moving connections from plan to verified service.\n\n### Finance and affordability\n\n- Tariff scenarios and household affordability.\n- Potential funding stack under the relevant programme.\n- Cash flow across payment milestones, if terms are known.\n- Sensitivities for demand, cost and collection.\n\n### Evidence and delivery risk\n\n- Metering and reporting method for each result.\n- Proposed verifier and reporting cadence.\n- Delay risk if verification or payment is slower than planned.\n- Operational, procurement and community risks.\n\nLumen8 offers three study tiers:\n\n- **Pre-feasibility screen:** one site or one district, 2 to 3 weeks.\n- **Feasibility study:** one site or a cluster, 4 to 8 weeks.\n- **Programme plan:** a country, province or funding programme, 6 to 12 weeks.\n\nEach study has a fixed price per study, set in the statement of work after a scoping call and billed by milestone. Every study names its data sources and assumptions. It remains a planning and feasibility study, not a detailed engineering design or an independent engineer's report."
+  },
+  {
+   "h2": "What evidence should a developer prepare before entering a DARES scheme?",
+   "answer": "Prepare a documented site and demand case, a costed system concept, a clear beneficiary target, a finance case that addresses payment timing, and a verification plan. Each item should trace to a named source. Where current programme terms are unclear, mark the decision as conditional rather than assuming an award or eligibility decision.",
+   "body_md": "The minimum evidence pack should cover the following.\n\n**Site and resource**\n\n- Boundary, coordinates or area of interest.\n- Resource evidence and the source of each input.\n- Terrain, access and construction constraints.\n\n**Demand and service**\n\n- Current and expected loads by connection class.\n- Target beneficiary count.\n- Service hours and any availability requirement.\n\n**Cost and finance**\n\n- Equipment quantities and unit-cost basis.\n- Logistics, installation, soft costs and contingency.\n- Tariff, collection and affordability assumptions.\n- Working-capital needs and the effect of delayed payment.\n\n**Verification**\n\n- Proposed connection and service records.\n- Metering arrangements and data access.\n- Proposed verifier and reporting cadence.\n\n**Governance**\n\n- Entity that will sign the results-based contract.\n- Roles for delivery, verification and payment claims.\n- Decision gates between each stage.\n\nKeep the source and date with each file. A programme reviewer should be able to trace every headline figure without relying on an unrecorded conversation."
+  },
+  {
+   "h2": "Which risks should a developer test before bidding?",
+   "answer": "Test lower connections, slower connection rates, higher CAPEX, weaker collection, delayed payment, equipment delays and verification disputes. Show the trigger, owner, mitigation and effect on the finance case for each risk. If a risk cannot be quantified because programme terms or site evidence are missing, state that limitation rather than insert an assumed figure.",
+   "body_md": "Results-based financing places more attention on delivery and verification risk. The project case must survive more than the base case.\n\n| Risk | What to test | Decision effect |\n|---|---|---|\n| Lower connections | Fewer beneficiary connections than planned | Revenue and payment milestones fall |\n| Slower connection rate | Connections take longer than planned | Verification is delayed |\n| Higher CAPEX | Logistics, balance of system or contingency rises | Financing gap widens |\n| Weak collection | Customers pay less often than assumed | Operating cash flow falls |\n| Delayed payment | Verified results are paid later | Working-capital needs increase |\n| Equipment delay | Critical equipment arrives after the construction window | Service start moves |\n| Verification dispute | Evidence does not match the agreed result definition | A payment claim may be reduced or held |\n\nFor each risk, record the trigger, owner, mitigation and financial effect. Mark an unquantified item for verification rather than replacing it with an industry average.\n\nThe [Lumen8 mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/) explains the wider study method. For funding structures, read [mini-grid financing options](/guides/mini-grid-financing/)."
+  },
+  {
+   "h2": "How should a team read public DARES figures?",
+   "answer": "Read each public figure at its stated level and with its publication date. A project financing amount is not a per-site award, a programme target is not a site commitment, and a grant rate is not a signed award. Confirm the relevant round, instrument and contract rules before including a figure in an investment or delivery model.",
+   "body_md": "Public programme documents mix programme-level and project-level facts. Keep these distinctions clear:\n\n- **Project financing amount:** the total World Bank commitment for the project, not the amount open to one developer.\n- **Programme target:** an aggregate result the programme aims to achieve, not a site commitment.\n- **Scheme ceiling:** the maximum allowed under a particular round, not an available award.\n- **Beneficiary target:** the people or connections expected under the applicable definition.\n\nEvery figure in a business case should show its publisher, year, scope and status. Retain the dated source used at the time of the decision.\n\nAn example of reading figures at the right level: the 2023 approval release spoke of over 17.5 million Nigerians, while the March 2026 World Bank status report tracks an end target of 16.2 million people, with over 3.6 million reached and 9 percent of the US$750 million disbursed. The same report counts 64 isolated mini-grids commissioned against a target of 1,170 by December 2028 ([World Bank, March 2026](https://documents1.worldbank.org/curated/en/099032426141528151/pdf/P179687-0d8efbe7-7adc-443a-926a-0a3ebfb9914d.pdf)). Quote each figure with the document it came from, and do not mix them."
+  }
+ ],
+ "comparison_table": {
+  "caption": "DARES Nigeria at a glance (World Bank documents, 2023 to 2026)",
+  "columns": [
+   "Item",
+   "Figure",
+   "Source"
+  ],
+  "rows": [
+   [
+    "Financing",
+    "US$750 million IDA credit",
+    "World Bank press release, 14 December 2023"
+   ],
+   [
+    "Approval and closing",
+    "Approved 14 December 2023; closing 31 December 2028",
+    "World Bank status report, March 2026"
+   ],
+   [
+    "Mini-grid IDA funding",
+    "US$410 million: US$215 million tender, US$195 million grants",
+    "Project appraisal document, November 2023"
+   ],
+   [
+    "People reached (target)",
+    "Over 17.5 million at approval; 16.2 million end target in the 2026 status report",
+    "World Bank, 2023 and March 2026"
+   ],
+   [
+    "Progress",
+    "Over 3.6 million people reached; 9 percent disbursed",
+    "World Bank status report, March 2026"
+   ],
+   [
+    "Isolated mini-grids",
+    "64 commissioned; target 1,170 by December 2028",
+    "World Bank status report, March 2026"
+   ]
+  ],
+  "as_of": "2026-12",
+  "sources": [
+   "https://www.worldbank.org/en/news/press-release/2023/12/15/nigeria-to-expand-access-to-clean-energy-for-17-5-million-people",
+   "https://documents1.worldbank.org/curated/en/099112923130036443/pdf/BOSIB055491e4e0bc0b3ec051772c00f67f.pdf",
+   "https://documents1.worldbank.org/curated/en/099032426141528151/pdf/P179687-0d8efbe7-7adc-443a-926a-0a3ebfb9914d.pdf",
+   "https://nep.rea.gov.ng/dares.html"
+  ]
+ },
+ "faq": [
+  {
+   "q": "What is the DARES Nigeria programme?",
+   "a": "DARES is the Nigeria Distributed Access through Renewable Energy Scale-up project, a US$750 million World Bank IDA credit approved on 14 December 2023. It funds private solar hybrid mini-grids and standalone solar through tenders and performance-based grants, plus technical assistance, and closes on 31 December 2028."
+  },
+  {
+   "q": "Does DARES Nigeria fund mini-grids through results-based financing?",
+   "a": "Yes, in two ways. Under the minimum subsidy tender, developers bid for the lowest subsidy on a prepared portfolio of sites. Under the performance-based grant programme, REA pays a pre-set grant per new connection for isolated mini-grids or a share of CAPEX for interconnected ones. Confirm current rates in the REA call."
+  },
+  {
+   "q": "Does a feasibility study make a mini-grid eligible for DARES funding?",
+   "a": "No. A feasibility study supports the decision and proposal; it does not award funding or confirm eligibility. It can show whether the site, demand, cost, finance and verification plan fit the published requirements. The funding and eligibility decision rests with the relevant programme authority and delivery partner."
+  },
+  {
+   "q": "What does a programme-aligned mini-grid study need to include?",
+   "a": "It needs a costed site and system concept, a demand and beneficiary case, tariff and affordability analysis, a funding stack, a verification plan and a delivery risk register. Each figure should carry a source and date. Unresolved items should be stated clearly rather than replaced with assumed benchmarks."
+  },
+  {
+   "q": "Is a DARES-aligned study a financing document or an engineering design?",
+   "a": "No. It is a planning and feasibility study. It names its data sources, assumptions and uncertainty. It is not a detailed engineering design, construction drawing set or independent engineer's report. It is built so that a programme or lender's reviewer can check each number."
+  },
+  {
+   "q": "How much does a DARES-related feasibility study cost?",
+   "a": "The price is not published as a fixed figure. Lumen8 sets a fixed price per study in the statement of work after a scoping call, because the scope, number of sites and programme area change the work. Each study is billed by milestone. A pre-feasibility screen takes 2 to 3 weeks, a feasibility study 4 to 8 weeks, and a programme plan 6 to 12 weeks."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "Lumen8 mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "What does DARES mean for a mini-grid feasibility study?"
+  },
+  {
+   "anchor": "mini-grid financing options",
+   "url": "/guides/mini-grid-financing/",
+   "where": "Which risks should a developer test before bidding?"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "What does DARES mean for a mini-grid feasibility study?"
+  },
+  {
+   "anchor": "rural electrification planning",
+   "url": "/rural-electrification.html",
+   "where": "What does DARES mean for a mini-grid feasibility study?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "DARES is a US$750 million IDA credit approved 14 December 2023; aims at over 17.5 million Nigerians, replacing over 280,000 generators, leveraging over US$1 billion private capital.",
+   "source": "https://www.worldbank.org/en/news/press-release/2023/12/15/nigeria-to-expand-access-to-clean-energy-for-17-5-million-people (World Bank, 2023)"
+  },
+  {
+   "claim": "Mini-grid sub-components: Minimum Subsidy Tender IDA US$215 million; Performance Based Grants IDA US$195 million, per connection (isolated, up to 1 MW) or % of CAPEX (interconnected), rolling basis, run by REA.",
+   "source": "https://documents1.worldbank.org/curated/en/099112923130036443/pdf/BOSIB055491e4e0bc0b3ec051772c00f67f.pdf (World Bank PAD, November 2023)"
+  },
+  {
+   "claim": "Components, PDO, 16.2 million end target, 3.6 million reached, 9 percent disbursed, 64 of 1,170 isolated mini-grids commissioned, closing 31 December 2028.",
+   "source": "https://documents1.worldbank.org/curated/en/099032426141528151/pdf/P179687-0d8efbe7-7adc-443a-926a-0a3ebfb9914d.pdf (World Bank ISR, March 2026)"
+  },
+  {
+   "claim": "REA describes DARES with three components: solar hybrid mini grid, standalone solar systems, technical assistance.",
+   "source": "https://nep.rea.gov.ng/dares.html (accessed 2026-12-02)"
+  },
+  {
+   "claim": "Lumen8 offers three study tiers: pre-feasibility screen, feasibility study and programme plan.",
+   "source": "pack"
+  },
+  {
+   "claim": "A pre-feasibility screen takes 2 to 3 weeks, a feasibility study 4 to 8 weeks, and a programme plan 6 to 12 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "The price is a fixed price per study, set in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every study names its data sources and assumptions and is governed by the terms of service and the statement of work.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 study outputs are planning and feasibility estimates, not a detailed engineering design or an independent engineer's report.",
+   "source": "pack"
+  }
+ ],
+ "id": "l8-014",
+ "url": "/insights/dares-nigeria/",
+ "lang": "en",
+ "type": "guide"
+}

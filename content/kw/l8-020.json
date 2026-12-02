@@ -1,0 +1,192 @@
+{
+ "title": "Mini-Grid Design Software for Villages | Lumen8",
+ "meta_description": "Lumen8 designs village mini-grids from a map click to a construction pack, with sizing, tariffs, funding analysis and field documents.",
+ "h1": "Mini-grid design software for village electrification",
+ "answer_first": "Lumen8 is mini-grid design software for rural electrification teams. Select a village on the map to rebuild it as a 3D digital twin, size solar and storage across 8,760 hours, test tariff and funding options, and produce the technical and field documents needed for the next decision.",
+ "sections": [
+  {
+   "h2": "What the village mini-grid module does",
+   "answer": "The module takes a village from a map click to a construction pack. It ranks settlements, rebuilds the selected village from building footprints, roads and terrain, designs its low-voltage network, dispatches solar and storage hour by hour, tests tariffs and funding options, and prepares documents for engineers and field teams.",
+   "body_md": "The village mini-grid module supports rural electrification programmes. It combines location screening, system sizing, financial analysis and field documentation in one workspace.\n\nThe workflow has six stages.\n\n1. **Screen** — Rank settlements using households without power, solar resource, distance from the grid, accessibility, hazard exposure and demand. You set the weights, and each position can be explained.\n2. **Twin** — Rebuild building footprints, heights, roads and terrain as a digital twin. Design the low-voltage network house by house and run code checks.\n3. **Size** — Dispatch solar and battery across 8,760 hours for 25 years. Report yield from P50 through P99, with Monte Carlo analysis behind the headline results.\n4. **Finance** — Model ability to pay and willingness to pay. Test three tariff scenarios, then match programme funding instruments and prepare application drafts from the run.\n5. **Build** — Prepare a bill of quantities, pole schedule, drawings, logistics route and offline briefing for the field team.\n6. **Verify** — Re-observe built assets by satellite. Measure impact and carbon against the baseline and sign the result.\n\nThe same approach makes national screening repeatable. Sites can be analysed on the same basis and grouped into programme tranches with consistent design and financial files.\n\nLumen8 also applies the same engine to [utility-scale solar and storage design](/utility-scale.html). Review the [Lumen8 platform modules](/modules.html) for related clean-power and infrastructure workflows."
+  },
+  {
+   "h2": "The screens you work in",
+   "answer": "The analyst workspace opens on a village energy map. Select a village to open its dossier, system sizing, economics, grid, climate, regulatory, telecom, maritime and agriculture data. Sizing parameters recalculate the design live, while the Genesis 3D view and Engineering Studio add site geometry and technical documents.",
+   "body_md": "**Village energy map.** The map shows Indonesian villages with a documented electrification gap. Filters cover unelectrified households, electrification percentage, topography, priority tier and province. Search by village, regency or province, then select a result to open its dossier.\n\n**Village dossier.** The dossier starts with the recommended system, finance indicators and CAPEX composition. Its tabs cover economics, grid conditions, climate, regulatory issues, telecom infrastructure, maritime links and agriculture. Three sizing presets run from a lender-oriented case to resilient and lean designs, while the sizing parameters recalculate the result as you change them.\n\n**Reported outputs.** The system reports:\n\n- PV capacity in kWp\n- Battery capacity in kWh\n- Inverter capacity in kW\n- Land requirement in hectares\n- CAPEX in US dollars with a component breakdown\n- LCOE in dollars per kWh over 25 years\n- NPV, IRR and simple payback\n- An indicative finance grade\n\n**Genesis 3D.** A selected village can be rebuilt from satellite data. The view includes building footprints and heights, roads and terrain. The digital twin provides the site context for the low-voltage design.\n\n**Engineering Studio.** The studio includes single-line diagrams, a bill of materials, technical and commercial documents and export options. Full drawing mode requires a Genesis 3D run for the same village. The construction-issue pack export is not produced in this build.\n\nFor the wider workflow, see [rural electrification planning with Lumen8](/rural-electrification.html)."
+  },
+  {
+   "h2": "What you get from a village run",
+   "answer": "Each programme run produces a reviewable dossier and field pack. The dossier includes the summary, financials, technical design, yield analysis, economic assumptions, environmental risks, grid interaction and stakeholder work. The field pack adds a bill of quantities, pole schedule, drawings, logistics route and offline briefing.",
+   "body_md": "The dossier is designed for review by a programme lead, lender, ministry or contractor.\n\n| Document | Contents |\n| --- | --- |\n| Summary | Decision brief for leadership |\n| Financials | Model, scenarios and sensitivities |\n| Technical | System design and drawings |\n| Solar resource | Yield analysis |\n| Economic | Tariffs, affordability and demand |\n| Environmental | Hazard, climate and safeguards |\n| Grid | Arrival timing and interaction |\n| Political | Stakeholders and licence to operate |\n\nThree additional outputs support the investment decision:\n\n- **Funding stack.** Twelve programme instruments are matched to the site, with applications drafted from the run.\n- **Construction pack.** The field team receives the bill of quantities, pole schedule, drawings, logistics route and an offline briefing.\n- **Carbon and impact ledger.** The dossier records diesel displaced, embodied emissions from modules, steel, batteries and civils, carbon payback and signed annual verification from satellite passes.\n\nTo scope a formal study, use the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/). The [mini-grid feasibility study terms of reference](/guides/mini-grid-feasibility-study/terms-of-reference/) helps define the required inputs and outputs."
+  },
+  {
+   "h2": "What the module includes and does not include",
+   "answer": "The module separates measured, modelled and screened information. Household counts and electrification come from PLN's register. Income, poverty and IDM status are modelled. PLN arrival estimates are also modelled, while night lights provide a single 2019 reading rather than a time series. These limits are labelled in the product.",
+   "body_md": "The module states what it measured and what it inferred.\n\n- **Village data.** Household counts and electrification status come from PLN's list of villages without electricity. Income, poverty rate and IDM status are modelled from province, topography and priority tier, so many villages share the same values.\n- **Grid arrival.** RUPTL does not name individual villages for selection. The platform does not hold PLN's separate Roadmap Lisdes, so village arrival targets, planned years and years until arrival come from a seeded rule and are labelled modelled.\n- **Night lights.** The current data contains one 2019 radiance reading per village. It has no monthly history, trend or first-lit date.\n- **Finance grade.** The grade is an indicative points score based on LCOE, IRR and NPV. It is not an underwritten opinion or a lender decision.\n- **Engineering status.** Full single-line drawing mode requires a Genesis 3D run for the village. The live single-line view simulates power-flow results with jitter and random battery state; it has no meter or SCADA feed. A validation pass means zero rule errors, not approval.\n- **Parts catalogue.** The catalogue contains 170 parts, of which 29 carry estimated prices.\n- **Analysis scope.** Lumen8 results are planning and feasibility estimates that name their data sources and assumptions. They are not detailed engineering designs or independent engineer's reports.\n\nThe [mini-grid demand assessment guide](/guides/mini-grid-demand-assessment/) and [mini-grid sizing guide](/guides/mini-grid-sizing/) explain the inputs behind the design."
+  },
+  {
+   "h2": "When a feasibility study is the better route",
+   "answer": "Use the platform to explore sites, compare options and understand programme priorities. Use a Lumen8 feasibility study when a lender, ministry or investment committee needs a fixed-scope report. Studies cover one site, one district, a build cluster or a national or provincial programme, with dates and milestones set in the statement of work.",
+   "body_md": "Lumen8 sells three study tiers:\n\n- **Pre-feasibility screen** — one site or one district, to decide whether to proceed. Typical time: 2 to 3 weeks.\n- **Feasibility study** — one site or a cluster you intend to build. Typical time: 4 to 8 weeks.\n- **Programme plan** — a country, province or funding programme, including which villages to build, in what order and with what. Typical time: 6 to 12 weeks.\n\n**Price:** Fixed price per study, set in the statement of work after a scoping call. Billed by milestone.\n\n**Process:** scoping call (30 min), statement of work, study, delivery and review. Every study names its data sources and assumptions and follows the terms of service and statement of work.\n\nYou own the paid results and may share them with lenders, partners, contractors and authorities. Study customers also receive platform access for their study area during the study. Teams can request access to the agent API for running the engine from their own tools."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "How long does it take to design a village mini-grid?",
+   "a": "In the platform, sizing, twin and financial results recalculate as you change the design parameters, so you can explore an individual village in one working session. For a formal engagement, a Pre-feasibility screen takes 2 to 3 weeks, a Feasibility study takes 4 to 8 weeks, and a Programme plan takes 6 to 12 weeks. The statement of work fixes the final dates."
+  },
+  {
+   "q": "What does a Lumen8 mini-grid feasibility study cost?",
+   "a": "Each study has a fixed price set in the statement of work after a scoping call because one site and a multi-village programme require different work. The price and milestone schedule are agreed before the study starts. Lumen8 bills by milestone and does not publish a standard price figure."
+  },
+  {
+   "q": "Can I share a Lumen8 mini-grid study with a lender?",
+   "a": "Yes. Once paid, you may use the deliverables for your organisation and share them with lenders, partners, contractors and authorities. Each study names its sources, assumptions and uncertainty. It remains a planning and feasibility document, so lenders usually appoint their own independent engineer for financial close."
+  },
+  {
+   "q": "How does Lumen8 rank villages for the build order?",
+   "a": "Six weighted signals shape the ranking: households without power, solar resource, distance from the grid, accessibility, hazard exposure and demand. You set the weights, and each village's position can be explained line by line. Villages likely to receive grid service soon are flagged so off-grid funding can be directed elsewhere."
+  },
+  {
+   "q": "Which village data is measured and which is modelled?",
+   "a": "Village household counts and electrification status come from PLN's unelectrified-village register. Income, poverty rate and IDM status are modelled from province, topography and priority tier. PLN Lisdes arrival targets are modelled by a seeded rule, and the night-light layer contains one 2019 reading per village rather than a time series. The module labels these distinctions."
+  },
+  {
+   "q": "Can the field team use the construction pack without a signal?",
+   "a": "Yes. The construction pack includes the bill of quantities, pole schedule, drawings, logistics route and day-by-day briefing for offline use. It comes from the same run as the programme dossier. The engineering validation result should still be treated as a document check, not project approval."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "utility-scale solar and storage design",
+   "url": "/utility-scale.html",
+   "where": "What the village mini-grid module does"
+  },
+  {
+   "anchor": "Lumen8 platform modules",
+   "url": "/modules.html",
+   "where": "What the village mini-grid module does"
+  },
+  {
+   "anchor": "rural electrification planning with Lumen8",
+   "url": "/rural-electrification.html",
+   "where": "The screens you work in"
+  },
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "What you get from a village run"
+  },
+  {
+   "anchor": "mini-grid feasibility study terms of reference",
+   "url": "/guides/mini-grid-feasibility-study/terms-of-reference/",
+   "where": "What you get from a village run"
+  },
+  {
+   "anchor": "mini-grid demand assessment guide",
+   "url": "/guides/mini-grid-demand-assessment/",
+   "where": "What the module includes and does not include"
+  },
+  {
+   "anchor": "mini-grid sizing guide",
+   "url": "/guides/mini-grid-sizing/",
+   "where": "What the module includes and does not include"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "When a feasibility study is the better route"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 screens and ranks villages using households without power, solar resource, distance from the grid, accessibility, hazard exposure and demand.",
+   "source": "pack"
+  },
+  {
+   "claim": "The village digital twin uses building footprints, heights, roads and terrain, while the low-voltage network is drawn house by house and checked against code.",
+   "source": "pack"
+  },
+  {
+   "claim": "Solar and battery are dispatched across 8,760 hours for 25 years, with yield reported from P50 through P99 and Monte Carlo analysis behind the headline results.",
+   "source": "pack"
+  },
+  {
+   "claim": "The platform models ability to pay and willingness to pay, runs three tariff scenarios, matches 12 funding instruments and drafts applications from the run.",
+   "source": "pack"
+  },
+  {
+   "claim": "The construction pack includes a bill of quantities, pole schedule, drawings, logistics route and offline briefing.",
+   "source": "pack"
+  },
+  {
+   "claim": "Built assets are re-observed by satellite, and impact and carbon results are signed.",
+   "source": "pack"
+  },
+  {
+   "claim": "The programme dossier contains summary, financials, technical, solar resource, economic, environmental, grid and political documents.",
+   "source": "pack"
+  },
+  {
+   "claim": "The village energy map includes 8,493 villages across 36 provinces (Lumen8 platform, November 2026).",
+   "source": "pack"
+  },
+  {
+   "claim": "Village household counts and electrification come from PLN's unelectrified-village register; income, poverty rate and IDM status are modelled from province, topography and priority tier.",
+   "source": "pack"
+  },
+  {
+   "claim": "RUPTL does not name villages for selection, while village Lisdes targets, planned years and years until arrival are modelled by a seeded rule and labelled modelled.",
+   "source": "pack"
+  },
+  {
+   "claim": "The night-light layer contains one 2019 reading per village and no monthly history or trend in the current build.",
+   "source": "pack"
+  },
+  {
+   "claim": "The bankability grade is an indicative points score based on LCOE, IRR and NPV, not an underwritten opinion.",
+   "source": "pack"
+  },
+  {
+   "claim": "Full single-line drawing mode requires a Genesis 3D run; the live single-line view uses simulated power-flow results with jitter and random battery state rather than meter or SCADA data.",
+   "source": "pack"
+  },
+  {
+   "claim": "A validation pass means zero rule errors, not approval, and the construction-issue pack export is not produced in this build.",
+   "source": "pack"
+  },
+  {
+   "claim": "The parts catalogue contains 170 parts, including 29 prices marked estimated, and displays a warning after 90 days.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 feasibility studies have three tiers: Pre-feasibility screen (2 to 3 weeks), Feasibility study (4 to 8 weeks), and Programme plan (6 to 12 weeks).",
+   "source": "pack"
+  },
+  {
+   "claim": "Price: Fixed price per study, set in the statement of work after a scoping call. Billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The study process is scoping call (30 min), statement of work, study, delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study customers get platform access for their study area during the study, and the agent API is available to teams that want to run the engine from their own tools.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 results are planning and feasibility estimates that name their data sources and assumptions; they are not a detailed engineering design or an independent engineer's report.",
+   "source": "https://lumen8.ai/llms.txt"
+  }
+ ],
+ "id": "l8-020",
+ "url": "/mini-grids.html",
+ "lang": "en",
+ "type": "money"
+}

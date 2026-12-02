@@ -1,0 +1,145 @@
+{
+ "title": "Mission 300 Electrification Guide | Lumen8",
+ "meta_description": "Understand Mission 300’s targets, timeline and implications for mini-grid screening, feasibility studies and electrification programme plans.",
+ "h1": "Mission 300 electrification in Africa",
+ "answer_first": "Mission 300 is a joint World Bank Group and African Development Bank initiative to give 300 million people in Africa first-time electricity access by 2030. It was launched in April 2024, and country plans deliver it through grid extension, renewable mini-grids and standalone solar.",
+ "sections": [
+  {
+   "h2": "What is Mission 300 electrification?",
+   "answer": "Mission 300 is a joint World Bank Group and African Development Bank initiative, launched in April 2024, to connect 300 million people in Africa to electricity by 2030. Country access plans combine grid extension, renewable mini-grids and standalone solar systems. Governments, utilities, developers and financiers still decide where projects proceed and in what order.",
+   "body_md": "Mission 300 links national electrification policy with utility planning and project preparation. According to the World Bank, countries' electricity access plans include grid extension, renewable mini-grids and standalone solar systems, and about half of the people connected under Mission 300 are expected to be reached through distributed renewable energy. The choice of technology for each place is left to country-level plans and investment pipelines.\n\nThe main delivery routes are:\n\n- Grid extension where it is expected to be the least-cost and most practical option\n- Mini-grids for settlements that grid expansion may not reach soon\n- Standalone systems for suitable remote demand\n\nProgramme teams therefore need more than a national connection target. They need a consistent way to screen settlements, compare supply options, price the chosen path and identify the evidence required for the next investment decision."
+  },
+  {
+   "h2": "What are the Mission 300 targets and timeline?",
+   "answer": "Mission 300 aims to give 300 million people in Africa first-time electricity access by 2030. The World Bank Group aims to connect 250 million and the African Development Bank 50 million. By June 2026 the two banks reported over 50 million people connected across 40 countries. These are programme goals, not country allocations or annual forecasts.",
+   "body_md": "| Mission 300 measure | Figure | Horizon or date | Source |\n|---|---:|---|---|\n| People to gain first-time electricity access | 300 million | By 2030 | [World Bank, Mission 300 FAQ](https://www.worldbank.org/ext/en/energizingafrica/faq) |\n| World Bank Group share | 250 million people | By 2030 | [World Bank, Mission 300 FAQ](https://www.worldbank.org/ext/en/energizingafrica/faq) |\n| African Development Bank share | 50 million people | By 2030 | [World Bank, Mission 300 FAQ](https://www.worldbank.org/ext/en/energizingafrica/faq) |\n| Launch | World Bank Group and IMF Spring Meetings | April 2024 | [World Bank, Mission 300 FAQ](https://www.worldbank.org/ext/en/energizingafrica/faq) |\n| People connected so far | Over 50 million, in 40 countries | Reported June 16, 2026 | [World Bank press release, 2026](https://www.worldbank.org/en/news/press-release/2026/06/16/under-mission-300-a-new-way-of-doing-business-connects-over-50-million-people-to-electricity-across-africa) |\n\nThe headline figures describe programme scale. The banks do not publish a separate mini-grid target on these pages, and the headline figures do not state the number of mini-grid projects required, country allocations, project costs or expected annual delivery. Those details must come from national plans, utility investment plans and prepared project pipelines.\n\nFor planning purposes, treat the deadline as a programme goal rather than a forecast. Actual sequencing depends on grid plans, demand, geography, affordability, regulation, procurement and access to finance in each country."
+  },
+  {
+   "h2": "Why are mini-grids important within Mission 300?",
+   "answer": "Mini-grids can serve settlements where grid extension is slow, costly or unlikely within the programme horizon. Their role is not to replace every grid connection. It is to provide a practical option where demand, resources and service requirements support a local power system. This makes demand evidence, system planning, affordability and risk assessment central to delivery.",
+   "body_md": "A mini-grid planning question goes beyond whether the technology is technically possible. It asks whether reliable service can be provided at a cost that households and productive users can support, with a finance structure that can operate over time.\n\nA sound screening process should establish:\n\n- The settlement boundary and expected demand\n- Grid proximity and expected connection timing\n- Solar, hydro or other resource conditions\n- Required service levels and productive-use demand\n- Capital cost, operating cost and replacement needs\n- Affordability and the tariff gap\n- Land, permits and community requirements\n\nThe output should be a ranked pipeline. It helps a programme team direct detailed study time to the strongest candidates rather than treating every unelectrified settlement as equally ready for investment."
+  },
+  {
+   "h2": "What does Mission 300 mean for feasibility work?",
+   "answer": "Mission 300 increases the need for consistent, planning-grade feasibility work. Programme teams need comparable assessments of settlements and supply options, with clear assumptions, cost ranges, risks and a defensible investment sequence. Early studies support a go or no-go decision. They do not replace detailed engineering, procurement, due diligence or an independent engineer’s review.",
+   "body_md": "Large access programmes often require many settlements to be screened before a smaller group receives detailed study work. A repeatable process helps teams move from a long list to a shortlist without applying the same effort to every candidate.\n\nA useful feasibility process separates four levels:\n\n1. **Screen:** Identify candidate settlements and flag major constraints.\n2. **Select:** Compare grid extension, mini-grid and standalone options.\n3. **Size and price:** Estimate demand, system capacity, costs, tariffs and funding needs.\n4. **Review:** Record assumptions, data sources, uncertainty and the next decision.\n\nThe result should remain planning-grade unless detailed design has been commissioned. It should not be presented as final engineering, an independent engineer’s report or a lender’s underwriting decision. Its purpose is to make the next decision clearer."
+  },
+  {
+   "h2": "How should a programme prepare a mini-grid pipeline?",
+   "answer": "Start with the full set of eligible settlements, rank supply options consistently and reserve detailed design for the strongest candidates. The pipeline should explain why each place appears, identify the preferred option and state what must change before finance or construction. This turns a broad access goal into a traceable investment sequence.",
+   "body_md": "A practical pipeline follows five steps:\n\n1. **Define the programme area.** Set the country, province or district boundary and confirm the planning assumptions.\n2. **Screen candidate settlements.** Apply consistent measures such as the electrification gap, solar resource, distance from the grid, access, hazard exposure and demand.\n3. **Compare least-cost options.** Assess grid extension, mini-grid and standalone supply without forcing every settlement into the same technology.\n4. **Build a phased programme.** Show where to invest first, explain the order and identify dependencies that could change it.\n5. **Prepare detailed studies.** Move selected sites into system design, cost work, stakeholder review and finance preparation.\n\nFor a country, province or funding programme, Lumen8 offers a **Programme plan**. It screens every unelectrified settlement, ranks the least-cost option for each, sets a phased build order and includes an investment plan, map files and dashboard access. Every study names its data sources and assumptions.\n\nSee the [least-cost electrification planning guide](/guides/least-cost-electrification-planning/) for the underlying planning method."
+  },
+  {
+   "h2": "What should a funder or developer request?",
+   "answer": "Ask for a traceable build order, transparent assumptions, comparable cost ranges and clear evidence gaps. A weak pipeline lists villages without explaining their selection. A useful pipeline explains the ranking, identifies grid and demand uncertainty and states which detailed work remains. It should also distinguish screening evidence from an investment approval.",
+   "body_md": "Review the programme at the level that matches each decision:\n\n| Reader | Evidence needed | Decision supported |\n|---|---|---|\n| Government or programme owner | Coverage, ranking logic, build order and dependencies | Where to focus policy and preparation |\n| Developer | Site shortlist, demand, concept, cost and risk | Which sites to enter development |\n| Investor or funder | Comparable assumptions, funding structure, sensitivities and evidence gaps | Which projects merit due diligence |\n| Independent engineer | Source data, design assumptions and uncertainty | Independent checking and detailed design |\n\nDo not treat a screening score as approval. Do not treat a cost range as a tender price. Do not treat a programme plan as confirmation that finance is available. Each document should state its purpose, assumptions and limits clearly."
+  },
+  {
+   "h2": "How can Lumen8 support this planning work?",
+   "answer": "Lumen8 supports settlement screening, least-cost option comparison, mini-grid feasibility and programme planning. Its Village module can rank settlements, compare grid, mini-grid and standalone options and prepare a phased build order. These outputs are planning-grade estimates. Lumen8 is independent of Mission 300 and claims no role in it.",
+   "body_md": "Lumen8 is independent of Mission 300 and claims no role in it. Its relevant capability is the preparation work needed for an electrification programme:\n\n- Village screening and priority ranking\n- Grid, mini-grid and standalone option comparison\n- Hour-by-hour solar and storage sizing\n- Tariff and affordability analysis\n- Funding-stack screening\n- Engineering, procurement and field information\n- Programme-wide build order and investment planning\n\nThe [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/) explains what a detailed study brief should cover. The [feasibility studies page](/studies.html) sets out Lumen8’s study tiers, timing and deliverables.\n\nFor planning use, these results are not a detailed engineering design or an independent engineer’s report. They support programme prioritisation and the next stage of due diligence."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is the Mission 300 electrification target?",
+   "a": "Mission 300 aims to give 300 million people in Africa first-time electricity access by 2030: 250 million through the World Bank Group and 50 million through the African Development Bank. In June 2026 the banks reported over 50 million people connected across 40 countries. These are programme goals, not country forecasts."
+  },
+  {
+   "q": "Who is behind Mission 300?",
+   "a": "Mission 300 is a joint initiative of the World Bank Group and the African Development Bank, launched in April 2024 at the World Bank Group and IMF Spring Meetings. It works through country electricity access plans that include grid extension, renewable mini-grids and standalone solar systems."
+  },
+  {
+   "q": "Does Mission 300 mean every village will receive a mini-grid?",
+   "a": "No. Mini-grids are one delivery route within a wider access strategy. Grid extension may be appropriate in some places, while standalone systems may suit others. The choice depends on grid plans, demand, geography, affordability, service requirements and the economics of each option. A settlement should be assessed on its own evidence."
+  },
+  {
+   "q": "What should a mini-grid feasibility study include?",
+   "a": "A useful feasibility study defines the service area and demand, compares grid and off-grid alternatives, sizes the system, estimates costs and tariffs, reviews risks and states its assumptions. It should identify unresolved evidence and remain planning-grade unless detailed engineering and independent review have been commissioned."
+  },
+  {
+   "q": "How can a country prepare an electrification investment pipeline?",
+   "a": "Screen eligible settlements, compare the least-cost electricity option for each, rank the results and create a phased build order. Then prepare detailed studies for the strongest candidates. The ranking should be explainable, and each stage should preserve data sources, assumptions, dates and uncertainties."
+  },
+  {
+   "q": "Is a Mission 300 programme plan an investment approval?",
+   "a": "No. A programme plan can provide a credible basis for due diligence, but it is not an investment approval by itself. Lenders may require independent engineering, procurement evidence, land and permit clearance, final costs, contractual arrangements and financial review. The page therefore uses planning-grade language throughout."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "least-cost electrification planning guide",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "How should a programme prepare a mini-grid pipeline?"
+  },
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "How can Lumen8 support this planning work?"
+  },
+  {
+   "anchor": "feasibility studies",
+   "url": "/studies.html",
+   "where": "How can Lumen8 support this planning work?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Mission 300 is a joint World Bank Group and African Development Bank initiative to give 300 million people in Africa first-time electricity access by 2030; World Bank Group 250 million, AfDB 50 million.",
+   "source": "https://www.worldbank.org/ext/en/energizingafrica/faq (World Bank, Mission 300 FAQ, accessed 2026-12-02)"
+  },
+  {
+   "claim": "Mission 300 was launched in April 2024 at the World Bank Group and IMF Spring Meetings.",
+   "source": "https://www.worldbank.org/ext/en/energizingafrica/faq (accessed 2026-12-02)"
+  },
+  {
+   "claim": "Country access plans include grid extension, renewable mini-grids and standalone solar; about half of people connected are expected to be reached through distributed renewable energy.",
+   "source": "https://www.worldbank.org/ext/en/energizingafrica/faq (accessed 2026-12-02)"
+  },
+  {
+   "claim": "Over 50 million people connected across 40 countries.",
+   "source": "https://www.worldbank.org/en/news/press-release/2026/06/16/under-mission-300-a-new-way-of-doing-business-connects-over-50-million-people-to-electricity-across-africa (World Bank press release, June 16, 2026)"
+  },
+  {
+   "claim": "Lumen8 has no stated role in Mission 300 on this page.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 offers feasibility studies for utility-scale solar and storage, mini-grids and rural electrification programmes.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8's Programme plan screens every unelectrified settlement, compares the least-cost option for each, provides a phased build order and includes an investment plan, map files and dashboard access.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 studies name their data sources and assumptions and are governed by the terms of service and statement of work.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 results are planning and feasibility estimates, not detailed engineering designs or independent engineer reports.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Pre-feasibility screen for one site or district takes 2 to 3 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Feasibility study takes 4 to 8 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Programme plan takes 6 to 12 weeks.",
+   "source": "pack"
+  }
+ ],
+ "id": "l8-013",
+ "url": "/insights/mission-300/",
+ "lang": "en",
+ "type": "guide"
+}

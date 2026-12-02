@@ -1,0 +1,169 @@
+{
+ "title": "Wind Resource Assessment & Wind Farm Siting | Lumen8",
+ "meta_description": "Screen wind resources across Southeast Asia, compare turbine models at four hub heights and test wake losses in small wind-farm layouts.",
+ "h1": "Wind Resource Assessment and Wind Farm Siting",
+ "answer_first": "Lumen8's wind atlas helps developers screen wind resources and possible farm sites across Southeast Asia. Compare 174 turbine models (Lumen8 platform, November 2026), test hub heights from 50 m to 200 m, estimate net energy and check wake losses in small layouts. The module is a screening tool. It gives no cost, finance, detailed siting or lender-grade energy estimate.",
+ "sections": [
+  {
+   "h2": "What the Lumen8 wind atlas helps you decide",
+   "answer": "The wind atlas helps you decide whether a location deserves further investigation and which turbine to test next. It maps wind speed, capacity factor, power density and Weibull shape. A point probe compares turbine output, while a small-farm layout estimates wake losses. The output supports early screening, not investment approval or detailed engineering.",
+   "body_md": "Lumen8 is a geospatial planning engine for clean power and energy access. Its wind module covers eleven countries: the ten ASEAN states and Timor-Leste. It places a public global wind resource atlas on the map and lets you inspect the resource at four hub heights: 50 m, 100 m, 150 m and 200 m.\n\nChoose a map layer based on the decision in front of you:\n\n- **Mean speed** to locate stronger wind areas.\n- **Capacity factor** to compare expected energy density.\n- **Power density** to understand the resource available to a rotor.\n- **Shape k** to inspect the distribution of wind speeds.\n\nSelect a low-wind, mid-wind, high-wind or offshore reference turbine. Then click the map or pin a location. The point panel shows gross and net annual energy, capacity factor, air density, selected loss lines and the result for each turbine and hub height.\n\nFor a more useful first pass, compare at least two turbines and at least two hub heights. If the result changes sharply with a small input change, treat the location as uncertain and move to better evidence.\n\n[Request a feasibility study](/studies.html) when you need a site-specific deliverable rather than an atlas screen. The [Lumen8 modules overview](/modules.html) shows how the wind module sits beside the other clean-power modules on the same engine."
+  },
+  {
+   "h2": "Compare turbine models against one wind location",
+   "answer": "Lumen8 includes 174 turbine models (Lumen8 platform, November 2026) in its wind screening library. The point model compares gross and net energy for a selected machine at an allowed hub height, using the air density for the selected cell. Side-by-side comparisons help narrow the turbine class. They do not establish project revenue, capital cost or lender-grade yield.",
+   "body_md": "The library spans 660 kW to 18 MW. Each turbine has published tabulated curves or a generated curve based on nameplate data, and the product labels that evidence grade clearly. Thirty-seven are grade A. The remaining 137 are grade C because their curves are generated from nameplate facts.\n\nTo compare models:\n\n1. Open the **Wind Atlas** panel.\n2. Choose the layer and hub height.\n3. Select a reference turbine.\n4. Click the map to pin a point.\n5. Change the **Turbine** and **Hub Height** fields in the pinned-point panel.\n6. Compare net energy and capacity factor beside the gross figures.\n\nThe point model applies a default loss set. The product reports default losses at about 7.8 percent. Curtailment is not assessed, so it must not be read as zero.\n\nThe wind atlas is stronger than a basic speed map because it connects the resource to turbine output and wake effects. It is not a substitute for on-site measurement, a lender-grade energy assessment or a full wind farm layout.\n\nSee how the same engine handles [utility-scale solar and storage design](/utility-scale.html) if you are weighing clean-power options for the same region."
+  },
+  {
+   "h2": "Screen a small wind farm and test wake losses",
+   "answer": "Lumen8 can lay out a small wind farm and compare estimated wake losses between turbines. The farm view is useful for checking whether a candidate layout creates material losses near neighbouring machines. It is based on a simplified screening model, not a detailed micrositing, geotechnical or construction assessment.",
+   "body_md": "The farm view extends the point comparison. Add two or more turbines to a candidate location and inspect the resulting wake cases. The module reports farm output after wakes, alongside the estimated wake loss and array efficiency.\n\nThis helps answer an early question: does the proposed arrangement materially reduce the energy available to later turbines? It also gives developers a common basis for comparing layouts during screening.\n\nKeep the limits in view:\n\n- The farm model assumes one Weibull distribution for every direction.\n- Its wind-rose reference uses one year of long-term weather records.\n- It does not assess exclusions, bathymetry or typhoon classification.\n- It does not provide project cost, LCOE or finance.\n- It does not provide a P50 or P90 yield.\n\nThose limits matter before a site advances. A strong screening result says the site deserves the next evidence step. It does not establish that the project will meet an investment requirement.\n\nFor adjacent planning support in the same clean-power work, read the [utility-scale solar and storage module](/utility-scale.html). Where the question is off-grid village planning rather than wind, use the [least-cost electrification planning guide](/guides/least-cost-electrification-planning/)."
+  },
+  {
+   "h2": "How to read wind screening results",
+   "answer": "Read the wind screen as a comparison of scenarios, not as a forecast of project earnings. Gross and net energy show the effect of the selected loss assumptions. Capacity factor shows annual output relative to rated power. Air density is taken from the selected cell, while map layers use a stated assumption. Check each label before carrying a number into a wider assessment.",
+   "body_md": "The module reports several results that answer different questions.\n\n| Result | What it helps you assess |\n|---|---|\n| Mean speed | The strength of the wind resource at the selected height |\n| Capacity factor | Annual output relative to turbine rating |\n| Power density | Wind power available per square metre |\n| Gross annual energy | Output before the selected loss assumptions |\n| Net annual energy | Output after the stated losses |\n| Farm wake loss | Estimated energy effect between turbines |\n| Array efficiency | The farm's estimated output efficiency |\n| Air density | A correction input for turbine power performance |\n\nThe map's capacity-factor and power-density layers use an assumed air density of 1.15 kg/m³. A pinned point uses the air density for its own cell. This distinction matters when comparing locations.\n\nThe wind screen uses climatology rather than a project time series. It has no P50 or P90 estimates, project cost, LCOE, NPV or IRR. Those outputs belong in later feasibility work, supported by better site evidence and explicit financial assumptions.\n\nFor the wider clean-power workflow, review [Lumen8's modules overview](/modules.html) and then [request a study](/studies.html#request) for the asset that needs a formal deliverable."
+  },
+  {
+   "h2": "Limits and evidence you should check before advancing a site",
+   "answer": "The wind module is for screening only. It uses climatology, not a full project time series, and has no P50 or P90, cost or finance. The farm model simplifies direction and uses one year of long-term weather records. Check turbine-curve evidence, curtailment, local exclusions and site conditions before taking a location beyond screening.",
+   "body_md": "A clear limit list is part of the assessment, not an exception to it.\n\n### Screening limits\n\n- The module has no best-place search based on complete exclusion layers.\n- It does not assess bathymetry or typhoon classing.\n- The farm layout is not a full micrositing model.\n- Curtailment is unknown, not zero.\n- Cost, price, LCOE and project finance are not available in this module.\n- P50 and P90 time-series analysis is not built.\n\n### Data evidence\n\nThe base layer is a public global wind resource atlas. The wind rose uses one year of long-term weather records. The turbine library records whether each curve is published or generated. Keep those evidence labels visible in any internal screening note.\n\n### Practical next checks\n\nBefore advancing a location, check the proposed turbine against local grid-code and technical requirements. Confirm land and aviation constraints. Review access, geology, drainage and environmental conditions. Obtain better wind evidence and run a project time-series assessment. Then prepare the finance case with current costs, tariffs and financing assumptions.\n\nLumen8 can support the next step through its [feasibility-study service](/studies.html), which names data sources, assumptions and uncertainty in the study scope. The [utility-scale solar and storage module](/utility-scale.html) shows the depth the engine reaches on other asset classes."
+  },
+  {
+   "h2": "Scope a wind-site study",
+   "answer": "When a candidate wind location needs a formal site brief or energy assessment, start with a 30-minute scoping call. Wind is not one of the standard study types, so the call confirms whether a study fits and at which tier. A statement of work then fixes the scope, dates and a fixed price, billed by milestone.",
+   "body_md": "The study service is a separate paid offer from the wind atlas screen. It supports utility-scale solar and storage, mini-grids and rural electrification programmes. Wind is not one of the study types it describes, so the scoping call confirms whether a wind study fits, and at which tier, before any statement of work.\n\nThe published study process is:\n\n1. **Scoping call (30 min):** define the sites, decision and available inputs.\n2. **Statement of work:** record scope, deliverables, dates, milestones and a fixed price for signature.\n3. **Study:** run the engine, check the outputs and review interim results on the platform.\n4. **Delivery and review:** receive the report, data files and walkthrough, with corrections inside the acceptance window.\n\nThe published tiers are:\n\n- **Pre-feasibility screen:** one site or district, 2 to 3 weeks.\n- **Feasibility study:** one site or cluster, 4 to 8 weeks.\n- **Programme plan:** country, province or funding programme, 6 to 12 weeks.\n\n**Price:** Fixed price per study, set in the statement of work after a scoping call. Billed by milestone.\n\n[Request a study](/studies.html#request) and provide the site coordinates, the decision to be made and any available wind measurements."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "Does Lumen8 calculate the cost or finance of a wind farm?",
+   "a": "No. The wind module is a screening tool for resource assessment, turbine comparison and small-farm wake analysis. It does not include project cost, LCOE, NPV, IRR or financing. Those require a separate feasibility study with current cost, tariff, debt and risk assumptions."
+  },
+  {
+   "q": "Can Lumen8 identify the best wind farm site?",
+   "a": "Not as a complete siting decision. It maps wind resource layers and lets you compare turbine output and small-farm wake losses at a selected point. It does not apply a complete exclusion set, bathymetry, typhoon classification, geotechnical assessment or a full project time series."
+  },
+  {
+   "q": "What do P50 and P90 mean for this wind module?",
+   "a": "They represent project energy yield at different exceedance levels, but the current wind module does not calculate either one. It uses climatology for screening. A site needing P50 or P90 evidence requires better site data, a project time series and an independent review."
+  },
+  {
+   "q": "How many turbine models can I compare in Lumen8?",
+   "a": "The wind library contains 174 turbine models (Lumen8 platform, November 2026) from 660 kW to 18 MW. Thirty-seven have published tabulated curves and are grade A. The other 137 have curves generated from nameplate facts and are grade C. The product displays this evidence grade so users do not mistake generated curves for published curves."
+  },
+  {
+   "q": "Does the wind module assess wake losses between turbines?",
+   "a": "Yes, it can lay out a small farm and estimate wake losses in the screening workflow. The farm model remains simplified: it assumes one Weibull distribution for every direction and uses one year of long-term weather records for the wind rose. It is not a full micrositing service."
+  },
+  {
+   "q": "Can I use Lumen8's wind map for an investment decision?",
+   "a": "Use it to prioritize sites and compare scenarios, not as the sole investment basis. Before approval, check measured site evidence, turbine suitability, grid code, land and aviation constraints, access, geology, drainage, environmental requirements, curtailment and project finance."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "Lumen8 modules overview",
+   "url": "/modules.html",
+   "where": "What the Lumen8 wind atlas helps you decide"
+  },
+  {
+   "anchor": "utility-scale solar and storage module",
+   "url": "/utility-scale.html",
+   "where": "Compare 174 turbine models against one wind location"
+  },
+  {
+   "anchor": "utility-scale solar and storage module",
+   "url": "/utility-scale.html",
+   "where": "Screen a small wind farm and test wake losses"
+  },
+  {
+   "anchor": "least-cost electrification planning guide",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "Screen a small wind farm and test wake losses"
+  },
+  {
+   "anchor": "Lumen8 modules overview",
+   "url": "/modules.html",
+   "where": "How to read wind screening results"
+  },
+  {
+   "anchor": "feasibility-study service",
+   "url": "/studies.html",
+   "where": "Limits and evidence you should check before advancing a site"
+  },
+  {
+   "anchor": "utility-scale solar and storage module",
+   "url": "/utility-scale.html",
+   "where": "Limits and evidence you should check before advancing a site"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "Request a wind-site feasibility study"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The Lumen8 wind atlas covers the ten ASEAN countries and Timor-Leste.",
+   "source": "pack"
+  },
+  {
+   "claim": "The wind atlas shows mean wind speed, capacity factor, power density and Weibull shape at 50 m, 100 m, 150 m and 200 m.",
+   "source": "pack"
+  },
+  {
+   "claim": "The turbine library contains 174 models from 660 kW to 18 MW.",
+   "source": "pack"
+  },
+  {
+   "claim": "Thirty-seven turbine curves are grade A and 137 are grade C.",
+   "source": "pack"
+  },
+  {
+   "claim": "Farm layouts in the wind module check wake losses against a reference model.",
+   "source": "pack"
+  },
+  {
+   "claim": "Default wind losses total about 7.8 percent, and curtailment is not assessed.",
+   "source": "pack"
+  },
+  {
+   "claim": "Map capacity-factor and power-density layers use an assumed air density of 1.15 kg/m³; a pinned point uses its cell's air density.",
+   "source": "pack"
+  },
+  {
+   "claim": "The farm model assumes one Weibull distribution for every direction and uses one satellite data year.",
+   "source": "pack"
+  },
+  {
+   "claim": "The module has no best-place search, exclusions, bathymetry or typhoon classing.",
+   "source": "pack"
+  },
+  {
+   "claim": "The wind module is screening-only and has no P50 or P90, cost, LCOE or finance.",
+   "source": "pack"
+  },
+  {
+   "claim": "Global Wind Atlas 4.0 is from DTU Wind and World Bank ESMAP; the wind rose uses satellite data data for one year.",
+   "source": "pack"
+  },
+  {
+   "claim": "Feasibility-study tiers are 2 to 3 weeks, 4 to 8 weeks and 6 to 12 weeks, with the study price set in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The published study service covers utility-scale solar and storage, mini-grids and rural electrification programmes; whether a dedicated wind study is in scope.",
+   "source": "pack (studies.html); page says the scoping call decides whether a wind study fits"
+  }
+ ],
+ "id": "l8-026",
+ "url": "/wind.html",
+ "lang": "en",
+ "type": "money"
+}
