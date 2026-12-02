@@ -15,7 +15,19 @@
     s.onload = function () { load(i + 1); };
     document.body.appendChild(s);
   }
-  function go() { if (started) return; started = true; load(0); }
+  /* software WebGL (no GPU: headless browsers, some VMs) renders these scenes at a few frames a second and keeps the
+     CPU pinned; there the still poster and the 2D field stay, and nothing heavy is fetched */
+  function softwareGL() {
+    try {
+      var gl = document.createElement('canvas').getContext('webgl');
+      if (!gl) return true;
+      var ext = gl.getExtension('WEBGL_debug_renderer_info');
+      var r = ext ? String(gl.getParameter(ext.UNMASKED_RENDERER_WEBGL)) : '';
+      var lose = gl.getExtension('WEBGL_lose_context'); if (lose) lose.loseContext();
+      return /swiftshader|llvmpipe|softpipe|software|basic render/i.test(r);
+    } catch (e) { return true; }
+  }
+  function go() { if (started) return; started = true; if (softwareGL()) return; load(0); }
   function idle() { ('requestIdleCallback' in window) ? requestIdleCallback(go, { timeout: 2500 }) : setTimeout(go, 600); }
   if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle, { once: true });
   /* someone who starts interacting early gets the scenes at once */
