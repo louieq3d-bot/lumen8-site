@@ -66,3 +66,20 @@ engineering design or an independent engineer's report.
 - [validate_design: validate design inputs before a run](https://lumen8.ai/help/api/tool-validate-design.html): Check a design request without running it — resolves every input, notes, expected run time and engine version in under a second.
 - [Troubleshoot missing or stale data](https://lumen8.ai/help/troubleshooting/troubleshoot-missing-or-stale-data.html): Diagnose empty, outdated or failed panels caused by missing results, source errors, stale data or service limits.
 <!-- help:end -->
+
+<!-- site_pages:begin -->
+## Modules and guides
+
+- [Crop Mapping and Farm Electrification Planning | Lumen8](https://lumen8.ai/modules/agriculture.html): Field boundaries with crop labels, irrigation-pump electrification sizing and rice-methane abatement from orbit: the Lumen8 agriculture module.
+- [Aquaculture Energy and Site Screening (In Development) | Lumen8](https://lumen8.ai/modules/aqua.html): On the roadmap: fish and shrimp farm screening with aeration, pumping, cold-chain energy and floating solar. Open to pilot partners; nothing in it calculates yet.
+- [Geothermal Prospect Screening Software | Lumen8](https://lumen8.ai/modules/geothermal.html): Play-fairway scoring, volumetric Monte Carlo at P90, P50 and P10, drill targeting and value-of-information analysis: the Lumen8 geothermal module, early access.
+- [Run-of-River Hydropower Screening Tool | Lumen8](https://lumen8.ai/modules/hydro.html): Drop a pin on a river: catchment, flow-duration curve with a confidence grade, weir to powerhouse design and early-stage economics. Lumen8 hydro, early access.
+- [Hydroponic Farm Design and Energy Sizing (In Development) | Lumen8](https://lumen8.ai/modules/hydroponics.html): On the roadmap: channels, racks, nutrients, lighting and climate laid out together with the energy they draw. Open to pilot partners; nothing in it calculates yet.
+- [Jarvis: Voice Assistant for Energy Planning | Lumen8](https://lumen8.ai/modules/jarvis.html): Ask the platform to open a module, fly to a village or explain a number on screen, and it answers out loud. Speech and reasoning run on Lumen8's own servers.
+- [Port Shore Power Planning and Berth Design | Lumen8](https://lumen8.ai/modules/maritime.html): Every port on one map, island logistics costed into the project, and shore-power installations designed berth by berth with a costed business case.
+- [Solar and Mini-Grid Fleet Monitoring Cockpit | Lumen8](https://lumen8.ai/modules/portfolio.html): Run built sites from where they were designed: generation, storage, load, dispatch, maintenance, impact and economics, every figure tagged with its source. Early access.
+- [Solar Equipment Landed Cost and Shipment Tracking | Lumen8](https://lumen8.ai/modules/supply.html): Price indices, quote comparison, landed cost with the destination tax stack, freight lanes and shipment tracking from factory to site. Early access.
+- [Solar for Diesel Telecom Towers: Site Ranking | Lumen8](https://lumen8.ai/modules/telecoms.html): Find mobile-network towers running on diesel and rank which are worth converting to solar, with a 24-hour load profile and carbon saving per site.
+- [Energy Access Impact Simulation (Behavioural Twin) | Lumen8](https://lumen8.ai/modules/twin.html): Simulate how village households and businesses behave before and after electrification, with paired counterfactuals, placebo tests and signed impact indicators.
+- [Wind Farm Siting and Turbine Selection Software | Lumen8](https://lumen8.ai/modules/wind.html): Wind resource at four hub heights, turbine selection from 174 models, net annual energy and wake losses for small wind farms in Southeast Asia: the Lumen8 wind module.
+<!-- site_pages:end -->

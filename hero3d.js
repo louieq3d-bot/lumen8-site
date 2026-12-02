@@ -18,6 +18,8 @@
   /* the hero draws through the site's one shared renderer and blits into its own canvas */
   const R = H.acquire(); if (!R) return; const renderer = R.renderer, post = R.post, blit = cv.getContext(R.off ? 'bitmaprenderer' : '2d');
   const field = document.querySelector('canvas[data-field]'); if (field) field.style.display = 'none';
+  /* the still poster (index.html, lazy3d.js) fades out once the scene has drawn a couple of frames */
+  requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(() => { const h = cv.closest('.hero'); if (h) { h.classList.add('is-3d'); const ps = h.querySelector('.hero-poster'); if (ps) ps.style.opacity = '0'; } }, 120)));
   const Q = H.Q;
   const scene = new THREE.Scene(); scene.fog = new THREE.FogExp2(0x04060c, 0.0017);
   const camera = new THREE.PerspectiveCamera(42, 1, 1, 900);

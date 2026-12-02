@@ -88,7 +88,9 @@ for name in LEGAL + ["studies.html"]:
         err(f"{name}: names Dutch law")
 
 # The generated help centre (tools/help_pages.py): the same page checks, and never a draft or a [CHECK: ...] point.
-HELP = sorted((ROOT / "help").rglob("*.html")) if (ROOT / "help").is_dir() else []
+# ... and the same for the generated module and keyword pages (tools/site_pages.py)
+SUBDIRS = ["help", "modules", "guides", "glossary", "compare", "data", "insights", "id"]
+HELP = sorted(f for d in SUBDIRS if (ROOT / d).is_dir() for f in (ROOT / d).rglob("*.html"))
 for page in HELP:
     name = page.relative_to(ROOT).as_posix()
     s = page.read_text(encoding="utf-8")
@@ -108,8 +110,18 @@ for page in HELP:
         err(f"{name}: forbidden brand name on a help page")
     if "[CHECK" in v:
         err(f"{name}: unreviewed [CHECK] point published (fix help-src, re-run tools/help_pages.py)")
+SITE_GEN = [p for p in HELP if p.relative_to(ROOT).parts[0] != "help"] + [
+    p for p in (ROOT / "mini-grids.html", ROOT / "carbon-impact.html") if p.is_file()]
+if SITE_GEN or (ROOT / "content" / "kw").is_dir():
+    before_site = {p: lf_bytes(p) for p in SITE_GEN}
+    subprocess.run([sys.executable, str(ROOT / "tools" / "site_pages.py")], check=True, capture_output=True)
+    for p, b in before_site.items():
+        if not p.is_file() or lf_bytes(p) != b:
+            err(f"{p.relative_to(ROOT).as_posix()}: out of date with tools/site_pages.py (re-run it and commit)")
+    if len(list((ROOT / "modules").glob("*.html"))) < 7:
+        err("modules/: fewer than 7 module pages")
 if HELP:
-    before_help = {p: lf_bytes(p) for p in HELP}
+    before_help = {p: lf_bytes(p) for p in HELP if p.relative_to(ROOT).parts[0] == "help"}
     subprocess.run([sys.executable, str(ROOT / "tools" / "help_pages.py")], check=True, capture_output=True)
     for p, b in before_help.items():
         if not p.is_file() or lf_bytes(p) != b:

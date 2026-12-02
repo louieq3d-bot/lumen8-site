@@ -1324,3 +1324,19 @@ body{font-size:15.5px;line-height:1.58}
 .foot-legal{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;padding:14px 0 0;font-size:13px}
 .foot-legal a{color:var(--muted)}
 .foot-legal a:hover{color:var(--ink)}
+
+/* hero still (L8-SEO-05): a frame of the 3D scene shows from first paint; js/lazy3d.js loads three.js after the page
+   is idle and hero3d.js fades the still out once it draws. Night theme, wide screens only: on phones and in the day
+   theme the light 2D field canvas stands in, as before. */
+.hero .hero-poster{display:none}
+@media (min-width:768px){
+  :root:not([data-theme="light"]) .hero .hero-poster{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none;transition:opacity .7s ease}
+  :root:not([data-theme="light"]) .hero:not(.is-3d) canvas[data-field]{visibility:hidden}
+  .hero.is-3d .hero-poster{opacity:0}
+}
+
+/* generated module and guide pages (tools/site_pages.py) */
+.doc-crumbs{font-size:.82rem;letter-spacing:.02em;color:var(--muted,inherit);opacity:.8;margin:0 0 .8rem}
+.doc-crumbs a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor}
+.doc-body .answer{margin:.2rem 0 .9rem}
+.doc-body table caption{caption-side:top;text-align:left;font-size:.85rem;opacity:.8;padding:0 0 .4rem}

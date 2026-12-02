@@ -47,4 +47,18 @@
   <url><loc>https://lumen8.ai/help/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://lumen8.ai/help/troubleshooting/troubleshoot-missing-or-stale-data.html</loc><lastmod>2026-11-28</lastmod></url>
   <!-- help:end -->
+  <!-- site_pages:begin -->
+  <url><loc>https://lumen8.ai/modules/agriculture.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/modules/aqua.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/modules/geothermal.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/modules/hydro.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/modules/hydroponics.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/modules/jarvis.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/modules/maritime.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/modules/portfolio.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/modules/supply.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/modules/telecoms.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/modules/twin.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lumen8.ai/modules/wind.html</loc><lastmod>2026-12-02</lastmod></url>
+  <!-- site_pages:end -->
 </urlset>
