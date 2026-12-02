@@ -21,6 +21,8 @@ import json
 import re
 from pathlib import Path
 
+from email_off import wrap as email_off
+
 ROOT = Path(__file__).resolve().parent.parent
 UPDATED = "27 November 2026"
 UPDATED_ISO = "2026-11-27"
@@ -532,7 +534,7 @@ PAGES["404.html"] = not_found_page()
 
 def main() -> None:
     for name, text in PAGES.items():
-        (ROOT / name).write_text(text, encoding="utf-8", newline="\n")
+        (ROOT / name).write_text(email_off(text), encoding="utf-8", newline="\n")
         print("wrote", name)
 
 

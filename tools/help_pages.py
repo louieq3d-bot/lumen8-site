@@ -25,6 +25,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import help_common as hc  # noqa: E402
+from email_off import wrap as email_off  # noqa: E402
 import pages as P  # noqa: E402  (HEAD_FONTS, CHROME_TOP, FOOTER, PH: shared chrome)
 
 ROOT = HERE.parent
@@ -147,7 +148,7 @@ def main():
     for path, text in files.items():
         f = ROOT / path.lstrip("/")
         f.parent.mkdir(parents=True, exist_ok=True)
-        f.write_text(text, encoding="utf-8", newline="\n")
+        f.write_text(email_off(text), encoding="utf-8", newline="\n")
     (SRC / "HIDDEN.md").write_text(hidden_md, encoding="utf-8", newline="\n")
     sm = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
     block = "".join("  <url><loc>https://lumen8.ai%s</loc><lastmod>%s</lastmod></url>\n" % (p.replace("/index.html", "/"), UPDATED_ISO)

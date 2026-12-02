@@ -167,6 +167,15 @@ for page in PAGES:
     if j != -1 and not (-1 < i < j):
         err(f"{page.name}: loads site.css without tokens.css before it")
 
+# Cloudflare email obfuscation turns a bare address or mailto link into a /cdn-cgi/l/email-protection link that 404s
+# without its script: every address sits inside <!--email_off--> (tools/email_off.py)
+sys.path.insert(0, str(ROOT / "tools"))
+from email_off import exposed  # noqa: E402
+for page in PAGES + HELP:
+    hits = exposed(page.read_text(encoding="utf-8"))
+    if hits:
+        err(f"{page.relative_to(ROOT).as_posix()}: address outside <!--email_off--> (run python tools/email_off.py): {hits[0]}")
+
 if errors:
     print("check: FAIL")
     for e in errors:
