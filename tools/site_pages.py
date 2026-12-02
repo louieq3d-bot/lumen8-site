@@ -363,7 +363,7 @@ def sections_html(p: dict) -> str:
         hid = hc.slug_id(s.get("h2", ""))
         out.append(f'<h2 id="{hid}">{html.escape(s.get("h2", ""))}</h2>')
         if s.get("answer"):
-            out.append(f'<p class="answer"><b>{inline(s["answer"])}</b></p>')
+            out.append(f'<p class="answer">{inline(s["answer"])}</p>')
         out.append(md(s.get("body_md", "")))
     t = p.get("comparison_table")
     body_text = " ".join((s.get("body_md") or "") for s in p.get("sections") or [])
@@ -441,7 +441,7 @@ def build_module(slug: str, guides: list[tuple[str, str]]) -> str:
     faq = [{"q": q, "a": a} for q, a in GEN_FAQ if q in GEN_FAQ_Q]
     for pid in merged:
         kp = KW[pid]
-        parts.append(f'<p class="answer"><b>{inline(kp.get("answer_first", ""))}</b></p>')
+        parts.append(f'<p class="answer">{inline(kp.get("answer_first", ""))}</p>')
         parts.append(sections_html(kp))
         faq += kp.get("faq") or []
     eng = engagement()

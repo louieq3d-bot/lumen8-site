@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Least-Cost Electrification Plan: Method and Outputs | Lumen8</title>
+<meta name="description" content="Build a least-cost electrification plan that compares grid extension, mini-grid and standalone options per settlement, then ranks build priorities.">
+<link rel="canonical" href="https://lumen8.ai/guides/least-cost-electrification-planning/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:title" content="Least-Cost Electrification Plan: Method and Outputs | Lumen8">
+<meta property="og:description" content="Build a least-cost electrification plan that compares grid extension, mini-grid and standalone options per settlement, then ranks build priorities.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lumen8.ai/guides/least-cost-electrification-planning/">
+<meta property="og:site_name" content="Lumen8">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://lumen8.ai/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Least-Cost Electrification Plan: Method and Outputs | Lumen8">
+<meta name="twitter:description" content="Build a least-cost electrification plan that compares grid extension, mini-grid and standalone options per settlement, then ranks build priorities.">
+<meta name="theme-color" content="#04060c">
+<script>(function(){try{if(localStorage.getItem('l8-theme')==='light'){document.documentElement.setAttribute('data-theme','light');document.querySelector('meta[name="theme-color"]').setAttribute('content','#fbfcfe')}}catch(e){}})()</script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tokens.css">
+<link rel="stylesheet" href="/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://lumen8.ai/guides/least-cost-electrification-planning/#webpage", "url": "https://lumen8.ai/guides/least-cost-electrification-planning/", "name": "Least-Cost Electrification Plan: Method and Outputs | Lumen8", "description": "Build a least-cost electrification plan that compares grid extension, mini-grid and standalone options per settlement, then ranks build priorities.", "isPartOf": {"@id": "https://lumen8.ai/#website"}, "inLanguage": "en", "dateModified": "2026-12-02", "breadcrumb": {"@id": "https://lumen8.ai/guides/least-cost-electrification-planning/#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://lumen8.ai/guides/least-cost-electrification-planning/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lumen8.ai/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://lumen8.ai/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to build a least-cost electrification plan", "item": "https://lumen8.ai/guides/least-cost-electrification-planning/"}]}, {"@type": "Article", "@id": "https://lumen8.ai/guides/least-cost-electrification-planning/#article", "headline": "How to build a least-cost electrification plan", "description": "Build a least-cost electrification plan that compares grid extension, mini-grid and standalone options per settlement, then ranks build priorities.", "author": {"@id": "https://lumen8.ai/#organization"}, "publisher": {"@id": "https://lumen8.ai/#organization"}, "datePublished": "2026-12-02", "dateModified": "2026-12-02", "inLanguage": "en", "mainEntityOfPage": {"@id": "https://lumen8.ai/guides/least-cost-electrification-planning/#webpage"}}, {"@type": "FAQPage", "@id": "https://lumen8.ai/guides/least-cost-electrification-planning/#faq", "mainEntity": [{"@type": "Question", "name": "What is the difference between a least-cost electrification plan and a site feasibility study?", "acceptedAnswer": {"@type": "Answer", "text": "A site feasibility study examines one site or a build cluster. It includes the layout, electrical concept, 8,760-hour energy model, storage sizing, CAPEX and OPEX, LCOE, financial model, risk register, report and data files. A least-cost electrification plan applies the option comparison and ranking method across an entire programme, then groups the selected investments into a phased build order."}}, {"@type": "Question", "name": "How do you choose between grid extension, mini-grid and standalone power for a village?", "acceptedAnswer": {"@type": "Answer", "text": "The comparison considers more than the lowest headline cost. Grid distance and expected arrival time affect grid extension. Demand, solar resource, access and hazards affect the mini-grid and standalone options. The plan selects the option that fits the settlement and explains the evidence, assumptions and unresolved risks behind that choice."}}]}]}</script>
+</head>
+<body class="doc-page">
+<!-- generated by tools/site_pages.py; edit there (or modules.html, content/kw), not here -->
+<div class="progress"></div>
+<div class="orbs"><div class="orb c"></div><div class="orb a"></div><div class="orb v"></div></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Lumen8 home"><img width="1000" height="187" class="wm-d" src="/assets/wordmark.webp" alt="Lumen8"><img width="1000" height="187" class="wm-l" src="/assets/wordmark-ink.webp" alt="" aria-hidden="true" loading="lazy"><span class="tag">Sustainable Development</span></a>
+    <nav class="links">
+      <a href="/utility-scale.html">Utility Scale</a>
+      <a href="/rural-electrification.html">Rural Electrification</a>
+      <span class="has-menu mega-host"><a href="/modules.html">Modules <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a><div class="menu mega">
+        <div class="mm-col" style="--pc:var(--p-power)"><span class="mm-h">Clean power</span>
+          <a href="/utility-scale.html"><img src="/assets/dioramas/sm/utility.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Utility</b><small>Utility-scale solar + storage</small></a>
+          <a href="/modules/wind.html"><img src="/assets/dioramas/sm/wind.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Wind</b><small>Wind atlas and siting</small></a>
+          <a href="/modules/hydro.html"><img src="/assets/dioramas/sm/hydro.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Hydro</b><small>Run-of-river hydropower <em>Early</em></small></a>
+          <a href="/modules/geothermal.html"><img src="/assets/dioramas/sm/geothermal.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Geothermal</b><small>Subsurface heat <em>Early</em></small></a>
+        </div>
+        <div class="mm-col" style="--pc:var(--p-access)"><span class="mm-h">Energy access</span>
+          <a href="/rural-electrification.html"><img src="/assets/dioramas/sm/village.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Village</b><small>Rural electrification</small></a>
+          <a href="/modules/twin.html"><img src="/assets/dioramas/sm/twin.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Behavioural Twin</b><small>Household simulation</small></a>
+        </div>
+        <div class="mm-col" style="--pc:var(--p-land)"><span class="mm-h">Food, land &amp; water</span>
+          <a href="/modules/agriculture.html"><img src="/assets/dioramas/sm/agri.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Agri</b><small>Fields from orbit</small></a>
+          <a href="/modules/aqua.html"><img src="/assets/dioramas/sm/aqua.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Aqua</b><small>Aquaculture <em class="dev">Soon</em></small></a>
+          <a href="/modules/hydroponics.html"><img src="/assets/dioramas/sm/hydroponics.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Hydroponics</b><small>Soil-free growing <em class="dev">Soon</em></small></a>
+        </div>
+        <div class="mm-col" style="--pc:var(--p-trade)"><span class="mm-h">Connectivity &amp; trade</span>
+          <a href="/modules/telecoms.html"><img src="/assets/dioramas/sm/telco.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Telco</b><small>Tower power</small></a>
+          <a href="/modules/maritime.html"><img src="/assets/dioramas/sm/maritime.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Marine</b><small>Ports and shore power</small></a>
+          <a href="/modules/supply.html"><img src="/assets/dioramas/sm/supply.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Supply Chain</b><small>Factory to site <em>Early</em></small></a>
+        </div>
+        <div class="mm-col" style="--pc:var(--p-intel)"><span class="mm-h">Intelligence &amp; impact</span>
+          <a href="/modules/portfolio.html"><img src="/assets/dioramas/sm/portfolio.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Portfolio</b><small>Fleet operations <em>Early</em></small></a>
+          <a href="/modules/jarvis.html"><img src="/assets/dioramas/sm/jarvis.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Jarvis</b><small>Voice intelligence</small></a>
+        </div>
+        <div class="mm-foot"><span>Fourteen modules · five pillars · one engine</span><a href="/modules.html#all">See every module</a></div>
+      </div></span>
+      <a class="platform-link investors-link" href="/investors.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Investors</a>
+      <a class="platform-link" href="https://app.lumen8.ai" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Platform</a>
+    </nav>
+    <div class="nav-cta">
+      <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Day mode" title="Switch to day mode"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 14.6A8.5 8.5 0 0 1 9.4 3.6a8.5 8.5 0 1 0 11 11z"/></svg><span class="knob" aria-hidden="true"></span></button>
+      <a class="btn primary sm" href="/studies.html#request"><span>Request a study</span></a>
+      <button class="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<div class="mobile">
+  <a href="/">Home</a>
+  <a href="/utility-scale.html">Utility Scale</a>
+  <a href="/rural-electrification.html">Rural Electrification</a>
+  <a href="/modules.html">Modules</a>
+  <div class="m-mods">
+    <a href="/utility-scale.html"><img src="/assets/dioramas/sm/utility.webp" alt="" width="144" height="144" loading="lazy">Utility</a>
+    <a href="/modules/wind.html"><img src="/assets/dioramas/sm/wind.webp" alt="" width="144" height="144" loading="lazy">Wind</a>
+    <a href="/modules/hydro.html"><img src="/assets/dioramas/sm/hydro.webp" alt="" width="144" height="144" loading="lazy">Hydro</a>
+    <a href="/modules/geothermal.html"><img src="/assets/dioramas/sm/geothermal.webp" alt="" width="144" height="144" loading="lazy">Geothermal</a>
+    <a href="/rural-electrification.html"><img src="/assets/dioramas/sm/village.webp" alt="" width="144" height="144" loading="lazy">Village</a>
+    <a href="/modules/twin.html"><img src="/assets/dioramas/sm/twin.webp" alt="" width="144" height="144" loading="lazy">Behavioural Twin</a>
+    <a href="/modules/agriculture.html"><img src="/assets/dioramas/sm/agri.webp" alt="" width="144" height="144" loading="lazy">Agri</a>
+    <a href="/modules/aqua.html"><img src="/assets/dioramas/sm/aqua.webp" alt="" width="144" height="144" loading="lazy">Aqua</a>
+    <a href="/modules/hydroponics.html"><img src="/assets/dioramas/sm/hydroponics.webp" alt="" width="144" height="144" loading="lazy">Hydroponics</a>
+    <a href="/modules/telecoms.html"><img src="/assets/dioramas/sm/telco.webp" alt="" width="144" height="144" loading="lazy">Telco</a>
+    <a href="/modules/maritime.html"><img src="/assets/dioramas/sm/maritime.webp" alt="" width="144" height="144" loading="lazy">Marine</a>
+    <a href="/modules/supply.html"><img src="/assets/dioramas/sm/supply.webp" alt="" width="144" height="144" loading="lazy">Supply Chain</a>
+    <a href="/modules/portfolio.html"><img src="/assets/dioramas/sm/portfolio.webp" alt="" width="144" height="144" loading="lazy">Portfolio</a>
+    <a href="/modules/jarvis.html"><img src="/assets/dioramas/sm/jarvis.webp" alt="" width="144" height="144" loading="lazy">Jarvis</a>
+  </div>
+  <a href="/investors.html">Investors</a>
+  <a href="https://app.lumen8.ai" rel="noopener">Platform</a>
+  <a href="/studies.html#request">Request a study</a>
+</div>
+
+<main>
+<section class="section tight doc">
+  <div class="wrap">
+    <nav class="doc-crumbs" aria-label="Breadcrumb"><a href="/guides/">Guides</a></nav>
+    <span class="eyebrow">Guide</span>
+    <h1 class="h-l">How to build a least-cost electrification plan</h1>
+    <p class="lead">A least-cost electrification plan compares grid extension, mini-grid and standalone systems for each settlement in scope. It uses cost, grid timing, demand, access and risk to select the most practical option, then ranks settlements into a phased build order. Lumen8 delivers a planning-grade programme plan with documented sources and assumptions.</p>
+    <div class="doc-body">
+<h2 id="what-is-a-least-cost-electrification-plan">What is a least-cost electrification plan?</h2>
+<p class="answer">A least-cost electrification plan compares grid extension, mini-grid and standalone systems for every settlement in scope. It selects the most practical option for each settlement and turns those choices into a ranked, phased programme. The result supports planning and funding decisions. It is not a detailed engineering design or an independent engineer’s report.</p>
+<p>A least-cost electrification programme must answer three questions in sequence:</p>
+<ol><li><b>Which settlements need power?</b> Household counts and connection status establish the scale of the gap.</li><li><b>Which option works at each settlement?</b> Grid extension, a mini-grid and a standalone system are compared on cost, grid timing, demand, access and risk.</li><li><b>When should each project proceed?</b> Settlements are grouped into phases, with the reasoning and investment requirements shown.</li></ol>
+<p>Lumen8 applies the same method to each settlement. A rank is therefore linked to a proposed option and its evidence, rather than appearing as an isolated score.</p>
+<p>This is planning-grade work. The study identifies its data sources, assumptions and uncertainty. It supports the next investment decision but leaves detailed design and financial-close review to the appointed engineers and lenders.</p>
+<p>For the broader process, see <a href="/rural-electrification.html">Lumen8 rural electrification planning</a>.</p>
+
+<h2 id="how-does-least-cost-electrification-planning-work">How does least-cost electrification planning work?</h2>
+<p class="answer">Lumen8 screens settlements using six signals: households without power, solar resource, distance from the grid, accessibility, hazard exposure and demand. It then models shortlisted settlements, compares electrification options, tests affordability and funding fit, and prepares a phased build order. Grid-arrival uncertainty remains visible rather than being hidden inside a single score.</p>
+<p>The method has six stages.</p>
+<h3 id="1-screen-every-settlement">1. Screen every settlement</h3>
+<p>The programme starts with a national or regional settlement register. Lumen8 applies six signals to produce a ranked list:</p>
+<ul><li>households without power;</li><li>solar resource;</li><li>distance from the grid;</li><li>accessibility;</li><li>hazard exposure; and</li><li>demand.</li></ul>
+<p>The programme sets the weights. The resulting rank can be filtered by province, priority tier and terrain.</p>
+<h3 id="2-compare-the-least-cost-options">2. Compare the least-cost options</h3>
+<p>The programme compares three routes for each settlement:</p>
+<div class="table-wrap"><table class="t"><thead><tr><th>Option</th><th>Main planning question</th></tr></thead><tbody><tr><td>Grid extension</td><td>Will the grid reach the settlement, and when?</td></tr><tr><td>Mini-grid</td><td>Can a local network serve demand at an acceptable cost and tariff?</td></tr><tr><td>Standalone system</td><td>Can local generation meet demand without a grid or mini-grid network?</td></tr></tbody></table></div>
+<p>The selected option must work on the ground. Terrain, access, hazards, demand and expected grid timing can outweigh a narrow cost comparison. The <a href="/guides/grid-extension-vs-mini-grid/">grid extension versus mini-grid guide</a> explains this decision in more depth.</p>
+<h3 id="3-model-the-shortlisted-settlements">3. Model the shortlisted settlements</h3>
+<p>Buildings, roads and terrain form a digital twin. The low-voltage network is designed at settlement level, and solar and battery dispatch is tested across 8,760 hours for 25 years. Lumen8 reports yield from P50 through P99, with Monte Carlo analysis behind the headline results.</p>
+<h3 id="4-test-affordability-and-funding-fit">4. Test affordability and funding fit</h3>
+<p>Ability to pay and willingness to pay are modelled per household. Three tariff scenarios are tested, and a funding stack matches suitable instruments to each site. The planning output includes draft applications where the programme calls for them.</p>
+<h3 id="5-prepare-the-build-pack">5. Prepare the build pack</h3>
+<p>The field pack contains a bill of quantities, pole schedule, drawings, logistics route and offline briefing. It comes from the same planning run as the programme dossier.</p>
+<h3 id="6-verify-after-construction">6. Verify after construction</h3>
+<p>Built assets are re-observed by satellite. Impact and carbon are measured against the asset and reported with a signed result rather than left as an unsupported forecast.</p>
+
+<h2 id="what-data-does-a-least-cost-electrification-plan-need">What data does a least-cost electrification plan need?</h2>
+<p class="answer">The plan needs settlement boundaries, household and connection counts, grid topology, terrain, demand, solar resource, economics, hazards, access routes and social context. Lumen8 combines those layers and states which values are measured, modelled or assumed. This lets programme teams test a result without mistaking a planning estimate for field verification.</p>
+<p>A practical least-cost plan needs more than a resource map. It needs enough evidence to compare options and explain the build order.</p>
+<div class="table-wrap"><table class="t"><thead><tr><th>Data layer</th><th>What it contributes</th><th>Decision supported</th></tr></thead><tbody><tr><td>Settlement register</td><td>Boundaries, households, connection status and electrification level</td><td>Scope and demand denominator</td></tr><tr><td>Grid network</td><td>Substations, lines, plants and expansion timing</td><td>Grid extension and grid-arrival decisions</td></tr><tr><td>Demand</td><td>Household and productive-use requirements</td><td>System size and tariff analysis</td></tr><tr><td>Terrain and access</td><td>Elevation, slope, roads, logistics and land constraints</td><td>Construction cost and deliverability</td></tr><tr><td>Solar resource</td><td>Irradiance, temperature and yield estimates</td><td>Generation and storage sizing</td></tr><tr><td>Economics</td><td>Income, current energy spending, wages and tariffs</td><td>Affordability and financial scenarios</td></tr><tr><td>Hazards and climate</td><td>Exposure, resilience and insurability indicators</td><td>Design assumptions and project risk</td></tr><tr><td>Political and social data</td><td>Stakeholders, permits, tenure and community context</td><td>Development schedule and engagement plan</td></tr></tbody></table></div>
+<h3 id="what-is-measured-and-what-is-modelled">What is measured and what is modelled?</h3>
+<p>In Lumen8’s Indonesia village registry, household counts and electrification status come from the national utility’s unelectrified-village register. Income, poverty and IDM status are modelled from province, topography and priority tier, so many settlements share a value.</p>
+<p>Village-level grid arrival targets are also modelled and labelled as such. The national grid plan for 2025-2034 names no villages. Lumen8 therefore does not present a modelled arrival year as a utility commitment.</p>
+<p>Solar resource uses a multi-source consensus. The principal inputs are public solar irradiance records, long-term weather records and solar power data. Elevation and horizon shading use public elevation and terrain models. Grid, climate and political data bakes are dated 23 April 2026.</p>
+<p>The source and limitation notes appear on the <a href="/data/indonesia-unelectrified-villages/">Indonesia unelectrified villages data page</a>.</p>
+
+<h2 id="what-does-a-lumen8-electrification-plan-deliver">What does a Lumen8 electrification plan deliver?</h2>
+<p class="answer">The programme plan screens and ranks every settlement in scope, assigns a least-cost option to each one, and presents a phased build order with an investment plan. It also includes map files, dashboard access and an eight-part dossier covering decisions, finance, technical design, yield, affordability, environment, grid timing and social licence.</p>
+<h3 id="the-programme-dossier">The programme dossier</h3>
+<div class="table-wrap"><table class="t"><thead><tr><th>Document</th><th>Contents</th></tr></thead><tbody><tr><td>Summary</td><td>Decision brief for programme leadership</td></tr><tr><td>Financials</td><td>Model, scenarios and sensitivities</td></tr><tr><td>Technical</td><td>System design and drawings</td></tr><tr><td>Solar resource</td><td>Yield analysis</td></tr><tr><td>Economic</td><td>Tariffs, affordability and demand</td></tr><tr><td>Environmental</td><td>Hazards, climate and safeguards</td></tr><tr><td>Grid</td><td>Arrival timing and interaction</td></tr><tr><td>Political</td><td>Stakeholders and licence to operate</td></tr></tbody></table></div>
+<h3 id="the-programme-files">The programme files</h3>
+<p>The wider delivery includes:</p>
+<ul><li>every eligible settlement screened and ranked;</li><li>the selected option for each settlement: grid, mini-grid or standalone;</li><li>a phased build order and investment plan;</li><li>map files and dashboard access;</li><li>construction packs for shortlisted settlements; and</li><li>source, assumption and uncertainty notes.</li></ul>
+<h3 id="the-field-pack">The field pack</h3>
+<p>A crew receives a bill of quantities, pole schedule, drawings, logistics route and offline briefing. The same files support programme review and field preparation.</p>
+<h3 id="ownership-and-review">Ownership and review</h3>
+<p>Once paid, the customer may use the deliverables for any organisational purpose and share them with lenders, partners, contractors and authorities. The study remains planning and feasibility work. A lender may appoint an independent engineer to review the numbers for financial close.</p>
+<p>The complete study offer is set out on the <a href="/studies.html">Lumen8 feasibility studies page</a>.</p>
+
+<h2 id="how-do-you-build-a-national-electrification-programme-plan">How do you build a national electrification programme plan?</h2>
+<p class="answer">A national programme plan starts by defining scope and programme priorities. Lumen8 then screens and ranks every eligible settlement, compares the three electrification options, models the shortlist, checks affordability and funding fit, and groups projects into delivery phases. The output explains both the selected option and the reason for each rank.</p>
+<p>The programme plan is the broadest of Lumen8’s three study tiers.</p>
+<div class="table-wrap"><table class="t"><thead><tr><th>Tier</th><th>Scope</th><th>Typical time</th></tr></thead><tbody><tr><td>Pre-feasibility screen</td><td>One site or one district, to decide whether to go further</td><td>2 to 3 weeks</td></tr><tr><td>Feasibility study</td><td>One site or a cluster you intend to build</td><td>4 to 8 weeks</td></tr><tr><td>Programme plan</td><td>A country, province or funding programme: which villages, in what order, with what</td><td>6 to 12 weeks</td></tr></tbody></table></div>
+<h3 id="the-programme-sequence">The programme sequence</h3>
+<p><b>1. Screen the region.</b></p>
+<p>Apply programme-defined weights to the six screening signals. Record the reasons behind every rank and flag settlements where grid extension is expected soon.</p>
+<p><b>2. Model the shortlist.</b></p>
+<p>Rebuild buildings, roads and terrain. Design the local network. Size solar and storage across 8,760 hours for 25 years, then compare viable grid, mini-grid and standalone options.</p>
+<p><b>3. Match finance and tariffs.</b></p>
+<p>Test three tariff scenarios against household ability to pay and willingness to pay. Match suitable funding instruments to the programme and prepare draft applications where required.</p>
+<p><b>4. Phase delivery.</b></p>
+<p>Group projects into a build order. Attach the design, funding logic and field pack needed for each phase.</p>
+<p>A consistent method allows settlements to form programme tranches with comparable documentation and review logic. The energy-service assumptions can be aligned with the <a href="/glossary/multi-tier-framework/">Multi-Tier Framework glossary entry</a>. For wider programme context, read the Mission 300 insight.</p>
+
+<h2 id="how-much-does-a-least-cost-electrification-plan-cost-and-how">How much does a least-cost electrification plan cost and how long does it take?</h2>
+<p class="answer">A pre-feasibility screen takes 2 to 3 weeks. A full feasibility study takes 4 to 8 weeks. A programme plan for a country, province or funding programme takes 6 to 12 weeks. Price is set after scoping: fixed price per study, set in the statement of work after a scoping call. Billed by milestone.</p>
+<p>The delivery process has four stages:</p>
+<ol><li><b>Scoping call (30 min):</b> confirm the geography, decision, available inputs and intended decision.</li><li><b>Statement of work:</b> record scope, deliverables, dates, milestones and a fixed price for approval.</li><li><b>Study:</b> run the engine, check the results and explain the findings. Study customers can see interim results on the platform.</li><li><b>Delivery and review:</b> provide the report, data files and walkthrough, with corrections within the acceptance window.</li></ol>
+<p>Lumen8 needs the area of interest, existing demand and grid information, any required tariff or financing assumptions, and a contact who can answer questions. Remaining inputs come from satellite, weather, grid and census sources, with each source named.</p>
+<p>The study terms and acceptance process are governed by the <a href="/terms.html">Lumen8 terms of service</a>.</p>
+
+<h2 id="how-does-the-indonesia-study-show-the-method">How does the Indonesia study show the method?</h2>
+<p class="answer">Indonesia is the worked example for this method because Lumen8’s platform holds a register of 8,493 villages across 36 provinces from the national utility’s unelectrified-village register, generated 22 April 2026 (Lumen8 platform, November 2026). The programme plan applies the same screening and option comparison to every settlement in scope. Published findings and results remain unavailable until the study is released.</p>
+<p>The worked example starts with the settlement register, not a prepared project list. It then applies the programme weights, compares grid extension, mini-grid and standalone options, and develops the shortlist into a phased investment plan.</p>
+<h3 id="what-the-register-contains">What the register contains</h3>
+<p>The register contains 8,493 villages across 36 provinces, with 2,631,482 households, including 813,588 unelectrified households (Lumen8 platform, November 2026). Bali and DKI Jakarta are absent because the source reports no rural electrification gap there.</p>
+<h3 id="where-the-planning-pressure-is-concentrated">Where the planning pressure is concentrated</h3>
+<p>By unelectrified households, the largest provincial totals are Papua Tengah at 178,358, Papua Pegunungan at 144,934, Kalimantan Barat at 86,226, Nusa Tenggara Timur at 70,620 and Papua Barat Daya at 45,773 (Lumen8 platform, November 2026).</p>
+<p>By number of villages, the largest provincial totals are Papua Pegunungan at 2,139, Papua Tengah at 956, Nusa Tenggara Timur at 727, Kalimantan Barat at 598 and Papua Barat Daya at 444 (Lumen8 platform, November 2026).</p>
+<h3 id="what-this-example-does-not-claim">What this example does not claim</h3>
+<p>The current platform screens and ranks settlements, but these are not published findings from the Indonesia programme study. No study result, selected option by settlement or investment priority is quoted on this page.</p>
+<p>The underlying register and its limitations are documented on the <a href="/data/indonesia-unelectrified-villages/">Indonesia unelectrified villages data page</a>.</p>
+
+<h2 id="what-should-you-ask-before-commissioning-an-electrification-">What should you ask before commissioning an electrification plan?</h2>
+<p class="answer">Ask what is measured, what is modelled and what remains uncertain. Confirm that the plan compares grid extension, mini-grid and standalone options for every settlement, explains its ranking, and shows grid-timing uncertainty. Also check the source notes, deliverables, review process and ownership terms before approving the statement of work.</p>
+<p>Use this checklist during scoping:</p>
+<ol><li><b>What is measured?</b> Confirm the source and date of settlement, household and connection data.</li><li><b>What is modelled?</b> Require household economics and grid-arrival assumptions to be labelled.</li><li><b>Which option is selected for each settlement?</b> The plan should show the choice and its reason.</li><li><b>How are rankings and phases formed?</b> The programme should expose its weights, build order and funding logic.</li><li><b>How is disagreement handled?</b> Conflicting sources should remain visible.</li><li><b>Can reviewers check the numbers?</b> Every material result should link to a source or assumption.</li><li><b>Who owns the outputs?</b> Confirm permitted internal, lender, partner and contractor use.</li><li><b>What happens after delivery?</b> Define review, correction and acceptance steps.</li></ol>
+<p>For the platform components used in the wider workflow, see the <a href="/modules.html">Lumen8 module list</a>.</p>
+
+<div class="doc-summary"><p>Request a study</p><p><a class="btn primary" href="/studies.html#request"><span>Request a study</span></a></p></div>
+
+<h2 id="faq">Questions</h2>
+<div class="faq">
+<details><summary>What is the difference between a least-cost electrification plan and a site feasibility study?<i></i></summary><p>A site feasibility study examines one site or a build cluster. It includes the layout, electrical concept, 8,760-hour energy model, storage sizing, CAPEX and OPEX, LCOE, financial model, risk register, report and data files. A least-cost electrification plan applies the option comparison and ranking method across an entire programme, then groups the selected investments into a phased build order.</p></details>
+<details><summary>How do you choose between grid extension, mini-grid and standalone power for a village?<i></i></summary><p>The comparison considers more than the lowest headline cost. Grid distance and expected arrival time affect grid extension. Demand, solar resource, access and hazards affect the mini-grid and standalone options. The plan selects the option that fits the settlement and explains the evidence, assumptions and unresolved risks behind that choice.</p></details>
+</div>
+
+<h2 id="related">Related</h2>
+<ul class="doc-list"><li><a href="/rural-electrification.html">Lumen8 rural electrification planning</a></li><li><a href="/guides/grid-extension-vs-mini-grid/">grid extension versus mini-grid guide</a></li><li><a href="/data/indonesia-unelectrified-villages/">Indonesia unelectrified villages data page</a></li><li><a href="/studies.html">Lumen8 feasibility studies page</a></li><li><a href="/glossary/multi-tier-framework/">Multi-Tier Framework glossary entry</a></li><li><a href="/terms.html">Lumen8 terms of service</a></li><li><a href="/modules.html">Lumen8 module list</a></li></ul>
+
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid wide">
+      <div class="foot-brand"><img width="1000" height="272" class="lk-d" src="/assets/lockup.webp" alt="Lumen8 · Sustainable Development" loading="lazy"><img width="1000" height="272" class="lk-l" src="/assets/lockup-ink.webp" alt="" aria-hidden="true" loading="lazy"><p>The sustainable development platform: clean power, food, water and connectivity, designed, financed and verified from a single coordinate.</p></div>
+      <div><h5>Platform</h5><ul><li><a href="/">Home</a></li><li><a href="/utility-scale.html">Utility Scale</a></li><li><a href="/rural-electrification.html">Rural Electrification</a></li><li><a href="/modules.html#all">Every module</a></li><li><a href="/guides/">Guides</a></li><li><a href="/glossary/">Glossary</a></li><li><a href="https://app.lumen8.ai" rel="noopener">Sign in</a></li><li><!--email_off--><a href="mailto:hello@lumen8.ai">hello@lumen8.ai</a><!--/email_off--></li></ul></div>
+      <div><h5>Clean power &amp; access</h5><ul><li><a href="/utility-scale.html">Utility</a></li><li><a href="/modules/wind.html">Wind</a></li><li><a href="/modules/hydro.html">Hydro</a></li><li><a href="/modules/geothermal.html">Geothermal</a></li><li><a href="/rural-electrification.html">Village</a></li><li><a href="/modules/twin.html">Behavioural Twin</a></li></ul></div>
+      <div><h5>Food, land &amp; water</h5><ul><li><a href="/modules/agriculture.html">Agri</a></li><li><a href="/modules/aqua.html">Aqua</a></li><li><a href="/modules/hydroponics.html">Hydroponics</a></li></ul></div>
+      <div><h5>Trade &amp; intelligence</h5><ul><li><a href="/modules/telecoms.html">Telco</a></li><li><a href="/modules/maritime.html">Marine</a></li><li><a href="/modules/supply.html">Supply Chain</a></li><li><a href="/modules/portfolio.html">Portfolio</a></li><li><a href="/modules/jarvis.html">Jarvis</a></li></ul></div>
+    </div>
+    <div class="foot-word" data-reveal="fade" role="img" aria-label="LUMEN8"></div>
+    <nav class="foot-legal" aria-label="Legal"><a href="/help/">Help</a><a href="/studies.html">Feasibility studies</a><a href="/legal.html">Legal</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/dpa.html">DPA</a><a href="/subprocessors.html">Subprocessors</a><a href="/refunds.html">Cancellation and refunds</a><a href="/imprint.html">Legal notice</a></nav>
+    <div class="foot-bar"><span>© 2026 LUMEN8 · SUSTAINABLE DEVELOPMENT PLATFORM</span><span>DESIGN · FINANCE · BUILD · VERIFY · <a href="#" data-ph-consent-open style="color:inherit">COOKIE SETTINGS</a></span></div>
+  </div>
+</footer>
+
+<script src="/assets/posthog-consent.js" data-ph-key="phc_BJAzzcRZorRZ3Ckbyc3LoSvkJ2iXQYQzyJqZ5YiPY4Pb" data-ph-company="lumen8" data-ph-surface="site" data-ph-privacy="/privacy.html" defer></script>
+<script src="/site.js"></script>
+</body>
+</html>

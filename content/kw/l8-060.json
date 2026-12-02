@@ -1,0 +1,167 @@
+{
+ "title": "Tier Energy Access Definition | Lumen8",
+ "meta_description": "Learn what an energy access tier means, how electricity service levels are ranked, and how Lumen8 applies the framework in electrification planning.",
+ "h1": "Tier energy access definition",
+ "answer_first": "An energy access tier ranks the electricity service available to a household or business. It shows which appliances and activities the supply can support, from basic lighting to grid-equivalent use. Lumen8 uses the ESMAP Multi-Tier Framework to classify modelled service levels and inform rural electrification planning.",
+ "sections": [
+  {
+   "h2": "What is an energy access tier?",
+   "answer": "An energy access tier describes the level of electricity service available to a household or business. The classification considers annual electricity use and the appliances or activities that the service can support. It does not mean that a connection exists or that service is reliable.",
+   "body_md": "The <dfn>energy access tier</dfn> is the service level associated with a household’s or enterprise’s electricity supply. A household with lighting and a television occupies a different tier from one that can support refrigeration, pumps, machinery or other productive equipment.\n\nA tier is not the same as an electrification percentage. The share of households with a connection does not show the amount or reliability of the electricity service they receive.\n\nLumen8 uses the ESMAP Multi-Tier Framework (World Bank, Beyond Connections, 2015) when modelling rural electrification affordability.",
+   "claims": [
+    {
+     "claim": "The ESMAP Multi-Tier Framework ranks electricity service from task lighting to grid-equivalent use.",
+     "source": "pack"
+    },
+    {
+     "claim": "An energy access tier describes electricity use and appliance needs rather than connection status alone.",
+     "source": "pack"
+    }
+   ]
+  },
+  {
+   "h2": "How the ESMAP Multi-Tier Framework works",
+   "answer": "The framework assigns the highest tier supported by modelled electricity demand. Above Tier 0, the framework has five tiers: task lighting and phone charging, general lighting and television, medium-power appliances, high-power appliances, and very high-power appliances. The annual thresholds describe service categories rather than prices, tariffs, or equipment requirements.",
+   "body_md": "Lumen8 calculates monthly design energy from daily household energy use. It then divides each tier’s annual threshold by 12 and multiplies it by 0.8. The highest tier whose result is at or below the monthly design energy is selected.\n\n| Tier | Service level (ESMAP) | Annual threshold used by Lumen8 | Published ESMAP minimum |\n|---|---|---:|---:|\n| Tier 1 | Task lighting, phone charging | 4.4 kWh | 4.5 kWh |\n| Tier 2 | General lighting and television | 73 kWh | 73 kWh |\n| Tier 3 | Medium-power appliances | 365 kWh | 365 kWh |\n| Tier 4 | High-power appliances | 1,240 kWh | 1,250 kWh |\n| Tier 5 | Very high-power appliances | 2,990 kWh | 3,000 kWh |\n\nThe Lumen8 values are a slightly rounded-down version of ESMAP's table (Beyond Connections, 2015, Table ES.3). They define service levels. They do not set mandatory prices or required equipment specifications.",
+   "claims": [
+    {
+     "claim": "Lumen8 selects the highest tier supported by its modelled demand calculation.",
+     "source": "pack"
+    },
+    {
+     "claim": "The five annual thresholds are 4.4 kWh, 73 kWh, 365 kWh, 1,240 kWh, and 2,990 kWh.",
+     "source": "pack"
+    }
+   ]
+  },
+  {
+   "h2": "Worked example",
+   "answer": "For a household with Lumen8’s default use of 8 kWh per day, monthly design energy is 240 kWh. The platform turns each tier's annual threshold into a monthly test value (annual ÷ 12 × 0.8); for Tier 5 that is about 199.3 kWh. The highest tier whose test value is at or below 240 kWh is Tier 5.",
+   "body_md": "### Calculation\n\n1. **Monthly design energy:** 8 kWh per day × 30 days = 240 kWh.\n2. **Tier test values:** each tier's annual threshold ÷ 12 × 0.8. Tier 4: 1,240 ÷ 12 × 0.8 ≈ 82.7 kWh. Tier 5: 2,990 ÷ 12 × 0.8 ≈ 199.3 kWh.\n3. **Selected tier:** the highest tier whose test value is at or below 240 kWh, which is **Tier 5**.\n\nThe 0.8 factor gives the design some margin: 8 kWh a day is 2,920 kWh a year, slightly below ESMAP's published Tier 5 minimum of 3,000 kWh a year (8,219 Wh a day, Beyond Connections, 2015). Read the result as the design tier under the platform's rule, not a measured MTF classification.\n\nThe 8 kWh default and the tier rule are those of the Lumen8 village energy map, which stores the tier table as 4.4, 73, 365, 1,240 and 2,990 kWh a year; ESMAP publishes 4.5, 73, 365, 1,250 and 3,000.\n\nA tier is a modelled service classification. It does not prove that a connection exists, that service is reliable, or that the household can afford the full modelled demand. Village income and poverty figures are modelled from provincial inputs rather than measured for each village.",
+   "claims": [
+    {
+     "claim": "The default daily household energy use is 8 kWh.",
+     "source": "pack"
+    },
+    {
+     "claim": "Lumen8 divides annual design energy by 12 and multiplies the result by 0.8 before comparing it with tier thresholds.",
+     "source": "pack"
+    },
+    {
+     "claim": "Village income and poverty figures are modelled from provincial inputs rather than measured at village level.",
+     "source": "pack"
+    }
+   ]
+  },
+  {
+   "h2": "How energy access tiers support electrification planning",
+   "answer": "An energy access tier helps a planner judge the service that a proposed supply should support. Lumen8 combines designed service with ability to pay, willingness to pay, and tariff scenarios. It then compares grid, mini-grid, and standalone options to help identify the least-cost option for each settlement.",
+   "body_md": "A tier is one input, not the whole investment case. In [least-cost electrification planning](/guides/least-cost-electrification-planning/), planners compare grid extension, mini-grid, and standalone options for each settlement. The energy access tier helps describe the service each option needs to support.\n\nLumen8’s rural electrification workflow also:\n\n- ranks settlements using households without power, solar resource, distance from the grid, accessibility, hazard exposure, and demand;\n- models ability to pay and willingness to pay;\n- runs three tariff scenarios;\n- matches funding instruments to the project; and\n- prepares programme-level outputs for review.\n\nA programme plan compares grid, mini-grid, and standalone options for every unelectrified settlement, provides a phased build order, and includes an investment plan, map files, and dashboard access. Read the [least-cost electrification planning guide](/guides/least-cost-electrification-planning/) to see how service levels fit into that decision. You can also browse the broader [energy access glossary](/glossary/).",
+   "claims": [
+    {
+     "claim": "Lumen8 combines designed service with ability to pay, willingness to pay, and three tariff scenarios.",
+     "source": "pack"
+    },
+    {
+     "claim": "Lumen8 compares grid, mini-grid, and standalone options for every unelectrified settlement and provides a phased build order in a programme plan.",
+     "source": "pack"
+    },
+    {
+     "claim": "Lumen8 ranks settlements using six signals: households without power, solar resource, distance from the grid, accessibility, hazard exposure, and demand.",
+     "source": "pack"
+    }
+   ]
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "Is an energy access tier the same as an electricity connection?",
+   "a": "No. A connection shows that a supply is available. An energy access tier describes the service that supply can support, such as lighting, television, medium appliances, or grid-equivalent use. A household can have a connection without meeting the demand threshold for a higher tier."
+  },
+  {
+   "q": "Which framework does Lumen8 use for energy access tiers?",
+   "a": "Lumen8 uses the ESMAP Multi-Tier Framework published by the World Bank (Beyond Connections, 2015). Above Tier 0 it has five service tiers, from task lighting to very high-power appliances. The framework supports demand and affordability planning. It is not a financing approval or proof of service quality."
+  },
+  {
+   "q": "How does Lumen8 assign a tier to a household?",
+   "a": "Lumen8 calculates annual design energy from daily household use, divides it by 12, and multiplies it by 0.8. It compares that result with the five ESMAP thresholds and selects the highest tier at or below the calculated value. The result is a modelled classification based on the active inputs."
+  },
+  {
+   "q": "Can an energy access tier prove that a village is ready for investment?",
+   "a": "No. The tier describes the electricity service a household is modelled to receive. Investment decisions also require demand, affordability, system design, grid conditions, hazards, funding, and field review. Lumen8 uses the tier within a broader rural electrification planning and funding assessment."
+  },
+  {
+   "q": "What should I read next?",
+   "a": "Read the [least-cost electrification planning guide](/guides/least-cost-electrification-planning/) to see how service levels fit into grid, mini-grid, and standalone comparisons. Then explore [Lumen8’s feasibility studies](/studies.html) for site-level or programme-level analysis, or browse the [full energy access glossary](/glossary/)."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "least-cost electrification planning",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "How energy access tiers support electrification planning"
+  },
+  {
+   "anchor": "energy access glossary",
+   "url": "/glossary/",
+   "where": "How energy access tiers support electrification planning"
+  },
+  {
+   "anchor": "Lumen8’s feasibility studies",
+   "url": "/studies.html",
+   "where": "What should I read next?"
+  },
+  {
+   "anchor": "full energy access glossary",
+   "url": "/glossary/",
+   "where": "What should I read next?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The annual thresholds used by Lumen8 are 4.4 kWh, 73 kWh, 365 kWh, 1,240 kWh, and 2,990 kWh.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 calculates monthly design energy, annual design energy, and a comparison value using annual energy divided by 12 and multiplied by 0.8.",
+   "source": "pack"
+  },
+  {
+   "claim": "The default daily household energy use is 8 kWh.",
+   "source": "pack"
+  },
+  {
+   "claim": "Village income and poverty figures are modelled from provincial inputs rather than measured at village level.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 models ability to pay, willingness to pay, and three tariff scenarios for rural electrification planning.",
+   "source": "pack"
+  },
+  {
+   "claim": "A programme plan compares grid, mini-grid, and standalone options for every unelectrified settlement and provides a phased build order.",
+   "source": "pack"
+  },
+  {
+   "claim": "ESMAP MTF annual thresholds 4.5/73/365/1,250/3,000 kWh; Tier 5 daily 8,219 Wh.",
+   "source": "https://www.worldbank.org/content/dam/Worldbank/Topics/Energy%20and%20Extract/Beyond_Connections_Energy_Access_Redefined_Exec_ESMAP_2015.pdf (Table ES.3)"
+  },
+  {
+   "claim": "Worked values: 82.7 and 199.3 kWh test values; 2,920 kWh/yr at 8 kWh/day; Tier 5.",
+   "source": "computed in Python (lumen8-cleared/sources/l8-060.txt)"
+  },
+  {
+   "claim": "MTF service tiers: task lighting/phone charging, general lighting/TV, medium-power, high-power, very high-power appliances.",
+   "source": "https://www.worldbank.org/content/dam/Worldbank/Topics/Energy%20and%20Extract/Beyond_Connections_Energy_Access_Redefined_Exec_ESMAP_2015.pdf (Table ES.2)"
+  }
+ ],
+ "id": "l8-060",
+ "url": "/glossary/energy-access-tier/",
+ "lang": "en",
+ "type": "glossary"
+}

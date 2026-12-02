@@ -1,0 +1,113 @@
+{
+ "title": "Microgrid Definition and Mini-Grid Differences | Lumen8",
+ "meta_description": "Learn what a microgrid is, how it differs from a mini-grid, and how planners assess energy demand, cost, tariffs, and resilience.",
+ "h1": "Microgrid definition and mini-grid differences",
+ "answer_first": "A microgrid is a bounded local electricity network with generation, storage, and controls. It can operate independently of the main grid or connect to it. “Microgrid” and “mini-grid” often describe the same function, but naming varies by country and programme. Compare the service boundary, operating mode, voltage, and design requirements rather than relying on the label.",
+ "sections": [
+  {
+   "h2": "Microgrid definition",
+   "answer": "A microgrid is a bounded local electricity network with generation, storage, and control that can operate as an island or connect to the main grid. It supplies loads within a defined area, such as a village, industrial estate, hospital campus, or island. Its capacity, technology mix, ownership, and grid-connection rules determine whether it is called a microgrid or mini-grid.",
+   "body_md": "A microgrid is different from a stand-alone solar home system because it can serve multiple loads through a shared local network. It may combine solar, batteries, diesel generation, hydro, or other resources.\n\nA useful microgrid definition includes three elements:\n\n- **A defined service area**, such as a village or campus.\n- **Local generation and storage**, managed as one power system.\n- **Control and protection**, including the ability to disconnect from or reconnect to the main grid.\n\nSome planners use **microgrid** for institutional, campus, and island systems. Others use it more broadly for any locally controlled electricity network. The technical boundary matters more than the label.\n\nFor background on rural mini-grid design and financing, read the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/)."
+  },
+  {
+   "h2": "Microgrid vs mini-grid",
+   "answer": "Microgrid and mini-grid are often synonyms. Both can describe a local electricity network that serves several loads and can operate independently of the main grid. Naming varies by country, organisation, and project type. A practical comparison should focus on service area, voltage, generation mix, storage, controls, ownership, tariff structure, and whether the system must remain available during grid outages.",
+   "body_md": "The table below compares the terms by function, not by assumed capacity.\n\n| Question | Microgrid | Mini-grid |\n|---|---|---|\n| What does it serve? | Multiple loads within a defined local area | Usually a remote village or clustered community |\n| Can it operate independently? | Yes, when islanding and black-start functions are provided | Yes, where designed for autonomous operation |\n| Can it connect to the main grid? | Sometimes; connection is optional | Often not connected, especially in remote areas |\n| Common generation | Solar, storage, diesel, hydro, or a mix | Solar, storage, diesel, hydro, or a mix |\n| Why the label differs | Local convention and system function | Local convention, project origin, and programme language |\n\n**The practical answer:** treat “microgrid” and “mini-grid” as potentially equivalent until the project documents define the network boundary, operating mode, and service requirements. Compare [microgrid](/glossary/microgrid/) with [PLTS](/glossary/plts/) when one system must work without a national grid connection."
+  },
+  {
+   "h2": "Worked example: sizing a village mini-grid",
+   "answer": "Consider a remote village with 100 unelectrified households and a design load of 8 kWh per household per day. Lumen8’s village model then applies a 1.15 solar-sizing factor, 0.75 performance ratio, and 0.35 direct-use share. With 4.5 peak sun hours, the daily load is 800 kWh and the array comes to about 291.5 kWp. These are modelling assumptions, not measured village results.",
+   "body_md": "The worked example uses Lumen8’s documented village sizing method. It starts with a village of 100 unelectrified households and an assumed daily requirement of 8 kWh per household.\n\n### Step 1: Calculate daily load\n\n`100 households × 8 kWh per household per day`\n\nDaily load: **800 kWh per day**.\n\n### Step 2: Apply the documented sizing formula\n\nLumen8 uses:\n\n`PV size = daily load × 1.15 ÷ (peak sun hours × 0.75 performance ratio × energy-path factor)`\n\nThe energy-path factor is the direct-use share plus the battery round-trip share:\n\n`0.35 + (1 − 0.35) × 0.90 = 0.935`\n\nUsing the example’s 4.5 peak sun hours:\n\n`800 × 1.15 ÷ (4.5 × 0.75 × 0.935)`\n\nPV sizing result: **about 291.5 kWp**. The same defaults size the battery at 800 × 1.5 days ÷ 0.90 depth of discharge ≈ 1,333 kWh.\n\nThis result depends on the stated assumptions. Peak sun hours, demand, system losses, battery needs, and future growth should be checked during a real study. Lumen8’s [rural electrification planning](/rural-electrification.html) page explains how village screening and design fit together.\n\nFor the terminology around financing and community ownership, see [results-based financing](/glossary/results-based-financing/)."
+  },
+  {
+   "h2": "How planners assess a microgrid",
+   "answer": "A planner assesses a microgrid by matching local demand to generation, storage, and the operating rule. Key checks include hourly supply, peak demand, outage resilience, network losses, capital and operating cost, tariff affordability, and the effect of expected grid arrival. The right design depends on the service area, load profile, resource, ownership, and investment structure.",
+   "body_md": "A microgrid plan should answer five practical questions:\n\n1. **How much energy is required?** Separate useful daytime demand from demand that needs storage or another supply source.\n2. **What must operate during an outage?** Define critical loads and required availability.\n3. **Will the main grid arrive?** Compare a stand-alone design with a grid-connected option and the cost of each path.\n4. **Who pays?** Model a tariff that covers operating costs and supports the investment structure.\n5. **What evidence supports the result?** Record data sources, assumptions, uncertainty, and design warnings.\n\nLumen8’s [feasibility study service](/studies.html) provides a pre-feasibility screen, feasibility study, or programme plan. Every study names its sources and assumptions. It is planning work, not an independent engineer’s detailed design."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is the difference between a microgrid and a mini-grid?",
+   "a": "The terms are often used interchangeably. Both can describe a local network with generation, storage, and control that serves multiple loads and may operate independently of the main grid. Naming conventions vary by country, programme, and organisation, so compare the network boundary, voltage, operating mode, and service requirements rather than relying on the label."
+  },
+  {
+   "q": "Is a microgrid the same as a solar home system?",
+   "a": "No. A microgrid serves multiple loads through a shared local network and may include generation, storage, switching, protection, and grid-connection equipment. A solar home system usually serves one household or building. A household with an isolated solar system may sit within a microgrid’s service area without sharing its local network."
+  },
+  {
+   "q": "Can a microgrid work without the main grid?",
+   "a": "Yes, if it is designed for island operation. It needs sufficient generation, storage, controls, protection, and operating procedures to serve demand without an external supply. A grid-connected microgrid may also need a defined blackout response. These requirements should be stated in the feasibility study and tested through the design."
+  },
+  {
+   "q": "What data is needed for a microgrid feasibility study?",
+   "a": "The study needs the service boundary, demand profile, peak and critical loads, existing grid conditions, local resource data, expected grid-arrival information, and any required tariff or financing assumptions. Site inputs can include a KMZ file, shapefile, or coordinates. Missing inputs should be recorded as assumptions and treated with clear uncertainty."
+  },
+  {
+   "q": "How do planners compare grid extension with a mini-grid?",
+   "a": "They compare the same service demand across both options. The assessment covers capital cost, operating cost, delivery time, losses, resilience, tariff affordability, subsidy or grant needs, and the risk that grid extension arrives before the mini-grid. The [grid extension versus mini-grid guide](/guides/grid-extension-vs-mini-grid/) explains this decision in more detail."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "Microgrid definition"
+  },
+  {
+   "anchor": "PLTS glossary entry",
+   "url": "/glossary/plts/",
+   "where": "Microgrid vs mini-grid"
+  },
+  {
+   "anchor": "rural electrification planning",
+   "url": "/rural-electrification.html",
+   "where": "Worked example: sizing a village mini-grid"
+  },
+  {
+   "anchor": "results-based financing glossary entry",
+   "url": "/glossary/results-based-financing/",
+   "where": "Worked example: sizing a village mini-grid"
+  },
+  {
+   "anchor": "feasibility study service",
+   "url": "/studies.html",
+   "where": "How planners assess a microgrid"
+  },
+  {
+   "anchor": "grid extension versus mini-grid guide",
+   "url": "/guides/grid-extension-vs-mini-grid/",
+   "where": "How planners assess a microgrid"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "A microgrid is a bounded local electricity network with generation, storage, and control that can operate as an island or connect to the main grid.",
+   "source": "pack"
+  },
+  {
+   "claim": "The terms microgrid and mini-grid can describe the same function, while naming varies by country, organisation, and project type.",
+   "source": "pack"
+  },
+  {
+   "claim": "The worked example uses 100 unelectrified households, 8 kWh per household per day, 1.15 oversize, 0.75 performance ratio, 0.35 direct-use share, 0.90 round-trip efficiency and 4.5 peak sun hours.",
+   "source": "pack (Desa energy map: js/sim/sizing.js defaults)"
+  },
+  {
+   "claim": "Results: 800 kWh/day, about 291.5 kWp PV, about 1,333 kWh battery.",
+   "source": "computed in Python (lumen8-cleared/sources/l8-037.txt)"
+  },
+  {
+   "claim": "Lumen8 studies name their data sources, assumptions and uncertainty and are planning and feasibility estimates, not an independent engineer's report.",
+   "source": "pack"
+  }
+ ],
+ "id": "l8-037",
+ "url": "/glossary/microgrid/",
+ "lang": "en",
+ "type": "glossary"
+}

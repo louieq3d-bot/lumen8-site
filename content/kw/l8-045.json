@@ -1,0 +1,130 @@
+{
+ "title": "Levelised Cost of Energy (LCOE) Definition | Lumen8",
+ "meta_description": "Learn the LCOE definition, formula and purpose through a worked example, then see where LCOE fits in a solar feasibility study.",
+ "h1": "Levelised cost of energy definition",
+ "answer_first": "Levelised cost of energy, or LCOE, is the average cost of producing one unit of energy over a project’s life. It brings capital, operating and other relevant costs into the same time basis as lifetime energy output. LCOE is commonly shown in currency per kilowatt-hour and helps compare projects. It does not, by itself, establish profitability, financial viability or project risk.",
+ "sections": [
+  {
+   "h2": "What does LCOE mean?",
+   "answer": "LCOE is the present value of a project’s lifetime costs divided by the present value of the energy it produces. The result is commonly expressed per kilowatt-hour. It helps compare projects with different sizes, capital needs and generation profiles. LCOE does not capture every investment factor, including incentives, taxes, project risk or the commercial value of electricity produced at different times.",
+   "body_md": "The **levelised cost of energy** is the average unit cost of energy produced by a project over its operating life. Costs and generation are placed on the same time basis before the calculation.\n\nThe formula is:\n\n\\[\nLCOE = \\frac{PV\\ of\\ lifetime\\ costs}{PV\\ of\\ lifetime\\ energy\\ generated}\n\\]\n\nWhere:\n\n- **PV of lifetime costs** is the present value of relevant capital, operating, maintenance, replacement, fuel and financing costs.\n- **PV of lifetime energy generated** is the present value of energy produced during the project life.\n- **Present value** accounts for the timing of costs and generation through a discount rate.\n\nLCOE is useful for comparing energy options on a common unit-cost basis. It is not a project’s profit margin, final electricity tariff or complete investment case.\n\nSee the [Lumen8 glossary](/glossary/) for related planning terms, including [DSCR](/glossary/dscr/) and [capacity factor](/glossary/capacity-factor/)."
+  },
+  {
+   "h2": "Worked LCOE example",
+   "answer": "This illustrative example uses a capital cost of USD 1,000,000, operating cost of USD 15,000 a year, a 25-year life, 1,500,000 kWh a year and an 8% real discount rate. Present-value costs of about USD 1,160,122 divided by present-value energy of about 16,012,164 kWh give an LCOE of about USD 0.072 per kWh.",
+   "body_md": "The inputs below are illustrative, not a Lumen8 project result or a market benchmark. Generation is held flat (no degradation) to keep the arithmetic visible.\n\n| Input | Illustrative value |\n|---|---:|\n| Initial capital cost (year 0) | USD 1,000,000 |\n| Annual operating cost (years 1-25) | USD 15,000 |\n| Project life | 25 years |\n| Annual energy production | 1,500,000 kWh |\n| Discount rate | 8% real |\n| Price basis | Real (constant prices) |\n\nThe calculation proceeds as follows:\n\n1. The 25-year annuity factor at 8% is (1 − 1.08^−25) ÷ 0.08 ≈ 10.6748.\n2. Present value of costs = 1,000,000 + 15,000 × 10.6748 ≈ USD 1,160,122.\n3. Present value of energy = 1,500,000 × 10.6748 ≈ 16,012,164 kWh.\n4. LCOE = 1,160,122 ÷ 16,012,164 ≈ **USD 0.072 per kWh**.\n\nThe 8% real rate over 25 years matches the default the Lumen8 village model uses for LCOE. Change any input and the result moves: a higher discount rate or lower yield raises LCOE."
+  },
+  {
+   "h2": "How LCOE is calculated",
+   "answer": "A complete LCOE calculation places relevant costs and energy flows on a present-value basis. Capital cost is included at the start. Recurring costs, replacements, fuel and financing costs are discounted over the project life. Energy output is also discounted, then divided into the cost. Assumptions about degradation, availability, residual value and discount rates can materially affect the result.",
+   "body_md": "A practical calculation follows four steps:\n\n1. **Define the project life.** State the operating period and any replacement cycle.\n2. **List costs.** Include construction, operation, maintenance, fuel, replacements and financing where relevant.\n3. **Discount each flow.** Apply the selected discount rate to costs and generation in each period.\n4. **Divide present-value costs by present-value energy.**\n\nThe calculation should also state:\n\n- Whether costs are real or nominal\n- The discount rate and its source\n- How degradation and availability affect generation\n- Whether residual or salvage value is included\n- The reporting unit and currency\n\nThese choices matter. Two studies can report different LCOE values for the same technology if they use different boundaries, discount rates, costs or energy assumptions.\n\nThe [solar feasibility study guide](/guides/solar-feasibility-study/) explains where energy yield, project costs and finance assumptions fit into a feasibility assessment."
+  },
+  {
+   "h2": "What LCOE does and does not tell you",
+   "answer": "LCOE helps compare the unit cost of energy from different projects or technologies. It does not show project profitability, debt-service capacity, subsidy needs or the commercial value of electricity produced at different hours. A project with a lower LCOE can still face financing, construction, permitting or offtake constraints. Use LCOE with cash flow, funding and risk analysis.",
+   "body_md": "LCOE is strongest as a **comparison metric**. It puts costs and energy on a common basis, which helps answer questions such as whether one generation option has a lower lifetime unit cost than another.\n\nIt is weaker as a stand-alone investment metric because it does not fully describe:\n\n- The revenue earned from each unit of electricity\n- Debt repayment requirements\n- Tax treatment or grants\n- Construction and permitting risk\n- The value of generation at different times\n- Project-specific risks such as resource variability or construction delay\n- The difference between screening estimates and an independent engineer’s review\n\nLumen8 feasibility results name their data sources, assumptions and uncertainty. Lenders usually still appoint their own independent engineer for financial close. LCOE should therefore sit beside project cash flow, DSCR, financing terms and technical risk."
+  },
+  {
+   "h2": "Where LCOE is used in a solar feasibility study",
+   "answer": "LCOE is used in a solar feasibility study to compare a proposed system and its design options on a lifetime unit-cost basis. It depends on the energy model, capital and operating costs, financing assumptions, discount rate and treatment of degradation and replacements. Lumen8 includes LCOE in utility-scale and rural electrification feasibility outputs, with assumptions and data sources named for review.",
+   "body_md": "In Lumen8’s utility-scale solar workflow, the finance stage includes LCOE, NPV and returns. The study process also covers hourly yield, storage, cost and financing assumptions. In rural electrification work, LCOE appears alongside system sizing, tariffs and funding analysis.\n\nA reviewer should ask:\n\n- Is the energy yield based on the same system design used in the cost model?\n- Does the cost boundary include all relevant site and balance-of-system costs?\n- Which costs occur in future years?\n- What discount rate is used?\n- Are battery or equipment replacements included?\n- Are taxes, grants and debt handled consistently?\n\nLumen8’s [feasibility studies](/studies.html) offer a scoping call, statement of work, analyst-checked study, delivery and review. The [utility-scale design workflow](/utility-scale.html) shows the wider planning pipeline."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "Is LCOE the same as the electricity tariff?",
+   "a": "No. LCOE is a lifetime average cost used to compare energy production. An electricity tariff is the price charged for energy consumed. A tariff may need to cover operating costs, debt, taxes, returns and other commercial requirements, so it is not automatically equal to LCOE."
+  },
+  {
+   "q": "Why can two LCOE results differ for the same solar project?",
+   "a": "Different studies may use different discount rates, project lives, cost boundaries, degradation assumptions, financing treatments or energy outputs. The result can also change when replacement costs or residual value are handled differently. Compare the assumption schedules before comparing the headline numbers."
+  },
+  {
+   "q": "Does a lower LCOE mean a project is more financially viable?",
+   "a": "Not by itself. Lower LCOE can support project economics, but financiers also assess revenue, debt service, construction risk, technical assumptions, permits, offtake and other evidence. LCOE is one input in the wider financial assessment, not a financial-viability opinion."
+  },
+  {
+   "q": "What information is needed to calculate LCOE?",
+   "a": "You need capital cost, recurring operating costs, replacements, relevant financing costs, project life, discount rate and energy generated in each period. A defensible calculation also states whether the figures are real or nominal and identifies the source of every major assumption."
+  },
+  {
+   "q": "Is an undiscounted cost divided by lifetime energy still LCOE?",
+   "a": "Not in the usual sense. Dividing undiscounted lifetime costs by undiscounted lifetime energy gives a simple average unit cost. It does not account for the timing of costs and generation. LCOE uses present-value figures for both streams."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "Lumen8 glossary",
+   "url": "/glossary/",
+   "where": "What does LCOE mean?"
+  },
+  {
+   "anchor": "DSCR",
+   "url": "/glossary/dscr/",
+   "where": "What does LCOE mean?"
+  },
+  {
+   "anchor": "capacity factor",
+   "url": "/glossary/capacity-factor/",
+   "where": "What does LCOE mean?"
+  },
+  {
+   "anchor": "solar feasibility study guide",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "How LCOE is calculated"
+  },
+  {
+   "anchor": "feasibility studies",
+   "url": "/studies.html",
+   "where": "Where LCOE is used in a solar feasibility study"
+  },
+  {
+   "anchor": "utility-scale design workflow",
+   "url": "/utility-scale.html",
+   "where": "Where LCOE is used in a solar feasibility study"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "LCOE is the lifetime cost of a project divided by the present value of the energy it produces.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 includes LCOE in its utility-scale finance workflow.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 includes LCOE in rural electrification feasibility outputs.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 feasibility studies use a scoping call, statement of work, analyst-checked study, delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every study names its data sources and assumptions and states its uncertainty.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lenders usually still appoint their own independent engineer for financial close.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 village LCOE is lifetime cost over lifetime energy at 8% real over 25 years.",
+   "source": "pack (Desa energy map, js/cost-deck.js)"
+  },
+  {
+   "claim": "Worked example: annuity 10.6748; PV costs 1,160,122; PV energy 16,012,164 kWh; LCOE 0.0725 USD/kWh (illustrative inputs).",
+   "source": "computed in Python (lumen8-cleared/sources/l8-045.txt)"
+  }
+ ],
+ "id": "l8-045",
+ "url": "/glossary/lcoe/",
+ "lang": "en",
+ "type": "glossary"
+}

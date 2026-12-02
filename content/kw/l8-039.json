@@ -1,0 +1,124 @@
+{
+ "title": "Least-Cost Electrification Definition | Lumen8",
+ "meta_description": "Learn the least-cost electrification definition, see how grid, mini-grid and standalone options compare, and find Lumen8's planning method.",
+ "h1": "What is least-cost electrification?",
+ "answer_first": "Least-cost electrification is the process of choosing the lowest-cost way to provide electricity to each settlement while meeting required demand and local conditions. Planners compare grid extension, mini-grids and standalone systems over investment and operating lives, including tariffs, financing, reliability, hazards and expected grid arrival.",
+ "sections": [
+  {
+   "h2": "Least-cost electrification definition",
+   "answer": "Least-cost electrification means selecting the least-cost electricity option for each settlement while meeting required service and local conditions. Planners compare grid extension, mini-grid and standalone systems over their full investment and operating lives. They also account for demand, tariffs, financing, terrain, access, hazards and planned grid arrival.",
+   "body_md": "<dfn>Least-cost electrification</dfn> is a planning approach used to decide how unelectrified settlements should receive electricity.\n\nThe comparison normally covers three options:\n\n- **Grid extension:** connect the settlement to the distribution network.\n- **Mini-grid:** operate a local electricity system for one settlement or a cluster.\n- **Standalone system:** supply the settlement with its own generation, such as a solar home system.\n\nThe result is not simply the option with the lowest initial cost. Planners compare the full cost of each option against required demand and local constraints. The method can include capital cost, operating cost, financing, tariffs, expected reliability, terrain, access, hazards and expected grid arrival.\n\nLumen8 applies this approach in its [least-cost electrification planning guide](/guides/least-cost-electrification-planning/). Its rural electrification planning also identifies the least-cost option for each settlement before producing a phased build order."
+  },
+  {
+   "h2": "Worked example: comparing one village's options",
+   "answer": "A worked example compares the full cost of grid extension, a mini-grid and a standalone system for the same settlement and demand. The Lumen8 platform can screen these options for 8,493 Indonesian villages across 36 provinces (Lumen8 platform, November 2026). It shows the comparison method, not a final investment decision for an unnamed village.",
+   "body_md": "The Lumen8 platform indexes **8,493 Indonesian villages across 36 provinces** from PLN's register of villages without electricity (Lumen8 platform, November 2026). Each settlement can be screened against grid extension, mini-grid and standalone options.\n\nA practical comparison uses one common demand assumption and tests each option on:\n\n| Comparison item | What the planner checks |\n|---|---|\n| Capital requirement | Cost of the grid extension, local system or standalone equipment |\n| Operating requirement | Fuel, maintenance, replacement and management costs over the study period |\n| Service fit | Whether the option can meet required demand and operating limits |\n| Local constraints | Terrain, access, hazards, land and grid proximity |\n| Programme effect | Whether the grid may reach the settlement during the planning horizon |\n\nFor example, a settlement with a weak distribution network and difficult terrain may need a long grid line and substantial access work. A mini-grid may cost more to build but avoid that line. A standalone system may have lower upfront cost but provide less capacity and depend on household-level equipment.\n\nThe selected option must therefore come from the modelled economics for that settlement. It cannot be chosen from a national average or the lowest capital figure alone. The village list was generated from PLN's register on 22 April 2026. No cost for a specific unnamed village is claimed here.\n\nRead the [least-cost electrification planning guide](/guides/least-cost-electrification-planning/) for the full method."
+  },
+  {
+   "h2": "What makes an option least-cost?",
+   "answer": "The least-cost option depends on the comparison period, required electricity service and local conditions. Capital cost matters, but so do operating costs, tariffs, financing, reliability, grid timing and delivery risk. The ranking belongs to a specific settlement and scenario. It does not establish that one technology is always cheapest across a country.",
+   "body_md": "A least-cost ranking needs a clear decision boundary. The planner should record:\n\n- the settlement boundary and demand profile;\n- the electricity service required;\n- the comparison period and financial assumptions;\n- grid location and expected expansion timing;\n- terrain, access, hazards and land conditions;\n- the costs and assumptions used for each option.\n\nThis prevents an incomplete comparison. Comparing only today's grid-extension cost would ignore a mini-grid's later operation and replacement. Comparing only the mini-grid's construction cost would ignore a grid connection that may serve the same settlement later.\n\nThe [mini-grid feasibility guide](/guides/mini-grid-feasibility-study/) explains how to define the evidence needed for a mini-grid decision."
+  },
+  {
+   "h2": "Where Lumen8 uses least-cost electrification",
+   "answer": "Lumen8 uses least-cost electrification when screening settlements and planning rural electrification programmes. Its rural electrification module compares grid, mini-grid and standalone options for each settlement, then produces a ranked build order. The platform supports this decision with project economics, grid information, local constraints and documented assumptions.",
+   "body_md": "The [rural electrification planning pillar](/rural-electrification.html) turns a region or country into a sequenced programme. Its settlement-level analysis compares:\n\n1. grid extension;\n2. mini-grid supply; and\n3. standalone supply.\n\nThe output is a least-cost option for each settlement. Programme teams can then use those results to decide where to build first.\n\nLumen8 also offers [feasibility studies](/studies.html) for mini-grids and rural electrification programmes. These studies name their data sources and assumptions. They are planning and feasibility deliverables, not a detailed engineering design or an independent engineer's report."
+  },
+  {
+   "h2": "Related terms",
+   "answer": "Two related terms help distinguish least-cost electrification from broader planning. Grid densification strengthens or extends the distribution network to serve additional demand. Microgrid describes a local electricity system that can operate connected to the grid or independently. Both affect electrification options, but neither defines the full least-cost comparison.",
+   "body_md": "- [**Grid densification**](/glossary/grid-densification/): strengthens or extends the distribution network to serve additional demand.\n- [**Microgrid**](/glossary/microgrid/): a local electricity system that can operate connected to the grid or independently.\n\nFor more definitions, browse the [Lumen8 glossary](/glossary/)."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is the difference between least-cost electrification and least-cost energy?",
+   "a": "Least-cost electrification compares practical electricity supply options for unelectrified settlements. It can consider grid extension, mini-grids and standalone systems. Least-cost energy usually compares unit energy costs, often through LCOE. A lower unit energy cost does not always produce the lowest total programme cost when grid timing, access, reliability or financing also matter."
+  },
+  {
+   "q": "Does least-cost electrification always mean choosing a standalone system?",
+   "a": "No. It means choosing the option with the lowest modelled total cost after meeting required service and local conditions. That may be grid extension, a mini-grid or a standalone system. The ranking can change when demand, tariffs, financing, grid arrival, terrain, access or reliability assumptions change."
+  },
+  {
+   "q": "Which costs should a least-cost electrification comparison include?",
+   "a": "The comparison should include both upfront and lifetime costs. These normally include capital equipment, construction and grid connection, operating costs, fuel, maintenance, replacement and financing. Planners should also record non-cost constraints, including required demand, grid timing, terrain, hazards, land and local access. The comparison period must be stated."
+  },
+  {
+   "q": "Does Lumen8 compare grid extension, mini-grids and standalone systems?",
+   "a": "Yes. Lumen8's rural electrification planning compares these three options for each settlement. It uses the result to support a national or regional build order. The platform also supports a [feasibility study](/studies.html) when a selected option needs deeper design, cost, risk and finance work."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "least-cost electrification planning guide",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "Least-cost electrification definition"
+  },
+  {
+   "anchor": "rural electrification planning",
+   "url": "/rural-electrification.html",
+   "where": "Least-cost electrification definition"
+  },
+  {
+   "anchor": "least-cost electrification planning guide",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "Worked example: comparing one village's options"
+  },
+  {
+   "anchor": "mini-grid feasibility guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "What makes an option least-cost?"
+  },
+  {
+   "anchor": "rural electrification planning pillar",
+   "url": "/rural-electrification.html",
+   "where": "Where Lumen8 uses least-cost electrification"
+  },
+  {
+   "anchor": "feasibility studies",
+   "url": "/studies.html",
+   "where": "Where Lumen8 uses least-cost electrification"
+  },
+  {
+   "anchor": "Grid densification",
+   "url": "/glossary/grid-densification/",
+   "where": "Related terms"
+  },
+  {
+   "anchor": "Microgrid",
+   "url": "/glossary/microgrid/",
+   "where": "Related terms"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Least-cost electrification compares grid extension, mini-grid and standalone options for unelectrified settlements.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8's rural electrification module screens unelectrified settlements and compares grid, mini-grid and standalone options before producing a phased build order.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Lumen8 platform indexes 8,493 Indonesian villages across 36 provinces from PLN's register of villages without electricity (Lumen8 platform, November 2026).",
+   "source": "pack"
+  },
+  {
+   "claim": "The platform's village data was generated from PLN's Data Pemetaan Lokasi Desa Tidak Berlistrik on 22 April 2026.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 feasibility studies name their data sources and assumptions and are planning and feasibility estimates rather than detailed engineering designs or independent engineer's reports.",
+   "source": "pack"
+  }
+ ],
+ "id": "l8-039",
+ "url": "/glossary/least-cost-electrification/",
+ "lang": "en",
+ "type": "glossary"
+}

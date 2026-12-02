@@ -1,0 +1,113 @@
+{
+ "title": "Grid Densification for Electrification | Lumen8",
+ "meta_description": "Grid densification strengthens existing networks to serve more loads. See how planners compare it with grid extension, mini-grids and standalone options.",
+ "h1": "Grid Densification for Electrification",
+ "answer_first": "Grid densification is the targeted strengthening or expansion of an existing electricity network to carry more demand or serve more users. Planners compare it with grid extension, mini-grids and standalone systems. The choice depends on demand, network capacity, distance, local conditions, cost and the programme’s delivery needs.",
+ "sections": [
+  {
+   "h2": "What is grid densification?",
+   "answer": "Grid densification strengthens or modifies an existing electricity network so it can carry more demand or reach more users. It can include reinforcing distribution lines, substations or local distribution equipment. Unlike full grid extension, it starts with infrastructure already in place. Capacity, demand, losses, protection, land access and construction conditions still require site-specific checks.",
+   "body_md": "Grid densification is a network-planning approach for electrification programmes. It asks whether an existing grid can support additional connections after targeted reinforcement.\n\nTypical actions can include:\n\n- Reinforcing distribution lines or substations\n- Extending the network from an existing connection point\n- Adding equipment where current capacity is insufficient\n- Serving clustered loads close to existing infrastructure\n\nThe term is not a substitute for a site-specific engineering study. Capacity, demand, losses, protection, land access and construction conditions must be checked for each location."
+  },
+  {
+   "h2": "Worked example: comparing densification with a mini-grid",
+   "answer": "For example, a cluster of 100 households sits 2 kilometres from an existing distribution line. A planner compares reinforcement that connects those loads with a local mini-grid serving the same demand. The decision needs load estimates, network condition, terrain, connection costs and the operating model. The scenario is illustrative, not a project result.",
+   "body_md": "### Example scenario\n\nA rural programme reviews 100 households located 2 kilometres from an existing distribution line.\n\n| Planning question | Grid densification | Mini-grid |\n|---|---|---|\n| Initial infrastructure | Reinforce or extend the existing network | Build a local generation and distribution system |\n| Main scale input | Household demand and network capacity | Household demand and load profile |\n| Key site input | Distance, terrain and access | Resource, land and local conditions |\n| Main operating need | Secure grid supply | Local dispatch, storage and maintenance |\n| Decision output | Connection case and upgrade scope | System concept, costs and operating plan |\n\nThe worked example does not establish which option costs less. That requires sourced tariffs, equipment costs, network data and a site-specific model. Lumen8’s [least-cost electrification planning guide](/guides/least-cost-electrification-planning/) explains how options are compared within one planning framework.\n\nRelated term: [mini-grid](/glossary/mini-grid/) describes a local electricity system. The [grid extension versus mini-grid guide](/guides/grid-extension-vs-mini-grid/) compares network extension with an isolated mini-grid."
+  },
+  {
+   "h2": "How grid densification is assessed",
+   "answer": "A grid densification assessment compares the reinforcement needed with the needs of each candidate load. It examines demand, network capacity, distance, losses, connection costs and technical constraints. For a district programme, the planner also considers sequencing, consistency and whether repeated local studies can be reduced through one structured process.",
+   "body_md": "A defensible assessment records the assumption behind each result. It should distinguish measured inputs from modelled estimates and identify where local confirmation is needed.\n\nKey checks include:\n\n- Existing network location, condition and available capacity\n- Forecast demand and the timing of new connections\n- Distance and route between the network and each load\n- Terrain, access and construction constraints\n- CAPEX, operating costs, losses and service assumptions\n- Whether local generation or a mini-grid would reduce network dependence\n\nLumen8 offers [feasibility studies](/studies.html) for utility-scale solar and storage, mini-grids and rural electrification programmes. A study names its data sources and assumptions."
+  },
+  {
+   "h2": "Where grid densification fits in electrification planning",
+   "answer": "Grid densification is one electrification option, not the whole plan. A least-cost assessment can compare grid extension, grid densification, standalone systems and mini-grids for each settlement. The planning layer determines which option to test in detail. Lumen8’s [least-cost electrification planning guide](/guides/least-cost-electrification-planning/) shows how the options fit together.",
+   "body_md": "For planners working across a region, the sequence is straightforward:\n\n1. Screen candidate settlements.\n2. Compare the available supply options.\n3. Select the least-cost option for each settlement.\n4. Order the build programme.\n5. Develop the selected option in more detail.\n\nRelated terms: [grid extension](/guides/grid-extension-vs-mini-grid/) compares extending the network with developing an isolated mini-grid. [Mini-grids](/glossary/mini-grid/) are local electricity systems that can operate independently of the wider grid."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What does grid densification mean in electrification planning?",
+   "a": "Grid densification is the targeted strengthening or expansion of an existing electricity network to serve more loads or connect new users. It differs from ordinary grid extension because it begins with infrastructure already in place. The assessment must test network capacity, demand, route conditions, construction needs and service reliability."
+  },
+  {
+   "q": "How is grid densification different from grid extension?",
+   "a": "Grid extension assesses a new connection between the existing network and a previously unserved load. Grid densification starts with the existing network but focuses on strengthening or modifying it to accommodate additional demand. In practice, the distinction may depend on the scope of works and the project boundary."
+  },
+  {
+   "q": "When might a mini-grid be better than grid densification?",
+   "a": "A mini-grid may be better where the grid is distant, reinforcement is impractical, local demand is clustered or independent operation is valuable. It can also provide a service where connection timing is uncertain. The decision still requires demand, resource, cost, maintenance and delivery inputs; distance alone does not determine the choice."
+  },
+  {
+   "q": "What data does a grid densification assessment need?",
+   "a": "The assessment needs the existing network map, available capacity, demand estimates, the distance and route to candidate loads, terrain, access, local construction costs and expected operating assumptions. The quality of these inputs should be stated. Field confirmation may be needed before investment or construction."
+  },
+  {
+   "q": "Can Lumen8 assess grid densification with other electrification options?",
+   "a": "Lumen8 supports least-cost electrification planning that compares grid, mini-grid and standalone options across settlements. It can then develop a feasibility study for the selected route. The [feasibility studies page](/studies.html) explains the study tiers, delivery process and fixed-price scoping process."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "least-cost electrification planning guide",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "Worked example: comparing densification with a mini-grid"
+  },
+  {
+   "anchor": "feasibility studies",
+   "url": "/studies.html",
+   "where": "How grid densification is assessed"
+  },
+  {
+   "anchor": "least-cost electrification planning guide",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "Where grid densification fits in electrification planning"
+  },
+  {
+   "anchor": "grid extension versus mini-grid guide",
+   "url": "/guides/grid-extension-vs-mini-grid/",
+   "where": "Worked example: comparing densification with a mini-grid"
+  },
+  {
+   "anchor": "mini-grid",
+   "url": "/glossary/mini-grid/",
+   "where": "Worked example: comparing densification with a mini-grid"
+  },
+  {
+   "anchor": "glossary",
+   "url": "/glossary/",
+   "where": "Where grid densification fits in electrification planning"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 supports least-cost electrification planning across grid, mini-grid and standalone options.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 offers feasibility studies for utility-scale solar and storage, mini-grids and rural electrification programmes.",
+   "source": "pack"
+  },
+  {
+   "claim": "Each study names its data sources and assumptions.",
+   "source": "pack"
+  },
+  {
+   "claim": "Feasibility studies are fixed price per study, set in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The worked example uses 100 households and a distance of 2 kilometres as illustrative figures because no sourced project values were provided.",
+   "source": "[CHECK: source a real grid densification comparison with project inputs, costs and results before publication]"
+  }
+ ],
+ "id": "l8-040",
+ "url": "/glossary/grid-densification/",
+ "lang": "en",
+ "type": "glossary"
+}

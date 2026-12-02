@@ -1,0 +1,119 @@
+{
+ "title": "P50 and P90 solar yield explained | Lumen8",
+ "meta_description": "Learn what P50 and P90 mean for solar yield, how the percentiles shape a project case, with a worked example, and where Lumen8 reports them.",
+ "h1": "P50 and P90 solar yield: what the percentiles mean",
+ "answer_first": "P50 is the solar yield expected in half of modelled years. P90 is the yield exceeded in nine out of ten modelled years. The gap shows how much output uncertainty sits between the central and conservative estimates. Lumen8 reports yield as a distribution with its loss chain itemised.",
+ "sections": [
+  {
+   "h2": "P50 and P90 meaning for solar yield",
+   "answer": "P50 is the median outcome in a modelled yield distribution: half of modelled years fall above it and half below. P90 is the more conservative figure, which nine modelled years in ten exceed. Both use the same site, capacity and loss assumptions. They describe the spread of possible energy output.",
+   "body_md": "Solar output changes with weather and resource uncertainty. A single yield line hides that range, so a model can show several percentiles of the same distribution.\n\n- **P50**: half of modelled years produce more; half produce less.\n- **P90**: nine modelled years in ten exceed the figure; one in ten falls below.\n- **P99**: the near-worst end of the reported range.\n\nA P90 is not 90 percent of the P50 figure. It is the point on the same probability distribution that nine out of ten modelled years exceed.\n\nThe spread between P50 and P90 reflects variability in the resource and the model behind it. A narrow spread means the modelled outcomes stay close. A wide spread means more of the plant's expected output depends on uncertain assumptions.\n\nLumen8 reports the loss chain from gross to net so each yield figure can be traced back to the same calculation."
+  },
+  {
+   "h2": "Worked example: reading P50 against P90",
+   "answer": "Use a fixed plant size to compare the two yield cases. Keep capacity and losses unchanged, then read the P50 and P90 energy totals from the same hourly model. The lower P90 result reduces lifetime energy. For the same costs, that raises LCOE and gives a lender a weaker revenue case. The figures below are illustrative, not a Lumen8 project result.",
+   "body_md": "Assume an illustrative P50 of 1,600 MWh a year and a one-year yield uncertainty of 5% (one standard deviation), with a normal distribution. P90 sits 1.2816 standard deviations below P50: 1,600 × (1 − 1.2816 × 0.05) ≈ 1,497.5 MWh.\n\n| Line | P50 case | P90 case |\n|---|---|---|\n| Installed capacity | Same capacity | Same capacity |\n| Model assumptions | Same site and loss chain | Same site and loss chain |\n| Modelled annual yield | 1,600 MWh | about 1,497.5 MWh |\n| Energy used in finance | Central estimate | Conservative estimate |\n| Effect on LCOE | Lower cost per unit of energy | Higher cost per unit of energy |\n\nThe gap is 1,600 − 1,497.5 ≈ 102.5 MWh, or about 6.4% of P50. Then run the finance case on each energy total and compare LCOE, debt service and DSCR.\n\nThe P90 figure is not a separate plant design. It is read further down the same distribution, with the same capacity and loss chain. That keeps the comparison honest.\n\nA Lumen8 feasibility study runs the energy model, itemises the loss chain and reports probabilistic yield. The figures are planning and feasibility estimates, not an independent engineer's report."
+  },
+  {
+   "h2": "Where P50 and P90 sit in a Lumen8 study",
+   "answer": "Yield is stage six of the ten-stage utility-scale pipeline. Lumen8 runs an hourly simulation, bridges losses from gross to net and reports probabilistic yield from P50 through P99. On the village path, solar and battery are dispatched across 8,760 hours for 25 years, with Monte Carlo runs behind the headline figures.",
+   "body_md": "The percentiles sit inside the same run that produces the cost and finance results.\n\n### Utility-scale solar and storage\n\nThe ten stages are Site, Resource, Terrain, Layout, Electrical, Yield, Storage, Cost, Finance and Docs. The Yield stage uses an hourly simulation with losses bridged from gross to net. Probabilistic yield runs from P50 through P99, and the loss chain is itemised.\n\n### Rural electrification\n\nSolar and battery are dispatched hour by hour across 8,760 hours for 25 years. Yield is reported from P50 through P99, with Monte Carlo runs behind the headline figures.\n\n### Wind screening\n\nWind screening returns time-series P50 and P90 alongside the resource layers. This is a screening tier. It has no cost, LCOE or finance figures.\n\nThe [solar feasibility study guide](/guides/solar-feasibility-study/) explains how resource data, layout, yield and finance fit together. For a study on your own site, [request a feasibility study](/studies.html)."
+  },
+  {
+   "h2": "How to use P50 and P90 in a project decision",
+   "answer": "Use P50 to describe the central modelled outcome. Use P90 to test the weaker side of the same distribution. Read the gap before comparing cost, finance or funding cases. A narrow spread supports more confidence. A wide spread calls for a closer look at the resource data, loss chain and assumptions named in the study.",
+   "body_md": "A sound comparison keeps five things aligned:\n\n1. The same plant capacity.\n2. The same hourly resource model.\n3. The same loss chain.\n4. The same finance assumptions.\n5. The same percentile basis across every run.\n\nChanging one of these can make two yield figures look comparable when they are not. Read the study's data sources, assumptions and uncertainty statement before using either percentile in a funding decision.\n\nFor a broader view of the vocabulary, see the [Lumen8 glossary](/glossary/). The sibling term [LCOE](/glossary/lcoe/) shows how lifetime cost per unit of energy changes when the energy estimate changes."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What does P50 mean in solar energy?",
+   "a": "P50 is the median energy outcome in a modelled solar yield distribution. Half of the modelled years produce more than the P50 figure and half produce less. It is the central estimate, not a worst case and not an average of the best years."
+  },
+  {
+   "q": "What does P90 mean in solar energy?",
+   "a": "P90 is the solar yield that nine modelled years in ten exceed. One modelled year in ten falls below it. It is a conservative reading of the same distribution used for P50, with the same plant capacity, resource data and loss chain."
+  },
+  {
+   "q": "Why is my P90 lower than my P50?",
+   "a": "The gap shows uncertainty between the central and conservative modelled outcomes. It can reflect variability in the resource and uncertainty in the underlying data. Check that both figures use the same capacity, hourly model and loss chain before drawing conclusions."
+  },
+  {
+   "q": "Should a solar project case use P50 or P90?",
+   "a": "Use P50 to describe the central modelled outcome and P90 to test a conservative case. Which case a lender accepts depends on the financing terms and the independent review. A Lumen8 study names its data sources, assumptions and uncertainty so each figure can be checked."
+  },
+  {
+   "q": "How does P90 affect LCOE and debt service?",
+   "a": "A lower P90 yield reduces lifetime energy. With the same costs, that raises LCOE. It can also weaken the revenue available for debt service, so DSCR can fall. Read both figures with the same cost and finance assumptions."
+  },
+  {
+   "q": "How do I get P50 and P90 for my site?",
+   "a": "Send the site boundary or area of interest and the decision the analysis must support. Lumen8 then runs the resource, yield and finance stages and reports the yield distribution with the loss chain itemised. A feasibility study is priced after a scoping call and billed by milestone."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "solar feasibility study guide",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "Where P50 and P90 sit in a Lumen8 study"
+  },
+  {
+   "anchor": "request a feasibility study",
+   "url": "/studies.html",
+   "where": "Where P50 and P90 sit in a Lumen8 study"
+  },
+  {
+   "anchor": "Lumen8 glossary",
+   "url": "/glossary/",
+   "where": "How to use P50 and P90 in a project decision"
+  },
+  {
+   "anchor": "LCOE glossary entry",
+   "url": "/glossary/lcoe/",
+   "where": "How to use P50 and P90 in a project decision"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8's utility-scale pipeline has ten stages: Site, Resource, Terrain, Layout, Electrical, Yield, Storage, Cost, Finance and Docs.",
+   "source": "pack"
+  },
+  {
+   "claim": "The utility-scale yield stage runs an hourly simulation with losses bridged from gross to net and reports probabilistic yield from P50 through P99 with the loss chain itemised.",
+   "source": "pack"
+  },
+  {
+   "claim": "On the rural electrification path, solar and battery are dispatched across 8,760 hours for 25 years, with yield reported from P50 through P99 and Monte Carlo runs behind the headline figures.",
+   "source": "pack"
+  },
+  {
+   "claim": "Wind screening returns time-series P50 and P90 and has no cost, LCOE or finance figures.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 studies name their data sources, assumptions and uncertainty, and the deliverables are built so a lender's independent engineer can check every number.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 sells fixed-price feasibility studies, with the price set in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "P50 is the median outcome and P90 is exceeded with 90% probability (nine modelled years in ten).",
+   "source": "definition (standard exceedance-probability usage)"
+  },
+  {
+   "claim": "Worked example: P90 = 1,600 x (1 - 1.2816 x 0.05) = 1,497.5 MWh; gap 102.5 MWh = 6.4% (illustrative inputs, normal distribution).",
+   "source": "computed in Python (lumen8-cleared/sources/l8-046.txt)"
+  }
+ ],
+ "id": "l8-046",
+ "url": "/glossary/p50-p90/",
+ "lang": "en",
+ "type": "glossary"
+}

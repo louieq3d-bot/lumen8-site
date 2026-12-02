@@ -1,0 +1,130 @@
+{
+ "title": "RUPTL Rencana Usaha Penyediaan Tenaga Listrik | Lumen8",
+ "meta_description": "Learn what RUPTL means, how it supports electrification planning, and why village-level grid arrival dates remain modelled in Lumen8.",
+ "h1": "RUPTL: Rencana Usaha Penyediaan Tenaga Listrik",
+ "answer_first": "RUPTL, or Rencana Usaha Penyediaan Tenaga Listrik, is Indonesia’s electricity supply planning document. It helps frame planned generation, transmission, distribution, and electrification priorities. For project screening, RUPTL helps assess grid context and compare grid extension, mini-grid, and standalone options. Village-level connection dates remain modelled.",
+ "sections": [
+  {
+   "h2": "What RUPTL stands for",
+   "answer": "RUPTL means Rencana Usaha Penyediaan Tenaga Listrik, or electricity supply business planning. It forms part of Indonesia’s power-system planning context. Within Lumen8, RUPTL helps frame national and regional grid plans, while village-specific connection dates may still be modelled rather than confirmed.",
+   "body_md": "RUPTL is the Bahasa Indonesia term used in the page title and search context: **Rencana Usaha Penyediaan Tenaga Listrik**. Treat it as a planning reference, not as current connection advice.\n\nFor a development team, the practical questions are:\n\n- Is the area covered by planned grid investment?\n- Could grid extension arrive during the project’s operating period?\n- Should the site wait for grid connection?\n- Would a mini-grid or standalone system serve the load earlier?\n\nLumen8’s [least-cost electrification planning guide](/guides/least-cost-electrification-planning/) explains how grid extension and mini-grid options can be compared. See also the definition of [least-cost electrification](/glossary/least-cost-electrification/)."
+  },
+  {
+   "h2": "What RUPTL is used for in electrification planning",
+   "answer": "RUPTL provides planning context for electricity supply and grid development. Lumen8 combines that context with village screening, demand, resource, cost, and financing inputs to compare grid, mini-grid, and standalone options. The RUPTL itself may not name every village-level connection project, so planners should not treat a general target as a confirmed local connection date.",
+   "body_md": "In Lumen8’s rural electrification workflow, RUPTL helps establish the broader grid-planning backdrop. It does not replace site-specific evidence such as an existing distribution line, an approved connection, or a current utility schedule.\n\nThe planning sequence is:\n\n1. Screen candidate settlements.\n2. Check grid proximity and planned expansion context.\n3. Compare grid extension, mini-grid, and standalone options.\n4. Test affordability, funding, and programme fit.\n5. Review the result with technical and financing stakeholders.\n\nRead [how Lumen8 approaches least-cost electrification planning](/guides/least-cost-electrification-planning/) for the broader method."
+  },
+  {
+   "h2": "Worked example: deciding between grid extension and a mini-grid",
+   "answer": "A planner can use RUPTL to frame the grid option, then compare it with a mini-grid for one village. The worked comparison below illustrates the decision logic, not a forecast for a specific project. The current Lumen8 product models village-level PLN arrival years and planned technology, so these dates require current local confirmation.",
+   "body_md": "### Step 1: Frame the grid option\n\nThe Lumen8 data notes state that the RUPTL sets a national village-electrification target for 2029 but does not name villages. Lumen8 therefore treats village-level PLN arrival years and planned technology as modelled estimates. The national target is planning context, not a confirmed timetable for each settlement.\n\n### Step 2: Compare the options\n\n| Planning input | Grid extension | Mini-grid | What Lumen8 checks |\n|---|---|---|---|\n| Grid timing | Uses grid-planning context | Can proceed without waiting for the grid | Compares connection timing with the project decision |\n| Demand | Uses local load and demand inputs | Uses local load and demand inputs | 8,760-hour energy modelling in the rural electrification workflow |\n| Cost and finance | Includes extension cost and connection assumptions | Includes generation, storage, operating, and financing assumptions | CAPEX, OPEX, LCOE, funding stack, and affordability |\n| Delivery risk | Depends on grid and utility delivery | Depends on construction, operations, and local readiness | Risks, hazards, stakeholder needs, and construction pack |\n\nLumen8 does not hold PLN’s separate Roadmap Lisdes village list. Its village-level PLN arrival estimates therefore remain modelled rather than confirmed project commitments.\n\nFor a site-specific study, see the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/) and compare it with [grid extension versus mini-grid](/guides/grid-extension-vs-mini-grid/)."
+  },
+  {
+   "h2": "What RUPTL does not prove about a specific village",
+   "answer": "RUPTL does not establish that a particular village will connect on a specific date. Lumen8’s rural electrification notes state that the RUPTL names no villages and that village-level PLN arrival information is modelled. A planner should use RUPTL as one input, then verify current utility and programme information before relying on a grid-dependent schedule.",
+   "body_md": "This distinction matters for several common decisions:\n\n- **Do not infer a firm connection date.** A national electrification target does not provide a village-specific commitment.\n- **Do not treat grid-arrival output as measured fact.** In the current Lumen8 product, village-level Lisdes targets are labelled modelled.\n- **Do not rely on night lights for a time series.** The platform has a single 2019 reading per village, not a monthly history or first-lit date.\n- **Do replace screening assumptions with current evidence.** Confirm the relevant utility, government, or programme source for the project location.\n\nLumen8’s rural electrification workflow labels assumptions and surfaces disagreements. That makes RUPTL useful for comparison without presenting a modelled arrival date as a confirmed connection."
+  },
+  {
+   "h2": "How Lumen8 uses RUPTL in a feasibility study",
+   "answer": "Lumen8 uses RUPTL as planning evidence within a wider feasibility workflow. The study process starts with a scoping call, then records scope, data, assumptions, dates, milestones, and a fixed price in a statement of work. Depending on the study tier, the output may include a screening report, full technical and financial files, or a programme-level build order.",
+   "body_md": "The study tiers are:\n\n- **Pre-feasibility screen:** one site or district; typical time 2 to 3 weeks.\n- **Feasibility study:** one site or cluster; typical time 4 to 8 weeks.\n- **Programme plan:** a country, province, or funding programme; typical time 6 to 12 weeks.\n\nThe pricing basis is: **Fixed price per study, set in the statement of work after a scoping call. Billed by milestone.**\n\nFor village and district programmes, Lumen8 can compare grid, mini-grid, and standalone options and produce a phased build order with reasons. See the [Lumen8 feasibility studies page](/studies.html) for the service scope."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What does RUPTL mean in Indonesian?",
+   "a": "RUPTL stands for Rencana Usaha Penyediaan Tenaga Listrik. It refers to electricity supply business planning in Indonesia. In Lumen8, the term supplies grid-planning context when comparing grid extension with mini-grid and standalone supply options for settlements."
+  },
+  {
+   "q": "Does RUPTL list every village that will receive electricity?",
+   "a": "No. Lumen8’s product notes state that the RUPTL sets a national village-electrification target for 2029 but does not name villages. Village-level PLN arrival years are therefore modelled, and planners should verify current local evidence before relying on a connection date."
+  },
+  {
+   "q": "How should RUPTL be used in a mini-grid feasibility study?",
+   "a": "Use it to frame expected grid development, then compare grid extension with mini-grid and standalone alternatives using local demand, resource, cost, financing, and delivery assumptions. Lumen8 surfaces the underlying sources and assumptions so reviewers can check the decision."
+  },
+  {
+   "q": "Is a RUPTL target the same as a grid-connection commitment?",
+   "a": "No. A national or regional plan is not the same as a site-specific connection commitment or an independent engineer’s report. Lumen8 study outputs are planning and feasibility estimates that name sources, assumptions, and uncertainty."
+  },
+  {
+   "q": "Where can I learn more about choosing between grid and mini-grid supply?",
+   "a": "Start with the [least-cost electrification planning guide](/guides/least-cost-electrification-planning/). For a practical comparison, read [grid extension versus mini-grid](/guides/grid-extension-vs-mini-grid/) and then explore [Lumen8 feasibility studies](/studies.html)."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "least-cost electrification planning guide",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "What RUPTL stands for"
+  },
+  {
+   "anchor": "least-cost electrification",
+   "url": "/glossary/least-cost-electrification/",
+   "where": "What RUPTL stands for"
+  },
+  {
+   "anchor": "how Lumen8 approaches least-cost electrification planning",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "What RUPTL is used for in electrification planning"
+  },
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "Worked example: deciding between grid extension and a mini-grid"
+  },
+  {
+   "anchor": "grid extension versus mini-grid",
+   "url": "/guides/grid-extension-vs-mini-grid/",
+   "where": "Worked example: deciding between grid extension and a mini-grid"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies page",
+   "url": "/studies.html",
+   "where": "How Lumen8 uses RUPTL in a feasibility study"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "RUPTL means Rencana Usaha Penyediaan Tenaga Listrik.",
+   "source": "pack"
+  },
+  {
+   "claim": "The RUPTL sets a national village-electrification target for 2029 but does not name villages.",
+   "source": "pack"
+  },
+  {
+   "claim": "Village-level PLN Lisdes targets, planned years, years until arrival, and FAST_TRACK status are modelled and labelled as such in Lumen8.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Lumen8 rural electrification workflow uses an 8,760-hour energy model and compares grid, mini-grid, and standalone options.",
+   "source": "pack"
+  },
+  {
+   "claim": "The study tiers are Pre-feasibility screen, Feasibility study, and Programme plan, with typical times of 2 to 3 weeks, 4 to 8 weeks, and 6 to 12 weeks respectively.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study price is fixed per study, set in the statement of work after a scoping call, and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The night-light data is a single 2019 reading per village, with no monthly history or first-lit date.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 study outputs are planning and feasibility estimates, not detailed engineering designs or independent engineer’s reports.",
+   "source": "pack"
+  }
+ ],
+ "id": "l8-053",
+ "url": "/glossary/ruptl/",
+ "lang": "en",
+ "type": "glossary"
+}

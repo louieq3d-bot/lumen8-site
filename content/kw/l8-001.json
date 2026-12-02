@@ -1,0 +1,214 @@
+{
+ "title": "Mini-Grid Feasibility Study Guide | Lumen8",
+ "meta_description": "Plan a mini-grid project with a practical study covering demand, design, costs, tariffs, funding, risks and the decisions before detailed design.",
+ "h1": "Mini-Grid Feasibility Study Guide for Rural Electrification",
+ "answer_first": "A mini-grid feasibility study tests whether a rural electrification project can serve its expected demand at an acceptable cost and tariff. It covers demand, site conditions, generation, storage, distribution, grid options, funding, and risk. Lumen8 offers pre-feasibility screens, feasibility studies, and programme plans for mini-grids and rural electrification programmes.",
+ "sections": [
+  {
+   "h2": "What should a mini-grid feasibility study answer?",
+   "answer": "A mini-grid feasibility study should answer whether the proposed project can meet the expected demand at an acceptable cost and tariff, and whether the available evidence supports further design or investment. It should identify data gaps, technical risks, funding constraints, and the next decision. The output should support a clear advance, revise, or stop decision.",
+   "body_md": "A strong feasibility study gives a decision-maker a traceable answer to five questions:\n\n1. **Is there a meaningful energy-access need?** Confirm the population, service area, existing electricity access, and likely demand profile.\n2. **Can the site support the proposed system?** Examine resource conditions, land, access, hazards, drainage, grid proximity, and construction constraints.\n3. **What system fits the demand?** Size generation, storage, and distribution against load requirements and operating conditions.\n4. **Can the project work financially?** Compare capital and operating costs with the tariff customers can afford and the funding required to close the gap.\n5. **What must happen next?** Define field surveys, design work, permits, procurement, and consultations before construction.\n\nThe study should name every source and assumption. Where information is modelled, projected, or uncertain, it should say so. This matters because household income, willingness to pay, demand growth, and grid-arrival timing can carry material uncertainty.\n\nLumen8 delivers planning-grade studies for utility-scale solar and storage, mini-grids, and rural electrification programmes. These studies support the next decision. They are not detailed engineering design or an independent engineer’s financial-close report. Lenders may appoint their own engineer to review the underlying files.\n\nFor the wider village planning workflow, see [rural electrification planning](/rural-electrification.html). For study scope and process, see [Lumen8 feasibility studies](/studies.html)."
+  },
+  {
+   "h2": "What belongs in a mini-grid feasibility study?",
+   "answer": "A mini-grid feasibility study normally covers demand, site conditions, generation and storage, distribution, grid interaction, cost, tariff, funding, and implementation risk. It should show the method behind each conclusion, distinguish measured inputs from assumptions, and identify any survey or design work still required. The report should end with a decision, key risks, and a route to the next stage.",
+   "body_md": "A useful feasibility study follows the project from need to investment case. At minimum, it should include the following workstreams.\n\n| Workstream | Core question | Typical output |\n|---|---|---|\n| Demand | How much energy is needed, and when? | Load profile, demand basis, service assumptions, and uncertainty |\n| Site | Can the site support the system? | Location, access, resource, terrain, hazards, and constraints |\n| Energy system | What generation and storage fit the load? | Capacity, operating strategy, losses, and reserve assumptions |\n| Distribution | How will power reach users? | Network concept, service area, and connection assumptions |\n| Grid interaction | Will the mini-grid remain off-grid or connect later? | Grid-connection concept, arrival signal, and transition risk |\n| Cost | What will the project cost to build and operate? | CAPEX and OPEX build-up with assumptions |\n| Tariff and demand | What price can customers afford? | Tariff scenarios, affordability analysis, and sensitivity |\n| Funding | How is the funding gap closed? | Funding stack, eligible instruments, and decision points |\n| Delivery | What must be done before construction? | Survey needs, permits, procurement plan, risks, and next steps |\n\n### Data provenance\n\nEach input should be labelled by basis. A measured household count is different from a modelled income estimate. A satellite-derived boundary is different from a surveyed plot. A tariff assumption supplied by the sponsor should not be presented as an observed customer willingness to pay.\n\nThe study should also identify the age of the data. Remote sensing, weather records, grid maps, and demographic datasets have different refresh dates. The data cutoff date for each dataset should be agreed during scoping and recorded in the assumptions register.\n\n### Assumptions register\n\nAn assumptions register keeps the model reviewable. It should contain:\n\n- Source and date\n- Unit\n- Base value\n- Range or sensitivity\n- Owner\n- Reason for the assumption\n- Action required to confirm it\n\nThis is especially important for the [mini-grid demand assessment](/guides/mini-grid-demand-assessment/), because load estimates can drive generation size, storage hours, cost, and tariff. It also matters for [productive use of energy](/guides/productive-use-of-energy/), where productive loads may change both the timing and scale of demand.\n\n### Decision record\n\nThe final section should state whether the project should advance, be revised, or stopped. It should list the conditions that affect that decision. A study that presents options without a recommendation does not give the buyer enough help."
+  },
+  {
+   "h2": "What is a mini-grid pre-feasibility study?",
+   "answer": "A mini-grid pre-feasibility study is an early screening exercise for one site or one district. It establishes whether the area deserves deeper analysis and identifies constraints that could change the answer. It produces an indicative resource and constraint screen, layout and size, yield range, cost and tariff range, red flags, and a short report. It does not replace detailed design.",
+   "body_md": "The pre-feasibility screen is the right choice when the decision is still broad. The client may have a proposed area but has not committed to a technology, configuration, or investment case.\n\n### What the screen covers\n\nFor one site or one district, the screen can provide:\n\n- Resource and constraint screen\n- Indicative layout and size\n- Yield range\n- Cost and tariff range\n- Red flags\n- A short report\n\nThe process begins with a **scoping call (30 minutes)**. Lumen8 then prepares a **statement of work** covering scope, deliverables, dates, milestones, and a fixed price. The study follows this sequence: **scoping call (30 min), statement of work, study, delivery and review**. The typical time for a pre-feasibility screen is **2 to 3 weeks** after inputs are received (Lumen8, November 2026).\n\nThe output should answer practical questions:\n\n- Is the proposed location technically plausible?\n- Is there enough usable land and access?\n- What demand and generation assumptions create the initial case?\n- Are grid timing, terrain, logistics, hazards, or permitting likely to change the economics?\n- Is a full feasibility study justified?\n\n### When to move directly to a full study\n\nA full feasibility study is more appropriate when the site and decision are clear enough to design around. It can include a layout and electrical concept, an 8,760-hour energy model with losses, storage sizing, a grid-connection or mini-grid concept, CAPEX and OPEX build-up, LCOE, a financial model with funding stack, a risk register, a report, and data files.\n\nThe typical time is **4 to 8 weeks** (Lumen8, November 2026). See [mini-grid sizing](/guides/mini-grid-sizing/) for the design questions that should be settled before this stage.\n\nA pre-feasibility study should not be used to claim final construction readiness. Its purpose is to reduce uncertainty and determine whether the next stage will answer the right questions."
+  },
+  {
+   "h2": "How do you assess demand for a rural mini-grid?",
+   "answer": "Demand assessment estimates how much electricity each customer group will use and when it will use it. It should separate existing consumption, new connections, productive-use loads, demand growth, and critical loads. Test the method against local conditions through surveys or field data, then compare it with suitable reference assumptions. Report low, central, and high scenarios.",
+   "body_md": "Demand is often a major source of uncertainty in a mini-grid business case. A system that is too small creates service problems. A system that is too large raises capital cost and can weaken the tariff.\n\n### Start with customer groups\n\nDo not begin with one village-wide average. Segment customers by their likely use:\n\n- Households without electricity\n- Households with partial or unreliable service\n- Commercial users\n- Health facilities or other critical services\n- Schools and public facilities\n- Agriculture and other productive loads\n- Mobile network or other business infrastructure, where relevant\n\nFor each group, define the assumed connection count, annual energy use, usable hours, and peak contribution.\n\n### Build an hourly profile\n\nAnnual energy alone does not size a mini-grid well. The study should estimate how demand changes across the day and night. Consider appliance use, operating schedules, seasonal variation, and the coincidence of demand. This matters when solar generation, battery reserve, and diesel operation are selected.\n\nA planning model can use an 8,760-hour energy profile, but the source and quality of the load assumptions still require review. Lumen8’s full feasibility study includes an 8,760-hour energy model with losses (Lumen8, November 2026).\n\n### Model scenarios\n\nUse at least three demand cases:\n\n| Scenario | Purpose |\n|---|---|\n| Low | Tests whether the project remains viable with slower adoption or lower productive use |\n| Central | Provides the planning case used for comparison |\n| High | Tests whether supply, network, and operations can handle faster growth |\n\nAlso test the effect of new large loads separately. A productive enterprise can change both the size and operating profile of the system.\n\n### Validate before relying on the model\n\nUse the [mini-grid demand assessment](/guides/mini-grid-demand-assessment/) to define what can be inferred remotely and what needs fieldwork. Useful checks include:\n\n- Household appliance surveys\n- Business operating schedules\n- Existing generation use and fuel costs\n- Grid service quality and outage patterns\n- Seasonal activity\n- Planned public facilities and productive investments\n- Willingness to connect and pay\n\nAvoid presenting modelled income or willingness-to-pay values as local measurements. Show the basis and sensitivity. For tariff design, continue with [mini-grid tariffs](/guides/mini-grid-tariffs/)."
+  },
+  {
+   "h2": "How should you select a mini-grid site?",
+   "answer": "A good mini-grid site balances energy need, resource availability, land, access, grid timing, hazards, and delivery conditions. Compare the proposed site with alternatives rather than treating proximity to a settlement as sufficient. Identify land tenure, environmental, and social questions early. The result should explain the trade-offs and name the field work required before the site is fixed.",
+   "body_md": "Site selection is a multi-factor decision. A settlement may need power, but the best technical location is not always the easiest place to build or connect customers.\n\n### Compare the core constraints\n\nUse a consistent scorecard across candidate areas:\n\n| Factor | Question to answer |\n|---|---|\n| Demand | Are enough households and productive users close enough to connect? |\n| Resource | Does the location support the proposed generation technology? |\n| Land | Is there enough usable land with clear tenure or a credible route to tenure? |\n| Access | Can equipment, fuel, technicians, and construction materials reach the site? |\n| Terrain | Can the network and plant be built and maintained at reasonable cost? |\n| Grid proximity | Could grid extension change the project case? |\n| Hazards | Could flood, landslide, wildfire, wind, earthquake, or other exposure disrupt assets? |\n| Delivery | Can permits, procurement, and construction proceed? |\n\nThe [mini-grid site selection guide](/guides/mini-grid-site-selection/) provides a fuller framework. It should lead to a ranked shortlist with reasons, not only a preferred pin.\n\n### Understand grid arrival\n\nGrid proximity deserves particular attention. If distribution extension is likely during the project life, a stand-alone system could become stranded. If grid arrival is uncertain, the study should state the basis of the estimate and show sensitivity.\n\nWhere grid information is modelled rather than taken from an official village-level schedule, label it accordingly. A national electrification target does not identify the year in which a specific village will connect. Do not treat the target as a village delivery date without evidence.\n\n### Review tenure and acceptance\n\nLand tenure, stakeholder rights, local consultation, and benefit distribution can affect the schedule as much as the physical site. Record unresolved matters and assign a next action. A stakeholder map and consultation plan should begin before a final site is locked.\n\n### Prepare a site brief\n\nThe selected site should have a short brief containing:\n\n- Boundary or coordinates\n- Customer area\n- Proposed access route\n- Grid and utility context\n- Resource basis\n- Land and tenure status\n- Hazard screening\n- Open surveys and permits\n- Reason for selection\n\nThis brief becomes an input to the statement of work and keeps later design decisions traceable."
+  },
+  {
+   "h2": "How do you size a mini-grid and its storage?",
+   "answer": "Mini-grid sizing matches generation and storage to the hourly demand profile, service target, and operating strategy. It should account for resource variability, losses, reserve requirements, battery round-trip efficiency, depth of discharge, replacement assumptions, and equipment limits. Show sensitivity, because a smaller system with a lower tariff may suit the project better than a larger system based on optimistic demand.",
+   "body_md": "Sizing turns the demand and site case into an energy system. It is not a matter of matching peak demand with nameplate capacity alone. The system must operate through normal variation, adverse weather, outages, and maintenance periods while meeting the intended service standard.\n\n### Core sizing inputs\n\nThe model should state:\n\n- Hourly demand by customer group\n- Solar resource or other generation profile\n- Ambient and operating-temperature effects\n- Inverter and cabling losses\n- Battery round-trip efficiency\n- Depth of discharge\n- Reserve or redundancy policy\n- Minimum service level\n- Fuel logistics and operating constraints, if applicable\n- Replacement and degradation assumptions\n\n### Test more than one configuration\n\nCompare realistic options rather than one answer. Depending on the study, these may include:\n\n- Solar and battery\n- Solar, battery, and generator backup\n- A larger grid-connection case\n- A stand-alone case with different reserve levels\n- A phased build with a smaller initial system\n\nFor each configuration, compare:\n\n- Energy delivered\n- Unmet demand\n- Capacity and storage size\n- CAPEX and OPEX\n- LCOE\n- Replacement cost\n- Tariff requirement\n- Operational risk\n\nThe [mini-grid sizing guide](/guides/mini-grid-sizing/) explains the main design choices. A full Lumen8 feasibility study includes storage sizing and an 8,760-hour model with losses (Lumen8, November 2026).\n\n### Keep the model honest\n\nDo not infer financial viability from the technical result alone. The system can meet demand physically while still producing a tariff that customers cannot afford or a finance case that depends on optimistic assumptions.\n\nWhere curtailment is not assessed, it should not be recorded as zero. Where a fallback package is used, it should be labelled as heuristic and not treated as a validated power-flow result. The study should identify which engineering work must follow planning assumptions."
+  },
+  {
+   "h2": "What does a mini-grid cost, and how should cost be presented?",
+   "answer": "A mini-grid cost estimate should separate generation, storage, balance of system, distribution, site works, logistics, engineering, commissioning, contingency, and operating costs. It should state the basis, date, units, and inclusions for every major line. A screening estimate can support early decisions, but budgeting, procurement, and financing need firmer quotations and clear treatment of taxes, freight, and owner costs.",
+   "body_md": "The cost question has two parts: what the study costs, and what the mini-grid is expected to cost. They must not be confused.\n\n### What does a Lumen8 feasibility study cost?\n\nEach Lumen8 study has a **fixed price per study, set in the statement of work after a scoping call. Billed by milestone.** The price depends on whether the work covers one site, a cluster, a district, a province, or a national programme (Lumen8, November 2026).\n\nLumen8 does not publish a standard price figure. The **statement of work** sets the scope, deliverables, dates, milestones, and fixed price before work starts. See [Lumen8 feasibility studies](/studies.html) to describe your area, decision, and required inputs, then **Request a study**.\n\n### What should a mini-grid cost estimate include?\n\nA planning estimate should cover at least:\n\n| Cost group | Included items |\n|---|---|\n| Generation | Panels, inverters, other generation equipment |\n| Storage | Batteries, racks, BMS, and installation |\n| Balance of system | Protection, cabling, switchgear, communications, and auxiliary equipment |\n| Distribution | Lines, poles, transformers, meters, and customer connections |\n| Site works | Land, foundations, drainage, access, and buildings where needed |\n| Logistics | Freight, permits, customs, handling, and delivery |\n| Project costs | Engineering, studies, construction management, and commissioning |\n| Owner costs | Development, approvals, insurance, and contingency |\n| Operations | O&M, fuel, batteries, spares, monitoring, and technical support |\n\nThe [mini-grid cost guide](/guides/mini-grid-cost/) covers the structure of an estimate. Every figure should show:\n\n- Currency\n- Base year or price date\n- Quantity and unit\n- Source or basis\n- Tax treatment\n- Freight treatment\n- Contingency\n- Exclusions\n\n### Avoid false precision\n\nA feasibility estimate is not a tender price. It may use benchmark catalogues, regional multipliers, indicative supplier pricing, or a sponsor’s quotations. Those bases should be visible. As the project moves towards procurement, replace estimates with comparable offers and record the origin of each price.\n\n### Include lifetime cost\n\nCAPEX alone does not determine affordability. The business case should also cover O&M, battery replacement, fuel where relevant, insurance, logistics, and the cost of managing residual risks. The funding case should then be compared with the tariff the service can support."
+  },
+  {
+   "h2": "How do you design a mini-grid business model and tariff?",
+   "answer": "A mini-grid business model explains who pays, what service they receive, how the tariff covers costs, and what support is required. Test affordability, willingness to pay, and operating realities rather than setting one tariff from a cost formula. Compare scenarios, show sensitivity, and identify how the business changes if connections, usage, or funding differ from the plan.",
+   "body_md": "The business model connects the technical system to the customer. It must explain how the project pays for itself while delivering a service customers can realistically accept.\n\n### Define the service proposition\n\nSpecify:\n\n- Who receives the service\n- Which appliances or activities are supported\n- Service hours\n- Reliability expectations\n- Connection process\n- Metering and billing method\n- Support for vulnerable or low-income households\n- Productive-use commitments\n\n### Build the tariff around affordability and cost\n\nThe tariff should be tested from two directions:\n\n1. What does the project need to cover costs and finance obligations?\n2. What can customers afford and will pay for the defined service?\n\nIf those answers conflict, the project needs a specific response. Possible responses include a capital grant, concessional finance, a phased build, lower initial service scope, a cross-subsidy, a viability gap mechanism, or a different connection model. The chosen response should be explicit.\n\nUse three scenarios rather than one tariff. A detailed approach is set out in the [mini-grid tariff guide](/guides/mini-grid-tariffs/).\n\n### Show sensitivity\n\nTest the tariff under different combinations of:\n\n- Connection rates\n- Monthly consumption\n- Collection rate\n- Fuel or logistics costs\n- Battery replacement timing\n- Customer growth\n- Capital cost\n- Grant or subsidy support\n\nThis shows the operating assumptions that matter most. It also helps a developer, funder, or public authority decide which risks need a contract or policy response.\n\n### Include the financing link\n\nA tariff is not the only source of finance. The business model should identify which costs come from customers, which come from grants, and which can be supported by debt or equity. The [mini-grid financing guide](/guides/mini-grid-financing/) explains the funding decisions that should follow the cost and tariff analysis.\n\n### Keep claims proportionate\n\nThe result is a planning case. It should not be described as a lender’s opinion, a fixed tariff, or a confirmed funding award. Financing remains subject to diligence, credit approval, and the lender’s own technical and financial review."
+  },
+  {
+   "h2": "How should a mini-grid feasibility study handle risk?",
+   "answer": "A mini-grid feasibility study should identify risks that could change cost, service, schedule, or funding, then rank them by impact and likelihood. It should distinguish evidence gaps from project risks and define an owner, mitigation, and next check for each material item. The risk register should remain connected to the design, cost, and finance model so that mitigation changes can be reflected in the case.",
+   "body_md": "A risk section should not be a generic checklist. It should identify issues that matter to this location and this project.\n\n### Technical and site risks\n\n- Resource uncertainty and seasonal variability\n- Load growth faster than the base case\n- Battery degradation or replacement cost above plan\n- Water supply or fuel logistics, where relevant\n- Flood, landslide, wildfire, wind, earthquake, or heat exposure\n- Land access and construction constraints\n- Distribution losses and voltage constraints\n- Grid arrival that changes the operating case\n- Spare-parts and maintenance capacity\n\n### Commercial and financial risks\n\n- Tariff collection below plan\n- Low connection take-up\n- Affordability constraints\n- Funding not secured\n- Tariff or subsidy policy changing\n- Costs excluded from the initial estimate\n- Foreign exchange exposure\n- Contractor or supplier pricing above assumptions\n\n### Evidence and delivery risks\n\nSeparate missing information from project hazards. A missing land survey is an evidence gap. Flood exposure is a project risk. Both need action, but they require different responses.\n\nFor each material risk, record:\n\n| Field | What it should explain |\n|---|---|\n| Cause | What could happen and why |\n| Effect | Cost, schedule, service, or finance consequence |\n| Likelihood | The basis for the assessment |\n| Impact | High, medium, low, or a defined project scale |\n| Mitigation | Action that reduces exposure |\n| Contingency | Action if the event occurs |\n| Owner | Who is responsible |\n| Trigger or due date | When the risk must be revisited |\n\n### Link risk to the numbers\n\nIf a risk has a plausible cost effect, include it in the sensitivity or scenario analysis. If it changes the service target, show the design response. If it changes the funding requirement, include the change in the financing gap.\n\nThis keeps the risk register useful. It becomes a management tool rather than a warning attached to the end of the report."
+  },
+  {
+   "h2": "What should the final feasibility study include?",
+   "answer": "The final feasibility study should give the sponsor a decision, a traceable analysis, and a clear route to the next stage. It should include assumptions, technical and financial results, sources, sensitivities, risks, and required next actions. Data files should be included where agreed. For Lumen8 studies, the standard progression is scoping call, statement of work, study, and delivery and review.",
+   "body_md": "A decision-ready mini-grid feasibility study should include, at minimum:\n\n### Executive decision\n\n- Recommendation to advance, revise, or stop\n- Proposed service area and concept\n- Indicative capacity and storage\n- Cost and tariff range\n- Funding requirement\n- Key conditions and uncertainties\n- Decision required from the sponsor\n\n### Technical basis\n\n- Site and boundary\n- Demand and load profile\n- Resource assessment\n- Generation and storage\n- Distribution concept\n- Grid interaction\n- Losses and operating assumptions\n- Design limitations and required surveys\n\n### Financial and commercial basis\n\n- CAPEX and OPEX build-up\n- LCOE\n- Financial model\n- Funding stack\n- Tariff and affordability scenarios\n- Sensitivity analysis\n- Replacement and operating costs\n\n### Delivery and assurance\n\n- Implementation sequence\n- Procurement plan\n- Permits and approvals\n- Stakeholder and land matters\n- Construction readiness requirements\n- Risk register\n- Next-stage engineering and fieldwork\n\n### Sources and data\n\nEach source should be named and dated. The report should separate measured data, modelled values, supplied assumptions, and indicative benchmarks. It should not claim that a planning study is a final engineering design, a compliance decision, or a lender’s independent assessment.\n\nLumen8 study customers receive access to the platform for the study area during the study. The agent API is also available to teams that want to run the engine from their own tools.\n\nFor project requirements, role definitions, and acceptance details, use the [terms of reference for a mini-grid feasibility study](/guides/mini-grid-feasibility-study/terms-of-reference/). For the full Lumen8 study scope, visit [feasibility studies](/studies.html)."
+  },
+  {
+   "h2": "How do you move from feasibility to procurement and construction?",
+   "answer": "Moving from feasibility to procurement requires closing the evidence gaps that control design, cost, and risk. Typical next steps include topographic and boundary surveys, load and willingness-to-pay research, land and tenure work, detailed electrical design, geotechnical work, environmental and permit reviews, stakeholder engagement, and market testing of supplier packages. The feasibility study should name these actions and assign them before construction funding is committed.",
+   "body_md": "A feasibility study is the point at which the project becomes testable, not the point at which every design choice is final.\n\n### Recommended sequence\n\n1. **Accept the study decision and assumptions.** Confirm the service objective, planning case, and investment gate.\n2. **Close priority evidence gaps.** Complete surveys, field measurements, and stakeholder work that could change the design or cost.\n3. **Develop the design.** Complete civil, electrical, protection, distribution, and network design through qualified engineers.\n4. **Test the supply chain.** Request comparable supplier quotations, confirm lead times, freight lanes, customs treatment, and payment terms.\n5. **Secure the commercial basis.** Confirm the tariff, connection assumptions, service contract, collection process, and subsidy obligations.\n6. **Secure finance.** Match the funding stack to the revised case and the lender’s diligence requirements.\n7. **Prepare delivery documents.** Confirm permits, procurement packages, construction plans, commissioning criteria, and operational readiness.\n\n### Work that commonly needs specialist review\n\nDetailed power-flow, protection coordination, structural design, geotechnical assessment, drainage, fire safety, and local code compliance require the relevant professional disciplines. A planning study should not substitute for that work.\n\n### Keep the audit trail\n\nUpdate the assumptions, cost, schedule, and risk registers as new evidence arrives. Record what changed and why. This gives the investment committee, lender, contractor, and operator a consistent view of the project.\n\nLumen8’s [utility-scale solar and storage design](/utility-scale.html) covers a related plant-design workflow for larger projects. For mini-grid planning, the [mini-grid planning overview](/mini-grids.html) provides the broader context."
+  },
+  {
+   "h2": "How much does a mini-grid feasibility study cost with Lumen8?",
+   "answer": "Lumen8 does not publish a standard study price. Each study has a fixed price per study, set in the statement of work after a scoping call, and is billed by milestone. The price depends on the number of sites, study tier, and decisions the work must support. A pre-feasibility screen takes 2 to 3 weeks; a full feasibility study takes 4 to 8 weeks; a programme plan takes 6 to 12 weeks.",
+   "body_md": "Price on request. The scope matters because a one-site screen, a full site study, and a multi-district programme require different data, models, and deliverables.\n\nLumen8 offers three tiers:\n\n| Tier | Scope | Typical time |\n|---|---|---|\n| Pre-feasibility screen | One site or one district | 2 to 3 weeks |\n| Feasibility study | One site or a cluster intended for development | 4 to 8 weeks |\n| Programme plan | Country, province, or funding programme | 6 to 12 weeks |\n\nThe price is fixed in the statement of work after the **scoping call (30 minutes)**. It is **billed by milestone** (Lumen8, November 2026).\n\nTo request a quote, describe:\n\n- The site, cluster, or programme area\n- The decision you need to make\n- Existing demand and grid information\n- Required tariff or financing assumptions\n- A contact who can answer technical questions\n\nSend the request through [Lumen8 feasibility studies](/studies.html). The team will prepare a scope, deliverables, dates, milestones, and fixed price for review."
+  },
+  {
+   "h2": "What should you ask before commissioning a mini-grid feasibility study?",
+   "answer": "Before commissioning a study, confirm the decision it must support, the study area, required outputs, data held by the sponsor, independent inputs, and delivery dates. Ask how measured data, modelled values, and assumptions will be labelled, and whether the consultant will provide data files and a review session. These questions prevent a detailed report from answering the wrong investment or procurement decision.",
+   "body_md": "A clear brief gives the study team a target and reduces avoidable rework. Ask the following.\n\n### Decision and scope\n\n- What decision must the sponsor make after the study?\n- Is the scope one site, a cluster, a district, or a programme?\n- Which delivery stage must follow: another study, detailed design, funding, procurement, or construction?\n- What must be included, and what is explicitly excluded?\n\n### Data and dependencies\n\n- What boundary, demand, grid, tariff, and financing information already exists?\n- Which data are measured, modelled, or supplied as assumptions?\n- What surveys or stakeholder consultations are required?\n- Who owns and approves the inputs?\n\n### Deliverables and assurance\n\n- What report, models, and data files will be provided?\n- How will assumptions and uncertainty be presented?\n- What sensitivities must be shown?\n- How many review sessions are included?\n- What happens if material inputs change during the study?\n\n### Commercial and legal terms\n\n- What is the fixed price and milestone schedule?\n- What are the acceptance criteria and correction window?\n- Who owns the deliverables?\n- Which terms of service and statement-of-work provisions apply?\n\nLumen8 study deliverables are governed by the terms of service and the statement of work. Study customers can use paid deliverables for their organisation’s purposes and share them with lenders, partners, contractors, and authorities."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "How long does a mini-grid feasibility study take?",
+   "a": "A Lumen8 pre-feasibility screen for one site or one district typically takes 2 to 3 weeks after inputs are received. A full feasibility study typically takes 4 to 8 weeks. A programme plan for a country, province, or funding programme takes 6 to 12 weeks. The statement of work fixes the dates and milestones for the engagement."
+  },
+  {
+   "q": "Is a mini-grid feasibility study the same as detailed engineering design?",
+   "a": "No. A feasibility study tests the project case and supports an advance, revise, or stop decision. It can include a layout, electrical concept, energy model, cost, finance, and risk analysis, but it is not construction-ready engineering. Detailed design, specialist review, surveys, permits, and procurement remain necessary before construction."
+  },
+  {
+   "q": "What information does Lumen8 need for a mini-grid study?",
+   "a": "Lumen8 asks for the site boundary or area of interest (KMZ, shapefile or coordinates), current demand and grid information, any tariff and financing assumptions, and a contact who can answer questions. The study team fills remaining gaps from satellite, weather, grid, and census data and identifies the source of each input."
+  },
+  {
+   "q": "Can a mini-grid feasibility study support financing?",
+   "a": "It can support early financing discussions by providing a traceable planning case with named sources, assumptions, costs, tariffs, and risks. It is not an underwritten opinion or lender approval. Lenders usually appoint their own independent engineer for financial close and can use the Lumen8 deliverables to check the underlying numbers."
+  },
+  {
+   "q": "Should a mini-grid study compare grid extension, stand-alone, and hybrid options?",
+   "a": "Often yes. The options should use the same demand, service target, and financial period so the comparison is meaningful. Grid arrival should be evidenced or labelled as modelled. A phased hybrid case may be useful when grid timing is uncertain. The study should recommend an option and show what would change that recommendation."
+  },
+  {
+   "q": "Who owns the results of a Lumen8 feasibility study?",
+   "a": "The client owns the paid deliverables. Once paid, the client may use them for any purpose of its organisation and share them with lenders, partners, contractors, and authorities. The statement of work and terms of service set out the engagement’s legal terms."
+  },
+  {
+   "q": "How should a study handle uncertainty in household income and willingness to pay?",
+   "a": "It should separate measured, modelled, and supplied values, state the method and date, and show sensitivity. Village-level income and willingness-to-pay estimates may be modelled from broader data rather than measured in each settlement. Field surveys should therefore be identified when they would materially change the tariff or funding case."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "rural electrification planning",
+   "url": "/rural-electrification.html",
+   "where": "What should a mini-grid feasibility study answer?"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "What belongs in a mini-grid feasibility study?"
+  },
+  {
+   "anchor": "mini-grid demand assessment",
+   "url": "/guides/mini-grid-demand-assessment/",
+   "where": "How do you assess demand for a rural mini-grid?"
+  },
+  {
+   "anchor": "mini-grid site selection guide",
+   "url": "/guides/mini-grid-site-selection/",
+   "where": "How should you select a mini-grid site?"
+  },
+  {
+   "anchor": "mini-grid sizing guide",
+   "url": "/guides/mini-grid-sizing/",
+   "where": "How do you size a mini-grid and its storage?"
+  },
+  {
+   "anchor": "mini-grid cost guide",
+   "url": "/guides/mini-grid-cost/",
+   "where": "What does a mini-grid cost, and how should cost be presented?"
+  },
+  {
+   "anchor": "mini-grid tariff guide",
+   "url": "/guides/mini-grid-tariffs/",
+   "where": "How do you design a mini-grid business model and tariff?"
+  },
+  {
+   "anchor": "mini-grid financing guide",
+   "url": "/guides/mini-grid-financing/",
+   "where": "How do you design a mini-grid business model and tariff?"
+  },
+  {
+   "anchor": "terms of reference for a mini-grid feasibility study",
+   "url": "/guides/mini-grid-feasibility-study/terms-of-reference/",
+   "where": "What should the final feasibility study include?"
+  },
+  {
+   "anchor": "mini-grid planning overview",
+   "url": "/mini-grids.html",
+   "where": "How do you move from feasibility to procurement and construction?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 offers pre-feasibility screens, feasibility studies, and programme plans for mini-grids and rural electrification programmes.",
+   "source": "pack"
+  },
+  {
+   "claim": "A pre-feasibility screen covers one site or one district and takes 2 to 3 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "A feasibility study covers one site or a cluster intended for development and takes 4 to 8 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "A programme plan covers a country, province, or funding programme and takes 6 to 12 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Each study has a fixed price per study, set in the statement of work after a scoping call, and is billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The study process is scoping call (30 minutes), statement of work, study, delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "A full feasibility study includes an 8,760-hour energy model with losses, storage sizing, a grid-connection or mini-grid concept, CAPEX and OPEX build-up, LCOE, a financial model with funding stack, risk register, report, and data files.",
+   "source": "pack"
+  },
+  {
+   "claim": "The pre-feasibility screen includes a resource and constraint screen, indicative layout and size, yield range, cost and tariff range, red flags, and a short report.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every study names its data sources and assumptions and is governed by the terms of service and statement of work.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study customers receive platform access for their study area during the study, and the agent API is available to teams that want to run the engine from their own tools.",
+   "source": "pack"
+  },
+  {
+   "claim": "Paid study deliverables may be used for any purpose of the client’s organisation and shared with lenders, partners, contractors, and authorities.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 studies are planning and feasibility estimates, not detailed engineering design or an independent engineer’s report.",
+   "source": "pack"
+  }
+ ],
+ "id": "l8-001",
+ "url": "/guides/mini-grid-feasibility-study/",
+ "lang": "en",
+ "type": "pillar"
+}

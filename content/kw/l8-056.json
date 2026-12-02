@@ -1,0 +1,135 @@
+{
+ "title": "Capacity Factor Solar Definition | Lumen8",
+ "meta_description": "Capacity factor explained for solar, with a worked example showing how annual output, yield assumptions and project revenue relate.",
+ "h1": "Capacity factor: the solar definition",
+ "answer_first": "Capacity factor is the share of a power plant’s theoretical maximum energy output that it produces over a period. For solar, divide actual annual generation by nameplate capacity multiplied by 8,760 hours. It combines site conditions with plant performance and affects revenue, LCOE and project returns.",
+ "sections": [
+  {
+   "h2": "Capacity factor definition",
+   "answer": "Capacity factor is actual energy generated over a period divided by the energy the plant could produce at full nameplate power throughout that period. For a full year, divide generation in kWh by nameplate capacity in kW multiplied by 8,760 hours. The result is usually shown as a percentage.",
+   "body_md": "<div itemscope itemtype=\"https://schema.org/DefinedTermSet\">\n  <div itemscope itemtype=\"https://schema.org/DefinedTerm\">\n    <span itemprop=\"name\" style=\"display:none\">Capacity factor</span>\n    <span itemprop=\"description\" style=\"display:none\">Actual energy generated over a period divided by nameplate capacity multiplied by the hours in that period.</span>\n  </div>\n</div>\n\nCapacity factor and performance ratio answer different questions.\n\n- **Capacity factor** compares actual generation with the theoretical maximum over time.\n- **Performance ratio** compares energy delivered with the energy reaching the solar array.\n\nThe calculation is:\n\n> Capacity factor = actual energy generated (kWh) ÷ (nameplate capacity (kW) × 8,760 hours)\n\nA solar plant does not operate at full nameplate output around the clock. Night-time generation is zero. Shading, high module temperature, soiling, equipment losses, downtime and curtailment can reduce output further.\n\nCapacity factor sits inside the financial model because annual generation affects electricity revenue. It also affects LCOE, net present value, IRR, debt-service cover and payback. A high capacity factor does not prove financial viability on its own. Review it with the [levelised cost of energy](/glossary/lcoe/) and the underlying energy assumptions."
+  },
+  {
+   "h2": "A worked capacity factor example",
+   "answer": "For a 1 MW solar plant, the theoretical annual maximum is 1,000 kW multiplied by 8,760 hours. Applying an illustrative capacity factor of 18 percent gives 8,760,000 kWh × 0.18 = 1,576,800 kWh, or about 1,577 MWh a year. This is a calculation example, not a Lumen8 project forecast or price.",
+   "body_md": "**Step 1: calculate the theoretical maximum.**\n\n> 1,000 kW × 8,760 hours = 8,760,000 kWh (8,760 MWh)\n\n**Step 2: apply the illustrative capacity factor.**\n\n> 8,760,000 kWh × 18% = 1,576,800 kWh (about 1,577 MWh)\n\nThe calculation uses arithmetic rather than a Lumen8 project result. Lumen8 utility-scale designs simulate hourly yield with losses itemised from gross to net and report a probabilistic range from P50 through P99.\n\nIn the [utility-scale solar and storage design](/utility-scale.html), the output depends on the selected site resource, terrain, system design, storage and grid constraints. It should not be copied from another plant or another country.\n\nFor rural electrification, Lumen8 uses each village’s own solar-resource inputs when sizing systems in the [rural electrification planning workflow](/rural-electrification.html). The resulting capacity factor remains an estimate whose assumptions need review."
+  },
+  {
+   "h2": "What changes a solar capacity factor",
+   "answer": "Solar resource, system design and operating constraints determine capacity factor. Irradiance, shading, module temperature, soiling, inverter sizing, availability and curtailment can all change it. Compare estimates only when the site, plant design, measurement period and included losses are consistent.",
+   "body_md": "The main influences are:\n\n- **Solar resource:** the irradiance available at the site.\n- **Plant design:** module choice, tilt, orientation, row spacing and inverter sizing.\n- **Operating losses:** soiling, high temperatures, downtime and equipment losses.\n- **Site constraints:** shading from terrain, buildings or vegetation.\n- **Grid constraints:** export limits and curtailment.\n- **Estimation method:** the data period, model and treatment of losses.\n\nA capacity factor should be presented with its unit of capacity and its period. Nameplate DC capacity, such as MWp or kWp, and the relevant AC limit should be stated so that another reviewer can reproduce the calculation.\n\nLumen8’s feasibility studies name their data sources and assumptions. They also state what the study can and cannot establish. A planning estimate is not a detailed engineering design or an independent engineer’s report."
+  },
+  {
+   "h2": "Why capacity factor matters in project finance",
+   "answer": "Capacity factor affects the electricity revenue used in a project model. If annual generation is overstated, revenue and debt-service cover can also be overstated. A reviewer should check the resource source, hourly model, itemised losses, probabilistic yield range, stated clock and any curtailment assumption.",
+   "body_md": "The main financial chain is:\n\n> Capacity factor → annual generation → electricity revenue → project returns and debt-service cover\n\nA credible solar study should show:\n\n- The named irradiance source and data period.\n- An hourly model with the clock stated.\n- Losses itemised from gross to net.\n- A yield range, such as P50 and P90.\n- Separate treatment of curtailment when it is material.\n- The capacity basis used in the calculation.\n\nThe sibling term is [P50 and P90](/glossary/p50-p90/). Capacity factor describes expected output relative to the theoretical maximum. P50 and P90 describe how the yield estimate changes under different probability assumptions. Both belong in the review file.\n\nThe [solar feasibility study guide](/guides/solar-feasibility-study/) explains how resource assessment, energy yield, system design and finance fit together."
+  },
+  {
+   "h2": "Capacity factor compared with related yield measures",
+   "answer": "Capacity factor, specific yield and performance ratio use different denominators. Capacity factor compares generation with nameplate capacity over time. Specific yield reports annual energy per unit of installed capacity. Performance ratio compares delivered electricity with the solar energy incident on the array.",
+   "body_md": "<div itemscope itemtype=\"https://schema.org/DefinedTermSet\">\n  <div itemscope itemtype=\"https://schema.org/DefinedTerm\">\n    <span itemprop=\"name\" style=\"display:none\">Specific yield</span>\n    <span itemprop=\"description\" style=\"display:none\">Annual energy generated per unit of installed capacity.</span>\n  </div>\n  <div itemscope itemtype=\"https://schema.org/DefinedTerm\">\n    <span itemprop=\"name\" style=\"display:none\">Performance ratio</span>\n    <span itemprop=\"description\" style=\"display:none\">The ratio between energy delivered by a system and the solar energy incident on the array.</span>\n  </div>\n</div>\n\n| Measure | Main question | Basis |\n| --- | --- | --- |\n| Capacity factor | How much did the plant produce against its theoretical maximum over time? | Actual kWh ÷ nameplate kW × hours in the period |\n| Specific yield | How much annual energy did each unit of installed capacity produce? | Annual kWh ÷ installed kWp |\n| Performance ratio | How effectively did the plant convert energy reaching the array into electricity? | Delivered energy ÷ incident solar energy |\n\nThe relationship is:\n\n> Capacity factor = specific yield ÷ 8,760\n\nThe reverse converts annual specific yield into capacity factor by multiplying it by 8,760 hours.\n\nAn [export cap](/glossary/export-cap/) is a constraint rather than a yield measure. It limits how much electricity can be delivered to the grid. Read it with capacity factor because available generation and exported electricity are not always the same."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is a good capacity factor for solar?",
+   "a": "There is no single good value for every site. Compare figures only when they use the same capacity basis, period, model and treatment of losses. A capacity factor without its location and assumptions is not enough for an investment or engineering decision."
+  },
+  {
+   "q": "How do you calculate solar capacity factor?",
+   "a": "Divide the electricity generated during the period by nameplate capacity multiplied by the hours in that period. For a full year, the denominator is nameplate kW multiplied by 8,760 hours. Express the result as a decimal or percentage."
+  },
+  {
+   "q": "Is capacity factor the same as performance ratio?",
+   "a": "No. Capacity factor compares actual generation with the theoretical maximum over time. Performance ratio compares delivered electricity with the solar energy reaching the array. A site with strong plant performance can still have a lower capacity factor because of weaker sunlight or operating constraints."
+  },
+  {
+   "q": "Why can capacity factor differ between two similar solar plants?",
+   "a": "Differences can come from solar resource, shading, module temperature, soiling, system design, inverter sizing, downtime and curtailment. The data period and treatment of losses can also change the result. Review the assumptions before comparing the headline percentages."
+  },
+  {
+   "q": "Does a high capacity factor guarantee a viable solar project?",
+   "a": "No. Project viability also depends on capital cost, operating costs, tariff, financing terms, export constraints and project schedule. Review capacity factor with LCOE, the revenue assumption and the P50 and P90 yield range."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "levelised cost of energy",
+   "url": "/glossary/lcoe/",
+   "where": "Capacity factor definition"
+  },
+  {
+   "anchor": "utility-scale solar and storage design",
+   "url": "/utility-scale.html",
+   "where": "A worked capacity factor example"
+  },
+  {
+   "anchor": "rural electrification planning workflow",
+   "url": "/rural-electrification.html",
+   "where": "A worked capacity factor example"
+  },
+  {
+   "anchor": "P50 and P90",
+   "url": "/glossary/p50-p90/",
+   "where": "Why capacity factor matters in project finance"
+  },
+  {
+   "anchor": "solar feasibility study guide",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "Why capacity factor matters in project finance"
+  },
+  {
+   "anchor": "export cap",
+   "url": "/glossary/export-cap/",
+   "where": "Capacity factor compared with related yield measures"
+  },
+  {
+   "anchor": "glossary",
+   "url": "/glossary/",
+   "where": "Capacity factor compared with related yield measures"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Capacity factor is actual energy generated over a period divided by nameplate capacity multiplied by the hours in that period; a full year uses 8,760 hours.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 utility-scale yield is simulated hourly with losses bridged from gross to net and reported from P50 through P99.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 uses village-specific solar-resource inputs when sizing rural electrification systems.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 feasibility studies name their data sources and assumptions, and an analyst checks and explains every result.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 planning and feasibility results are not a detailed engineering design or an independent engineer's report.",
+   "source": "pack"
+  },
+  {
+   "claim": "Capacity factor, specific yield and performance ratio use different calculation bases.",
+   "source": "pack"
+  },
+  {
+   "claim": "An export cap constrains how much plant output can reach the grid.",
+   "source": "pack"
+  },
+  {
+   "claim": "Worked example: 1,000 kW x 8,760 h = 8,760,000 kWh; x 18% = 1,576,800 kWh (illustrative capacity factor).",
+   "source": "computed in Python (lumen8-cleared/sources/l8-056.txt)"
+  }
+ ],
+ "id": "l8-056",
+ "url": "/glossary/capacity-factor/",
+ "lang": "en",
+ "type": "glossary"
+}

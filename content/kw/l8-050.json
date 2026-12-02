@@ -1,0 +1,128 @@
+{
+ "title": "Performance-Based Grant for Energy Access | Lumen8",
+ "meta_description": "Learn how a performance-based grant pays for verified energy access results, with a worked village connection example and practical review checks.",
+ "h1": "Performance-Based Grant for Energy Access",
+ "answer_first": "A performance-based grant for energy access releases funding when a project verifies agreed results, such as connected households or delivered energy service. Payments follow agreed milestones, evidence rules and review dates. Unlike an upfront grant, funds are tied to delivery, so the grant agreement must define targets, verification, eligible costs and remedies for missed results.",
+ "sections": [
+  {
+   "h2": "What is a performance-based grant?",
+   "answer": "A performance-based grant is public or donor funding paid after a project demonstrates agreed results. Milestones may cover connected households, operating service points, verified energy output or completed construction. The agreement sets the targets, baseline, payment schedule and evidence rules. The sponsor pays for verified delivery rather than planned activity.",
+   "body_md": "A performance-based grant links payment to results stated in the grant agreement. It does not mean that every project cost is at risk.\n\nTypical payment steps are:\n\n1. The parties agree on eligible activities, targets and reporting dates.\n2. The project records results against an agreed baseline.\n3. An agreed reviewer checks the evidence.\n4. The sponsor releases the milestone payment.\n5. Final acceptance closes the grant and records unused funds.\n\nThe agreement should state:\n\n- Eligible costs and activities.\n- Measurable targets and the baseline.\n- Who verifies each result.\n- The payment schedule and reporting deadline.\n- Corrective actions for missed targets.\n- Record retention and audit rights.\n- Rules for failed verification, withdrawal and unused funds.\n\nA grant may combine milestone and results-based payments. For example, a construction milestone can release an early payment, while verified household connections release later tranches.\n\nThe broader concept is [results-based financing](/glossary/results-based-financing/). For the current term, see [performance-based grant](/glossary/performance-based-grant/)."
+  },
+  {
+   "h2": "Worked example: paying for verified village connections",
+   "answer": "Consider an energy access grant that pays for newly connected households. If the agreement sets a verified connection milestone, the sponsor checks installation records and household evidence before releasing the linked payment. This example is illustrative. The grant values, target and verification method are set in the signed agreement.",
+   "body_md": "An illustrative programme might use this structure:\n\n| Grant item | Example term |\n|---|---|\n| Result | Households connected to mini-grid service |\n| Baseline | Connections recorded before the grant period |\n| Verification | Approved commissioning records and customer-level connection evidence |\n| Payment | A fixed amount per verified connection |\n| Reporting | Periodic result statements, followed by final acceptance |\n| Unused funds | Returned or retained only under the signed grant terms |\n\nThe structure is hypothetical; the target number of connections, payment per connection, reporting dates and final payment rule come from the signed grant agreement.\n\nTo test the structure:\n\n1. Count only connections inside the grant's geographic and eligibility rules.\n2. Remove duplicate records and connections included in the baseline.\n3. Check that each connection passes the agreed evidence test.\n4. Apply any proration, cap or deadline in the agreement.\n5. Compare the verified result with the payment milestone.\n6. Record the evidence, reviewer and approval date.\n\nThe Lumen8 [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/) explains how technical, cost and financial evidence can be assembled before an application. A [programme plan](/studies.html) can assess villages, sequence investment and document the assumptions used for each settlement."
+  },
+  {
+   "h2": "How to assess a performance-based grant",
+   "answer": "Assess a performance-based grant by checking target clarity, verification rights, payment timing and downside exposure. Strong terms connect each payment to a result the applicant can document and the sponsor can audit. The contract should also explain what happens when results are late, partial or disputed. Review the legal terms before accepting the funding.",
+   "body_md": "Review the grant in four passes.\n\n**Outcome test**\n\n- Is each payment linked to a measurable result?\n- Is the baseline defined?\n- Are output, outcome and impact kept separate?\n\n**Evidence test**\n\n- Can the applicant produce the required records?\n- Who decides whether the evidence is sufficient?\n- Can the reviewer inspect underlying records?\n- Is the verification burden proportionate?\n\n**Cash-flow test**\n\n- Does verification happen before or after payment?\n- How long may payment take?\n- Can the applicant fund work between milestones?\n- Are advance and recovery payments clearly stated?\n\n**Risk test**\n\n- What happens if a target is missed?\n- Can one failed site reduce payment across the programme?\n- Are caps, exclusions and non-performance remedies clear?\n- Which obligations survive after the project ends?\n\nDo not describe the grant as approved or assured unless the signed terms support that claim. A feasibility study can support the application. It does not replace the grant agreement or an independent verification."
+  },
+  {
+   "h2": "Where Lumen8 uses this funding structure",
+   "answer": "Lumen8 supports the planning work needed to prepare and defend an energy access funding application. Its rural electrification workflow screens settlements, compares grid, mini-grid and standalone options, and produces phased programme documents. A performance-based grant remains one funding option within the wider financing plan.",
+   "body_md": "The Lumen8 [rural electrification platform](/rural-electrification.html) connects programme screening with local feasibility work. For each area, the planning process can support:\n\n- A ranked list of settlements and the reason for each position.\n- A least-cost electrification option for each settlement.\n- Hourly system sizing and financial assumptions.\n- Tariff and affordability scenarios.\n- A funding stack and phased investment plan.\n- Map files, dashboard access and a documented review.\n\nThese outputs can help a programme team test whether a performance-based grant fits its delivery model. The grant's targets and payment terms still need to be checked against the signed agreement.\n\nFor the study process, visit [Feasibility studies](/studies.html). The pricing is set in the statement of work after a scoping call and billed by milestone. The [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/) covers the inputs needed to prepare a stronger study request."
+  },
+  {
+   "h2": "Related energy access terms",
+   "answer": "Results-based financing pays providers for verified outcomes. A multi-tier framework describes levels of energy service and their related needs. A mini-grid is a local electricity system that can operate away from the main grid. These terms help connect a grant structure to the service and evidence that the project must deliver.",
+   "body_md": "Use the related terms to make the application internally consistent:\n\n- [Results-based financing](/glossary/results-based-financing/) is the broader funding concept. A performance-based grant is one instrument within that category.\n- [Multi-tier framework](/glossary/multi-tier-framework/) can define the service level associated with household or business connections.\n- [Mini-grid](/glossary/mini-grid/) describes the local system intended to deliver that service.\n- [Performance-based grant](/glossary/performance-based-grant/) defines the payment link between verified results and the grant.\n\nKeep the service definition, verification method and payment milestone aligned. A connection count alone may not show that households receive the intended energy service if the grant requires sustained availability."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is the difference between a performance-based grant and results-based financing?",
+   "a": "A performance-based grant is one form of results-based financing. It normally comes from a public body or donor and funds an eligible project when agreed results are verified. A results-based financing contract may pay a service provider over a longer period and can include private finance, payment facilities or more complex service contracts. The signed documents define which structure applies."
+  },
+  {
+   "q": "How are results usually verified in an energy access grant?",
+   "a": "Verification may compare construction records, connection registers, commissioning evidence, customer records and independent site checks. The grant agreement should define the baseline, eligible result, evidence hierarchy, reviewer and approval process. Check whether results can be audited and whether payment depends on independent review or only a project report."
+  },
+  {
+   "q": "Can a performance-based grant cover the full cost of a mini-grid?",
+   "a": "That depends on the grant's eligible-cost rules and funding cap. A grant may cover part of the capital cost, a defined activity or eligible expenditure, while other sources finance the balance. The signed agreement must state the limits. Do not infer full coverage from the term “grant” or from a feasibility study."
+  },
+  {
+   "q": "What should a programme team prepare before applying?",
+   "a": "Prepare a defined target area, baseline, eligible activities, implementation schedule, costed design, assumptions, verification plan and milestone budget. Use the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/) to identify the inputs required for a study request. A programme plan can then screen settlements, compare options and document the investment sequence."
+  },
+  {
+   "q": "What happens if verified results fall short?",
+   "a": "The consequences depend on the grant agreement. It may reduce a milestone payment, require corrective action, defer payment, recover an overpayment or close the grant. A robust application should model downside scenarios, reporting delays and the applicant's cash exposure before committing to the targets."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "performance-based grant",
+   "url": "/glossary/performance-based-grant/",
+   "where": "What is a performance-based grant?"
+  },
+  {
+   "anchor": "results-based financing",
+   "url": "/glossary/results-based-financing/",
+   "where": "What is a performance-based grant?"
+  },
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "Worked example: paying for verified village connections"
+  },
+  {
+   "anchor": "programme plan",
+   "url": "/studies.html",
+   "where": "Worked example: paying for verified village connections"
+  },
+  {
+   "anchor": "rural electrification platform",
+   "url": "/rural-electrification.html",
+   "where": "Where Lumen8 uses this funding structure"
+  },
+  {
+   "anchor": "Feasibility studies",
+   "url": "/studies.html",
+   "where": "Where Lumen8 uses this funding structure"
+  },
+  {
+   "anchor": "multi-tier framework",
+   "url": "/glossary/multi-tier-framework/",
+   "where": "Related energy access terms"
+  },
+  {
+   "anchor": "mini-grid",
+   "url": "/glossary/mini-grid/",
+   "where": "Related energy access terms"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 offers a pre-feasibility screen for one site or district, a feasibility study for one site or cluster, and a programme plan for a country, province or funding programme.",
+   "source": "pack"
+  },
+  {
+   "claim": "A programme plan screens and ranks unelectrified settlements, compares grid, mini-grid and standalone options, and produces a phased build order, investment plan, map files and dashboard access.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study pricing is a fixed price per study, set in the statement of work after a scoping call, and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The rural electrification platform includes village ranking, hourly system sizing, tariff and affordability scenarios, funding stacks, construction packs and satellite verification.",
+   "source": "pack"
+  },
+  {
+   "claim": "The worked grant structure is illustrative and carries no programme figures.",
+   "source": "illustrative; no figure"
+  }
+ ],
+ "id": "l8-050",
+ "url": "/glossary/performance-based-grant/",
+ "lang": "en",
+ "type": "glossary"
+}

@@ -1,0 +1,121 @@
+{
+ "title": "Rural Electrification Indonesia Data | Lumen8",
+ "meta_description": "Indonesia's unelectrified villages in data: what PLN's register shows by province, how it differs from ESDM's 5,700 villages, and the study method.",
+ "h1": "Rural Electrification Indonesia: Village Data and Method",
+ "answer_first": "Lumen8 indexes 8,493 villages from PLN's register of villages without electricity, holding 813,588 unelectrified households (Lumen8 platform, November 2026). ESDM speaks of about 5,700 villages and targets 5,758 under Listrik Desa 2025-2029. The counts use different units, so this page shows each figure with its source and explains the study method.",
+ "sections": [
+  {
+   "h2": "What does PLN's register of unelectrified villages show?",
+   "answer": "The register Lumen8 uses holds 8,493 villages in 36 provinces with 2,631,482 households, of which 813,588 are unelectrified (Lumen8 platform, November 2026). That is 30.9 percent of the households listed. 4,715 villages are 0 percent electrified, and 2,954 have no unelectrified households at all.",
+   "body_md": "The source is PLN's *Data Pemetaan Lokasi Desa Tidak Berlistrik*, the mapping of villages without electricity, as loaded in the Lumen8 village module. Each record carries the village name, province, regency and district, the Kemendagri code, coordinates, total households, PLN-connected households, unelectrified households and an electrification percentage. Households are the unit throughout; there is no population field.\n\nHeadline figures (Lumen8 platform, November 2026):\n\n- **Villages in the register:** 8,493 in 36 provinces.\n- **Households:** 2,631,482, of which 1,817,894 have PLN service and 813,588 are unelectrified (30.9 percent).\n- **Villages at 0 percent electrification:** 4,715.\n- **Villages with no unelectrified households:** 2,954, so 5,539 villages have at least one household without power.\n- **Not in the register:** Bali and DKI Jakarta, because BPS 2024 reports no rural electrification gap there.\n\nThe register is the frame for the study. It is not a count of villages in total darkness: many records are partly electrified, which is one reason it is larger than the national figures discussed below.\n\nThe method supports [least-cost electrification planning](/guides/least-cost-electrification-planning/) and the platform's [rural electrification workflow](/rural-electrification.html), where a shortlist can move into design and financing analysis."
+  },
+  {
+   "h2": "Which provinces have the most unelectrified villages?",
+   "answer": "Eastern Indonesia dominates. Papua Pegunungan has the most villages in the register, 2,139, followed by Papua Tengah with 956 and Nusa Tenggara Timur with 727. By unelectrified households, Papua Tengah leads with 178,358. The five largest provinces hold 64.6 percent of unelectrified households in the register (Lumen8 platform, November 2026).",
+   "body_md": "Counts below are computed from the village register (Lumen8 platform, November 2026). They rank provinces two ways, because a province with many small villages is a different programme from one with fewer, larger villages.\n\n| Rank | By villages in the register | By unelectrified households |\n|---|---|---|\n| 1 | Papua Pegunungan: 2,139 | Papua Tengah: 178,358 |\n| 2 | Papua Tengah: 956 | Papua Pegunungan: 144,934 |\n| 3 | Nusa Tenggara Timur: 727 | Kalimantan Barat: 86,226 |\n| 4 | Kalimantan Barat: 598 | Nusa Tenggara Timur: 70,620 |\n| 5 | Papua Barat Daya: 444 | Papua Barat Daya: 45,773 |\n\nTogether the top five provinces by unelectrified households hold 525,911 of the 813,588 unelectrified households in the register, or 64.6 percent. By village count, the top five hold 4,864 of 8,493 villages, or 57.3 percent.\n\nThe register also records terrain. Highland is the largest class with 3,095 villages, followed by lowland (1,639), mixed (740), mountain-coast (733), dry-hilly (727), coastal (698), dense (440) and island (421). Terrain matters because it drives logistics cost and, often, whether grid extension or a local system is cheaper.\n\nThe full province table, with distance to the predicted grid, solar resource, accessibility and least-cost option for every province, will be added to this page once the village module run has been reviewed."
+  },
+  {
+   "h2": "How our count differs from ESDM's 5,700 villages",
+   "answer": "Three figures circulate. Lumen8's register holds 8,493 villages (Lumen8 platform, November 2026). ESDM said in August 2025 that about 5,700 villages or kelurahan, with 4,400 hamlets, still need electricity. Listrik Desa 2025-2029 targets 5,758 villages without PLN power. They differ in unit and date, and the reconciliation is still in progress.",
+   "body_md": "**How our count differs**\n\n- **Lumen8 register:** 8,493 villages (Lumen8 platform, November 2026). It counts every village in PLN's mapping file, including 2,954 villages with no unelectrified households and others that are only partly unelectrified.\n- **ESDM, 12 August 2025:** the Minister of Energy and Mineral Resources said about 5,700 villages or kelurahan and 4,400 hamlets (dusun), some 10,068 points in total, still have to be electrified ([ESDM](https://www.esdm.go.id/id/media-center/arsip-berita/jadi-kebijakan-strategis-presiden-prabowo-menteri-esdm-kebut-program-listrik-desa)).\n- **Listrik Desa 2025-2029, 2 September 2025:** the programme targets electrification of 5,758 villages without PLN electricity and connections for about 1.2 million households ([ESDM](https://esdm.go.id/id/media-center/arsip-berita/peningkatan-akses-listrik-desa-jadi-prioritas-pemerintah-menjangkau-12-juta-rumah-tangga)).\n\nWhy the numbers differ:\n\n- **Unit.** ESDM counts villages and, separately, hamlets. A village can be counted as electrified while some of its hamlets are not.\n- **Supply.** The ESDM target refers to villages without PLN electricity; some villages have non-PLN supply such as community solar.\n- **Scope of the file.** The register Lumen8 uses lists villages with any electrification gap, so it includes villages that are mostly connected.\n- **Date.** The figures were published at different times, and villages are connected every year.\n\nRemoving the 2,954 villages with no unelectrified households leaves 5,539 villages, close to the national figures, but the files have not yet been matched village by village. Until they are, this page does not claim that one figure is right and the others wrong."
+  },
+  {
+   "h2": "How is the village study framed?",
+   "answer": "The study applies one screening frame to every village in the register. It keeps PLN's household data as the base, attaches grid, solar, terrain and access layers, and compares grid extension, mini-grid and standalone supply under shared assumptions. Modelled fields are labelled, and the output is a screening table, not a connection plan.",
+   "body_md": "The study has four stages:\n\n1. **Build the village frame.** Start with PLN's register as used by the Lumen8 village module. Keep village names, provinces, household counts and electrification status.\n2. **Attach decision layers.** Join predicted grid proximity, solar resource, topography, accessibility and other planning fields to each village.\n3. **Screen the least-cost pathway.** Compare grid extension, mini-grid and standalone supply with consistent assumptions. Where two options are close, keep the uncertainty rather than forcing a single answer.\n4. **Review and publish.** Check the province table, source notes and limits before adding results to this page.\n\nFor each province the study reports villages without PLN power, distance to the predicted grid, solar resource, accessibility and the least-cost option with its reasoning.\n\nSupporting layers include predicted medium-voltage grid lines (203,708 km of grid predicted for Indonesia), a multi-source solar baseline, terrain, road access, census and economic inputs for context, and satellite observation where available. Each layer keeps its date and provenance.\n\nThe [Bahasa Indonesia version of this study](/id/data/desa-belum-berlistrik/) covers the same data for Indonesian readers, and the [mini-grid site-selection guide](/guides/mini-grid-site-selection/) explains how screening feeds a site assessment."
+  },
+  {
+   "h2": "What are the study's limits?",
+   "answer": "This is a national screening exercise, not engineering design or a financing opinion. Household counts come from PLN, but village income, poverty, development status and PLN arrival years are modelled. Grid proximity uses mapped and predicted lines, not connection offers. Every selected site still needs field surveys and detailed design.",
+   "body_md": "Key limits:\n\n- The register and the ESDM and Listrik Desa figures use different dates and counting units.\n- Grid proximity uses mapped and predicted infrastructure, so it is not a connection offer.\n- Solar-resource layers combine sources with different periods and methods.\n- Accessibility is a planning proxy, not a site survey.\n- Household income, poverty and IDM status are modelled from province, topography and priority tier, so many villages share one value.\n- Per-village PLN Lisdes arrival years are modelled by a seeded rule. RUPTL 2025-2034 names no villages.\n- Night lights are a single 2019 reading per village, not a trend.\n- A least-cost option is a screening outcome under stated assumptions. It does not remove land, permitting, procurement, tariff, financing or construction risk.\n\nLumen8's [feasibility study service](/studies.html) can take selected villages into a formal study with documented assumptions and analyst review."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "How many unelectrified villages are there in Indonesia?",
+   "a": "It depends on the source and unit. ESDM said in August 2025 that about 5,700 villages or kelurahan and 4,400 hamlets still need electricity, and Listrik Desa 2025-2029 targets 5,758 villages without PLN power. The PLN register Lumen8 uses lists 8,493 villages with an electrification gap (Lumen8 platform, November 2026)."
+  },
+  {
+   "q": "Why is Lumen8's count higher than ESDM's?",
+   "a": "The register includes partly electrified villages, and 2,954 of its villages have no unelectrified households at all. ESDM also counts hamlets separately from villages and refers to PLN supply. The files have not yet been matched village by village, so the reconciliation is still in progress."
+  },
+  {
+   "q": "Which province has the most unelectrified households?",
+   "a": "In the register, Papua Tengah has the most unelectrified households, 178,358, followed by Papua Pegunungan with 144,934 and Kalimantan Barat with 86,226 (Lumen8 platform, November 2026). Papua Pegunungan has the most villages, 2,139."
+  },
+  {
+   "q": "Does Lumen8 use PLN data to identify unelectrified villages?",
+   "a": "Yes. The study starts from PLN's Data Pemetaan Lokasi Desa Tidak Berlistrik as loaded in the village module, then adds grid, solar, terrain, accessibility and planning layers. Modelled fields are labelled so readers can separate source data from estimates."
+  },
+  {
+   "q": "Is the study suitable for a lender or construction team?",
+   "a": "It is suitable for screening and programme prioritisation. It is not a detailed engineering design, independent engineer's report or financing opinion. Selected villages need site-specific diligence, technical design and a financing assessment before commitment."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "least-cost electrification planning",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "What does this rural electrification study measure?"
+  },
+  {
+   "anchor": "rural electrification workflow",
+   "url": "/rural-electrification.html",
+   "where": "What does this rural electrification study measure?"
+  },
+  {
+   "anchor": "Bahasa Indonesia version of this study",
+   "url": "/id/data/desa-belum-berlistrik/",
+   "where": "How is the village study framed?"
+  },
+  {
+   "anchor": "mini-grid site-selection guide",
+   "url": "/guides/mini-grid-site-selection/",
+   "where": "How is the village study framed?"
+  },
+  {
+   "anchor": "feasibility study service",
+   "url": "/studies.html",
+   "where": "What are the study's limits?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "PLN register as loaded in Lumen8: 8,493 villages, 36 provinces, 2,631,482 households, 1,817,894 with PLN service, 813,588 unelectrified; 4,715 villages 0% electrified; 2,954 with no unelectrified households; Bali and DKI Jakarta absent (Lumen8 platform, November 2026).",
+   "source": "pack (data/villages.json meta)"
+  },
+  {
+   "claim": "Province counts by villages and unelectrified households; topography classes.",
+   "source": "pack (counts computed from data/villages.json)"
+  },
+  {
+   "claim": "Derived: 30.9% of listed households unelectrified; 5,539 villages with at least one unelectrified household; top five provinces hold 525,911 unelectrified households (64.6%) and 4,864 villages (57.3%).",
+   "source": "Python recomputation from pack figures, 2026-12-02"
+  },
+  {
+   "claim": "ESDM 12 August 2025: about 5,700 desa/kelurahan and 4,400 dusun, about 10,068 points, still to be electrified.",
+   "source": "https://www.esdm.go.id/id/media-center/arsip-berita/jadi-kebijakan-strategis-presiden-prabowo-menteri-esdm-kebut-program-listrik-desa"
+  },
+  {
+   "claim": "ESDM 2 September 2025: Listrik Desa targets 5,758 villages without PLN electricity and about 1.2 million households.",
+   "source": "https://esdm.go.id/id/media-center/arsip-berita/peningkatan-akses-listrik-desa-jadi-prioritas-pemerintah-menjangkau-12-juta-rumah-tangga"
+  },
+  {
+   "claim": "Income, poverty and IDM modelled; Lisdes arrival years modelled; RUPTL 2025-2034 names no villages; one 2019 night-lights reading.",
+   "source": "pack"
+  },
+  {
+   "claim": "203,708 km of grid predicted.",
+   "source": "pack"
+  }
+ ],
+ "id": "l8-030",
+ "url": "/data/indonesia-unelectrified-villages/",
+ "lang": "en",
+ "type": "data-study"
+}

@@ -1,0 +1,117 @@
+{
+ "title": "Productive Use of Energy Definition | Lumen8",
+ "meta_description": "What productive use of energy means, how it differs from household electricity, and how it shapes mini-grid demand, sizing and feasibility studies.",
+ "h1": "Productive Use of Energy Definition",
+ "answer_first": "Productive use of energy means using electricity to support production, income or essential services rather than only household activity. In energy-access planning, it connects mini-grid capacity and reliability to real demand, including irrigation, milling, refrigeration, workshops and community services.",
+ "sections": [
+  {
+   "h2": "What is productive use of energy?",
+   "answer": "Productive use of energy is the use of power to support production, income or service delivery, such as irrigation pumps, mills, cold storage, workshops or community services. It differs from household consumption because the demand is tied to work, revenue or an essential service. Planners assess that demand before sizing equipment.",
+   "body_md": "<p>Energy-access programmes often begin with a household connection. Productive use asks a different question: what equipment can operate reliably once power is available?</p>\n\n<p>The term can include:</p>\n\n<ul>\n<li>Irrigation pumps and water supply</li>\n<li>Milling, processing and workshop equipment</li>\n<li>Cold storage and refrigeration</li>\n<li>Communication, health and education services</li>\n<li>Small businesses that depend on dependable electricity</li>\n</ul>\n\n<p>The value is not limited to the electricity consumed by a machine. Productive use may support income, lower operating costs or improve access to essential services. A feasibility study should combine load estimates, operating schedules, system sizing and the commercial or social case for each use.</p>\n\n<p>The <a href=\"/guides/mini-grid-feasibility-study/\">mini-grid feasibility study guide</a> sets out how demand, system design and financial assumptions fit into a wider feasibility assessment.</p>"
+  },
+  {
+   "h2": "Worked example",
+   "answer": "Consider an agricultural village where an irrigation pump replaces diesel operation. If an illustrative pump runs 1,200 hours a year and draws 3.7 kWh per operating hour, annual demand is 1,200 × 3.7 = 4,440 kWh. The result becomes an input to mini-grid load planning, not a measured project outcome.",
+   "body_md": "### Worked calculation\n\n| Input | Value |\n|---|---:|\n| Pump operating time (illustrative) | 1,200 hours per year |\n| Pump electricity use (illustrative) | 3.7 kWh per operating hour |\n| Annual electricity demand | 1,200 × 3.7 = 4,440 kWh per year |\n\n<p>This calculation establishes equipment demand only. It does not show whether the pump is affordable, whether the operator can use it reliably, or whether the mini-grid can supply it when it is needed. Those questions belong in the demand assessment and financial model.</p>\n\n<p>The case for a productive use should also state:</p>\n\n<ul>\n<li>Who operates the equipment</li>\n<li>When the equipment must operate</li>\n<li>What output or service it creates</li>\n<li>What alternative power source it replaces</li>\n<li>Who pays for the electricity</li>\n</ul>\n\n<p>Where a study needs an external benchmark for equipment efficiency, diesel displacement, tariffs or emissions factors, cite the publisher and year of each figure before using it in a decision. The inputs above are illustrative, not measured pump data.</p>"
+  },
+  {
+   "h2": "How productive use changes feasibility planning",
+   "answer": "Productive-use demand can change the size, operating profile and financial case of a mini-grid. A daytime irrigation or processing load differs from evening household lighting. Planners must test when loads operate, whether generation and storage can serve them, and whether customers can pay without overstating local income.",
+   "body_md": "<p>A rural electrification plan should separate several demand types:</p>\n\n<ol>\n<li><strong>Household demand:</strong> lighting, appliances and charging.</li>\n<li><strong>Productive demand:</strong> equipment used for income, production or services.</li>\n<li><strong>Public-service demand:</strong> facilities such as clinics or schools where relevant.</li>\n</ol>\n\n<p>Each load needs its own operating profile. A motor may draw power for a short period at a high level. Refrigeration may run continuously. A workshop may have a predictable daytime schedule. Adding annual energy alone can hide these differences.</p>\n\n<p>Financing also needs care. Revenue from a business connection should not be counted unless the operator's willingness and ability to pay are assessed. A productive-use case may also justify better reliability or larger generation if it creates dependable benefits. The evidence should show the connection rather than assume it.</p>\n\n<p>See the <a href=\"/guides/mini-grid-demand-assessment/\">mini-grid demand assessment</a> for the inputs needed before choosing a system design, and the <a href=\"/guides/productive-use-of-energy/\">productive use of energy guide</a> for the link between technical demand and economic outcomes.</p>"
+  },
+  {
+   "h2": "Productive use of energy and energy access",
+   "answer": "Energy access provides an energy service. Productive use specifies what that service enables. A village may have an electricity connection but still lack the capacity, reliability or affordability needed for productive equipment. Planning must connect infrastructure design to local livelihoods and essential services.",
+   "body_md": "<p>The two terms answer different questions:</p>\n\n<ul>\n<li><strong>Energy access:</strong> Does the community have an appropriate and affordable energy service?</li>\n<li><strong>Productive use of energy:</strong> What productive activity or service uses that energy, and can the system support it?</li>\n</ul>\n\n<p>Useful indicators may include the number and type of productive loads served, operating hours, energy delivered, business continuity, revenue or costs avoided, and the share of benefits reaching intended users. These are analysis choices, not automatic proof of impact.</p>\n\n<p>For related terminology, see <a href=\"/glossary/arpu-mini-grid/\">ARPU for a mini-grid</a> and the <a href=\"/glossary/\">Lumen8 glossary</a> index. Lumen8's <a href=\"/rural-electrification.html\">rural electrification module</a> screens unelectrified villages and sizes solar and storage for them. A productive-use case adds the economic load on top of the household load.</p>"
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is the simplest definition of productive use of energy?",
+   "a": "Productive use of energy is using electricity or another energy service to support work, production, income or essential public services. A grain mill, irrigation pump, cold store or workshop is a common example. It differs from ordinary household consumption because the energy directly supports a productive activity."
+  },
+  {
+   "q": "What are examples of productive use of energy?",
+   "a": "Examples include irrigation pumps, rice mills, food-processing equipment, refrigeration, workshop machinery and community services such as clinics or schools. The relevant test is whether the energy service supports production, income or a service the community needs."
+  },
+  {
+   "q": "Why does productive use matter in mini-grid planning?",
+   "a": "It changes the demand profile planners must assess. Pumps, motors and cold stores can create concentrated daytime loads or continuous operation that household lighting estimates miss. Their operating schedules, reliability needs and payment arrangements can affect system size, storage, revenue and affordability."
+  },
+  {
+   "q": "Is productive use of energy the same as economic growth?",
+   "a": "No. Productive use is the use of energy to support a productive activity. Economic impact is a broader assessment of what changes as a result, such as income, costs or service access. An energy connection alone does not prove economic benefit. The operating activity and its outcome need evidence."
+  },
+  {
+   "q": "How should planners assess productive-use demand?",
+   "a": "Start with the intended equipment and its operating schedule. Record peak power, annual consumption, operating hours, ownership, alternative supply and expected use. Then test the system design against those loads and assess affordability. Do not count potential revenue until the operator's ability and willingness to pay are supported."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "What is productive use of energy?"
+  },
+  {
+   "anchor": "mini-grid demand assessment",
+   "url": "/guides/mini-grid-demand-assessment/",
+   "where": "How productive use changes feasibility planning"
+  },
+  {
+   "anchor": "productive use of energy guide",
+   "url": "/guides/productive-use-of-energy/",
+   "where": "How productive use changes feasibility planning"
+  },
+  {
+   "anchor": "ARPU for a mini-grid",
+   "url": "/glossary/arpu-mini-grid/",
+   "where": "Productive use of energy and energy access"
+  },
+  {
+   "anchor": "Lumen8 glossary",
+   "url": "/glossary/",
+   "where": "Productive use of energy and energy access"
+  },
+  {
+   "anchor": "rural electrification module",
+   "url": "/rural-electrification.html",
+   "where": "Productive use of energy and energy access"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 offers fixed-price feasibility studies for mini-grids and rural electrification programmes.",
+   "source": "pack"
+  },
+  {
+   "claim": "The study process includes a scoping call, statement of work, study, and delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "A study names its data sources and assumptions, and its results are planning and feasibility estimates rather than an independent engineer's report.",
+   "source": "pack"
+  },
+  {
+   "claim": "The rural electrification module screens unelectrified villages, sizes solar and storage for them, and reports tariffs and affordability per household.",
+   "source": "pack"
+  },
+  {
+   "claim": "Productive-use demand may include irrigation, milling, cold storage, workshops and other equipment used for production or services.",
+   "source": "definition (general usage); no figure"
+  },
+  {
+   "claim": "Worked example 1,200 h x 3.7 kWh/h = 4,440 kWh per year, illustrative inputs.",
+   "source": "computed in Python (lumen8-cleared/sources/l8-042.txt)"
+  }
+ ],
+ "id": "l8-042",
+ "url": "/glossary/productive-use-of-energy/",
+ "lang": "en",
+ "type": "glossary"
+}

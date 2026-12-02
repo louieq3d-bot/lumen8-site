@@ -1,0 +1,130 @@
+{
+ "title": "How to Size a Solar Mini-Grid | Lumen8",
+ "meta_description": "Size a solar mini-grid with a clear process covering hourly load, PV, batteries, diesel and hybrid trade-offs before investment decisions.",
+ "h1": "How to Size a Solar Mini-Grid",
+ "answer_first": "Size a solar mini-grid by building an hourly load profile, then sizing solar generation, battery storage and backup generation against demand, reliability and operating rules. A solar-only design may need a larger battery. A diesel-backed design may use less storage but carry fuel and operating cost. Compare the options across 8,760 hours before fixing the system.",
+ "sections": [
+  {
+   "h2": "What inputs do you need to size a mini-grid?",
+   "answer": "Begin with the service area, connected demand, appliance assumptions and minimum service level. Include demand growth, seasonal variation, critical loads, blackout hours and battery autonomy. Separate measured inputs from assumptions, then document every source before comparing design options.",
+   "body_md": "A defensible mini-grid size starts with demand, not equipment.\n\nCollect or estimate:\n\n- connected households, businesses and productive-use loads;\n- hourly demand and seasonal peaks;\n- critical loads that must remain online;\n- acceptable outage hours and required service reliability;\n- expected demand growth;\n- solar resource, terrain and access;\n- grid connection rules, where relevant;\n- diesel logistics, prices and operating limits, where relevant.\n\nUse actual meter or appliance data when available. Otherwise, state the household count, daily energy use and peak assumptions. Separate them into:\n\n1. **Design demand**: the load the system must serve.\n2. **Planning horizon**: the period used for growth and asset-life assumptions.\n3. **Operating constraints**: export limits, blackout periods, generator limits and maintenance rules.\n4. **Uncertainty**: values that need a range rather than a single number.\n\nLumen8's village-planning workflow uses household counts and hourly simulation for programme screening. For a study, it can fill missing inputs from satellite, weather, grid and census data and say where each input came from. Treat those values as planning inputs, not a substitute for field validation.\n\nFor demand assumptions, continue to [assess mini-grid demand](/guides/mini-grid-demand-assessment/). For the wider decision process, see [mini-grid feasibility studies](/guides/mini-grid-feasibility-study/)."
+  },
+  {
+   "h2": "How do you turn a load profile into system sizes?",
+   "answer": "Convert the load profile into an hourly energy and power requirement. Size PV against usable solar production, then size the battery around daily energy, peak power, depth of discharge, round-trip efficiency and autonomy. Size the genset for peak demand and shortfall periods. Then simulate all components together, because individually optimal sizes do not always work as one system.",
+   "body_md": "The sizing chain should be explicit:\n\n| Design step | What the model needs | Main output |\n|---|---|---|\n| Load profile | Hourly demand, seasonal cases and critical loads | Energy per hour and peak demand |\n| PV sizing | Solar yield, losses, inverter limits and system constraints | Installed PV capacity |\n| Battery sizing | Daily surplus, peak power, depth of discharge, round-trip efficiency and autonomy | Usable and nameplate storage capacity |\n| Genset sizing | Peak demand, shortfall blocks, spinning reserve and operating limits | Rated output and fuel plan |\n| System simulation | Dispatch rules, tariffs, grid limits and outage conditions | Hourly energy balance and reliability results |\n\n### Solar generation\n\nEstimate hourly PV production from the solar resource and stated losses. Compare annual energy with demand, but do not stop there. A system can have enough annual energy and still fail at night or during poor weather. Check the seasonal and daily profile instead.\n\n### Battery storage\n\nSize storage from more than overnight energy. The battery must also cover peak demand, power quality and required autonomy. State the depth of discharge and round-trip efficiency. A nominal capacity that ignores these inputs overstates usable storage.\n\n### Backup generation\n\nFor a hybrid system, size the genset from the load it must serve when renewable generation is unavailable. Include startup or minimum-load requirements, operating restrictions, maintenance and fuel logistics. Do not size a diesel generator to the annual energy shortfall alone.\n\n### Combined dispatch\n\nModel the sequence between PV, battery, grid and diesel. The rules must state who operates first, when the battery charges and when the genset starts. Without those rules, the equipment sizes are not operational sizes.\n\nLumen8's rural-electrification workflow reports hourly dispatch across 8,760 hours and sizes solar and storage around the village profile (Lumen8 platform, November 2026). This supports planning and comparison. It is not a detailed engineering design or an independent engineer's report."
+  },
+  {
+   "h2": "How should you compare solar, battery and diesel options?",
+   "answer": "Compare each configuration on the same load, service target and operating assumptions. Include installed equipment, operating cost, fuel use, replacement timing, service reliability and sensitivity to demand or solar-resource changes. Solar-only systems usually need more storage. Diesel hybrids usually need less storage but add fuel, transport and maintenance exposure. The least-cost design depends on those operating conditions.",
+   "body_md": "Use the same hourly load and minimum service standard for every case. Compare at least:\n\n- solar-only with battery;\n- solar and battery with diesel backup;\n- solar, battery and grid, where a grid connection is realistic.\n\nAssess each case on:\n\n| Criterion | What to check |\n|---|---|\n| Capital requirement | PV, battery, inverter, genset, balance of system, installation and contingency |\n| Operating cost | Fuel, maintenance, battery replacement and operator requirements |\n| Reliability | Unmet load, outage hours and behaviour during adverse conditions |\n| Energy balance | Renewable share, generator runtime and battery cycling |\n| Delivery risk | Equipment lead times, fuel access, road conditions and spare parts |\n| Sensitivity | Demand growth, load shape, solar yield, fuel price and battery assumptions |\n\n### Solar-only\n\nA solar-only mini-grid can avoid fuel use, but the battery may need to carry more energy through poor weather and outages. The result depends on battery life, depth of discharge, replacement assumptions and the service level.\n\n### Solar and diesel\n\nDiesel can cover long periods of low renewable output and reduce the battery required for backup. It also adds fuel price exposure, transport requirements, emissions, noise and maintenance. A generator that looks inexpensive on capital cost can cost more over time.\n\n### Grid, solar and battery\n\nA grid connection can provide backup or energy, but its tariff, availability and connection timing must enter the comparison. Do not assume continuous grid access without checking local service conditions.\n\nLumen8's programme planning compares grid extension, mini-grid and standalone options by settlement, gives the least-cost option per settlement and sets a phased build order. Screening results should still be checked with local technical, operational and financing parties."
+  },
+  {
+   "h2": "Why does an hourly model matter for mini-grid sizing?",
+   "answer": "An hourly model shows when demand exceeds solar output, how long the battery lasts, how often the genset runs and whether unmet load appears. It supports seasonal cases and sensitivity tests that annual totals cannot show. Lumen8 adds this hourly comparison to village screening and system planning, while keeping a clear line between planning estimates and engineering design.",
+   "body_md": "Annual energy can hide the main design problem. A mini-grid may produce enough energy across a year but still fail during a long low-solar period, an evening peak or a critical-load event.\n\nAn 8,760-hour model adds four checks:\n\n1. **Hourly balance**: generation, charging, discharge and unmet demand in each period.\n2. **Seasonal performance**: the effect of changing demand and solar yield.\n3. **Reliability**: the hours when load is not served under each dispatch rule.\n4. **Replacement exposure**: when battery replacement or generator maintenance may be required.\n\nRun sensitivity cases after the base case. At minimum, test demand growth, load shifts, a lower solar yield, a higher fuel price, a shorter battery life and stricter reliability requirements. The purpose is not a false precision figure. It is to show which assumptions control the outcome.\n\nThe Lumen8 village workflow simulates dispatch across 8,760 hours and reports probabilistic yield behind headline results (Lumen8 platform, November 2026). It also states which inputs are measured and which are modelled, so a planner can see the difference."
+  },
+  {
+   "h2": "How does Lumen8 differ from HOMER Pro?",
+   "answer": "HOMER Pro is the long-standing specialist tool for hybrid mini-grid modelling, sizing and simulation. Lumen8 adds a wider planning layer: it screens settlements, ranks build order, compares grid, mini-grid and standalone options, then links the chosen design to finance, funding inputs, construction documents and field verification. The two tools answer related but different planning questions.",
+   "body_md": "HOMER Pro is the long-standing specialist tool for hybrid mini-grid sizing. Its specialist role is to model and compare system configurations, including solar, batteries, diesel and other generation options. For a focused hybrid-design workflow, it remains a natural choice.\n\nLumen8 is designed for the programme decision that comes before detailed configuration:\n\n- screen a region or country;\n- rank villages using consistent criteria;\n- compare grid extension, mini-grid and standalone supply;\n- create a phased build order;\n- size and cost the selected system;\n- combine the technical case with affordability and funding inputs;\n- prepare documentation for review and field work.\n\nThat does not make Lumen8 a replacement for every detailed engineering task. A lender or owner's engineer may still need to test the design, confirm local conditions and issue construction information. For a direct workflow comparison, read [Lumen8 versus HOMER Pro](/compare/homer-pro-alternative/)."
+  },
+  {
+   "h2": "What should a mini-grid sizing report contain?",
+   "answer": "The report should state the demand basis, hourly model period, solar and load inputs, dispatch rules, equipment assumptions and every material uncertainty. It should include system sizes, energy balances, reliability, costs, operating requirements and sensitivity cases. A planning report must distinguish measured data, modelled data and external benchmarks so reviewers can trace each conclusion.",
+   "body_md": "A reviewable sizing report should include:\n\n- **Scope**: one site, a cluster or a programme.\n- **Demand**: households, productive loads, growth and critical loads.\n- **Hourly model**: 8,760-hour balance and seasonal cases.\n- **Resource**: solar yield, terrain and access assumptions.\n- **Equipment**: PV, battery, inverter, genset and balance-of-system sizing.\n- **Dispatch**: operating sequence and grid or diesel constraints.\n- **Reliability**: unmet load and outage assessment.\n- **Economics**: CAPEX, OPEX, funding assumptions and replacement costs.\n- **Sensitivity**: the assumptions that most affect the result.\n- **Risks**: permits, land, logistics, community acceptance and field validation.\n- **Sources**: direct references for every external benchmark and material assumption.\n\nUse planning-grade language. Do not present the result as a lender-ready report, final detailed engineering design or independent engineer's opinion. External benchmarks should be checked with the named publisher and year. Where a figure is not available, mark it as an open item rather than carrying it forward as fact.\n\nFor a complete procurement path, review [Lumen8 mini-grid solutions](/mini-grids.html) and [the mini-grid feasibility-study guide](/guides/mini-grid-feasibility-study/)."
+  },
+  {
+   "h2": "When should you move from sizing to a feasibility study?",
+   "answer": "Move to a full feasibility study when the load, site, financing assumptions or investment decision needs deeper validation. The study tests the selected configuration over 8,760 hours, develops cost and finance inputs, identifies red flags and records sources and assumptions. It remains a planning and feasibility product, not a detailed engineering design or an independent engineer's report.",
+   "body_md": "Screening is enough for an initial comparison. A full feasibility study is appropriate when the buyer needs to commit resources, compare investment cases or prepare for lender, partner and authority review.\n\nLumen8's feasibility-study process is:\n\n1. **Scoping call**: 30 minutes to confirm sites, the decision and available inputs.\n2. **Statement of work**: scope, deliverables, dates, milestones and a fixed price.\n3. **Study**: the engine runs, an analyst checks the outputs and interim results appear on the platform.\n4. **Delivery and review**: report, data files and a walk-through, with corrections within the acceptance window.\n\nThe full feasibility study covers layout and electrical concepts, an 8,760-hour energy model, storage sizing, grid or mini-grid concepts, CAPEX and OPEX build-up, LCOE, a financial model with a funding stack, a risk register, report and data files. A programme plan adds settlement-level screening and ranking, a phased build order, an investment plan, map files and dashboard access.\n\nPrice: **Fixed price per study, set in the statement of work after a scoping call. Billed by milestone.**"
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "How many hours should a mini-grid sizing model use?",
+   "a": "Use 8,760 hourly periods for a full-year baseline, then add seasonal and sensitivity cases. An annual energy balance alone can miss evening peaks, prolonged low-solar periods and unmet load. The period must match the decision being made, and every demand or resource assumption should be traceable to a named source."
+  },
+  {
+   "q": "Should a solar mini-grid include a diesel generator?",
+   "a": "Not always. Solar-only may suit a site with good resource and a feasible battery and replacement plan. Diesel can reduce storage and provide backup, but it adds fuel, transport, maintenance and operating-cost exposure. Compare both under the same load and reliability target rather than choosing the system with the smallest battery first."
+  },
+  {
+   "q": "What is the difference between mini-grid screening and detailed sizing?",
+   "a": "Screening compares many locations or settlement options and identifies the leading candidates. Detailed sizing develops the selected configuration through an hourly energy model, equipment requirements, cost, finance and risk review. Lumen8 offers both levels, but neither should be mistaken for final construction documents or an independent engineer's report."
+  },
+  {
+   "q": "How much battery capacity does a solar mini-grid need?",
+   "a": "Calculate storage from daily energy, peak power, outage periods, depth of discharge, round-trip efficiency and required autonomy. Then test the result over a full hourly year and through poor-solar periods. Battery replacement timing and operating temperature also affect the practical requirement."
+  },
+  {
+   "q": "Can Lumen8 replace HOMER Pro?",
+   "a": "Lumen8 serves a broader programme-planning workflow. It screens and ranks sites, compares supply options, models the selected system, adds finance and field documentation, and supports post-build verification. HOMER Pro remains the standard specialist tool for focused hybrid mini-grid modelling. The right choice depends on whether you need component-level simulation or a wider investment-planning process."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "assess mini-grid demand",
+   "url": "/guides/mini-grid-demand-assessment/",
+   "where": "What inputs do you need to size a mini-grid?"
+  },
+  {
+   "anchor": "mini-grid feasibility studies",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "What inputs do you need to size a mini-grid?"
+  },
+  {
+   "anchor": "Lumen8 versus HOMER Pro",
+   "url": "/compare/homer-pro-alternative/",
+   "where": "How does Lumen8 differ from HOMER Pro?"
+  },
+  {
+   "anchor": "Lumen8 mini-grid solutions",
+   "url": "/mini-grids.html",
+   "where": "What should a mini-grid sizing report contain?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8's rural-electrification workflow simulates solar and battery dispatch across 8,760 hours.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8's programme planning compares grid extension, mini-grid and standalone options by settlement and provides a phased build order.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 reports hourly dispatch across 8,760 hours and 25 years in its village rural-electrification workflow.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8's feasibility-study process uses a 30-minute scoping call, statement of work, study, and delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "The feasibility study includes an 8,760-hour energy model, storage sizing, cost and finance build-up, funding stack, risk register, report and data files.",
+   "source": "pack"
+  },
+  {
+   "claim": "Feasibility-study price is fixed per study, set in the statement of work after a scoping call, and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "HOMER Pro is the standard specialist tool for hybrid mini-grid sizing and simulation.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 adds programme screening, settlement ranking, least-cost option comparison, phased build order, finance, funding inputs, construction documents and field verification.",
+   "source": "pack"
+  }
+ ],
+ "id": "l8-004",
+ "url": "/guides/mini-grid-sizing/",
+ "lang": "en",
+ "type": "guide"
+}

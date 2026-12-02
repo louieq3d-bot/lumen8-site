@@ -1,0 +1,194 @@
+{
+ "title": "Mini-Grid Demand Assessment and Load Estimation | Lumen8",
+ "meta_description": "Estimate village mini-grid demand with household surveys, benchmarks, productive-use loads and behavioural scenarios for planning.",
+ "h1": "Mini-grid demand assessment and load estimation",
+ "answer_first": "A mini-grid demand assessment estimates how much electricity a village needs, when it needs it and which appliances drive the load. Use a household survey for observed demand, benchmarks to fill documented gaps, and behavioural simulation to test post-connection scenarios. Include productive uses such as irrigation, milling and refrigeration before sizing the system.",
+ "sections": [
+  {
+   "h2": "How should you estimate mini-grid demand?",
+   "answer": "Estimate mini-grid demand in three linked steps: survey representative households and productive users, benchmark the results against comparable systems, and test expected behaviour after connection. Record appliance ownership, usage, operating hours and seasonal changes. Then convert these inputs into hourly load profiles. The result is a planning estimate, not a substitute for metering, field measurements or detailed engineering design.",
+   "body_md": "A sound demand assessment separates **current consumption** from **post-connection behaviour**. Many households already use kerosene lamps, batteries, phone charging or diesel generation. These loads show what households do without reliable electricity, but they do not fully predict appliance uptake after a mini-grid is built.\n\nThe assessment should produce:\n\n- A representative household sample across the target settlement\n- Appliance ownership and operating schedules\n- Existing energy expenditure and unmet demand\n- Productive-use loads, including irrigation, milling, refrigeration and other commercial equipment\n- Seasonal peaks and critical operating periods\n- An hourly demand profile for design and financial modelling\n- Sensitivities for low, central and high demand cases\n\nUse the [multi-tier framework glossary entry](/glossary/multi-tier-framework/) to define the service level being assessed. Keep the demand and energy assumptions linked to that tier throughout the study.\n\nThis guide covers planning-grade load estimation. It does not replace metered consumption data, field load measurements, an independent engineer’s report or construction drawings."
+  },
+  {
+   "h2": "What should a household energy survey capture?",
+   "answer": "A household energy survey should capture household size and occupancy, appliance ownership, weekly use, operating hours, rated power, seasonality and current fuel expenditure. Ask how each appliance is used today and what changes are plausible after connection. Separate essential loads from productive-use loads so the mini-grid design does not rely on household demand alone.",
+   "body_md": "Design the questionnaire around decisions that affect the load profile:\n\n| Survey item | Why it matters | Data check |\n|---|---|---|\n| Household count and occupancy pattern | Converts appliance use into household demand | Compare with the settlement register |\n| Appliance inventory | Identifies connected and likely future loads | Record quantity and rated power |\n| Hours of use and days per week | Places demand on an hourly profile | Include weekday and weekend differences |\n| Seasonal behaviour | Finds dry-season or harvest-period peaks | Ask about fan, refrigeration and irrigation use |\n| Current energy spending | Provides an affordability baseline | Record currency, period and fuel type |\n| Existing generation use | Captures diesel or battery charging | Separate each device and duty cycle |\n| Power supply interruptions | Explains unmet demand and operating behaviour | Note outage duration and frequency |\n\nRecord observed and intended use separately. A household may own a television that rarely works because the battery is unaffordable. Another may not own a refrigerator but would buy one after reliable power arrives. The first is current demand. The second is a scenario, not evidence.\n\nWhere the survey sample is small, report its coverage and uncertainty. Do not present the results as a complete census of household behaviour."
+  },
+  {
+   "h2": "Which productive-use loads should be included?",
+   "answer": "Include loads that create income, reduce fuel purchases or support public services, such as irrigation pumps, grain mills, refrigeration, cold rooms, workshops and communications equipment. Ask owners about operating schedules, seasonal use, motor starting demand and expected growth. Productive-use demand can determine the minimum viable system even when household consumption appears modest.",
+   "body_md": "A mini-grid may serve a productive base before it serves every household appliance. Build the productive-use load register from local businesses, farms, institutions and service providers. For each asset, record:\n\n- Equipment type and quantity\n- Rated power and motor starting requirement\n- Operating days and hours\n- Seasonality or production cycle\n- Existing energy source\n- Expected use after electricity becomes reliable\n- Plans to add or replace equipment\n\nAvoid applying household appliance assumptions to commercial equipment. A pump, mill or cold room can create a concentrated load during a narrow operating window. It can also affect the economics more than incremental household demand.\n\nUse the [productive-use-of-energy guide](/guides/productive-use-of-energy/) to identify productive loads and structure the business case around them. If a productive user provides only an equipment name, request rated power or operating records. Do not substitute a generic benchmark without recording it as an assumption."
+  },
+  {
+   "h2": "How do benchmark methods strengthen a demand assessment?",
+   "answer": "Benchmarking places survey results in context. It can reveal implausibly low consumption, identify comparable service levels and provide an initial profile where field data is thin. Use benchmarks as a cross-check or gap-filler, not as a substitute for local observation. Record the benchmark publisher, source title, year, geography, service tier and any adjustment.",
+   "body_md": "A benchmark should answer a defined question. Examples include:\n\n- Is surveyed household consumption consistent with the intended service tier?\n- Does a proposed commercial load match comparable rural operations?\n- Is seasonal peak demand missing from the survey?\n- What profile should be used during the data-collection period?\n\nFor every benchmark used, retain five items:\n\n1. Publisher\n2. Source title\n3. Year\n4. Geography and service tier\n5. Unit and adjustment method\n\nGeneric benchmarks rarely fit a specific village as published. Any numerical benchmark used in a study should carry all five items above, so a reviewer can trace it and judge whether it applies.\n\nUse several benchmarks when one value carries too much weight. Explain the spread rather than selecting the most convenient number."
+  },
+  {
+   "h2": "When should behavioural simulation be used?",
+   "answer": "Use behavioural simulation when current household behaviour may change materially after connection. It can compare assumed appliance uptake, operating patterns and household decisions under alternative service levels. The Lumen8 Behavioural Twin is a live module for household simulation. Its outputs remain planning evidence and must be labelled as live, replayed or synthetic.",
+   "body_md": "Behavioural simulation is most useful after the survey has established a credible baseline. It can test questions such as:\n\n- How does demand change if service reliability improves?\n- Which appliance groups are most likely to increase first?\n- How does the profile change under different tariffs or service tiers?\n- Which result drives the largest difference in system size?\n\nDo not use simulation to manufacture demand that no household evidence supports. Start with observed use, document every adoption assumption and run low, central and high cases. Report the result as a scenario with a defined basis.\n\nThe [modules page](/modules.html) describes the Behavioural Twin as household simulation. It also states that signed indicator deltas can be reported under several impact frameworks. Do not imply that a simulation result is measured household behaviour. Field validation remains necessary after operation."
+  },
+  {
+   "h2": "How do you turn demand estimates into an hourly load profile?",
+   "answer": "Convert appliance quantities, power and operating schedules into hourly demand, then apply the settlement’s occupancy, seasonality and service assumptions. Show connected load, diversity, coincident peak and energy consumption separately. Keep the result reproducible: every appliance group, operating period and adjustment should trace back to the survey, benchmark or stated assumption.",
+   "body_md": "A transparent load profile normally follows these steps:\n\n1. List each appliance and productive-use load.\n2. Record quantity, rated power and operating duration.\n3. Place use against an hourly and seasonal schedule.\n4. Apply occupancy and duty-cycle factors.\n5. Aggregate loads that can operate at the same time.\n6. Check energy use against annual consumption and spending.\n7. Run low, central and high demand cases.\n8. Identify the critical peak and its operational cause.\n\nKeep these measures distinct:\n\n- **Connected load:** the sum of rated equipment power.\n- **Coincident demand:** load expected at a particular time.\n- **Peak demand:** the highest modelled demand in the selected period.\n- **Energy consumption:** electricity used over time.\n\nThe demand assessment should document whether diversity factors come from local observations, a stated engineering assumption or a benchmark. Any factor without a source is not ready for design."
+  },
+  {
+   "h2": "How should uncertainty be handled before mini-grid design?",
+   "answer": "Show uncertainty by varying the inputs that matter most: appliance uptake, operating hours, productive-use growth, seasonal peaks and demand diversity. Present low, central and high cases, then identify which assumptions drive system size and cost. The planning output should state confidence, missing evidence and the next validation step rather than hiding variation inside one headline number.",
+   "body_md": "Uncertainty is useful when it changes a decision. A sensitivity table can show how the design responds to selected assumptions:\n\n| Assumption | Low case | Central case | High case | Evidence needed |\n|---|---|---|---|---|\n| Connected appliance uptake | Lower bound from evidence | Best-supported estimate | Upper bound from evidence | Household survey and sales evidence |\n| Productive-use operating hours | Lower bound from evidence | Best-supported estimate | Upper bound from evidence | Equipment logs and owner interviews |\n| Seasonal peak | Lower bound from evidence | Best-supported estimate | Upper bound from evidence | Monthly or hourly monitoring |\n| Load diversity | Lower bound from evidence | Best-supported estimate | Upper bound from evidence | Local coincidence study |\n\nNo numerical case is supplied in the fact pack for this page. Before publication, replace each placeholder with a sourced value or remove the case. Include the source and year beside every figure.\n\nThe minimum honest handover includes the demand profile, annual energy, coincident peak, low and high cases, assumptions, source dates, excluded loads and unresolved field checks."
+  },
+  {
+   "h2": "What should a mini-grid demand study hand over?",
+   "answer": "A demand study should hand over an hourly profile, annual energy, connected load, peak demand, productive-use schedule, service-tier assumptions, sources and uncertainty cases. It should also explain how each figure will be checked after construction. These outputs can feed the feasibility study and mini-grid design without being presented as final engineering design.",
+   "body_md": "A practical handover contains:\n\n- The target settlement and demand-analysis period\n- Survey coverage and sampling method\n- Current and post-connection appliance assumptions\n- Productive-use asset register\n- Hourly load profiles for low, central and high cases\n- Annual energy and peak-demand summaries\n- Service-tier definition\n- Data sources, dates and assumptions\n- Uncertainty table and sensitivity results\n- Outstanding field checks\n- Metering and verification plan\n\nFor study scope and timing, see the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/). Lumen8 feasibility studies can include demand assumptions, an 8,760-hour energy model, storage sizing and a grid-connection or mini-grid concept. The applicable study tier is fixed in the statement of work after a scoping call.\n\nFor procurement and commercial review, compare the demand output with the [mini-grid solution overview](/mini-grids.html). Keep the distinction clear: demand assessment estimates load; feasibility and engineering design determine the response."
+  },
+  {
+   "h2": "How do you prepare for a mini-grid feasibility study?",
+   "answer": "Prepare a site boundary or area of interest, demand evidence, grid information, tariff and financing assumptions, and a contact who can answer questions. Lumen8 fills missing inputs from satellite, weather, grid and census data and states their sources. The study remains planning-grade and names its assumptions, uncertainty and any unresolved checks.",
+   "body_md": "A usable brief includes:\n\n- The site boundary or area of interest\n- Settlement and household information\n- The household survey and productive-use register\n- Existing grid or mini-grid context\n- Required tariff and financing assumptions\n- Known seasonality and operational constraints\n- A contact for technical and commercial questions\n\nLumen8 also offers a [pre-feasibility screen for one site or district](/studies.html). A pre-feasibility screen typically takes 2 to 3 weeks. A full feasibility study typically takes 4 to 8 weeks. These timelines come from the Lumen8 feasibility-study service page, updated 27 November 2026.\n\nPricing is fixed per study in the statement of work after a scoping call and billed by milestone. The statement of work defines scope, deliverables, dates, milestones and price."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is the difference between connected load and peak demand in a mini-grid?",
+   "a": "Connected load is the sum of the rated power of all equipment that could operate. Peak demand is the highest electricity demand expected at one time after operating schedules, occupancy and diversity are considered. A mini-grid must be sized around coincident demand, not the sum of every appliance nameplate rating."
+  },
+  {
+   "q": "How many households need to be surveyed for a mini-grid demand assessment?",
+   "a": "The fact pack does not provide a defensible sample-size rule. State the survey coverage, population, selection method and limitations. Where the sample is small, compare results with benchmarks and run low and high demand cases. Do not imply that a small convenience sample represents every household without qualification."
+  },
+  {
+   "q": "Should current kerosene and battery use be included in the load profile?",
+   "a": "Include it as the current baseline and record the energy service it provides. Do not treat it automatically as future electricity demand. Model likely appliance changes separately after connection, with assumptions for uptake, operating hours and affordability. This separation helps explain both the current energy gap and the post-connection scenario."
+  },
+  {
+   "q": "Can household demand alone justify a mini-grid?",
+   "a": "Not always. Productive loads such as irrigation, milling, refrigeration and workshops may create concentrated demand and support the project economics. Include them early because their operating schedules and motor-starting demand can affect system size. Rank each load by evidence, timing and consequence rather than adding every unverified business plan."
+  },
+  {
+   "q": "When is behavioural simulation better than benchmark demand?",
+   "a": "Use behavioural simulation when post-connection behaviour is expected to differ materially from the observed baseline. Benchmarks are better for checking broad plausibility or filling a clearly documented gap. The strongest workflow combines local survey evidence, transparent benchmarks and tested behavioural scenarios, with the source and year recorded beside every number."
+  },
+  {
+   "q": "Is a demand assessment a lender-ready or engineering-grade report?",
+   "a": "No. It is a planning input that estimates load and exposes uncertainty. A Lumen8 feasibility study may include an 8,760-hour energy model, storage sizing, cost and finance, but it remains a planning and feasibility study. Lenders may appoint their own independent engineer for financial close. Field measurements and detailed design are separate work."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "multi-tier framework glossary entry",
+   "url": "/glossary/multi-tier-framework/",
+   "where": "How should you estimate mini-grid demand?"
+  },
+  {
+   "anchor": "productive-use-of-energy guide",
+   "url": "/guides/productive-use-of-energy/",
+   "where": "Which productive-use loads should be included?"
+  },
+  {
+   "anchor": "modules page",
+   "url": "/modules.html",
+   "where": "When should behavioural simulation be used?"
+  },
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "What should a mini-grid demand study hand over?"
+  },
+  {
+   "anchor": "mini-grid solution overview",
+   "url": "/mini-grids.html",
+   "where": "What should a mini-grid demand study hand over?"
+  },
+  {
+   "anchor": "pre-feasibility screen for one site or district",
+   "url": "/studies.html",
+   "where": "How do you prepare for a mini-grid feasibility study?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 offers a pre-feasibility screen for one site or district, a feasibility study and a programme plan.",
+   "source": "pack"
+  },
+  {
+   "claim": "A pre-feasibility screen typically takes 2 to 3 weeks, a feasibility study 4 to 8 weeks and a programme plan 6 to 12 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 study pricing is fixed per study in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The study process includes a 30-minute scoping call, statement of work, study, delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "A full feasibility study can include an 8,760-hour energy model, storage sizing, a grid-connection or mini-grid concept, cost and financial modelling.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study deliverables name their data sources and assumptions and are governed by the terms of service and statement of work.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Lumen8 Behavioural Twin is a live module for household simulation.",
+   "source": "pack"
+  },
+  {
+   "claim": "Behavioural Twin results are labelled live, replayed or synthetic.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Lumen8 Village module uses household simulation to estimate how village behaviour may change before and after electrification.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 rural electrification planning can model ability and willingness to pay, three tariff scenarios and funding stacks.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Lumen8 Village map is built from PLN's register of unelectrified villages.",
+   "source": "pack"
+  },
+  {
+   "claim": "The default daily energy assumption in the Lumen8 village sizing engine is 8 kWh per household, with other values available through sizing parameters.",
+   "source": "pack"
+  },
+  {
+   "claim": "The village map contains 8,493 villages across 36 provinces and uses household counts and electrification data from PLN's list.",
+   "source": "pack"
+  },
+  {
+   "claim": "Village income, poverty and IDM figures are modelled rather than measured per village.",
+   "source": "pack"
+  },
+  {
+   "claim": "No benchmark figures for this page are supplied in the fact pack.",
+   "source": "pack"
+  },
+  {
+   "claim": "The study customer supplies the site boundary or area of interest, known demand and grid information, tariff and financing assumptions and a contact who can answer questions.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 fills missing inputs from satellite, weather, grid and census data and states where each input came from.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 results are planning and feasibility estimates, not detailed engineering design or an independent engineer's report.",
+   "source": "pack"
+  }
+ ],
+ "id": "l8-006",
+ "url": "/guides/mini-grid-demand-assessment/",
+ "lang": "en",
+ "type": "guide"
+}

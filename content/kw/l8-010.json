@@ -1,0 +1,228 @@
+{
+ "title": "Least-Cost Electrification Plan: Method and Outputs | Lumen8",
+ "meta_description": "Build a least-cost electrification plan that compares grid extension, mini-grid and standalone options per settlement, then ranks build priorities.",
+ "h1": "How to build a least-cost electrification plan",
+ "answer_first": "A least-cost electrification plan compares grid extension, mini-grid and standalone systems for each settlement in scope. It uses cost, grid timing, demand, access and risk to select the most practical option, then ranks settlements into a phased build order. Lumen8 delivers a planning-grade programme plan with documented sources and assumptions.",
+ "sections": [
+  {
+   "h2": "What is a least-cost electrification plan?",
+   "answer": "A least-cost electrification plan compares grid extension, mini-grid and standalone systems for every settlement in scope. It selects the most practical option for each settlement and turns those choices into a ranked, phased programme. The result supports planning and funding decisions. It is not a detailed engineering design or an independent engineer’s report.",
+   "body_md": "A least-cost electrification programme must answer three questions in sequence:\n\n1. **Which settlements need power?** Household counts and connection status establish the scale of the gap.\n2. **Which option works at each settlement?** Grid extension, a mini-grid and a standalone system are compared on cost, grid timing, demand, access and risk.\n3. **When should each project proceed?** Settlements are grouped into phases, with the reasoning and investment requirements shown.\n\nLumen8 applies the same method to each settlement. A rank is therefore linked to a proposed option and its evidence, rather than appearing as an isolated score.\n\nThis is planning-grade work. The study identifies its data sources, assumptions and uncertainty. It supports the next investment decision but leaves detailed design and financial-close review to the appointed engineers and lenders.\n\nFor the broader process, see [Lumen8 rural electrification planning](/rural-electrification.html)."
+  },
+  {
+   "h2": "How does least-cost electrification planning work?",
+   "answer": "Lumen8 screens settlements using six signals: households without power, solar resource, distance from the grid, accessibility, hazard exposure and demand. It then models shortlisted settlements, compares electrification options, tests affordability and funding fit, and prepares a phased build order. Grid-arrival uncertainty remains visible rather than being hidden inside a single score.",
+   "body_md": "The method has six stages.\n\n### 1. Screen every settlement\n\nThe programme starts with a national or regional settlement register. Lumen8 applies six signals to produce a ranked list:\n\n- households without power;\n- solar resource;\n- distance from the grid;\n- accessibility;\n- hazard exposure; and\n- demand.\n\nThe programme sets the weights. The resulting rank can be filtered by province, priority tier and terrain.\n\n### 2. Compare the least-cost options\n\nThe programme compares three routes for each settlement:\n\n| Option | Main planning question |\n| --- | --- |\n| Grid extension | Will the grid reach the settlement, and when? |\n| Mini-grid | Can a local network serve demand at an acceptable cost and tariff? |\n| Standalone system | Can local generation meet demand without a grid or mini-grid network? |\n\nThe selected option must work on the ground. Terrain, access, hazards, demand and expected grid timing can outweigh a narrow cost comparison. The [grid extension versus mini-grid guide](/guides/grid-extension-vs-mini-grid/) explains this decision in more depth.\n\n### 3. Model the shortlisted settlements\n\nBuildings, roads and terrain form a digital twin. The low-voltage network is designed at settlement level, and solar and battery dispatch is tested across 8,760 hours for 25 years. Lumen8 reports yield from P50 through P99, with Monte Carlo analysis behind the headline results.\n\n### 4. Test affordability and funding fit\n\nAbility to pay and willingness to pay are modelled per household. Three tariff scenarios are tested, and a funding stack matches suitable instruments to each site. The planning output includes draft applications where the programme calls for them.\n\n### 5. Prepare the build pack\n\nThe field pack contains a bill of quantities, pole schedule, drawings, logistics route and offline briefing. It comes from the same planning run as the programme dossier.\n\n### 6. Verify after construction\n\nBuilt assets are re-observed by satellite. Impact and carbon are measured against the asset and reported with a signed result rather than left as an unsupported forecast."
+  },
+  {
+   "h2": "What data does a least-cost electrification plan need?",
+   "answer": "The plan needs settlement boundaries, household and connection counts, grid topology, terrain, demand, solar resource, economics, hazards, access routes and social context. Lumen8 combines those layers and states which values are measured, modelled or assumed. This lets programme teams test a result without mistaking a planning estimate for field verification.",
+   "body_md": "A practical least-cost plan needs more than a resource map. It needs enough evidence to compare options and explain the build order.\n\n| Data layer | What it contributes | Decision supported |\n| --- | --- | --- |\n| Settlement register | Boundaries, households, connection status and electrification level | Scope and demand denominator |\n| Grid network | Substations, lines, plants and expansion timing | Grid extension and grid-arrival decisions |\n| Demand | Household and productive-use requirements | System size and tariff analysis |\n| Terrain and access | Elevation, slope, roads, logistics and land constraints | Construction cost and deliverability |\n| Solar resource | Irradiance, temperature and yield estimates | Generation and storage sizing |\n| Economics | Income, current energy spending, wages and tariffs | Affordability and financial scenarios |\n| Hazards and climate | Exposure, resilience and insurability indicators | Design assumptions and project risk |\n| Political and social data | Stakeholders, permits, tenure and community context | Development schedule and engagement plan |\n\n### What is measured and what is modelled?\n\nIn Lumen8’s Indonesia village registry, household counts and electrification status come from the national utility’s unelectrified-village register. Income, poverty and IDM status are modelled from province, topography and priority tier, so many settlements share a value.\n\nVillage-level grid arrival targets are also modelled and labelled as such. The national grid plan for 2025-2034 names no villages. Lumen8 therefore does not present a modelled arrival year as a utility commitment.\n\nSolar resource uses a multi-source consensus. The principal inputs are public solar irradiance records, long-term weather records and solar power data. Elevation and horizon shading use public elevation and terrain models. Grid, climate and political data bakes are dated 23 April 2026.\n\nThe source and limitation notes appear on the [Indonesia unelectrified villages data page](/data/indonesia-unelectrified-villages/)."
+  },
+  {
+   "h2": "What does a Lumen8 electrification plan deliver?",
+   "answer": "The programme plan screens and ranks every settlement in scope, assigns a least-cost option to each one, and presents a phased build order with an investment plan. It also includes map files, dashboard access and an eight-part dossier covering decisions, finance, technical design, yield, affordability, environment, grid timing and social licence.",
+   "body_md": "### The programme dossier\n\n| Document | Contents |\n| --- | --- |\n| Summary | Decision brief for programme leadership |\n| Financials | Model, scenarios and sensitivities |\n| Technical | System design and drawings |\n| Solar resource | Yield analysis |\n| Economic | Tariffs, affordability and demand |\n| Environmental | Hazards, climate and safeguards |\n| Grid | Arrival timing and interaction |\n| Political | Stakeholders and licence to operate |\n\n### The programme files\n\nThe wider delivery includes:\n\n- every eligible settlement screened and ranked;\n- the selected option for each settlement: grid, mini-grid or standalone;\n- a phased build order and investment plan;\n- map files and dashboard access;\n- construction packs for shortlisted settlements; and\n- source, assumption and uncertainty notes.\n\n### The field pack\n\nA crew receives a bill of quantities, pole schedule, drawings, logistics route and offline briefing. The same files support programme review and field preparation.\n\n### Ownership and review\n\nOnce paid, the customer may use the deliverables for any organisational purpose and share them with lenders, partners, contractors and authorities. The study remains planning and feasibility work. A lender may appoint an independent engineer to review the numbers for financial close.\n\nThe complete study offer is set out on the [Lumen8 feasibility studies page](/studies.html)."
+  },
+  {
+   "h2": "How do you build a national electrification programme plan?",
+   "answer": "A national programme plan starts by defining scope and programme priorities. Lumen8 then screens and ranks every eligible settlement, compares the three electrification options, models the shortlist, checks affordability and funding fit, and groups projects into delivery phases. The output explains both the selected option and the reason for each rank.",
+   "body_md": "The programme plan is the broadest of Lumen8’s three study tiers.\n\n| Tier | Scope | Typical time |\n| --- | --- | --- |\n| Pre-feasibility screen | One site or one district, to decide whether to go further | 2 to 3 weeks |\n| Feasibility study | One site or a cluster you intend to build | 4 to 8 weeks |\n| Programme plan | A country, province or funding programme: which villages, in what order, with what | 6 to 12 weeks |\n\n### The programme sequence\n\n**1. Screen the region.**\n\nApply programme-defined weights to the six screening signals. Record the reasons behind every rank and flag settlements where grid extension is expected soon.\n\n**2. Model the shortlist.**\n\nRebuild buildings, roads and terrain. Design the local network. Size solar and storage across 8,760 hours for 25 years, then compare viable grid, mini-grid and standalone options.\n\n**3. Match finance and tariffs.**\n\nTest three tariff scenarios against household ability to pay and willingness to pay. Match suitable funding instruments to the programme and prepare draft applications where required.\n\n**4. Phase delivery.**\n\nGroup projects into a build order. Attach the design, funding logic and field pack needed for each phase.\n\nA consistent method allows settlements to form programme tranches with comparable documentation and review logic. The energy-service assumptions can be aligned with the [Multi-Tier Framework glossary entry](/glossary/multi-tier-framework/). For wider programme context, read the [Mission 300 insight](/insights/mission-300/)."
+  },
+  {
+   "h2": "How much does a least-cost electrification plan cost and how long does it take?",
+   "answer": "A pre-feasibility screen takes 2 to 3 weeks. A full feasibility study takes 4 to 8 weeks. A programme plan for a country, province or funding programme takes 6 to 12 weeks. Price is set after scoping: fixed price per study, set in the statement of work after a scoping call. Billed by milestone.",
+   "body_md": "The delivery process has four stages:\n\n1. **Scoping call (30 min):** confirm the geography, decision, available inputs and intended decision.\n2. **Statement of work:** record scope, deliverables, dates, milestones and a fixed price for approval.\n3. **Study:** run the engine, check the results and explain the findings. Study customers can see interim results on the platform.\n4. **Delivery and review:** provide the report, data files and walkthrough, with corrections within the acceptance window.\n\nLumen8 needs the area of interest, existing demand and grid information, any required tariff or financing assumptions, and a contact who can answer questions. Remaining inputs come from satellite, weather, grid and census sources, with each source named.\n\nThe study terms and acceptance process are governed by the [Lumen8 terms of service](/terms.html)."
+  },
+  {
+   "h2": "How does the Indonesia study show the method?",
+   "answer": "Indonesia is the worked example for this method because Lumen8’s platform holds a register of 8,493 villages across 36 provinces from the national utility’s unelectrified-village register, generated 22 April 2026 (Lumen8 platform, November 2026). The programme plan applies the same screening and option comparison to every settlement in scope. Published findings and results remain unavailable until the study is released.",
+   "body_md": "The worked example starts with the settlement register, not a prepared project list. It then applies the programme weights, compares grid extension, mini-grid and standalone options, and develops the shortlist into a phased investment plan.\n\n### What the register contains\n\nThe register contains 8,493 villages across 36 provinces, with 2,631,482 households, including 813,588 unelectrified households (Lumen8 platform, November 2026). Bali and DKI Jakarta are absent because the source reports no rural electrification gap there.\n\n### Where the planning pressure is concentrated\n\nBy unelectrified households, the largest provincial totals are Papua Tengah at 178,358, Papua Pegunungan at 144,934, Kalimantan Barat at 86,226, Nusa Tenggara Timur at 70,620 and Papua Barat Daya at 45,773 (Lumen8 platform, November 2026).\n\nBy number of villages, the largest provincial totals are Papua Pegunungan at 2,139, Papua Tengah at 956, Nusa Tenggara Timur at 727, Kalimantan Barat at 598 and Papua Barat Daya at 444 (Lumen8 platform, November 2026).\n\n### What this example does not claim\n\nThe current platform screens and ranks settlements, but these are not published findings from the Indonesia programme study. No study result, selected option by settlement or investment priority is quoted on this page.\n\nThe underlying register and its limitations are documented on the [Indonesia unelectrified villages data page](/data/indonesia-unelectrified-villages/)."
+  },
+  {
+   "h2": "What should you ask before commissioning an electrification plan?",
+   "answer": "Ask what is measured, what is modelled and what remains uncertain. Confirm that the plan compares grid extension, mini-grid and standalone options for every settlement, explains its ranking, and shows grid-timing uncertainty. Also check the source notes, deliverables, review process and ownership terms before approving the statement of work.",
+   "body_md": "Use this checklist during scoping:\n\n1. **What is measured?** Confirm the source and date of settlement, household and connection data.\n2. **What is modelled?** Require household economics and grid-arrival assumptions to be labelled.\n3. **Which option is selected for each settlement?** The plan should show the choice and its reason.\n4. **How are rankings and phases formed?** The programme should expose its weights, build order and funding logic.\n5. **How is disagreement handled?** Conflicting sources should remain visible.\n6. **Can reviewers check the numbers?** Every material result should link to a source or assumption.\n7. **Who owns the outputs?** Confirm permitted internal, lender, partner and contractor use.\n8. **What happens after delivery?** Define review, correction and acceptance steps.\n\nFor the platform components used in the wider workflow, see the [Lumen8 module list](/modules.html)."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is the difference between a least-cost electrification plan and a site feasibility study?",
+   "a": "A site feasibility study examines one site or a build cluster. It includes the layout, electrical concept, 8,760-hour energy model, storage sizing, CAPEX and OPEX, LCOE, financial model, risk register, report and data files. A least-cost electrification plan applies the option comparison and ranking method across an entire programme, then groups the selected investments into a phased build order."
+  },
+  {
+   "q": "How do you choose between grid extension, mini-grid and standalone power for a village?",
+   "a": "The comparison considers more than the lowest headline cost. Grid distance and expected arrival time affect grid extension. Demand, solar resource, access and hazards affect the mini-grid and standalone options. The plan selects the option that fits the settlement and explains the evidence, assumptions and unresolved risks behind that choice."
+  },
+  {
+   "q": "How long does a least-cost electrification plan take?",
+   "answer": "A pre-feasibility screen takes 2 to 3 weeks. A full feasibility study takes 4 to 8 weeks. A programme plan for a country, province or funding programme takes 6 to 12 weeks. The statement of work fixes the dates after a 30-minute scoping call.",
+   "a": null
+  },
+  {
+   "q": "How much does a least-cost electrification plan cost?",
+   "answer": "The price is fixed per study and set in the statement of work after a scoping call. It is billed by milestone. The statement of work records the scope, deliverables, dates, milestones and fixed price before work starts. No standard price figure applies because each site or programme has a different scope.",
+   "a": null
+  },
+  {
+   "q": "Is the electrification plan a detailed engineering design?",
+   "answer": "No. It is a planning and feasibility output that names its data sources, assumptions and uncertainty. It is not a detailed engineering design or an independent engineer’s report. The technical material is intended to support review, design development and financing preparation, not replace the engineers appointed for detailed design or financial close.",
+   "a": null
+  },
+  {
+   "q": "Can we use the platform and files after the study?",
+   "answer": "Yes. Study customers receive platform access for their study area during the study. The agent API is also available to teams that want to run the engine through their own tools. Once paid, the customer owns the deliverables and may use them for any organisational purpose, including sharing them with lenders, partners, contractors and authorities.",
+   "a": null
+  },
+  {
+   "q": "What happens when grid-arrival data is uncertain?",
+   "answer": "The plan keeps the uncertainty visible and labels village-level arrival targets as modelled. Lumen8 uses the predicted medium-voltage network and expansion timing to flag settlements likely to receive grid service, helping programme teams avoid committing off-grid funding where a grid extension is expected. The selected option and its assumptions should be reviewed when the underlying evidence changes.",
+   "a": null
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "Lumen8 rural electrification planning",
+   "url": "/rural-electrification.html",
+   "where": "What is a least-cost electrification plan?"
+  },
+  {
+   "anchor": "grid extension versus mini-grid guide",
+   "url": "/guides/grid-extension-vs-mini-grid/",
+   "where": "How does least-cost electrification planning work?"
+  },
+  {
+   "anchor": "Indonesia unelectrified villages data page",
+   "url": "/data/indonesia-unelectrified-villages/",
+   "where": "What data does a least-cost electrification plan need?"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies page",
+   "url": "/studies.html",
+   "where": "What does a Lumen8 electrification plan deliver?"
+  },
+  {
+   "anchor": "Multi-Tier Framework glossary entry",
+   "url": "/glossary/multi-tier-framework/",
+   "where": "How do you build a national electrification programme plan?"
+  },
+  {
+   "anchor": "Mission 300 insight",
+   "url": "/insights/mission-300/",
+   "where": "How do you build a national electrification programme plan?"
+  },
+  {
+   "anchor": "Lumen8 terms of service",
+   "url": "/terms.html",
+   "where": "How much does a least-cost electrification plan cost and how long does it take?"
+  },
+  {
+   "anchor": "Lumen8 module list",
+   "url": "/modules.html",
+   "where": "What should you ask before commissioning an electrification plan?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "A least-cost electrification plan compares grid extension, mini-grid and standalone systems per settlement and produces a phased build order.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8's rural electrification method uses six screening signals: households without power, solar resource, distance from the grid, accessibility, hazard exposure and demand.",
+   "source": "pack"
+  },
+  {
+   "claim": "The grid-arrival signal fuses the predicted medium-voltage network with expansion timing and flags settlements likely to receive grid service.",
+   "source": "pack"
+  },
+  {
+   "claim": "Solar and battery dispatch is tested across 8,760 hours for 25 years, with yield reported from P50 through P99 and Monte Carlo analysis behind headline results.",
+   "source": "pack"
+  },
+  {
+   "claim": "Three tariff scenarios, household ability to pay and willingness to pay, and a site-level funding stack are included in the planning method.",
+   "source": "pack"
+  },
+  {
+   "claim": "The field pack includes a bill of quantities, pole schedule, drawings, logistics route and offline briefing.",
+   "source": "pack"
+  },
+  {
+   "claim": "Built assets are re-observed by satellite, with impact and carbon results signed.",
+   "source": "pack"
+  },
+  {
+   "claim": "The rural electrification dossier contains eight documents covering summary, financials, technical design, solar resource, economics, environment, grid and political issues.",
+   "source": "pack"
+  },
+  {
+   "claim": "Pre-feasibility screen typical time is 2 to 3 weeks; feasibility study is 4 to 8 weeks; programme plan is 6 to 12 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Price is fixed per study, set in the statement of work after a scoping call, and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The scoping call is 30 minutes and is followed by a statement of work, study, and delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "Once paid, study customers may use the deliverables for any organisational purpose and share them with lenders, partners, contractors and authorities.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study customers receive platform access for their study area, and the agent API is available to teams that want to run the engine through their own tools.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 studies are planning and feasibility outputs, not detailed engineering designs or independent engineer’s reports; lenders usually appoint their own independent engineer for financial close.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Indonesia village register contains 8,493 villages in 36 provinces and was generated on 22 April 2026 (Lumen8 platform, November 2026).",
+   "source": "pack"
+  },
+  {
+   "claim": "The Indonesia village register contains 2,631,482 households, including 813,588 unelectrified households (Lumen8 platform, November 2026).",
+   "source": "pack"
+  },
+  {
+   "claim": "The largest provincial totals by unelectrified households are Papua Tengah 178,358, Papua Pegunungan 144,934, Kalimantan Barat 86,226, Nusa Tenggara Timur 70,620 and Papua Barat Daya 45,773 (Lumen8 platform, November 2026).",
+   "source": "pack"
+  },
+  {
+   "claim": "The largest provincial totals by number of villages are Papua Pegunungan 2,139, Papua Tengah 956, Nusa Tenggara Timur 727, Kalimantan Barat 598 and Papua Barat Daya 444 (Lumen8 platform, November 2026).",
+   "source": "pack"
+  },
+  {
+   "claim": "Bali and DKI Jakarta are absent from the village register because the source reports no rural electrification gap there.",
+   "source": "pack"
+  },
+  {
+   "claim": "RUPTL 2025-2034 names no villages, so village-level Lisdes arrival targets are modelled and labelled as modelled.",
+   "source": "pack"
+  },
+  {
+   "claim": "Solar resource uses a multi-source consensus based on Solargis Global Solar Atlas v2.8, NREL satellite data Himawari, satellite data satellite data, satellite data POWER, satellite data GLO-30 and BIG DEMNAS.",
+   "source": "pack"
+  },
+  {
+   "claim": "Grid, climate and political data bakes are dated 23 April 2026.",
+   "source": "pack"
+  },
+  {
+   "claim": "Household income, poverty rate and IDM status are modelled from province, topography and priority tier, so many settlements share a value.",
+   "source": "pack"
+  }
+ ],
+ "id": "l8-010",
+ "url": "/guides/least-cost-electrification-planning/",
+ "lang": "en",
+ "type": "pillar"
+}

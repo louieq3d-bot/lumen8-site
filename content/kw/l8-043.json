@@ -1,0 +1,136 @@
+{
+ "title": "ARPU Mini-Grid: Definition and Example | Lumen8",
+ "meta_description": "Learn how average revenue per user applies to mini-grids, review a worked calculation, and identify the inputs needed for a feasibility study.",
+ "h1": "ARPU in a Mini-Grid",
+ "answer_first": "Average revenue per user, or ARPU, is the revenue earned from each customer or connected unit over a stated period. For a mini-grid, it is often expressed per household per month. ARPU helps compare customer groups and operating periods, but it does not establish affordability, system cost, or profitability by itself.",
+ "sections": [
+  {
+   "h2": "What ARPU means for a mini-grid",
+   "answer": "In a mini-grid, average revenue per user shows how much revenue the service earns from each defined customer over a chosen period. A common unit is currency per household per month. The calculation should state who pays, the period covered, and whether it includes connection fees, grants, subsidies, or other non-recurring payments.",
+   "body_md": "**Mini-grid ARPU = relevant revenue over the selected period ÷ number of users over the same period**\n\nThe definition of “user” must be fixed before the calculation. It may mean a connected household, a metered connection, an active paying customer, or another service unit.\n\nFor a monthly household measure, use monthly revenue and connected households. If the analysis covers several years, present the period clearly and keep the revenue and user denominator consistent.\n\nARPU should not be confused with:\n\n- **Average household income:** the money available to pay for energy service.\n- **Tariff:** the price charged for energy service or each billing period.\n- **LCOE:** the discounted lifetime cost per unit of energy generated.\n- **Profitability:** revenue minus operating costs, financing costs, and other expenses.\n\nARPU provides a revenue measure for the study. [The mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/) explains how this input fits with tariffs, affordability, system design, and finance."
+  },
+  {
+   "h2": "Worked ARPU example",
+   "answer": "This illustration uses stated assumptions rather than an observed mini-grid result. If a mini-grid collects an illustrative 2,400 currency units in a month from 120 connected households, headline ARPU is 20.0 per household per month. If 300 of that was a one-time connection payment, recurring ARPU is 2,100 ÷ 120 = 17.5.",
+   "body_md": "### Example assumptions\n\n| Input | Value |\n|---|---:|\n| Operating revenue in one month (illustrative) | 2,400 currency units |\n| One-time connection payment received in the month | 300 currency units |\n| Connected households | 120 |\n\n### Calculation\n\n**Headline monthly household ARPU**\n\n**Monthly revenue ÷ connected households = monthly ARPU per connected household**\n\n2,400 ÷ 120 = **20.0 per household per month**\n\nLabel the headline if it includes a one-time connection payment.\n\n**Recurring monthly household ARPU**\n\n**(Monthly revenue − one-time connection payment) ÷ connected households = recurring monthly ARPU per connected household**\n\n(2,400 − 300) ÷ 120 = **17.5 per household per month**\n\nRecurring ARPU is usually more useful when comparing the ongoing revenue base of customer groups or operating periods. It still does not show whether the tariff is affordable, whether the mini-grid covers operating costs, or whether the investment can be financed.\n\nAny study using external tariff, revenue, subsidy, or cost benchmarks should identify the publisher, year, and source for each figure. Look to publishers such as ESMAP, AMDA, GET.invest, the World Bank, IRENA or ESDM, and cite the exact report and year next to any benchmark."
+  },
+  {
+   "h2": "How ARPU supports mini-grid planning",
+   "answer": "ARPU helps a mini-grid team test whether recurring revenue fits the expected customer base and tariff design. Compare it with affordability assumptions, operating costs, connection rates, payment collection, and the funding plan. Stable ARPU does not remove affordability, collection, connection, or capital-cost risks.",
+   "body_md": "For a feasibility study, document at least four points:\n\n1. **User definition:** state whether users are connected households, active paying households, metered connections, or another unit.\n2. **Revenue scope:** separate recurring energy-service revenue from connection fees, grants, and subsidies.\n3. **Period:** state whether ARPU covers a month, a year, or the full study period.\n4. **Customer base:** state whether the denominator includes all connected households or only active paying customers.\n\nThen compare the result with:\n\n- the tariff and tariff scenarios;\n- household ability to pay and willingness to pay;\n- expected connection and collection rates;\n- operating and maintenance costs;\n- the funding stack and planned build order.\n\nLumen8 offers fixed-price feasibility studies for mini-grids and rural electrification programmes. The price is set in the statement of work after a scoping call and billed by milestone. Read [Lumen8 feasibility studies](/studies.html) to choose the study scope."
+  },
+  {
+   "h2": "Related mini-grid terms",
+   "answer": "Two related terms help place ARPU within a complete mini-grid financial case. LCOE compares discounted lifetime cost with discounted lifetime energy. Affordability compares the cost of service with what households can pay. ARPU describes revenue per user; LCOE and affordability test the cost side of the decision.",
+   "body_md": "- **[LCOE in a mini-grid](/glossary/lcoe/)** explains how discounted lifetime energy cost is expressed per unit of energy.\n- **[Capital cost per connection](/glossary/capex-per-connection/)** covers the capital-cost lens. Use the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/) for the wider household-payment analysis.\n\nThese measures answer different questions. ARPU asks how much revenue each user contributes. LCOE asks what the energy costs over time. Affordability asks whether households can reasonably pay the proposed service price.\n\nFor more definitions, browse the [Lumen8 glossary](/glossary/)."
+  },
+  {
+   "h2": "Questions about mini-grid ARPU",
+   "answer": "ARPU is usually expressed per household per month, but the user definition must match the operator’s records. It is not household income because it measures money received from customers, not income available to them. ARPU also does not replace a financial model because it excludes costs, capital needs, subsidies, and payment risk.",
+   "body_md": "Use ARPU with a clear denominator, period, and revenue scope. When those elements change, publish separate measures rather than treating them as comparable. This keeps the result useful for investment and programme decisions."
+  },
+  {
+   "h2": "Using ARPU in a feasibility study",
+   "answer": "ARPU becomes useful when its scope is explicit and it is tested against tariffs, affordability, customer assumptions, and costs. Lumen8 can screen settlements, compare least-cost options, model mini-grids, and prepare programme files for review. The fixed study price is defined in the statement of work after a scoping call and billed by milestone.",
+   "body_md": "The full study can include:\n\n- an electrical concept and energy model;\n- storage sizing;\n- a mini-grid concept;\n- CAPEX and OPEX estimates;\n- an LCOE and financial model;\n- a funding stack;\n- a risk register;\n- a report and data files.\n\nUse the worked example above only as a calculation guide. Its inputs are illustrative; a study replaces them with the operator's own revenue and customer records."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What does ARPU mean in a mini-grid?",
+   "a": "Average revenue per user is the revenue earned from each defined customer or connected unit over a stated period. A mini-grid commonly reports it per household per month. State the customer definition, period, and included revenue types so another team can reproduce the calculation."
+  },
+  {
+   "q": "How do you calculate mini-grid ARPU?",
+   "a": "Divide the relevant revenue over the selected period by the number of users over the same period. For recurring household ARPU, exclude one-time connection payments and use connected households as the denominator unless the operator reports active paying households instead."
+  },
+  {
+   "q": "Is ARPU the same as the mini-grid tariff?",
+   "a": "No. A tariff is the amount charged for energy service. ARPU is average revenue collected from each defined user after combining tariffs, sales, and any other recurring charges included in the selected period."
+  },
+  {
+   "q": "Does high mini-grid ARPU mean the project is profitable?",
+   "a": "No. ARPU describes revenue, not profit or affordability. A complete assessment must also examine operating costs, capital costs, financing, subsidies, collection rates, and what households can reasonably pay."
+  },
+  {
+   "q": "Should one-time connection fees be included in ARPU?",
+   "a": "It depends on the period and purpose. Headline ARPU may include all revenue received during the period, but recurring ARPU should exclude one-time connection fees. Show both when the distinction affects the investment or programme decision."
+  },
+  {
+   "q": "Where is ARPU used in a mini-grid feasibility study?",
+   "a": "ARPU supports the revenue and affordability analysis. The study should compare it with tariff scenarios, expected customer numbers, payment assumptions, operating costs, and the funding plan. [Lumen8 feasibility studies](/studies.html) can include these inputs and the wider programme model."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "What ARPU means for a mini-grid"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "How ARPU supports mini-grid planning"
+  },
+  {
+   "anchor": "LCOE in a mini-grid",
+   "url": "/glossary/lcoe/",
+   "where": "Related mini-grid terms"
+  },
+  {
+   "anchor": "capital cost per connection",
+   "url": "/glossary/capex-per-connection/",
+   "where": "Related mini-grid terms"
+  },
+  {
+   "anchor": "Lumen8 glossary",
+   "url": "/glossary/",
+   "where": "Related mini-grid terms"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "Questions about mini-grid ARPU"
+  },
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "Using ARPU in a feasibility study"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 offers fixed-price feasibility studies for utility-scale solar and storage, mini-grids, and rural electrification programmes.",
+   "source": "pack"
+  },
+  {
+   "claim": "Each study price is set in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "A feasibility study can include an energy model, storage sizing, a mini-grid concept, CAPEX and OPEX estimates, LCOE, a financial model, funding stack, risk register, report, and data files.",
+   "source": "pack"
+  },
+  {
+   "claim": "A programme plan screens unelectrified settlements, compares grid, mini-grid, and standalone options, and provides a phased build order, investment plan, map files, and dashboard access.",
+   "source": "pack"
+  },
+  {
+   "claim": "ARPU is average revenue per defined customer or connected unit over a stated period, commonly per household per month.",
+   "source": "definition (general usage); no figure"
+  },
+  {
+   "claim": "Worked example: 2,400 / 120 = 20.0; (2,400 - 300) / 120 = 17.5, illustrative inputs.",
+   "source": "computed in Python (lumen8-cleared/sources/l8-043.txt)"
+  }
+ ],
+ "id": "l8-043",
+ "url": "/glossary/arpu-mini-grid/",
+ "lang": "en",
+ "type": "glossary"
+}

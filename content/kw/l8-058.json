@@ -1,0 +1,134 @@
+{
+ "title": "Grid emission factor definition and example | Lumen8",
+ "meta_description": "A grid emission factor shows the CO2 associated with each kWh from a grid. Learn the method and apply it to avoided emissions calculations.",
+ "h1": "Grid emission factor definition",
+ "answer_first": "A grid emission factor is the mass of carbon dioxide attributed to one kilowatt-hour of electricity supplied by a grid, usually in kilograms CO2 per kWh. Multiply it by grid kWh to estimate emissions associated with that electricity. Use a dated figure from a named publisher and state its boundary.",
+ "sections": [
+  {
+   "h2": "What a grid emission factor means",
+   "answer": "A grid emission factor converts electricity use into an emissions estimate. It is usually expressed in kilograms of carbon dioxide per kilowatt-hour. A study should record the factor's publisher, year and boundary. These details matter because values differ by grid, period and methodology.",
+   "body_md": "A grid emission factor connects electricity consumption to carbon dioxide emissions. The usual unit is kilograms of CO2 per kilowatt-hour (kg CO2/kWh).\n\nRecord three details with every factor:\n\n- **Source:** the publisher and document.\n- **Year:** the period represented by the figure.\n- **Boundary:** what the calculation includes, such as generation or generation plus transmission losses.\n\nThe factor can support two calculations:\n\n- **Avoided emissions:** grid kWh displaced by a new energy system, multiplied by the grid factor.\n- **Added emissions:** grid kWh consumed during operation, multiplied by the same factor and reported separately.\n\nThe factor describes the grid baseline, not the project itself. A project also has embodied emissions from equipment and civil works.\n\nFor related definitions, visit the [Lumen8 glossary](/glossary/) and read about [grid extension versus mini-grid](/guides/grid-extension-vs-mini-grid/)."
+  },
+  {
+   "h2": "Worked example for avoided emissions",
+   "answer": "Suppose a solar programme displaces 100,000 kWh of grid electricity each year. Multiplying by a sourced factor of *f* kg CO2/kWh gives avoided emissions in kilograms. Dividing by 1,000 gives tonnes. With an illustrative factor of 0.8 kg CO2/kWh, the result is 80,000 kg, or 80 tonnes CO2 a year.",
+   "body_md": "**Step 1. Record displaced grid electricity.**\n\nA solar programme supplies 100,000 kWh per year that would otherwise have come from the grid.\n\n**Step 2. Select the grid factor.**\n\nIn a real study, use a factor from a named publisher for the year covered. Here, an illustrative *f* = 0.8 kg CO2/kWh (not a published factor) shows the arithmetic.\n\n**Step 3. Calculate annual avoided emissions.**\n\n```text\nAvoided emissions (kg CO2/year)\n= 100,000 kWh/year x 0.8 kg CO2/kWh\n= 80,000 kg CO2/year\n```\n\n**Step 4. Convert to tonnes.**\n\n```text\nAvoided emissions (tCO2/year)\n= 80,000 / 1,000\n= 80 tCO2/year\n```\n\n| Input | Value |\n|---|---|\n| Grid electricity displaced | 100,000 kWh per year |\n| Grid emission factor | 0.8 kg CO2 per kWh (illustrative) |\n| Avoided emissions | 80,000 kg CO2 per year |\n| Avoided emissions in tonnes | 80 tCO2 per year |\n\nThis result is a planning estimate for avoided grid emissions. It is not the project's total footprint. Embodied emissions from modules, steel, batteries and civil works require separate treatment.\n\nUse the same method in the [avoided emissions calculation guide](/guides/avoided-emissions-calculation/) and the [solar feasibility study guide](/guides/solar-feasibility-study/)."
+  },
+  {
+   "h2": "Where to find a grid emission factor",
+   "answer": "Look for a factor published for the relevant grid and year. ESMAP, the World Bank, IRENA, national grid authorities and utilities are possible starting points. Do not treat a publisher's name as a sourced figure: cite the document, year and boundary.",
+   "body_md": "Start with the source that publishes factors for the grid being studied. Possible publishers include:\n\n- **ESMAP**\n- **The World Bank**\n- **IRENA**\n- **National grid authorities and utilities**\n- **Relevant ministry or regulator publications**\n\nEach publisher can use a different method and boundary. Do not mix values from several sources without explaining the choice. A study should cite the exact figure and preserve its year.\n\nCite the figure, publisher and year for every factor you use rather than an unsourced value.\n\nReview the [grid emission factor data section](/data/grid-emission-factors/) before selecting a value for a specific study."
+  },
+  {
+   "h2": "How Lumen8 uses a grid emission factor",
+   "answer": "Lumen8's carbon ledger places grid emissions beside diesel displacement and embodied carbon from modules, steel, batteries and civil works. It reports the carbon payback year and the 25-year net balance. Gross and attributed emissions figures are reported separately.",
+   "body_md": "The grid factor forms the grid side of the carbon comparison. The project side includes embodied emissions from modules, steel, batteries and civil works.\n\nLumen8's carbon ledger includes:\n\n- Diesel displaced or grid emissions avoided.\n- Embodied carbon by component.\n- The year when carbon payback occurs.\n- The 25-year net balance.\n\nThe ledger reports gross and attributed figures separately. After construction, the built asset can be re-observed by satellite, with annual verification reports that are signed and reproducible.\n\nThe factor does not replace LCOE, yield, cost or funding analysis. It adds the carbon consequence to those financial and engineering results. See [LCOE defined](/glossary/lcoe/) for the separate cost metric."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is a grid emission factor?",
+   "a": "A grid emission factor is the mass of carbon dioxide attributed to one kilowatt-hour of electricity supplied by a grid. It is usually expressed in kilograms CO2 per kWh. Multiply it by electricity supplied or displaced to estimate the associated emissions, and cite the factor's publisher, year and boundary."
+  },
+  {
+   "q": "How do I calculate avoided emissions from solar?",
+   "a": "Multiply the grid electricity displaced by solar, in kWh, by the grid emission factor in kg CO2/kWh. Divide by 1,000 to convert kilograms to tonnes. This gives the avoided grid emissions estimate. Report embodied project emissions separately and state the source, year and boundary of the factor."
+  },
+  {
+   "q": "Which grid emission factor should I use for Indonesia?",
+   "a": "Use a figure published for the grid and period covered by the study. Check the exact publication from ESMAP, the World Bank, IRENA, the national grid authority or another relevant publisher. This page does not give an Indonesian factor; take it from a current official or multilateral publication and state its year and boundary."
+  },
+  {
+   "q": "Does a grid emission factor stay fixed over a project's life?",
+   "a": "Treat it as a dated baseline rather than a permanent constant. Grid conditions and publisher methods can change. A study should state the year used and consider whether later project years require updated factors. Lumen8 records the diesel or grid baseline and the assumptions applied to the carbon ledger."
+  },
+  {
+   "q": "What is the difference between a grid emission factor and LCOE?",
+   "a": "A grid emission factor assigns carbon dioxide to each kWh supplied by a grid, normally in kg CO2/kWh. LCOE expresses the cost of energy over the asset's life in currency per kWh. The first supports carbon calculations; the second supports cost and financing analysis. A feasibility study can report both."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "Lumen8 glossary",
+   "url": "/glossary/",
+   "where": "What a grid emission factor means"
+  },
+  {
+   "anchor": "grid extension versus mini-grid",
+   "url": "/guides/grid-extension-vs-mini-grid/",
+   "where": "What a grid emission factor means"
+  },
+  {
+   "anchor": "avoided emissions calculation guide",
+   "url": "/guides/avoided-emissions-calculation/",
+   "where": "Worked example for avoided emissions"
+  },
+  {
+   "anchor": "solar feasibility study guide",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "Worked example for avoided emissions"
+  },
+  {
+   "anchor": "grid emission factor data section",
+   "url": "/data/grid-emission-factors/",
+   "where": "Where to find a grid emission factor"
+  },
+  {
+   "anchor": "LCOE defined",
+   "url": "/glossary/lcoe/",
+   "where": "How Lumen8 uses a grid emission factor"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "How Lumen8 uses a grid emission factor"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "A grid emission factor is the mass of carbon dioxide attributed to one kilowatt-hour of electricity supplied by a grid, usually in kg CO2 per kWh.",
+   "source": "pack"
+  },
+  {
+   "claim": "The worked example multiplies 100,000 kWh of displaced grid electricity by a factor of f kg CO2/kWh and divides by 1,000 to convert kilograms to tonnes.",
+   "source": "pack"
+  },
+  {
+   "claim": "ESMAP, the World Bank, IRENA, national grid authorities and utilities are named as possible places to look for grid emission factor benchmarks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8's carbon ledger includes diesel displaced, embodied emissions in modules, steel, batteries and civil works, carbon payback year and the 25-year net balance.",
+   "source": "pack"
+  },
+  {
+   "claim": "Gross and attributed emissions figures are reported separately.",
+   "source": "pack"
+  },
+  {
+   "claim": "Built assets are re-observed by satellite, with annual verification reports that are signed and reproducible.",
+   "source": "pack"
+  },
+  {
+   "claim": "LCOE expresses the lifetime cost of energy in currency per kWh.",
+   "source": "pack"
+  },
+  {
+   "claim": "Feasibility-study deliverables include cost and tariff ranges, LCOE, a financial model with a funding stack and a risk register.",
+   "source": "pack"
+  },
+  {
+   "claim": "Worked example: 100,000 kWh x 0.8 kg CO2/kWh = 80,000 kg = 80 tCO2/yr (illustrative factor, not a published value).",
+   "source": "computed in Python (lumen8-cleared/sources/l8-058.txt)"
+  }
+ ],
+ "id": "l8-058",
+ "url": "/glossary/grid-emission-factor/",
+ "lang": "en",
+ "type": "glossary"
+}

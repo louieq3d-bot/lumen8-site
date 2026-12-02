@@ -1,0 +1,121 @@
+{
+ "title": "Avoided Emissions: Definition and Formula | Lumen8",
+ "meta_description": "Learn the avoided emissions definition, formula and reporting method, with a worked example and links to related Lumen8 planning terms.",
+ "h1": "Avoided emissions: definition and calculation",
+ "answer_first": "Avoided emissions are emissions that do not occur because an energy project replaces a higher-carbon source. Calculate them by multiplying the energy supplied in kWh by the baseline source’s emission factor in kgCO2e/kWh, then divide by 1,000 to express the result in tonnes of CO2 equivalent per year. The baseline, factor and assumptions must be stated.",
+ "sections": [
+  {
+   "h2": "What avoided emissions mean",
+   "answer": "Avoided emissions are emissions that do not happen because a project replaces a higher-carbon energy source, such as diesel generation or electricity from a grid. The calculation uses the energy supplied by the project and the emission factor for the source it replaces. It is a counterfactual estimate because it depends on what would otherwise have supplied that energy.",
+   "body_md": "A defensible avoided-emissions figure needs three inputs:\n\n- **A defined baseline.** The source the project actually replaces for the same amount of energy. Changing the baseline changes the result.\n- **A generation figure.** The energy supplied by the modelled system, with relevant losses reflected where applicable.\n- **A dated emission factor.** The kilograms of CO2 equivalent emitted per kWh by the baseline source.\n\nThe formula is:\n\n```text\nAvoided emissions (tCO2e per year)\n= annual energy supplied (kWh) × baseline emission factor (kgCO2e/kWh) ÷ 1,000\n```\n\nWhen a project replaces one source, use that source’s factor. If it replaces more than one source, state the energy allocated to each baseline and calculate each part separately.\n\nThe [grid emission factor glossary entry](/glossary/grid-emission-factor/) explains the factor used for grid electricity. Take any baseline factor from a named publisher and state its year."
+  },
+  {
+   "h2": "How avoided emissions differ from embodied emissions",
+   "answer": "Avoided emissions describe emissions expected not to occur because a project replaces a higher-carbon source. Embodied emissions describe carbon released while producing and installing the project’s modules, steel, batteries and civil works. A carbon ledger reports both. Their comparison determines the carbon payback year and the net balance over the asset’s life.",
+   "body_md": "A carbon ledger keeps these figures separate:\n\n- **Avoided emissions.** Annual emissions avoided through the stated baseline.\n- **Embodied emissions.** Emissions associated with project equipment and construction, linked to the bill of materials used for costing.\n- **Carbon payback year.** The first year when cumulative avoided emissions exceed cumulative embodied emissions.\n- **Net balance.** Avoided emissions less embodied emissions over the reporting period.\n\nLumen8’s carbon ledger includes avoided emissions from the diesel or grid baseline, embodied emissions by component, a carbon payback year and a 25-year net balance. It also separates gross and attributed figures.\n\nThe [avoided emissions calculation guide](/guides/avoided-emissions-calculation/) sets out the calculation method in more detail."
+  },
+  {
+   "h2": "Worked avoided emissions example",
+   "answer": "This teaching example assumes a solar mini-grid supplies 400,000 kWh a year that diesel generators would otherwise produce, with an illustrative baseline factor of 0.7 kgCO2e per kWh. 400,000 × 0.7 ÷ 1,000 = 280 tCO2e a year of gross avoided emissions, before embodied emissions are deducted. Replace both inputs with sourced values in a real study.",
+   "body_md": "**Step 1. Record the annual energy.**\n\n```text\nAnnual energy supplied = 400,000 kWh per year (illustrative)\n```\n\n**Step 2. Record the baseline factor.**\n\n```text\nBaseline emission factor = 0.7 kgCO2e per kWh (illustrative, not a published factor)\n```\n\nIn a real study, take the factor from a named publisher and year for the generator type or grid being replaced.\n\n**Step 3. Calculate annual avoided emissions.**\n\n```text\nAnnual avoided emissions (tCO2e)\n= annual energy supplied × baseline emission factor ÷ 1,000\n= 400,000 × 0.7 ÷ 1,000\n= 280 tCO2e per year\n```\n\n**Step 4. Deduct embodied emissions.**\n\nSubtract the embodied emissions for the panels, battery, inverter and civil works from the cumulative avoided-emissions total. Identify the first year when the cumulative balance becomes positive. This is the carbon payback year.\n\n**Step 5. State the result with its limits.**\n\nName the baseline, energy assumption, emission factor, publisher and year. If the source is partly displaced rather than fully replaced, report the attributed portion separately from the gross calculation.\n\nBefore construction, this is a modelled estimate. After construction, Lumen8 re-observes built assets by satellite and reports signed annual verification figures."
+  },
+  {
+   "h2": "Where avoided emissions appear in an energy study",
+   "answer": "Avoided emissions form part of the carbon ledger attached to Lumen8 studies and modules. A solar feasibility study can place the baseline, annual avoided emissions, component-level embodied emissions, carbon payback year and 25-year net balance beside its yield, cost and financial outputs. The same ledger supports village electrification analysis and later operational reporting.",
+   "body_md": "In a study, the carbon figures should sit within the wider project case:\n\n- **Solar feasibility.** The ledger connects the energy yield and bill of materials to the avoided-emissions estimate, embodied emissions and net balance.\n- **Village electrification.** The rural electrification workflow compares the least-cost option for each settlement and places technical, financial and impact information in one dossier.\n- **Operational verification.** After construction, Lumen8 re-observes built assets by satellite and produces a signed annual verification report. Gross and attributed figures remain separate.\n\nUse the [solar feasibility study guide](/guides/solar-feasibility-study/) for the wider planning process and the [rural electrification page](/rural-electrification.html) for village programmes. The [glossary index](/glossary/) lists related terms."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is avoided emissions?",
+   "a": "Avoided emissions are emissions that do not occur because a project replaces a higher-carbon energy source. The result is calculated from the energy supplied by the project and the emission factor of the source it replaces. It should be reported in tonnes of CO2 equivalent, with the baseline, factor, publisher and year stated clearly."
+  },
+  {
+   "q": "How are avoided emissions calculated?",
+   "a": "Multiply the energy supplied in kWh by the baseline source’s emission factor in kgCO2e per kWh. Divide by 1,000 to express the result in tonnes of CO2 equivalent per year. If several sources are replaced, calculate each portion separately. Report gross and attributed figures distinctly."
+  },
+  {
+   "q": "What is the difference between avoided and embodied emissions?",
+   "a": "Avoided emissions are emissions expected not to occur through the project’s chosen baseline. Embodied emissions are released while producing and installing project components such as modules, steel, batteries and civil works. Their comparison gives the carbon payback year and the net balance over the asset’s life."
+  },
+  {
+   "q": "Are avoided emissions measured or modelled?",
+   "a": "Before construction, they are modelled from the project’s energy output and the selected baseline factor. After construction, Lumen8 re-observes the built asset by satellite and produces signed annual verification figures. A modelled estimate and a verified result should be labelled differently."
+  },
+  {
+   "q": "Why does the baseline emission factor matter?",
+   "a": "The baseline factor determines the emissions the project is credited with avoiding. A diesel factor and a grid factor will produce different results even when the project supplies the same energy. The factor must represent the source actually replaced, and its publisher and year should appear beside the calculation."
+  },
+  {
+   "q": "What is the carbon payback year?",
+   "a": "The carbon payback year is the first year when cumulative avoided emissions exceed the project’s cumulative embodied emissions. It shows when the project’s modelled emissions balance becomes positive. The calculation depends on the same baseline, energy and embodied-emissions assumptions used in the carbon ledger."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "grid emission factor glossary entry",
+   "url": "/glossary/grid-emission-factor/",
+   "where": "What avoided emissions mean"
+  },
+  {
+   "anchor": "avoided emissions calculation guide",
+   "url": "/guides/avoided-emissions-calculation/",
+   "where": "How avoided emissions differ from embodied emissions"
+  },
+  {
+   "anchor": "solar feasibility study guide",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "Where avoided emissions appear in an energy study"
+  },
+  {
+   "anchor": "rural electrification page",
+   "url": "/rural-electrification.html",
+   "where": "Where avoided emissions appear in an energy study"
+  },
+  {
+   "anchor": "glossary index",
+   "url": "/glossary/",
+   "where": "Where avoided emissions appear in an energy study"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "Where avoided emissions appear in an energy study"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8's carbon ledger includes avoided emissions from the diesel or grid baseline, embodied emissions by component, the carbon payback year and a 25-year net balance.",
+   "source": "pack"
+  },
+  {
+   "claim": "Built assets are re-observed by satellite, and annual verification results are signed.",
+   "source": "pack"
+  },
+  {
+   "claim": "Gross and attributed emissions figures are reported separately.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 feasibility studies name their data sources and assumptions.",
+   "source": "pack"
+  },
+  {
+   "claim": "Avoided emissions (tCO2e/yr) = annual kWh x baseline factor (kgCO2e/kWh) / 1,000.",
+   "source": "unit conversion (1 t = 1,000 kg)"
+  },
+  {
+   "claim": "Worked example: 400,000 kWh x 0.7 kgCO2e/kWh / 1,000 = 280 tCO2e/yr (illustrative inputs, factor not a published value).",
+   "source": "computed in Python (lumen8-cleared/sources/l8-057.txt)"
+  }
+ ],
+ "id": "l8-057",
+ "url": "/glossary/avoided-emissions/",
+ "lang": "en",
+ "type": "glossary"
+}

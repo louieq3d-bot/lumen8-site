@@ -1,0 +1,126 @@
+{
+ "title": "Solar Home System Definition | Lumen8",
+ "meta_description": "Learn what a solar home system is, how it supports household energy access, and how to compare it with grid extension and mini-grids.",
+ "h1": "Solar home system definition",
+ "answer_first": "A solar home system, or SHS, is a small standalone solar power system for one household or a limited group of users. It usually includes photovoltaic panels, a charge controller and battery storage. It can serve lighting, phone charging and compatible appliances, with an inverter where AC loads need one.",
+ "sections": [
+  {
+   "h2": "Solar home system definition",
+   "answer": "A solar home system, or SHS, is a small standalone solar power system for one household or a limited group of users. It usually includes photovoltaic panels, a charge controller and battery storage. It can serve lighting, phone charging and compatible appliances, with an inverter where AC loads need one.",
+   "body_md": "The core purpose is **basic electricity access**. The system captures sunlight, converts it to electricity and stores energy for use when the panels are not generating. Its size must match the load and the local solar resource.\n\nA solar home system can include:\n\n- Photovoltaic panels\n- A charge controller\n- Battery storage\n- DC lighting, phone charging and other compatible loads\n- An inverter where AC appliances need power\n\nA solar home system is not the same as a solar home lighting system, which normally serves only a light. It is also smaller than the village-scale systems covered in [rural electrification planning](/rural-electrification.html). For household demand, see [productive use of energy](/glossary/productive-use-of-energy/)."
+  },
+  {
+   "h2": "SHS energy access",
+   "answer": "SHS energy access means providing a household with electricity for a defined service level without relying on a grid extension. The service may include lighting, phone charging, appliances or productive equipment. Access, affordability and financing are separate questions. Each needs its own assessment before a system is selected.",
+   "body_md": "An SHS may support energy access where grid extension is distant or impractical. It can also serve as an interim solution while grid plans develop. A sound assessment considers:\n\n- Household demand and useful operating hours\n- Peak demand and appliance requirements\n- Solar resource and seasonal variation\n- Battery autonomy and replacement needs\n- Affordability, tariff or subsidy assumptions\n- Ownership, maintenance and replacement arrangements\n\nLumen8's [least-cost electrification planning guide](/guides/least-cost-electrification-planning/) compares grid extension, mini-grids and standalone options. The [energy access tier glossary entry](/glossary/energy-access-tier/) explains the service levels used to describe access. For a formal assessment, [request a feasibility study](/studies.html)."
+  },
+  {
+   "h2": "Worked example",
+   "answer": "This worked example contrasts service levels. ESMAP's Multi-Tier Framework sets a minimum of 200 Wh a day for Tier 2 (general lighting, TV, fan) and 1,000 Wh for Tier 3. Lumen8's village mini-grid default is 8 kWh per household per day, 40 times the Tier 2 minimum. An SHS is sized around a defined service level, not a mini-grid design load.",
+   "body_md": "| Service level | Minimum daily energy | Over 30 days |\n|---|---:|---:|\n| MTF Tier 2: general lighting, TV, fan (ESMAP, 2015) | 200 Wh | 6 kWh |\n| MTF Tier 3: medium-power appliances (ESMAP, 2015) | 1,000 Wh | 30 kWh |\n| Lumen8 village mini-grid default | 8 kWh | 240 kWh |\n\nThe Tier 2 and Tier 3 minimums are the range many household systems are designed around; the mini-grid default sits near ESMAP's Tier 5 level. Lumen8's village sizing then adjusts photovoltaic capacity for peak sun hours, a default performance ratio of 0.75, a default PV oversize factor of 1.15 and the direct-use and battery round-trip assumptions, with 1.5 days of battery autonomy at a 0.90 depth of discharge. These are model assumptions, not a quotation for any household.\n\nThe example is a sizing illustration, not a project result. Household demand, appliances, local solar resource, tariffs and financing must be checked for the actual site."
+  },
+  {
+   "h2": "When an SHS is the right choice",
+   "answer": "An SHS is most suitable for a small, clearly defined load where a grid connection is distant, unavailable or more expensive than the required service. It is less suitable where household demand is high or variable, shared commercial loads need substantial power, or an extension and mini-grid can serve several users at lower lifecycle cost.",
+   "body_md": "Choose an SHS when the decision is limited and transparent:\n\n- The household has a modest and predictable load.\n- DC-compatible equipment can meet most needs.\n- Local ownership and maintenance are feasible.\n- Grid access is absent or unlikely to arrive soon.\n- The tariff or subsidy can cover lifetime service costs.\n\nCompare that result with the least-cost portfolio rather than selecting an SHS by default. A shared mini-grid may be stronger when several nearby loads can be pooled. A grid extension may be stronger where distance is short and demand is growing. The [grid extension versus mini-grid guide](/guides/grid-extension-vs-mini-grid/) sets out the comparison."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is a solar home system?",
+   "a": "A solar home system is a small standalone solar power setup for a household or limited group of users. It normally includes photovoltaic panels, a charge controller and battery storage. DC loads can connect directly, while an inverter is needed for compatible AC appliances. Its size depends on demand, solar resource, load shape and storage needs."
+  },
+  {
+   "q": "Is a solar home system the same as a solar lantern?",
+   "a": "No. A solar lantern is a compact lighting product. A solar home system can serve several loads, including lighting, phone charging and other household or productive equipment, subject to its design. A larger shared system may be described as a mini-grid. The correct label depends on the load and system arrangement."
+  },
+  {
+   "q": "How much electricity can an SHS supply?",
+   "a": "Supply depends on household demand, peak sun hours, panel capacity, storage and load shape. ESMAP's Multi-Tier Framework puts Tier 2 at a minimum of 200 Wh a day and Tier 3 at 1,000 Wh a day; Lumen8's village mini-grid default of 8 kWh a day is far above both. Size the system around the household's actual load and the service level it needs."
+  },
+  {
+   "q": "Does an SHS provide the same service as a grid connection?",
+   "a": "Not necessarily. Its service depends on the design, available energy and operating rules. An SHS may provide lighting and phone charging while excluding high-power appliances. A grid connection may offer a broader and more dependable service, subject to network conditions and the supplied tariff."
+  },
+  {
+   "q": "Should I install an SHS or plan a mini-grid?",
+   "a": "Install an SHS when a small, stable load does not justify a shared network. Consider a mini-grid when several nearby users can share generation and storage. Compare lifecycle cost, service level, maintenance, replacement and grid-arrival assumptions before deciding. Use least-cost electrification planning to assess the options together."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "least-cost electrification planning",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "SHS energy access"
+  },
+  {
+   "anchor": "energy access tier",
+   "url": "/glossary/energy-access-tier/",
+   "where": "SHS energy access"
+  },
+  {
+   "anchor": "rural electrification planning",
+   "url": "/rural-electrification.html",
+   "where": "Solar home system definition"
+  },
+  {
+   "anchor": "productive use of energy",
+   "url": "/glossary/productive-use-of-energy/",
+   "where": "Solar home system definition"
+  },
+  {
+   "anchor": "grid extension versus mini-grid",
+   "url": "/guides/grid-extension-vs-mini-grid/",
+   "where": "When an SHS is the right choice"
+  },
+  {
+   "anchor": "feasibility study service",
+   "url": "/studies.html",
+   "where": "SHS energy access"
+  },
+  {
+   "anchor": "Lumen8 glossary",
+   "url": "/glossary/",
+   "where": "When an SHS is the right choice"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "A solar home system is a small standalone solar system for a household or limited group of users.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Lumen8 village model uses default daily household demand of 8 kWh.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Lumen8 sizing method uses a default PV oversize factor of 1.15, performance ratio of 0.75, battery autonomy of 1.5 days and depth of discharge of 0.90.",
+   "source": "pack"
+  },
+  {
+   "claim": "Least-cost electrification planning compares grid extension, mini-grid and standalone options.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 offers fixed-price feasibility studies for solar, mini-grids and rural electrification programmes.",
+   "source": "pack"
+  },
+  {
+   "claim": "MTF minimum daily consumption: Tier 1 12 Wh, Tier 2 200 Wh, Tier 3 1,000 Wh (ESMAP 2015).",
+   "source": "https://www.worldbank.org/content/dam/Worldbank/Topics/Energy%20and%20Extract/Beyond_Connections_Energy_Access_Redefined_Exec_ESMAP_2015.pdf (Table ES.3)"
+  },
+  {
+   "claim": "Lumen8 village mini-grid default 8 kWh per household per day = 240 kWh a month, 40 times the Tier 2 daily minimum.",
+   "source": "pack (js/config.js default) + computed in Python (lumen8-cleared/sources/l8-041.txt)"
+  }
+ ],
+ "id": "l8-041",
+ "url": "/glossary/solar-home-system/",
+ "lang": "en",
+ "type": "glossary"
+}

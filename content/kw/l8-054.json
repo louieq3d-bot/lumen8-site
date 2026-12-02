@@ -1,0 +1,108 @@
+{
+ "title": "Daerah 3T: Meaning and Planning Examples | Lumen8",
+ "meta_description": "Learn what daerah 3T means, see a worked electrification example, and compare grid, mini-grid, and standalone options for rural planning.",
+ "h1": "Daerah 3T: meaning and electrification planning",
+ "answer_first": "Daerah 3T, or “daerah terdepan, terluar, dan tertinggal,” is an Indonesian programme term for frontier, remote, and lagging areas. Planners use it to identify places where access, development, and electricity service may face extra constraints, then assess grid arrival, demand, affordability, funding, and suitable technology.",
+ "sections": [
+  {
+   "h2": "What does daerah 3T mean?",
+   "answer": "Daerah 3T combines “terdepan,” frontier areas on Indonesia's borders; “terluar,” the outermost areas, including outer small islands; and “tertinggal,” districts officially designated as less developed than other regions nationally. It is a programme designation rather than a technical metric. Its official boundaries and supporting criteria must be checked against the applicable programme definition.",
+   "body_md": "<p>The first sentence uses the Bahasa term because this is an Indonesian programme term. <strong>Daerah 3T</strong> means <em>daerah terdepan, terluar, dan tertinggal</em>.</p>\n\n<p>Each part points to a different planning challenge:</p>\n\n<ul>\n  <li><strong>Terdepan:</strong> frontier areas that border other countries.</li>\n  <li><strong>Terluar:</strong> outermost areas, including outer small islands, where access and delivery are difficult.</li>\n  <li><strong>Tertinggal:</strong> districts designated by presidential regulation as less developed than other regions nationally, judged on criteria such as the local economy, human resources, infrastructure, fiscal capacity and accessibility.</li>\n</ul>\n\n<p>The designation does not prove that grid extension is unsuitable. Each location still needs a site-specific assessment of demand, solar resource, terrain, grid connection, affordability, logistics, and available funding.</p>"
+  },
+  {
+   "h2": "How is a 3T area used in electrification planning?",
+   "answer": "A 3T designation helps planners identify locations where standard grid assumptions may not hold. The practical task is to compare grid extension, a mini-grid, and standalone supply for the specific settlement. That comparison must cover demand, system size, losses, operating costs, tariffs, construction access, and expected grid arrival.",
+   "body_md": "### A worked planning example\n\nUse a fictional village only to show the method. It is not a Lumen8 case study or study result.\n\n| Planning input | Example assumption | Why it matters |\n|---|---:|---|\n| Unelectrified households | 100 | Sets the service population |\n| Daily energy need | 8 kWh per household per day | Sizes daily demand before losses and reserve |\n| Daily design load | 100 households × 8 kWh per household per day | Shows how household demand becomes the daily design load without adding a separate result figure |\n| Annual design energy | Daily design load × 365 days | Converts the daily design load into an annual energy assumption |\n| Grid option | Compare the full route from the nearest network point | Tests whether extension is cheaper than local generation |\n| Off-grid option | Compare solar, storage, network, and operating cost | Tests whether a mini-grid or standalone system fits demand and access |\n\n<p>The worked household and daily-energy assumptions come from the Lumen8 village-sizing defaults. They illustrate the calculation method only. They are not measured values for a real village and are not Lumen8 study outputs.</p>\n\n<p>After the technical comparison, the planner must test household affordability, tariff options, programme funding, logistics, and social acceptance. A mini-grid may be the stronger candidate where the grid is distant, but that conclusion must be tied to named inputs and stated uncertainty.</p>"
+  },
+  {
+   "h2": "Where does the 3T term fit in least-cost electrification planning?",
+   "answer": "The 3T designation can help focus programme screening, but it does not choose the technology. Least-cost electrification planning compares grid extension, mini-grid, and standalone options for each settlement. It then records the preferred option, assumptions, costs over time, and build order so the decision can be reviewed.",
+   "body_md": "Use the 3T designation to decide where a programme should focus. Then use site-level analysis to decide what should be built.\n\nThe [least-cost electrification planning guide](/guides/least-cost-electrification-planning/) explains how to compare options for settlements. A related concept is [grid densification](/glossary/grid-densification/), which considers strengthening or extending networks where demand already exists. For a remote settlement without a nearby network, [mini-grid sizing](/guides/mini-grid-sizing/) is a relevant starting point.\n\n<p>For a funded programme, Lumen8 can prepare a programme plan that screens every unelectrified settlement, compares the least-cost option for each one, sets a phased build order, and produces an investment plan, map files, and dashboard access. The exact area coverage and any 3T classification should be confirmed during scoping.</p>"
+  },
+  {
+   "h2": "What should a project team check before using the 3T designation?",
+   "answer": "A project team should verify the official programme boundary, definition, funding conditions, reporting requirements, and data date. It should also distinguish the administrative designation from current village conditions. Household counts, grid arrival, income, and affordability must be sourced or clearly labelled as modelled before they support an investment decision.",
+   "body_md": "Before relying on the label, review the following:\n\n1. The official programme document and definition in force for the study area.\n2. The boundary used to classify each settlement.\n3. The data date and whether boundaries have changed.\n4. Funding eligibility and programme-specific conditions.\n5. The source and confidence of household, demand, grid, and affordability data.\n6. Any modelled values, including estimated grid arrival.\n7. Consultation with local government and stakeholders.\n\n<p>These checks matter because a settlement may carry the designation for administrative reasons while its current electricity and development conditions differ from those assumed when the classification was made.</p>\n\n<p>Use the [Lumen8 glossary](/glossary/) for related definitions, and review the [feasibility studies service](/studies.html) when you need a fixed-price study with named data sources and assumptions.</p>"
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What are the three parts of daerah 3T?",
+   "a": "They are “terdepan,” “terluar,” and “tertinggal”: border frontier areas, outermost areas such as outer small islands, and officially designated less-developed districts. Together, the term identifies locations that may face difficult access and lower development. It is a programme designation, not a stand-alone engineering test, so planners still need site-specific evidence before selecting an electricity solution."
+  },
+  {
+   "q": "Does every daerah 3T area need a mini-grid?",
+   "a": "No. A 3T designation does not determine the technology. Planners should compare grid extension, a mini-grid, and standalone supply where relevant. The decision should reflect demand, distance from the grid, terrain, access, tariffs, operating costs, and the likelihood that grid service will arrive."
+  },
+  {
+   "q": "How can a planner identify electrification opportunities in a 3T area?",
+   "a": "Start with a consistent settlement register and rank candidates using explainable signals. Lumen8’s rural-electrification workflow uses unelectrified households, solar resource, distance from the grid, accessibility, hazard exposure, and demand. It then compares least-cost options and records the reasoning for each settlement."
+  },
+  {
+   "q": "Is 3T status enough for funding approval?",
+   "a": "No. Programme eligibility may be one condition, but funding decisions also require technical, financial, environmental, and documentary checks. The study should state its sources, assumptions, uncertainty, and unresolved warnings. The applicable funding programme’s criteria remain decisive."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "least-cost electrification planning guide",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "Where does the 3T term fit in least-cost electrification planning?"
+  },
+  {
+   "anchor": "grid densification",
+   "url": "/glossary/grid-densification/",
+   "where": "Where does the 3T term fit in least-cost electrification planning?"
+  },
+  {
+   "anchor": "mini-grid sizing",
+   "url": "/guides/mini-grid-sizing/",
+   "where": "Where does the 3T term fit in least-cost electrification planning?"
+  },
+  {
+   "anchor": "Lumen8 glossary",
+   "url": "/glossary/",
+   "where": "What should a project team check before using the 3T designation?"
+  },
+  {
+   "anchor": "feasibility studies service",
+   "url": "/studies.html",
+   "where": "What should a project team check before using the 3T designation?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Daerah 3T means daerah terdepan, terluar, dan tertinggal.",
+   "source": "[CHECK: official programme definition]"
+  },
+  {
+   "claim": "The village-sizing method uses a default daily energy need of 8 kWh per household per day.",
+   "source": "pack"
+  },
+  {
+   "claim": "The rural-electrification workflow ranks villages using unelectrified households, solar resource, distance from the grid, accessibility, hazard exposure, and demand.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Lumen8 programme plan screens every unelectrified settlement, compares the least-cost option for each one, sets a phased build order, and produces an investment plan, map files, and dashboard access.",
+   "source": "pack"
+  },
+  {
+   "claim": "The exact official boundary and supporting criteria for a 3T designation require verification against the applicable programme document.",
+   "source": "[CHECK: official programme definition and boundary]"
+  },
+  {
+   "claim": "Daerah tertinggal is a district (kabupaten) whose area and people are less developed than other regions on a national scale; designation uses criteria including community economy, human resources, infrastructure, fiscal capacity, accessibility and regional characteristics.",
+   "source": "https://setkab.go.id/inilah-perpres-63-tahun-2020-tentang-penetapan-daerah-tertinggal-tahun-2020-2024/ (Perpres 63/2020)"
+  }
+ ],
+ "id": "l8-054",
+ "url": "/glossary/3t-region/",
+ "lang": "en",
+ "type": "glossary"
+}

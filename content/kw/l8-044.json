@@ -1,0 +1,113 @@
+{
+ "title": "Capex per Connection for Mini-Grids | Lumen8",
+ "meta_description": "Learn how capex per connection supports mini-grid screening, with a clearly labelled worked example and the inputs that affect the result.",
+ "h1": "Capex per connection for mini-grids",
+ "answer_first": "Capex per connection is the total capital cost of a mini-grid divided by the number of connected households or customers. It helps compare capital investment per connection, but it does not show service quality, lifetime energy cost, affordability, or operating viability on its own.",
+ "sections": [
+  {
+   "h2": "What is capex per connection for a mini-grid?",
+   "answer": "Capex per connection divides a mini-grid’s total capital expenditure by its connected households or other customers. It supports early screening of capital intensity. A lower figure does not automatically mean a stronger project because demand, system scale, storage, network length, customer density, and study boundaries can differ.",
+   "body_md": "The calculation is:\n\n> **Capex per connection = total mini-grid CAPEX ÷ number of connections**\n\nUse the same customer definition in every comparison. Count households, meters, or service points consistently. Do not count each person in a household as a separate connection.\n\nCAPEX should include the capital costs inside the stated study boundary. Depending on that boundary, this may include:\n\n- Solar generation and battery storage\n- Inverters, controls, and distribution equipment\n- Low-voltage network and service connections\n- Powerhouse or enclosure civil works\n- Installation, commissioning, and project development costs\n- Contingency and other costs included in the approved estimate\n\nExclude routine maintenance after the asset enters operation. State whether the result is gross or net of grants, subsidies, or other capital contributions.\n\nThis metric supports early screening. It does not replace the full economic and technical case. Review the <a href=\"/glossary/lcoe/\">levelised cost of energy</a> and the mini-grid assumptions before making an investment decision."
+  },
+  {
+   "h2": "Worked example for a village mini-grid",
+   "answer": "The worked example uses an illustrative total CAPEX of 450,000 currency units and 300 connected households, giving 1,500 per connection. These are not Lumen8 project results or market benchmarks. The arithmetic shows how the metric works, but a valid comparison still needs consistent demand, customer, network, storage, and study-boundary assumptions.",
+   "body_md": "Use this structure:\n\n| Input | Illustrative value |\n|---|---:|\n| Total mini-grid CAPEX | 450,000 currency units |\n| Connected households | 300 |\n| Capex per connection | 1,500 currency units |\n\nThe calculation is:\n\n> 450,000 ÷ 300 = 1,500 per connection\n\nLumen8 village models use household counts and electrification data from PLN’s unelectrified-village register. Several economic and system-sizing inputs are modelled or use default assumptions. The sizing model calculates CAPEX from solar, battery, inverter, site-integration, soft-cost, logistics, and contingency components.\n\nReport the underlying facts beside the result:\n\n- Daily and peak demand\n- Solar and battery capacity\n- Network and connection scope\n- Logistics conditions\n- Tariff, discount rate, and operating assumptions\n- Whether the figure includes contingency, taxes, and grants\n\nA headline figure can describe a modest system serving dense demand or a costly extension serving remote households. The system design matters as much as the division."
+  },
+  {
+   "h2": "How to interpret the metric in feasibility planning",
+   "answer": "Use capex per connection to screen investment intensity, not to rank mini-grids on its own. Compare projects only when they use the same connection definition, demand assumptions, customer count, and capital scope. Then review tariffs, affordability, operating costs, energy cost, and service quality together.",
+   "body_md": "Start with a clear denominator:\n\n1. Define whether a connection means a household, meter, occupied service point, or another customer unit.\n2. Use the expected connected-customer count at the study date.\n3. Confirm which capital items belong inside the project boundary.\n4. Record the demand and system design behind the result.\n5. Compare like-for-like projects before drawing a conclusion.\n\nThe <a href=\"/guides/mini-grid-feasibility-study/\">mini-grid feasibility study guide</a> explains how the connection count and system design should be tested together. A lower capital cost per household can still produce a weaker project if demand is high, the battery is undersized, the tariff is unaffordable, or operating costs are not covered.\n\nUse capex per connection alongside:\n\n- <a href=\"/glossary/lcoe/\">Levelised cost of energy</a>\n- <a href=\"/glossary/mini-grid/\">Mini-grid</a>\n- <a href=\"/glossary/grid-densification/\">Grid densification</a>\n\nFor a funded programme, also check affordability and subsidy requirements. Capital per connection does not show who pays, how revenue covers operation, or whether the operating plan remains viable."
+  },
+  {
+   "h2": "What changes capex per connection?",
+   "answer": "The main drivers are customer density, system scale, peak demand, storage duration, network length, terrain, logistics, connection design, and the study boundary. Spreading shared network costs across more customers can reduce capital cost per connection. Dispersed demand and longer networks can raise it. Grid proximity may change the preferred electrification option.",
+   "body_md": "The main factors are:\n\n- **Customer density:** More customers within the same network area can spread shared civil and network costs across more connections.\n- **Peak demand and energy use:** Larger loads can require more solar, battery, and inverter capacity.\n- **Battery autonomy:** More hours of storage increase battery-related capital cost.\n- **Network length:** Long low-voltage lines and service drops add poles, cable, labour, and connection costs.\n- **Terrain and access:** Difficult terrain can increase civil works, transport, and installation costs.\n- **Connection standard:** Metering, service equipment, and customer-side works may or may not be included.\n- **Grid alternative:** A village close to planned grid extension may support a different investment decision from an isolated mini-grid.\n- **Study boundary:** Inclusion of contingency, development costs, financing costs, taxes, or grants changes the result.\n\nDo not assume that one village with a lower capex per connection has a stronger investment case. A grid-connection option can have a different cost structure and delivery profile. Screen the least-cost electrification path for each settlement, then compare the preferred options on a consistent basis."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "How do you calculate capex per connection for a mini-grid?",
+   "a": "Divide total mini-grid CAPEX by the number of connections. In the worked example, 450,000 ÷ 300 households = 1,500 per connection. State whether a connection means a household, meter, or service point, and keep that definition consistent across projects."
+  },
+  {
+   "q": "Is a lower capex per connection always better?",
+   "a": "No. A lower figure may reflect a smaller or cheaper system, different customer density, or a narrower project scope. Compare the underlying demand, storage, network, customer count, and included capital costs. Use levelised cost of energy, affordability, and operating assumptions alongside capex per connection."
+  },
+  {
+   "q": "Should grants and subsidies be included in capex per connection?",
+   "a": "Show both gross capital cost and the treatment of grants, subsidies, or other capital contributions. Gross CAPEX per connection describes the installed asset before those contributions. A net figure can help compare the capital still required, but it should not replace the gross investment record."
+  },
+  {
+   "q": "What is the difference between capex per connection and LCOE?",
+   "a": "Capex per connection measures initial investment divided by customer count. Levelised cost of energy divides lifetime system costs by lifetime energy delivered. The first helps compare capital intensity. The second helps compare the cost of supplying energy. Neither metric covers every investment consideration."
+  },
+  {
+   "q": "When should a mini-grid team use capex per connection?",
+   "a": "Use it during screening to compare project scopes and plan capital needs. It is most useful when the connection definition, demand assumptions, capital boundary, and system design are comparable. A feasibility study should then test the complete technical, financial, affordability, and delivery case."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "How to interpret the metric in feasibility planning"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "How to interpret the metric in feasibility planning"
+  },
+  {
+   "anchor": "levelised cost of energy definition",
+   "url": "/glossary/lcoe/",
+   "where": "What is capex per connection for a mini-grid?"
+  },
+  {
+   "anchor": "mini-grid definition",
+   "url": "/glossary/mini-grid/",
+   "where": "How to interpret the metric in feasibility planning"
+  },
+  {
+   "anchor": "grid densification definition",
+   "url": "/glossary/grid-densification/",
+   "where": "How to interpret the metric in feasibility planning"
+  },
+  {
+   "anchor": "glossary index",
+   "url": "/glossary/",
+   "where": "What changes capex per connection?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Capex per connection is total mini-grid capital cost divided by the number of connected households or customers.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 village household counts and electrification data come from PLN's unelectrified-village register.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Lumen8 village CAPEX model includes solar, battery, inverter, site-integration, soft-cost, logistics, and contingency components.",
+   "source": "pack"
+  },
+  {
+   "claim": "Village income, poverty rate, and IDM status are modelled from province, topography, and priority tier rather than measured for each village.",
+   "source": "pack"
+  },
+  {
+   "claim": "Worked example 450,000 / 300 = 1,500 per connection, illustrative inputs in neutral currency units.",
+   "source": "computed in Python (lumen8-cleared/sources/l8-044.txt)"
+  }
+ ],
+ "id": "l8-044",
+ "url": "/glossary/capex-per-connection/",
+ "lang": "en",
+ "type": "glossary"
+}

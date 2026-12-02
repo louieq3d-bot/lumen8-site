@@ -1,0 +1,143 @@
+{
+ "title": "Results-Based Financing Definition | Energy Access | Lumen8",
+ "meta_description": "Results-based financing definition for energy access, with a worked example, verification questions, and where it fits in a programme funding stack.",
+ "h1": "Results-based financing definition for energy access",
+ "answer_first": "Results-based financing is a payment model that pays for verified outcomes rather than inputs or activities. In energy access, a buyer may pay only after confirming that households have a working service, new connections have been delivered, or another agreed result has been achieved. The provider carries delivery risk while waiting for verification and payment.",
+ "sections": [
+  {
+   "h2": "Results-based financing definition",
+   "answer": "Results-based financing pays a provider after an agreed outcome has been verified. The contract defines the result, baseline, verification method, payment amount, and payment process. In energy access, results may include households receiving a working electricity service or new connections delivered during a stated period. The provider bears the risk that costs are incurred before payment is released.",
+   "body_md": "Results-based financing (RBF) is a way of paying for outcomes rather than inputs. A conventional contract may pay for generators installed, meters fitted, or training delivered. Under RBF, payment depends on what changed, such as households receiving a working service or businesses using electricity.\n\nA workable RBF contract sets out:\n\n- **The result:** a measurable outcome, unit, number, and reporting period.\n- **The baseline:** the starting position used to measure the change.\n- **Verification:** who checks the result, the method, evidence, and timing.\n- **Payment:** the amount, conditions, payment window, and dispute process.\n\nThe exact definition can vary between programmes. Specific legal requirements, payment terms, and verification standards need programme-specific sources.\n\nFor related funding concepts, read [performance-based grant](/glossary/performance-based-grant/). For the programme-planning context, see the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/)."
+  },
+  {
+   "h2": "Worked example: paying for verified connections",
+   "answer": "An illustrative programme might ask a provider to deliver 500 verified household connections. A buyer contracts to pay after an agreed verifier confirms each eligible connection and the service operates under the contract’s test. The payment is expressed per verified connection. The example names no real programme, payment value, payment window or verification standard.",
+   "body_md": "### Illustrative example\n\nThis example shows the contract logic. It is not a Lumen8 result or a specific programme.\n\n| Contract item | Illustrative value | Purpose |\n|---|---:|---|\n| Verified connections | 500 | Defines the total result to be delivered. |\n| Payment unit | 1 unit per verified connection | Makes the payment formula explicit. |\n| Contract value | 500 units | Applies the payment unit to the agreed result. |\n| Evidence | Not specified | The contract must identify the documents or checks required. |\n| Verification | Not specified | An agreed verifier must apply the same test to each connection. |\n| Payment timing | Not specified | The contract should set the payment window and dispute process. |\n\nBefore using this structure, the parties must agree on:\n\n1. What qualifies as a connection.\n2. How service availability is tested.\n3. Which evidence the provider must submit.\n4. Who performs verification.\n5. What happens if a result is disputed.\n6. When payment becomes due after verification.\n\nThese contract fields are general RBF design elements. Programme-specific rules come from the programme's own documents: its verification standard, payment terms and dispute process.\n\nThe worked example gives a buyer and provider a clear unit for discussion. It does not prove a programme can finance delivery or that a provider can carry the payment delay."
+  },
+  {
+   "h2": "Where results-based financing fits in an energy access plan",
+   "answer": "RBF is one instrument in a funding stack, not a replacement for every other source. It works best when the result can be defined and verified consistently. Programmes may pair it with grants or other finance when delivery costs must be paid before results appear. The contract and funding structure should therefore be tested together before a programme is approved.",
+   "body_md": "RBF suits a result that can be counted consistently. A connection may qualify only if the household has a working service under an agreed test. A fuel result may depend on recorded sales. A diesel-displacement result depends on a stated baseline and credible measurement method.\n\nRBF becomes harder to apply when:\n\n- The result depends on behaviour that cannot be observed directly.\n- The baseline is weak or disputed.\n- The verification method is unclear.\n- The provider cannot finance delivery before payment arrives.\n- The buyer and provider disagree on what evidence is sufficient.\n\nThese are general planning considerations. Before relying on a named programme, fund, tariff or subsidy, read its current terms in the programme's own documents.\n\nIn Lumen8’s rural electrification planning workflow, funding is part of the programme design. The platform states that it matches programme instruments to each site and drafts applications from the run. It also includes tariff, affordability, system-sizing, cost, and risk work. A feasibility study can define the result, verify the design assumptions, and expose gaps before a payment contract is signed. Read the [rural electrification planning page](/rural-electrification.html) and the [feasibility studies page](/studies.html)."
+  },
+  {
+   "h2": "Questions to settle before using RBF",
+   "answer": "Before inviting bids or signing a contract, settle the payment unit, baseline, evidence, verifier, payment window, and dispute route. Also test whether providers can finance the work before payment. These questions convert a broad financing idea into terms that a buyer, provider, lender, or verifier can review consistently.",
+   "body_md": "Use a short decision checklist:\n\n- **Result:** What measurable outcome triggers payment?\n- **Baseline:** What is the starting point?\n- **Evidence:** What records, tests, or inspections support the claim?\n- **Verifier:** Who confirms the result, and is that party independent?\n- **Payment:** How is the amount calculated and when is it released?\n- **Disputes:** What review process applies if the parties disagree?\n- **Cash flow:** Can the provider fund delivery while verification is complete?\n\nThe [minimum subsidy tender glossary entry](/glossary/minimum-subsidy-tender/) explains the related tender concept. For the broader funding-stack method used in energy-access planning, see the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/)."
+  },
+  {
+   "h2": "How Lumen8 supports an RBF feasibility decision",
+   "answer": "Lumen8 does not provide RBF capital, act as a verifier, or set RBF payment terms. It provides feasibility studies and planning software for utility-scale solar and storage, mini-grids, and rural electrification programmes. The service can frame the settlement, system, cost, tariff, funding assumptions, risks, and evidence that an RBF buyer and provider need to review.",
+   "body_md": "Lumen8 offers three study tiers:\n\n- **Pre-feasibility screen:** one site or one district, typically 2 to 3 weeks.\n- **Feasibility study:** one site or a cluster intended for development, typically 4 to 8 weeks.\n- **Programme plan:** a country, province, or funding programme, typically 6 to 12 weeks.\n\nPrice: **Fixed price per study, set in the statement of work after a scoping call. Billed by milestone.**\n\nThe process is a scoping call, statement of work, study, and delivery and review. Each study names its data sources and assumptions. A programme plan can screen settlements, rank the least-cost electrification option for each, set a phased build order, and provide an investment plan, map files, and dashboard access.\n\nThese are feasibility and planning outputs. They do not amount to an RBF contract, an independent verification opinion, or a financing commitment. If you are ready to define the decision, [request a study](/studies.html#request)."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is results-based financing in one sentence?",
+   "a": "Results-based financing is a payment model in which a buyer pays a provider after an agreed result has been verified, rather than paying for equipment, construction, training, or other inputs as they are delivered."
+  },
+  {
+   "q": "How is results-based financing used in energy access?",
+   "a": "A programme can set payment against results such as eligible households receiving a working electricity service or new connections delivered during a defined period. The contract must specify the result, evidence, verifier, payment amount, payment timing, and dispute process."
+  },
+  {
+   "q": "What is the difference between results-based financing and a results-based grant?",
+   "a": "Results-based financing describes the broad payment approach. A performance-based grant applies that approach when the payment comes from grant funding rather than a buyer paying for a contracted service. The legal and financial terms of a specific grant or programme require its own source."
+  },
+  {
+   "q": "What makes a result suitable for results-based financing?",
+   "a": "A suitable result should have a clear unit, number, reporting period, evidence, and verification method. The provider should also be able to carry delivery risk while waiting for verification and payment. A disputed baseline or subjective result can make verification difficult."
+  },
+  {
+   "q": "What should a buyer check before signing an RBF contract?",
+   "a": "The buyer should define the result, baseline, evidence, verifier, payment formula, payment window, and dispute route. The parties should also test whether providers can finance the work before payment and whether the result can be verified consistently across sites."
+  },
+  {
+   "q": "Does Lumen8 provide results-based financing?",
+   "a": "No. Lumen8 provides feasibility studies and planning software. Its rural electrification workflow matches programme instruments to sites, tests affordability and costs, and prepares planning evidence. It does not provide RBF capital, act as a verifier, or set a programme’s payment terms."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "performance-based grant",
+   "url": "/glossary/performance-based-grant/",
+   "where": "Results-based financing definition"
+  },
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "Results-based financing definition"
+  },
+  {
+   "anchor": "rural electrification planning page",
+   "url": "/rural-electrification.html",
+   "where": "Where results-based financing fits in an energy access plan"
+  },
+  {
+   "anchor": "feasibility studies page",
+   "url": "/studies.html",
+   "where": "Where results-based financing fits in an energy access plan"
+  },
+  {
+   "anchor": "minimum subsidy tender",
+   "url": "/glossary/minimum-subsidy-tender/",
+   "where": "Questions to settle before using RBF"
+  },
+  {
+   "anchor": "request a study",
+   "url": "/studies.html#request",
+   "where": "How Lumen8 supports an RBF feasibility decision"
+  },
+  {
+   "anchor": "glossary",
+   "url": "/glossary/",
+   "where": "Results-based financing definition"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The Lumen8 rural electrification workflow matches programme instruments to each site and drafts applications from the run.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 offers a pre-feasibility screen for one site or district with a typical time of 2 to 3 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 offers a feasibility study for one site or a cluster intended to build with a typical time of 4 to 8 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 offers a programme plan for a country, province or funding programme with a typical time of 6 to 12 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study prices are fixed per study, set in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every study names its data sources and assumptions and is governed by the terms of service and statement of work.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study customers can use the deliverables for any organisational purpose and share them with lenders, partners, contractors and authorities once paid.",
+   "source": "pack"
+  },
+  {
+   "claim": "Results-based financing pays for verified outcomes rather than inputs; the contract defines result, baseline, verification, payment and disputes.",
+   "source": "definition (general usage); no figure"
+  },
+  {
+   "claim": "Worked example: 500 verified connections x 1 unit = 500 units (illustrative arithmetic).",
+   "source": "illustrative; arithmetic checked in Python"
+  }
+ ],
+ "id": "l8-048",
+ "url": "/glossary/results-based-financing/",
+ "lang": "en",
+ "type": "glossary"
+}

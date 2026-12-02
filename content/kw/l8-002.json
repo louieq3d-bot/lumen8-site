@@ -1,0 +1,121 @@
+{
+ "title": "Mini Grid Feasibility Study Terms of Reference | Lumen8",
+ "meta_description": "Get a free annotated mini-grid feasibility ToR template, editable Word file request and clear guidance for defining deliverables, data and scope.",
+ "h1": "Mini Grid Feasibility Study Terms of Reference",
+ "answer_first": "A mini grid feasibility study terms of reference defines the decision, study area, analysis, inputs, deliverables, timetable and acceptance criteria. This free guide gives consultants and procurement teams an annotated template based on public ToR practice, not a copied live tender, plus access to an editable Word file.",
+ "sections": [
+  {
+   "h2": "What a mini-grid feasibility study ToR should define",
+   "answer": "A strong ToR tells bidders what decision the study must support, where it applies, which options must be tested, what evidence is required and how the result will be accepted. It should also state client inputs, assumptions, confidentiality, data ownership, review arrangements and a milestone-based timetable. Clear scope limits prevent a feasibility study from being mistaken for detailed design.",
+   "body_md": "Start with the decision behind the assignment. State whether the study must support site selection, an investment decision, a funding application, a procurement decision or the next stage of design.\n\nThen define the boundary of the work:\n\n- Study area, settlement or programme scope\n- Electricity demand and customer assumptions\n- Grid, mini-grid and standalone options\n- Required technical, financial, environmental and social analysis\n- Intended audience and decision timetable\n- Acceptance criteria for each deliverable\n\nA ToR should separate feasibility work from detailed engineering. That boundary protects the timetable and gives reviewers a clear basis for acceptance."
+  },
+  {
+   "h2": "Annotated ToR template for a mini-grid feasibility study",
+   "answer": "The template covers the core study scope: objectives, background, tasks, inputs, deliverables, schedule, review, ownership and acceptance. Each note explains what a reviewer should make explicit. Delete the instructions before issuing the ToR and adapt every section to the client, site and decision. It is a drafting aid, not a substitute for project-specific requirements.",
+   "body_md": "### 1. Background and rationale\n\n**Template:** Summarise the settlement, electricity access gap, proposed study boundary, development programme and the decision that the study must inform.\n\n**Note:** State the decision, not only the background. Identify who will use the result and what action should follow.\n\n### 2. Objectives\n\n**Template:** Assess the technical, financial, environmental and social viability of a mini-grid option at the stated locations and recommend the preferred concept or next step.\n\n**Note:** Add measurable objectives where possible, such as selecting a preferred configuration or identifying the critical conditions for investment. Do not promise a final investment decision unless the scope and evidence support one.\n\n### 3. Scope and study area\n\n**Template:** List the site boundary, coordinate reference system, customer groups, proposed loads, planned capacity and relevant project boundaries.\n\n**Note:** Attach a map and boundary file. Explain how nearby settlements or grid assets are treated.\n\n### 4. Tasks and methodology\n\n**Template:** Cover resource assessment, demand analysis, technology screening, mini-grid concept, energy balance, grid or standalone comparison, cost estimate, financial analysis, risks, environmental and social screening, implementation plan and recommendations.\n\n**Note:** Identify required methods and outputs without prescribing unnecessary detail. Require named data sources, assumptions, exclusions and treatment of uncertainty.\n\n### 5. Data and information supplied by the client\n\n**Template:** List available boundary files, demand surveys, load records, tariffs, generation or fuel data, grid information, permits, community inputs, financing assumptions and designated client contacts.\n\n**Note:** Mark every item as available, estimated, modelled or to be collected. This prevents gaps from being mistaken for confirmed project data.\n\n### 6. Deliverables\n\n**Template:** Require a report, data files, model outputs, drawings, assumptions register, risk register, source list and review presentation.\n\n**Note:** Define formats, file types, language, units, coordinate system, level of detail and naming rules. State whether editable source files are required.\n\n### 7. Programme and milestones\n\n**Template:** Set dates for kick-off, data validation, interim review, draft submission, client comments, final delivery and final review.\n\n**Note:** Tie dates to receipt of inputs and decision events. Lumen8 feasibility studies use a scoping call, statement of work, study, then delivery and review.\n\n### 8. Review and acceptance\n\n**Template:** Define the number of review rounds, comment periods, responsible reviewers and the process for resolving comments.\n\n**Note:** Give acceptance criteria for each deliverable. A submission is not accepted merely because it was delivered.\n\n### 9. Ownership, confidentiality and use\n\n**Template:** State who owns reports, source data and derived files, permitted reuse, confidentiality duties and any restrictions on publication.\n\n**Note:** Cover consultant background intellectual property separately from client-owned project outputs.\n\n### 10. Fees and payment\n\n**Template:** State the pricing basis, included services, expenses, payment milestones and the treatment of change requests.\n\n**Note:** Do not invent a budget band. Ask for a fixed fee and milestone schedule after scoping. Lumen8 sets the fixed price in the statement of work after a scoping call and bills by milestone.\n\n### 11. Consultant qualifications and team\n\n**Template:** State the required experience, technical disciplines, independence, quality controls and named roles.\n\n**Note:** Keep qualifications relevant to the work. Avoid broad criteria that do not improve the study.\n\n### 12. Assumptions, exclusions and liability\n\n**Template:** Define the study baseline, excluded work, reliance on third-party data, correction periods and limits of use.\n\n**Note:** Make clear that feasibility estimates are not a detailed engineering design or an independent engineer's report. Lumen8 names its data sources and assumptions so each result can be checked."
+  },
+  {
+   "h2": "Deliverables to require in the mini-grid ToR",
+   "answer": "Require outputs that let reviewers trace the result, not just a polished report. A complete feasibility ToR normally asks for a decision summary, resource and demand basis, energy model, system concept, cost build-up, financing assumptions, risk register, source register and editable data files. Drawings should match the stated design stage and should not imply construction readiness.",
+   "body_md": "A useful deliverable schedule specifies both content and format. Consider requiring:\n\n- Executive decision brief\n- Study area and constraint screen\n- Demand and load assumptions\n- Resource assessment and source list\n- Alternative screening\n- Mini-grid configuration and sizing\n- Hourly energy model with losses\n- CAPEX and OPEX build-up\n- Tariff, affordability and funding assumptions\n- Financial model with sensitivities\n- Grid-connection or standalone comparison\n- Environmental, hazard and social screening\n- Risk register and next-step action plan\n- Report, editable data files and review presentation\n\nState the required level of engineering. A feasibility concept may include an indicative layout, electrical concept and equipment schedule. Do not describe those outputs as construction-issued drawings or detailed engineering unless that work is included in the scope and acceptance criteria."
+  },
+  {
+   "h2": "Data the consultant needs from the client",
+   "answer": "A consultant needs enough data to define demand, supply and commercial assumptions before work starts. Supply the site boundary, load information, grid context, tariffs, financing constraints, existing assets, permits and stakeholder context. Where figures are absent, label them clearly or state that the consultant must gather and validate them within scope.",
+   "body_md": "Request inputs through a structured data schedule. For each item, record the owner, format, date, quality status and intended use.\n\n### Spatial and asset data\n\n- Site boundary in KMZ, shapefile or coordinates\n- Existing roads, buildings, watercourses and protected areas\n- Nearby grid lines, substations and known connection constraints\n- Existing generation, storage and distribution assets\n\n### Demand and operations data\n\n- Existing and planned customer connections\n- Load profiles, appliance assumptions and connection targets\n- Critical loads, service levels and planned operating rules\n- Fuel use and current electricity costs where available\n\n### Commercial and policy inputs\n\n- Tariffs or required tariff scenarios\n- Subsidy, grant and financing assumptions\n- Currency, assessment period and discount-rate instructions\n- Applicable regulatory, permitting and procurement constraints\n\nLumen8 can fill missing contextual inputs from satellite, weather, grid and census sources and state where each input came from. The client remains responsible for authoritative demand, tariff and financing requirements."
+  },
+  {
+   "h2": "How to set the budget without inventing a price",
+   "answer": "Do not publish a generic budget band unless a current, relevant source supports it. A defensible procurement note instead defines the pricing method, included work, payment milestones, travel rules and change-request process. Lumen8 quotes a fixed price per study after a scoping call because one site and one national programme require different effort.",
+   "body_md": "The scope drives the budget. Key drivers include:\n\n- Number of sites or settlements\n- Resolution and depth of demand analysis\n- Number of alternatives and design iterations\n- Data collection and field validation\n- Financial, funding and social analysis\n- Number of review rounds\n- Required drawings, model files and reporting formats\n\nFor a Lumen8 engagement, the commercial terms are: **Fixed price per study, set in the statement of work after a scoping call. Billed by milestone.** The process is a scoping call, statement of work, study, then delivery and review.\n\nThis approach avoids anchoring bidders to a figure that does not reflect the required work."
+  },
+  {
+   "h2": "Review questions for a complete mini-grid ToR",
+   "answer": "A reviewer should be able to identify the decision, study boundary, required alternatives, client inputs, acceptance criteria and delivery date without follow-up questions. If two consultants could interpret a clause differently, revise it. Clear review questions protect the client and bidders from scope disputes later.",
+   "body_md": "Use these checks before issuing the ToR:\n\n1. Does the opening clause name the decision and users of the study?\n2. Are the location and boundaries unambiguous?\n3. Are demand, tariff and financing inputs required or left to the consultant?\n4. Does the scope distinguish screening, feasibility and detailed design?\n5. Are alternatives and comparison criteria stated?\n6. Are deliverables specific enough to accept?\n7. Does every deliverable have a recipient, format and deadline?\n8. Are assumptions, exclusions and uncertainty treatment explicit?\n9. Are review rights and acceptance criteria clear?\n10. Are ownership, confidentiality and publication terms included?\n11. Does the fee section explain pricing and milestone payments?\n12. Can a bidder identify what is outside scope?\n\nBefore issuing the ToR, compare its structure and terminology with the current procurement guidance of your funder, for example the World Bank, ESMAP or GET.invest. Do not reproduce a live tender."
+  },
+  {
+   "h2": "Request the annotated template and scoping call",
+   "answer": "Use the annotated template to prepare a draft, then request the editable Word file and a scoping call. The scoping call identifies the site or programme, the decision, available inputs and required deliverables. From that scope, Lumen8 sets a fixed price and milestone schedule in the statement of work before the study begins.",
+   "body_md": "For a site or cluster, describe the location, decision and available inputs. For a country, province or funding programme, explain the coverage area, settlement count and the selection question that needs an answer.\n\nRead the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/) for the wider planning process. Review [Lumen8's feasibility studies](/studies.html) for study tiers and delivery times. Use the [mini-grid sizing guide](/guides/mini-grid-sizing/) to define the technical questions that the ToR must answer.\n\nThe only form on this page is a request for the annotated version and a scoping call. It is not a study request form."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What should a mini-grid feasibility study ToR include?",
+   "a": "It should define the study area, client decision, objectives, tasks, inputs, alternatives, deliverables, timetable, review process, acceptance criteria, ownership, confidentiality and fee basis. It should distinguish feasibility work from detailed design and state which assumptions, exclusions and data sources apply."
+  },
+  {
+   "q": "Is there a free mini-grid feasibility ToR template?",
+   "a": "Yes. This page provides a free annotated template with clause-by-clause drafting notes. Request the editable Word version and a scoping call. The template is based on public ToR practice and is not copied from a live tender."
+  },
+  {
+   "q": "How long should a mini-grid feasibility study take?",
+   "a": "Lumen8's Pre-feasibility screen for one site or district takes 2 to 3 weeks. A Feasibility study takes 4 to 8 weeks. A Programme plan for a country, province or funding programme takes 6 to 12 weeks. Exact dates are fixed in the statement of work."
+  },
+  {
+   "q": "How much does a mini-grid feasibility study cost?",
+   "a": "Lumen8 does not publish a generic price. The fixed price is set in the statement of work after a scoping call and billed by milestone. The number of sites, modelling depth, analyses, deliverables and review requirements determine the quotation."
+  },
+  {
+   "q": "What data should the client provide to the consultant?",
+   "a": "Provide the site boundary, demand and load information, customer assumptions, grid context, existing assets, tariffs, financing requirements, applicable constraints and designated contacts. Mark each input as available, estimated or modelled so the consultant can identify and close gaps."
+  },
+  {
+   "q": "Should a feasibility ToR require construction drawings?",
+   "a": "Specify the intended design stage. Feasibility studies may require an indicative layout, electrical concept and equipment schedule. Do not describe those outputs as construction-issued drawings or detailed engineering unless that work is included in the scope and acceptance criteria."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "Request the annotated template and scoping call"
+  },
+  {
+   "anchor": "Lumen8's feasibility studies",
+   "url": "/studies.html",
+   "where": "Request the annotated template and scoping call"
+  },
+  {
+   "anchor": "mini-grid sizing guide",
+   "url": "/guides/mini-grid-sizing/",
+   "where": "Request the annotated template and scoping call"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 offers fixed-price feasibility studies set after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Lumen8 study process is a scoping call, statement of work, study, then delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Pre-feasibility screen covers one site or district and takes 2 to 3 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Feasibility study takes 4 to 8 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Programme plan takes 6 to 12 weeks and can cover a country, province or funding programme.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 fills missing contextual inputs from satellite, weather, grid and census data and states where each input came from.",
+   "source": "pack"
+  }
+ ],
+ "id": "l8-002",
+ "url": "/guides/mini-grid-feasibility-study/terms-of-reference/",
+ "lang": "en",
+ "type": "guide"
+}

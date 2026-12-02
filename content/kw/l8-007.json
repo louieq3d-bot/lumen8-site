@@ -1,0 +1,189 @@
+{
+ "title": "Mini-Grid Tariff Setting Guide | Lumen8",
+ "meta_description": "Set a mini-grid tariff with cost recovery, affordability, ARPU and subsidy analysis, using a practical planning workflow and sourced inputs.",
+ "h1": "Mini-grid tariff setting: cost recovery and affordability",
+ "answer_first": "Mini-grid tariff setting balances revenue needed to operate the service with what households can afford to pay. Cost-reflective tariffs reflect modelled service costs, while affordability tariffs may include subsidies. ARPU and subsidy design connect both goals, but the final tariff still depends on local regulation, demand, connection policy and project finance.",
+ "sections": [
+  {
+   "h2": "What is the best tariff-setting method for a mini-grid?",
+   "answer": "The best method depends on the service level, capital structure, household demand and local subsidy rules. Start with an operating-cost and depreciation-recovery target, then test whether households can pay it. Add connection charges, tariff classes or subsidies only after checking affordability and local regulation. Keep the result at planning grade until field demand and policy decisions are confirmed.",
+   "body_md": "A practical mini-grid tariff has four parts:\n\n1. **Service definition.** State what the tariff buys: connection status, energy volume, peak limits, operating hours, appliance limits and service quality.\n2. **Cost basis.** Separate fixed system costs, variable operating costs, replacement reserves and financing costs. Avoid using one blended tariff when household consumption varies sharply.\n3. **Household capacity.** Test the tariff against low, typical and high-use households. A monthly charge can support fixed-cost recovery, while a usage charge can discourage avoidable consumption.\n4. **External support.** Model grants, tax support or connection subsidies explicitly. Do not use them to conceal an operating deficit that must still be funded.\n\nThe resulting tariff should remain a planning estimate. It is not an engineering design, financing-close opinion or regulator decision. See the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/) for the wider planning process.",
+   "internal_links": [
+    {
+     "anchor": "mini-grid feasibility study guide",
+     "url": "/guides/mini-grid-feasibility-study/",
+     "where": "What is the best tariff-setting method for a mini-grid?"
+    }
+   ]
+  },
+  {
+   "h2": "How do you balance a cost-reflective tariff with affordability?",
+   "answer": "A cost-reflective tariff covers the modelled cost of service over its stated scope. An affordable tariff may be lower than that cost when a subsidy, grant or cross-subsidy closes the gap. Compare both before launch, show the funding source, and track whether household bills remain within an accepted affordability threshold. A tariff can therefore be affordable only because public support or another revenue source pays for it.",
+   "body_md": "Use two columns in the tariff model:\n\n| Test | Cost-reflective view | Affordability view |\n|---|---|---|\n| Purpose | Recover the modelled cost of service | Keep service accessible to target households |\n| Revenue check | Revenue covers costs under the agreed tariff structure | Bills fit the agreed affordability test |\n| Funding gap | Identifies any subsidy or financing requirement | Shows which households or consumers need support |\n| Decision | Compare with finance and operating assumptions | Compare across low, typical and high-use households |\n\nDo not describe an affordability tariff as cost-reflective if it leaves an unresolved gap. State the size and duration of the support, or state plainly that the gap is unresolved.\n\nLumen8 mini-grid studies include tariff ranges, a financial model and a funding stack. They are planning and feasibility estimates that name their sources and assumptions; lenders may still appoint their own independent engineer.",
+   "internal_links": [
+    {
+     "anchor": "Lumen8 mini-grid studies",
+     "url": "/studies.html",
+     "where": "How do you balance a cost-reflective tariff with affordability?"
+    }
+   ]
+  },
+  {
+   "h2": "How should ARPU be used when setting a mini-grid tariff?",
+   "answer": "ARPU is the average revenue per user or customer over a stated period. For tariff design, use it to compare tariff structures and identify whether expected revenue covers the service objective. ARPU is not a substitute for household affordability: an average can hide poor outcomes for low-use or low-income households. Review the distribution of bills alongside the average.",
+   "body_md": "For a residential mini-grid, calculate:\n\n- **Connected users:** households or other paying customers included in the period.\n- **Billed revenue:** tariff payments collected during the period, less an agreed allowance for non-payment or discounts.\n- **ARPU:** billed revenue divided by connected users for the same period.\n\nUse ARPU to test several tariff options. A higher connection fee may lift early cash flow but reduce take-up. A lower monthly charge may improve inclusion but leave fixed costs uncovered. A usage charge may improve revenue from heavy users but penalise productive-use customers if the rates do not reflect the service value.\n\nReport the period and currency with every ARPU figure. Avoid a standalone ARPU forecast without connection, consumption and collection assumptions. The [ARPU for mini-grids glossary entry](/glossary/arpu-mini-grid/) explains the term and its use in project finance.",
+   "internal_links": [
+    {
+     "anchor": "ARPU for mini-grids glossary entry",
+     "url": "/glossary/arpu-mini-grid/",
+     "where": "How should ARPU be used when setting a mini-grid tariff?"
+    }
+   ]
+  },
+  {
+   "h2": "How do subsidies interact with mini-grid tariffs?",
+   "answer": "Subsidies change who pays for the mini-grid service. A capital grant can reduce the amount recovered through tariffs, while an operating subsidy can support an affordability tariff over time. A connection subsidy can reduce the upfront barrier for households. Each subsidy must be linked to a clear tariff objective, eligible cost and duration, because the tariff model may otherwise imply a funding source that is not secured.",
+   "body_md": "Model subsidies in separate layers:\n\n| Subsidy type | Tariff effect | Key question |\n|---|---|---|\n| Capital grant | Reduces the capital amount that tariffs may need to recover | Which eligible costs does it cover? |\n| Operating support | Supports an operating-cost or affordability tariff | How long is support committed? |\n| Connection support | Lowers the household entry cost | Does it also cover metering or service obligations? |\n| Output or service subsidy | Adds revenue per verified unit or milestone | How is eligibility measured and verified? |\n\nCheck the resulting tariff against affordability, ARPU, cash flow and the funding plan. The [mini-grid financing guide](/guides/mini-grid-financing/) covers how the tariff result fits into the wider finance structure.",
+   "internal_links": [
+    {
+     "anchor": "mini-grid financing guide",
+     "url": "/guides/mini-grid-financing/",
+     "where": "How do subsidies interact with mini-grid tariffs?"
+    }
+   ]
+  },
+  {
+   "h2": "What mini-grid tariff approaches do regulators use?",
+   "answer": "Regulators commonly combine cost-recovery rules, household affordability tests, connection policies and subsidy mechanisms. Country examples must be checked against current primary rules because tariff schedules and eligibility criteria change. A country example should show the mechanism and its date, not imply that the same rate applies to every mini-grid or that Lumen8 has verified compliance.",
+   "body_md": "Regulatory approaches can be grouped as follows:\n\n- **Cost-reflective regulation:** tariffs are intended to recover efficient service costs under approved investment and operating assumptions.\n- **Affordability regulation:** tariffs or connection charges are capped or reviewed against household affordability criteria.\n- **Blended recovery:** a base tariff recovers part of the cost, while subsidies, cross-subsidies or separate charges close the remaining gap.\n- **Technology- or concession-specific approval:** the regulator approves a tariff for a defined project, site or period rather than setting one universal schedule.\n\nCountry examples require primary sources and dates. The relevant publishing bodies are national energy regulators, electricity distribution utilities, and energy or finance ministries. For Indonesia, check current PLN tariffs, applicable government regulations and the ministry or regulator responsible for rural electrification. For other countries, identify the named regulator and retrieve the current mini-grid or rural-electricity tariff rule. Treat every country-specific rate, threshold and legal interpretation as unverified until it is checked against the current primary rule, its publisher and its date.\n\nLumen8 can screen least-cost options and prepare tariff and funding assumptions for review. It does not grant regulatory approval or determine the applicable legal framework.",
+   "internal_links": [
+    {
+     "anchor": "rural electrification planning",
+     "url": "/rural-electrification.html",
+     "where": "What mini-grid tariff approaches do regulators use?"
+    }
+   ]
+  },
+  {
+   "h2": "What data do you need before setting a mini-grid tariff?",
+   "answer": "You need a demand profile, connection assumptions, operating cost structure, capital and replacement plan, finance assumptions, tariff policy and household affordability evidence. Data gaps should remain explicit because small shifts in usage or collection can change the tariff result. For planning, use documented sources and mark modelled household characteristics as modelled rather than measured.",
+   "body_md": "The minimum study pack should include:\n\n- Boundary or area of interest, plus available demand and grid information.\n- Hourly or otherwise time-resolved load assumptions for the proposed system.\n- System costs, operating costs, replacement reserves and financing assumptions.\n- Household tariffs, connection charges, discount groups and subsidy rules.\n- Connection rate, active-user assumptions, collection rate and ARPU period.\n- Affordability thresholds and any regulator or ministry guidance.\n\nState the source and date for every external figure. If a country benchmark or threshold is unavailable, record it as an open item. Do not replace a missing tariff input with a guessed number.\n\nThe Lumen8 feasibility process starts with a scoping call, then a statement of work, study, delivery and review. It is designed to make assumptions and data sources reviewable before financing decisions.",
+   "internal_links": [
+    {
+     "anchor": "Lumen8 feasibility-study process",
+     "url": "/studies.html",
+     "where": "What data do you need before setting a mini-grid tariff?"
+    }
+   ]
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "Should a mini-grid tariff always be cost-reflective?",
+   "a": "No. A cost-reflective tariff covers the modelled cost of service, but it may not be affordable for target households. A lower tariff can be used when a subsidy, grant or another revenue source closes the gap. State the funding source, duration and unresolved balance rather than presenting the lower tariff as cost-reflective."
+  },
+  {
+   "q": "How do you calculate ARPU for a mini-grid?",
+   "a": "Divide billed revenue for a stated period by the number of connected users for the same period. Show the currency and period. Review ARPU with the household bill distribution, connection rate and collection rate because an average can hide poor affordability or weak service uptake."
+  },
+  {
+   "q": "Can a connection subsidy change the monthly tariff?",
+   "a": "It can reduce the capital or entry cost that the operating tariff may otherwise need to recover. The final relationship depends on the subsidy terms and the approved service model. Model the connection subsidy separately and confirm whether it covers only the customer charge or also eligible system costs."
+  },
+  {
+   "q": "What is the difference between a usage charge and a flat monthly charge?",
+   "a": "A usage charge rises with consumption and can reduce demand, but it may be difficult for customers with irregular income or productive-use loads. A flat monthly charge is easier to understand but may not track cost or usage. Compare both against cost recovery, affordability, metering and collection requirements."
+  },
+  {
+   "q": "Who should approve a mini-grid tariff?",
+   "a": "The responsible authority depends on the country, location and project structure. It may be a national or state energy regulator, electricity utility, municipality, ministry or concession authority. Confirm the current jurisdiction and approval process using primary government or regulator sources before relying on a proposed tariff."
+  },
+  {
+   "q": "How accurate is a mini-grid tariff estimate?",
+   "a": "It is a planning estimate until field demand, costs, financing terms, customer behaviour and the regulatory route are confirmed. Use scenarios and ranges, name sources and assumptions, and mark missing benchmarks for verification. A Lumen8 feasibility study is not an independent engineer’s report."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "What is the best tariff-setting method for a mini-grid?"
+  },
+  {
+   "anchor": "Lumen8 mini-grid studies",
+   "url": "/studies.html",
+   "where": "How do you balance a cost-reflective tariff with affordability?"
+  },
+  {
+   "anchor": "ARPU for mini-grids glossary entry",
+   "url": "/glossary/arpu-mini-grid/",
+   "where": "How should ARPU be used when setting a mini-grid tariff?"
+  },
+  {
+   "anchor": "mini-grid financing guide",
+   "url": "/guides/mini-grid-financing/",
+   "where": "How do subsidies interact with mini-grid tariffs?"
+  },
+  {
+   "anchor": "rural electrification planning",
+   "url": "/rural-electrification.html",
+   "where": "What mini-grid tariff approaches do regulators use?"
+  },
+  {
+   "anchor": "Lumen8 feasibility-study process",
+   "url": "/studies.html",
+   "where": "What data do you need before setting a mini-grid tariff?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 offers fixed-price feasibility studies for mini-grids and rural electrification programmes.",
+   "source": "pack"
+  },
+  {
+   "claim": "A scoping call lasts 30 minutes, followed by a statement of work, study, delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study price is a fixed price per study, set in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "A feasibility study includes an 8,760-hour energy model, CAPEX and OPEX, LCOE, a financial model with funding stack, a risk register, a report and data files.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 results are planning and feasibility estimates that name their data sources and assumptions and are not a detailed engineering design or an independent engineer’s report.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study customers receive platform access for the study area, and the agent API is available for teams that want to run the engine from their own tools.",
+   "source": "pack"
+  },
+  {
+   "claim": "The village energy map contains 8,493 villages drawn from PLN's unelectrified-village register.",
+   "source": "pack"
+  },
+  {
+   "claim": "Village household counts and electrification come from PLN's list, while income, poverty rate and IDM status are modelled from province, topography and tier.",
+   "source": "pack"
+  },
+  {
+   "claim": "Village-level PLN Lisdes targets, planned year, years until PLN arrival and FAST_TRACK are modelled by a seeded rule and labelled as modelled.",
+   "source": "pack"
+  },
+  {
+   "claim": "The platform does not contain the PLN Roadmap Lisdes.",
+   "source": "pack"
+  }
+ ],
+ "id": "l8-007",
+ "url": "/guides/mini-grid-tariffs/",
+ "lang": "en",
+ "type": "guide"
+}

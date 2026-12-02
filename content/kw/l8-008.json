@@ -1,0 +1,135 @@
+{
+ "title": "Productive Use of Energy Mini-Grid Guide | Lumen8",
+ "meta_description": "Plan a productive-use-of-energy mini-grid by identifying anchor loads, modelling demand and testing affordability against the local business case.",
+ "h1": "How to model productive use of energy in a mini-grid",
+ "answer_first": "Productive use of energy (PUE) means electricity that supports production, income or essential services, such as milling, refrigeration, irrigation or welding. In a mini-grid, these loads can shape demand, system size and revenue. Identify anchor loads early, model their operating hours, test affordability and keep every input traceable to its source.",
+ "sections": [
+  {
+   "h2": "What is productive use of energy in a mini-grid?",
+   "answer": "Productive use of energy is electricity consumed by equipment that supports production, income generation or essential services. Mini-grid examples include grain milling, ice production, refrigeration, irrigation pumps, welding, workshops, clinics and telecom towers. These loads may operate during defined business hours and can materially influence demand, system size, network requirements and project revenue.",
+   "body_md": "Productive use of energy (PUE) is the portion of electricity demand that supports production, income generation or essential service delivery. Unlike household lighting and phone charging, PUE loads often have higher power demand, defined operating periods and a direct link to a customer's revenue.\n\nA PUE anchor load is a business or service that can materially shape the mini-grid. Examples include:\n\n- grain mills and food-processing equipment;\n- refrigeration and ice-making plants;\n- irrigation pumps and water services;\n- welding, carpentry and repair workshops;\n- cold rooms and small cold chains;\n- schools, clinics and health posts;\n- digital connectivity and communications services.\n\nStart with the operating reality, not the equipment catalogue. Ask when each load runs, how many days it operates, whether it can shift hours, what happens during outages and who pays for the electricity. These facts determine demand, cash flow and system size.\n\nFor a formal definition, see the Lumen8 [productive use of energy glossary](/glossary/productive-use-of-energy/). For the wider decision process, use the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/)."
+  },
+  {
+   "h2": "Which loads should a developer treat as anchor loads?",
+   "answer": "Treat a load as an anchor only when it has enough operating certainty to justify dedicated capacity and can affect the mini-grid's business case. A workshop, mill or water service may qualify if demand, operating hours and payment arrangements are documented. A proposed factory should remain a sensitivity case until its equipment list, operating schedule and commercial commitment are confirmed.",
+   "body_md": "An anchor load needs more than a high electricity bill. It should meet three tests:\n\n1. **Demand certainty:** the equipment and operating schedule are documented.\n2. **Commercial relevance:** electricity is material to the activity's income or service delivery.\n3. **System effect:** the load changes required capacity, operating hours, network design or revenue.\n\nA useful screening table is:\n\n| Candidate load | Questions to confirm | Effect on the mini-grid |\n|---|---|---|\n| Milling or processing | Motor ratings, operating hours, throughput | Concentrated daytime demand and possible starting loads |\n| Refrigeration or ice-making | Connected load, duty cycle, temperature needs | Continuous load and backup needs |\n| Irrigation | Pump rating, run time, irrigation season | Seasonal peaks and daytime operating pattern |\n| Workshop | Machine list, simultaneous use, shift pattern | High starting demand and daytime revenue |\n| Clinic, school or water service | Critical load, opening hours, service obligations | Reliability requirement and public-service value |\n| Telecom tower | Load curve, backup equipment, tenancy | Predictable baseline demand and resilience requirement |\n\nDo not combine incompatible demand into one average. A village household profile and a mill duty cycle produce different load shapes. Model them separately, then combine them on an hourly or sub-hourly basis where the available data supports it.\n\nThe [telecom tower planning guide](/guides/telecom-tower-solar-hybrid/) can help with a predictable baseline load. The [mini-grid demand assessment guide](/guides/mini-grid-demand-assessment/) covers demand collection."
+  },
+  {
+   "h2": "How does productive use of energy change mini-grid economics?",
+   "answer": "PUE can improve mini-grid economics by adding revenue-bearing demand and supporting a clearer customer value proposition. It can also raise cost because commercial loads may need larger generators, stronger networks, redundancy or service commitments. The net effect depends on connection demand, utilisation, tariff affordability, equipment costs and whether revenue is collected reliably.",
+   "body_md": "PUE affects both sides of the mini-grid business case.\n\n### Revenue and demand\n\nA productive customer can provide a larger and more predictable share of consumption than household demand alone. That may improve the ratio of revenue to system cost. It can also support productive activity in the village, but any income effect requires a project-specific analysis.\n\n### Cost and technical requirements\n\nPUE may increase:\n\n- installed generation and storage capacity;\n- distribution network and service-connection costs;\n- starting-current and voltage-drop requirements;\n- operating-hours coverage;\n- backup or redundancy requirements for critical loads;\n- metering, billing and customer-support costs.\n\nThese effects can offset added revenue. A larger generator operating only briefly may cost more than its revenue justifies. A well-used daytime load may improve utilisation and strengthen the business case.\n\n### Sensitivity cases\n\nTest at least these cases:\n\n| Case | Demand assumption | Purpose |\n|---|---|---|\n| Household only | Excludes uncommitted PUE | Establishes the base mini-grid economics |\n| Committed PUE | Includes signed or otherwise documented anchor loads | Tests the likely operating case |\n| Upside PUE | Adds plausible expansion and higher utilisation | Tests capacity and revenue headroom |\n| Delayed PUE | Assumes the anchor load starts later | Tests reliance on household revenue |\n\nModel tariff affordability separately from project finance. A business may benefit from the project even if the tariff is above its current spending, but that does not mean the tariff is affordable. Compare the cost of reliable electricity with the activity's alternative energy cost and cash flow. If the business depends on continuous power, include the cost of interruption.\n\nLumen8 study deliverables are planning and feasibility estimates. They are not detailed engineering design or an independent engineer's final report. See the [Lumen8 mini-grid offer](/mini-grids.html)."
+  },
+  {
+   "h2": "How should a developer model PUE demand in a mini-grid?",
+   "answer": "Model PUE as an hourly or sub-hourly load schedule linked to equipment power, operating hours and utilisation. Document the source and year for every input, separate connected load from expected demand, and test shifts, outages and equipment uncertainty. The result should feed generation, storage, network, tariff and financial models rather than remain a separate note.",
+   "body_md": "Use a structured load model rather than adding one annual kWh total.\n\n### 1. Build the equipment inventory\n\nFor each anchor customer, record:\n\n- equipment type and rated power;\n- number of units;\n- operating days and hours;\n- start time and shutdown time;\n- duty cycle or expected utilisation;\n- seasonal variation;\n- power factor or motor-starting requirement;\n- critical versus interruptible load;\n- source, owner and date for each value.\n\nDo not label a motor's nameplate rating as average hourly demand. Apply its duty cycle and utilisation. If one of those values is unavailable, mark it as an assumption and test a range.\n\n### 2. Build the time series\n\nFor each hour, calculate:\n\n`operating demand = connected power × equipment availability × operating probability`\n\nThen add household demand, public-service demand and other committed customers. Apply the resulting total to the same hours used for solar generation, battery dispatch and grid interaction.\n\n### 3. Record uncertainty\n\nUse three profiles where the evidence supports them:\n\n- central case from confirmed operating data;\n- low case for lower utilisation or delayed operation;\n- high case for equipment additions, longer hours or demand growth.\n\n### 4. Link demand to the economics\n\nFor each case, recalculate:\n\n- generation and storage needs;\n- network losses and peak requirements;\n- energy sold by customer class;\n- tariff revenue and collection assumptions;\n- CAPEX and OPEX;\n- project financial metrics.\n\n### 5. Test operating choices\n\nWhere permitted, assess whether loads can shift into solar-production hours or avoid peak periods. Do not assume a cold room, water pump or clinic can be interrupted. Some loads are operationally fixed.\n\nThe result is a planning-grade model with visible assumptions. It is not a detailed engineering design."
+  },
+  {
+   "h2": "What evidence should a developer collect before designing capacity?",
+   "answer": "Collect commercial, technical and operational evidence from each anchor customer: equipment inventories, operating logs, bills, payment arrangements, expansion plans and outage consequences. Confirm whether a load is connected, committed or hypothetical. Source every number with its publisher or owner and year, and keep missing values visible rather than filling them with unsupported assumptions.",
+   "body_md": "Use evidence that can survive review by an engineer, lender or programme team.\n\n### Commercial evidence\n\n- signed connection or purchase intent;\n- current electricity and alternative-energy expenditure;\n- operating revenue or service volume;\n- payment history and preferred tariff structure;\n- planned equipment additions;\n- dependence on reliable hours of service.\n\n### Technical evidence\n\n- equipment nameplates and motor-starting data;\n- measured load curves where available;\n- operating and maintenance logs;\n- location relative to the proposed network;\n- phase, voltage and grounding requirements;\n- standby generation and outage behaviour.\n\n### Operational evidence\n\n- normal and peak operating schedules;\n- seasonal production patterns;\n- expected load ramp-up times;\n- operating restrictions;\n- maintenance and shutdown periods.\n\nRecord the source and year next to each numeric input. Useful sources may include the customer's invoices and logs, equipment manuals, utility records, feasibility studies, government programme files and verified production records. Distinguish measured values from supplier claims, customer estimates and Lumen8 assumptions.\n\nWhere a benchmark is needed, name the publisher and year, and leave the figure as an open item unless a source supports it.\n\nA useful next step is the [mini-grid feasibility study terms of reference](/guides/mini-grid-feasibility-study/terms-of-reference/), which can define the inputs, evidence and review process required for a commissioned study."
+  },
+  {
+   "h2": "When is a mini-grid with productive use of energy ready for the next stage?",
+   "answer": "A mini-grid is ready for the next stage when the anchor-load evidence is strong enough to justify the proposed capacity, the load schedule is explicit, and the financial model shows acceptable performance under conservative cases. It should also identify network constraints, tariff risks and unresolved assumptions. Readiness means the project is ready for review, not that it is approved for construction.",
+   "body_md": "Use a gate review before committing to construction or financing. A study should show:\n\n- a named list of anchor customers and their load evidence;\n- an hourly demand schedule with source and year for each material input;\n- connected load separated from expected demand;\n- generation, storage and network constraints tested together;\n- customer revenue, affordability and collection assumptions stated;\n- sensitivity cases for delayed, lower and higher PUE demand;\n- unresolved field checks and data gaps assigned to owners;\n- a clear decision on whether to proceed, redesign or gather more evidence.\n\nDo not use a planning-grade Lumen8 study as proof of regulatory approval or construction readiness. The deliverable should state what was modelled, what was assumed, what remains uncertain and who must review the result.\n\nIf the project needs a site, district or country-level review, [Request a study](/studies.html#request). Lumen8 offers a scoping call, statement of work, study, delivery and review, with a fixed price per study set after scoping."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is productive use of energy in a mini-grid?",
+   "a": "Productive use of energy is electricity used by equipment that supports production, income or essential services. Examples include milling, refrigeration, irrigation, workshops, clinics and telecom towers. In a mini-grid, these loads can shape system size, operating hours, network requirements and revenue, so planners should model them separately before combining demand."
+  },
+  {
+   "q": "Which productive loads are best for a mini-grid?",
+   "a": "The strongest candidate load has documented equipment, regular operating hours, clear payment arrangements and enough utilisation to affect system economics. A mill, workshop, water service or telecom tower may qualify. A planned factory remains speculative until its equipment list, schedule and commercial commitment are confirmed."
+  },
+  {
+   "q": "How much does productive use of energy affect mini-grid economics?",
+   "a": "PUE can add revenue-bearing demand and improve utilisation, but it can also increase generation, storage, network and operating costs. The net effect depends on connected demand, usage hours, tariffs, collection, equipment needs and reliability requirements. Test household-only, committed-PUE and downside cases instead of relying on one forecast."
+  },
+  {
+   "q": "Should productive loads be included in hourly mini-grid modelling?",
+   "a": "Yes, when the available evidence supports an hourly or sub-hourly schedule. Apply equipment ratings, operating schedules and duty cycles to connected power, then combine the result with household and other demand. The same profile should feed generation, storage, network and finance calculations. Keep uncertain inputs visible and test their effect."
+  },
+  {
+   "q": "What evidence is needed before sizing capacity for a business customer?",
+   "a": "Collect an equipment inventory, operating logs, electricity bills, production or service records, payment arrangements, expansion plans and outage consequences. Record the source and year for every material number. Separate connected load from expected demand and distinguish committed customers from prospects before including revenue or capacity."
+  },
+  {
+   "q": "Is a Lumen8 mini-grid study a detailed engineering report?",
+   "a": "No. Lumen8 feasibility studies are planning and feasibility estimates that name their data sources, assumptions and uncertainty. They support decision-making and independent review, but they are not a detailed engineering design, regulatory approval or an independent engineer's final report."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "productive use of energy glossary",
+   "url": "/glossary/productive-use-of-energy/",
+   "where": "What is productive use of energy in a mini-grid?"
+  },
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "What is productive use of energy in a mini-grid?"
+  },
+  {
+   "anchor": "mini-grid demand assessment guide",
+   "url": "/guides/mini-grid-demand-assessment/",
+   "where": "Which loads should a developer treat as anchor loads?"
+  },
+  {
+   "anchor": "telecom tower planning guide",
+   "url": "/guides/telecom-tower-solar-hybrid/",
+   "where": "Which loads should a developer treat as anchor loads?"
+  },
+  {
+   "anchor": "Lumen8 mini-grid offer",
+   "url": "/mini-grids.html",
+   "where": "How does productive use of energy change mini-grid economics?"
+  },
+  {
+   "anchor": "mini-grid feasibility study terms of reference",
+   "url": "/guides/mini-grid-feasibility-study/terms-of-reference/",
+   "where": "What evidence should a developer collect before designing capacity?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Productive use of energy means electricity that supports production, income generation or essential services.",
+   "source": "pack"
+  },
+  {
+   "claim": "Mini-grid planning can model anchor loads such as milling, refrigeration, irrigation, workshops, clinics and telecom towers.",
+   "source": "pack"
+  },
+  {
+   "claim": "A feasibility study can include an 8,760-hour energy model, storage sizing, CAPEX and OPEX build-up, LCOE, financial modelling, risk register, report and data files.",
+   "source": "pack"
+  },
+  {
+   "claim": "Feasibility study pricing is fixed per study, set in the statement of work after a scoping call, and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The feasibility-study process includes a scoping call, statement of work, study, delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every study names its data sources and assumptions and is governed by the terms of service and statement of work.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 results are planning and feasibility estimates, not detailed engineering designs or independent engineer reports.",
+   "source": "https://lumen8.ai/llms.txt"
+  }
+ ],
+ "id": "l8-008",
+ "url": "/guides/productive-use-of-energy/",
+ "lang": "en",
+ "type": "guide"
+}

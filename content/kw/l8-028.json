@@ -1,0 +1,265 @@
+{
+ "title": "HOMER Pro Alternative for Mini-Grid Planning | Lumen8",
+ "meta_description": "Compare HOMER Pro with Lumen8 for mini-grid sizing, portfolio screening, funding and construction-ready study deliverables.",
+ "h1": "HOMER Pro alternative for mini-grid sizing and portfolio planning",
+ "answer_first": "HOMER Pro is the stronger choice for optimising one hybrid mini-grid with defined inputs. Lumen8 is the broader alternative when you must screen many villages, rank the build order, match funding and prepare study deliverables for lenders, contractors and authorities. Many teams use both: Lumen8 selects and packages sites; HOMER Pro stress-tests the shortlisted system configurations.",
+ "sections": [
+  {
+   "h2": "What HOMER Pro does well, and where Lumen8 differs",
+   "answer": "HOMER Pro, distributed by UL Solutions, is the stronger tool for exhaustive optimisation of one hybrid microgrid. It simulates potential equipment combinations over a year and sorts them by the chosen optimisation variable. Lumen8 starts earlier. It screens settlements across a country, ranks them, adds finance and funding, and prepares deliverables for construction and review.",
+   "body_md": "HOMER Pro combines three functions:\n\n- **Simulation:** models a hybrid microgrid for an entire year, with time steps from one minute to one hour.\n- **Optimization:** examines equipment combinations and sorts systems by the selected optimisation variable.\n- **Sensitivity analysis:** tests how changes to inputs, including wind speed and fuel costs, affect the result.\n\nIts base licence supports solar PV, wind, batteries, diesel generators and simple grid connections. Optional modules add biomass, hydro, combined heat and power, advanced load, advanced grid, hydrogen, advanced storage, multi-year modelling and a MATLAB link for custom dispatch.\n\nLumen8 takes a different route. Its Village module screens unelectrified settlements using six signals: households without power, solar resource, distance from the grid, accessibility, hazard exposure and demand. It produces a ranked list, then designs the shortlist, matches funding instruments and prepares a bill of quantities, pole schedule, drawings, logistics route and offline field briefing.\n\nThe tools can also work together. HOMER Pro is stronger for single-site dispatch optimisation. Lumen8 is stronger for portfolio screening and the documents needed after a build decision."
+  },
+  {
+   "h2": "Screening many sites versus optimising one system",
+   "answer": "HOMER Pro starts with a defined site, load, resources, equipment and constraints. Lumen8 starts with a national register of unelectrified settlements, ranks them and creates a shortlist before detailed design. The difference matters when a programme must choose among hundreds of villages and needs a consistent reason for every ranking.",
+   "body_md": "The Lumen8 village list covers 8,493 Indonesian villages drawn from PLN's register of villages without electricity (Lumen8 platform, November 2026). Its rural electrification workflow produces a ranked build order that users can filter by province, priority tier and terrain.\n\nThe workflow then moves through six stages:\n\n1. **Screen:** rank settlements using six weighted signals.\n2. **Twin:** model buildings, roads, terrain and the low-voltage network for the shortlist.\n3. **Size:** dispatch solar and storage across 8,760 hours for 25 years. Yield is reported from P50 through P99, with Monte Carlo runs behind the headline figures.\n4. **Finance:** model ability to pay, willingness to pay and three tariff scenarios, then match programme instruments.\n5. **Build:** prepare the bill of quantities, pole schedule, drawings, logistics route and offline briefing.\n6. **Verify:** re-observe built assets by satellite and report signed impact results.\n\nLumen8's feasibility-study service adds a controlled delivery process. It also covers programme-level work: ranking unelectrified settlements, selecting the least-cost option for each one, phasing the build order and preparing an investment plan.\n\nSee [rural electrification planning and mini-grid design](/rural-electrification.html) for the Lumen8 planning workflow."
+  },
+  {
+   "h2": "When to use HOMER Pro, Lumen8 or both",
+   "answer": "Use HOMER Pro when the site is fixed and you need the least-cost system among many equipment combinations. Use Lumen8 when the decision is which villages to electrify, in what order, and how each project will be funded and handed over. Use both when Lumen8 creates a portfolio shortlist and HOMER Pro checks the most demanding system configurations.",
+   "body_md": "**Choose HOMER Pro when:**\n\n- The site and load are already defined.\n- You need exhaustive optimisation across hundreds or thousands of equipment combinations.\n- You need advanced modelling for biomass, hydro, hydrogen, combined heat and power, deferrable loads or custom dispatch.\n- Your engineering or finance team already works with HOMER Pro.\n\n**Choose Lumen8 when:**\n\n- Your task covers a region, province or national funding programme.\n- You need to decide which settlements to serve first.\n- You need a ranked build order with written reasons.\n- You need affordability, willingness-to-pay and three tariff scenarios per village.\n- You need a funding stack, grant drafts and field-ready documents.\n- You need satellite verification after construction.\n\n**Use both when:** a Lumen8 shortlist is passed to HOMER Pro to test the least-cost configuration for the hardest sites, then the results are folded into the wider study dossier.\n\nAnother tool with a similar purpose is iHOGA PRO+. IEA PVPS Task 18 compared the two in its report *Evaluation of Software Tools for Standalone Microgrid Design and Optimization* (Report IEA-PVPS T18-03:2024, March 2024), using 22 quantitative and qualitative criteria and three case studies. Both tools matched measurement data from a real microgrid within a reasonable tolerance, but arrived at slightly different optimum sizing when designing a microgrid from scratch. The report advises choosing the tool by the criteria that match your needs. [Read the IEA PVPS summary](https://iea-pvps.org/key-topics/evaluation-of-software-tools-for-standalone-microgrid-design-and-optimization/)."
+  },
+  {
+   "h2": "Where Lumen8 is honest about its limits",
+   "answer": "Lumen8 provides planning and feasibility estimates that name their sources and assumptions. They are not detailed engineering designs or independent engineer's reports. Some village figures are modelled rather than measured, including household income, poverty, IDM status, per-village PLN arrival years and one 2019 night-lights reading. A lender may still appoint its own independent engineer.",
+   "body_md": "The limits matter in any comparison:\n\n- Village household counts and electrification come from PLN. Household income, poverty rate and IDM status are modelled from province, topography and priority tier.\n- Per-village PLN Lisdes targets and arrival years are modelled by a seeded rule and labelled as modelled. RUPTL 2025-2034 names no villages.\n- Night lights provide one 2019 reading per village. There is no monthly history or trend.\n- The Engineering Studio performs a real power-flow solve only when its solver is installed on the server. Otherwise, it identifies the method as heuristic.\n- A validation pass means zero rule errors. It does not mean approval.\n- Every Lumen8 study names its data sources, assumptions and uncertainty. Lenders usually appoint their own independent engineer for financial close; the deliverables are structured so that engineer can check each number.\n\nHOMER Pro has a different position. UL Solutions describes it as the global standard for microgrid optimisation and says the HOMER engine is used by more than 250,000 energy professionals in over 190 countries. That established single-site workflow is a genuine strength.\n\nFor the broader tool landscape, read our [comparison of electrification planning tools](/compare/electrification-planning-tools/)."
+  },
+  {
+   "h2": "What a Lumen8 mini-grid study delivers",
+   "answer": "Lumen8 offers a pre-feasibility screen, feasibility study and programme plan. Typical delivery times are 2 to 3 weeks, 4 to 8 weeks and 6 to 12 weeks respectively. Each study has a fixed price set in the statement of work after a scoping call and is billed by milestone. Every study names its sources and assumptions.",
+   "body_md": "| Study | Scope | Typical time |\n|---|---|---|\n| Pre-feasibility screen | One site or one district, to decide whether to go further | 2 to 3 weeks |\n| Feasibility study | One site or a cluster you intend to build | 4 to 8 weeks |\n| Programme plan | A country, province or funding programme: which villages, in what order, with what | 6 to 12 weeks |\n\n**Price:** fixed price per study, set in the statement of work after a scoping call. Billed by milestone.\n\n**Process:** scoping call (30 minutes), statement of work, study, delivery and review.\n\nThe pre-feasibility screen provides a resource and constraint screen, indicative layout and size, yield range, cost and tariff range, red flags and a short report.\n\nThe feasibility study includes a layout and electrical concept, an 8,760-hour energy model with losses, storage sizing, a grid-connection or mini-grid concept, CAPEX and OPEX build-up, LCOE, a financial model with funding stack, a risk register, a report and data files.\n\nThe programme plan screens and ranks every unelectrified settlement, identifies the least-cost option for each one, sets a phased build order and prepares an investment plan, map files and dashboard access.\n\nStudy customers own the deliverables after payment. They may use them for any organisational purpose and share them with lenders, partners, contractors and authorities. Review the current [Lumen8 feasibility studies](/studies.html) before requesting a proposal."
+  },
+  {
+   "h2": "How to assess the next step",
+   "answer": "Start with the decision you need to make. If it is the least-cost configuration for one defined site, assess HOMER Pro first. If it is a portfolio build order, funding plan and study package, request a Lumen8 study. If both questions apply, define the handoff between tools before starting. A 30-minute scoping call establishes scope, deliverables, dates, milestones and fixed price.",
+   "body_md": "Use the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/) to define the study and the [terms of reference for a mini-grid feasibility study](/guides/mini-grid-feasibility-study/terms-of-reference/) to prepare a brief. Review [every module in the Lumen8 platform](/modules.html) if the programme also includes wind, telecom towers, ports, agriculture or other assets.\n\nIf you are ready, request a study. The team will confirm the boundary or area of interest, the decision to support, known demand and grid inputs, required tariff and financing assumptions, and the contact who can answer questions."
+  }
+ ],
+ "comparison_table": {
+  "caption": "HOMER Pro and Lumen8 compared from public pages checked on 27 November 2026",
+  "columns": [
+   "Capability",
+   "HOMER Pro (UL Solutions)",
+   "Lumen8"
+  ],
+  "rows": [
+   [
+    "What it is",
+    "Microgrid optimisation software for hybrid power systems.",
+    "A geospatial planning engine and feasibility-study service for clean power and energy access, including mini-grids and rural electrification programmes.",
+    "https://homerenergy.com/products/pro/index.html"
+   ],
+   [
+    "Core method",
+    "Simulation, optimisation and sensitivity analysis across equipment combinations for a defined system.",
+    "Screen, twin, size, finance, build and verify across a national village register, followed by a funding stack and construction pack.",
+    "https://homerenergy.com/products/pro/index.html"
+   ],
+   [
+    "Best suited to",
+    "Finding and comparing system configurations for one site using solar, wind, batteries, diesel and grid inputs.",
+    "Choosing which settlements to build first and preparing each project for lenders, contractors and authorities.",
+    "https://homerenergy.com/products/pro/index.html"
+   ],
+   [
+    "Simulation detail",
+    "Models hybrid microgrid operation for an entire year in time steps from one minute to one hour.",
+    "Sizes rural electrification systems across 8,760 hours for 25 years; yield is reported from P50 through P99 with Monte Carlo runs behind the headline figures.",
+    "https://homerenergy.com/products/pro/index.html"
+   ],
+   [
+    "Financing and grants",
+    "Evaluates the cost-effectiveness and economics of the modelled system.",
+    "Matches twelve programme instruments per site and drafts applications from the run.",
+    "https://homerenergy.com/products/pro/index.html ; Lumen8 fact pack"
+   ],
+   [
+    "Field deliverables",
+    "Simulation and optimisation results for the defined system.",
+    "Bill of quantities, pole schedule, drawings, logistics route and offline field briefing.",
+    "https://homerenergy.com/products/pro/index.html ; Lumen8 fact pack"
+   ],
+   [
+    "Market position",
+    "UL Solutions describes HOMER Pro as the global standard for microgrid optimisation and says the HOMER engine is used by more than 250,000 energy professionals in over 190 countries.",
+    "Planning and feasibility estimates that name data sources and assumptions; not a detailed engineering design or an independent engineer's report.",
+    "https://homerenergy.com/products/pro/index.html"
+   ],
+   [
+    "Independent tool evaluation",
+    "Compared with iHOGA PRO+ by IEA PVPS Task 18 (Report IEA-PVPS T18-03:2024, March 2024) against 22 criteria and three case studies.",
+    "Not part of that evaluation.",
+    "https://iea-pvps.org/key-topics/evaluation-of-software-tools-for-standalone-microgrid-design-and-optimization/"
+   ]
+  ],
+  "as_of": "2026-11",
+  "sources": [
+   "https://homerenergy.com/products/pro/index.html",
+   "https://iea-pvps.org/key-topics/evaluation-of-software-tools-for-standalone-microgrid-design-and-optimization/"
+  ]
+ },
+ "faq": [
+  {
+   "q": "Is HOMER Pro better than Lumen8 for sizing one mini-grid?",
+   "a": "For one fixed site with defined inputs, HOMER Pro is stronger. It simulates potential equipment combinations over an entire year and sorts them by the chosen optimisation variable. Lumen8 begins before that stage by screening villages, ranking them and preparing programme decisions. Its mini-grid workflow also adds finance, funding and construction documents."
+  },
+  {
+   "q": "How is Lumen8 different from HOMER Pro in scope?",
+   "a": "HOMER Pro takes one defined site and the inputs you supply. Lumen8 can screen unelectrified settlements across a country, rank them with stated reasons, compare grid, mini-grid and standalone options, and prepare an investment plan and field documents. HOMER Pro focuses on system optimisation; Lumen8 covers site selection, finance and handover."
+  },
+  {
+   "q": "What does iHOGA add to the comparison?",
+   "a": "iHOGA PRO+ is another single-site microgrid optimisation tool. The IEA PVPS Task 18 report of March 2024 compared it with HOMER Pro against 22 criteria and three case studies. Both matched measured data from a real microgrid within a reasonable tolerance but gave slightly different optimum sizing for new designs, so the report advises choosing by the criteria that fit your needs."
+  },
+  {
+   "q": "Can I use HOMER Pro and Lumen8 together?",
+   "a": "Yes. A practical workflow is to screen, rank and package candidate villages in Lumen8, then use HOMER Pro on the hardest shortlisted sites to confirm the least-cost configuration. The HOMER Pro result can inform the wider Lumen8 dossier. This workflow is a recommended use pattern, not a built-in product integration."
+  },
+  {
+   "q": "What does a Lumen8 mini-grid study cost and how long does it take?",
+   "a": "The price is fixed per study and set in the statement of work after a scoping call. It is billed by milestone, so no price figure is published here. A pre-feasibility screen takes 2 to 3 weeks, a feasibility study 4 to 8 weeks, and a programme plan 6 to 12 weeks."
+  },
+  {
+   "q": "Can a lender rely on a Lumen8 feasibility study?",
+   "a": "A Lumen8 study is a planning and feasibility study that names its data sources, assumptions and uncertainty. It is not a detailed engineering design or an independent engineer's report. Lenders usually appoint their own independent engineer for financial close. The deliverables are structured so that engineer can check every number and use the results with lenders, partners, contractors and authorities."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "rural electrification planning and mini-grid design",
+   "url": "/rural-electrification.html",
+   "where": "Screening many sites versus optimising one system"
+  },
+  {
+   "anchor": "comparison of electrification planning tools",
+   "url": "/compare/electrification-planning-tools/",
+   "where": "Where Lumen8 is honest about its limits"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "What a Lumen8 mini-grid study delivers"
+  },
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "How to assess the next step"
+  },
+  {
+   "anchor": "terms of reference for a mini-grid feasibility study",
+   "url": "/guides/mini-grid-feasibility-study/terms-of-reference/",
+   "where": "How to assess the next step"
+  },
+  {
+   "anchor": "every module in the Lumen8 platform",
+   "url": "/modules.html",
+   "where": "How to assess the next step"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "HOMER Pro is microgrid optimisation software distributed by UL Solutions and described by its publisher as the global standard for optimising microgrid design.",
+   "source": "https://homerenergy.com/products/pro/index.html"
+  },
+  {
+   "claim": "HOMER Pro was originally developed at the National Renewable Energy Laboratory and enhanced and distributed by UL Solutions.",
+   "source": "https://homerenergy.com/products/pro/index.html"
+  },
+  {
+   "claim": "HOMER Pro simulates hybrid microgrid operation for an entire year in time steps from one minute to one hour and may examine hundreds or thousands of system combinations.",
+   "source": "https://homerenergy.com/products/pro/index.html"
+  },
+  {
+   "claim": "HOMER Pro combines simulation, optimisation and sensitivity analysis and uses a proprietary derivative-free optimisation algorithm.",
+   "source": "https://homerenergy.com/products/pro/index.html"
+  },
+  {
+   "claim": "HOMER Pro's base licence supports solar PV, wind, batteries, diesel generators and simple grid connections, with optional modules for biomass, hydro, combined heat and power, advanced load, advanced grid, hydrogen, advanced storage, multi-year modelling and a MATLAB link.",
+   "source": "https://homerenergy.com/products/pro/index.html"
+  },
+  {
+   "claim": "UL Solutions says the HOMER engine is used by more than 250,000 energy professionals in over 190 countries.",
+   "source": "https://homerenergy.com/products/pro/index.html"
+  },
+  {
+   "claim": "Lumen8 is a geospatial planning engine and feasibility-study service for clean power and energy access, including utility-scale solar and storage, mini-grids and rural electrification programmes.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 screens unelectrified settlements using households without power, solar resource, distance from the grid, accessibility, hazard exposure and demand.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 indexes 8,493 Indonesian villages from PLN's register of villages without electricity.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 sizes rural electrification systems across 8,760 hours for 25 years, with yield reported from P50 through P99 and Monte Carlo runs behind the headline figures.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 matches twelve programme instruments per site and drafts applications from the run.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 field deliverables include a bill of quantities, pole schedule, drawings, logistics route and offline field briefing.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 re-observes built assets by satellite and signs the impact results.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 study tiers are a pre-feasibility screen for one site or district in 2 to 3 weeks, a feasibility study for one site or cluster in 4 to 8 weeks, and a programme plan for a country, province or funding programme in 6 to 12 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 study price is fixed per study, set in the statement of work after a scoping call, and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Lumen8 study process is a 30-minute scoping call, statement of work, study, and delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Lumen8 study names its data sources, assumptions and uncertainty; lenders usually appoint their own independent engineer for financial close.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 village household counts and electrification come from PLN, while income, poverty rate and IDM status are modelled from province, topography and tier.",
+   "source": "pack"
+  },
+  {
+   "claim": "Per-village PLN Lisdes targets and arrival years are modelled by a seeded rule and labelled as modelled; RUPTL 2025-2034 names no villages.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 night lights provide one 2019 reading per village, with no monthly history or trend.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Engineering Studio power flow is a real solve only when its solver is installed on the server; otherwise the method is identified as heuristic, and a validation pass means zero rule errors rather than approval.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 results are planning and feasibility estimates that name their data sources and assumptions, not detailed engineering designs or independent engineer's reports.",
+   "source": "pack"
+  },
+  {
+   "claim": "IEA PVPS Task 18 Report IEA-PVPS T18-03:2024 (March 2024) compared HOMER Pro and iHOGA PRO+ using 22 criteria and three case studies; both matched measurement data within a reasonable tolerance but arrived at slightly different optimum sizing; the tool should be selected by the criteria that apply to the user (fetched 2026-12-02).",
+   "source": "https://iea-pvps.org/key-topics/evaluation-of-software-tools-for-standalone-microgrid-design-and-optimization/ ; https://iea-pvps.org/wp-content/uploads/2024/03/IEA-PVPS-TASK-18-ExecSum-Software-Tools-.pdf"
+  },
+  {
+   "claim": "HOMER Pro product page facts as published (fetched 2026-11-27).",
+   "source": "https://homerenergy.com/products/pro/index.html"
+  }
+ ],
+ "id": "l8-028",
+ "url": "/compare/homer-pro-alternative/",
+ "lang": "en",
+ "type": "compare"
+}

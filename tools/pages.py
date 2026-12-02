@@ -486,6 +486,11 @@ platform.</li>
 </ol>
 <p>Every study names its data sources and assumptions and is governed by the <a href="/terms.html">terms of
 service</a> and the statement of work.</p>
+<p>Before you commission one, our guides explain what goes into a study and how to scope it:
+<a href="/guides/mini-grid-feasibility-study/">the mini-grid feasibility study guide</a>,
+<a href="/guides/mini-grid-feasibility-study/terms-of-reference/">terms of reference for a study</a>,
+<a href="/guides/least-cost-electrification-planning/">least-cost electrification planning</a> and
+<a href="/guides/">every guide</a>; terms are defined in the <a href="/glossary/">glossary</a>.</p>
 <h2 id="request">Request a study</h2>
 <form class="lead-form" id="lead-form" data-kind="study" novalidate>
   <label>Your name<input name="name" autocomplete="name" required maxlength="120"></label>

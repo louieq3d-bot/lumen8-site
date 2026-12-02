@@ -1,0 +1,122 @@
+{
+ "title": "Export Cap Solar Plant Grid Limit | Lumen8",
+ "meta_description": "Learn what an export cap is, how it limits solar plant exports, and how it affects storage sizing, revenue, and feasibility studies.",
+ "h1": "Export Cap: Solar Plant Grid Limit",
+ "answer_first": "An export cap is the maximum amount of electricity a solar plant can send to the grid under the site’s connection rules. It can limit export during peak production or across a defined period. Plant design must model this limit because it affects battery size, curtailment, revenue, and the grid-connection concept. Lumen8 includes the export cap in storage sizing and dispatch analysis.",
+ "sections": [
+  {
+   "h2": "What is an export cap in a solar plant?",
+   "answer": "An export cap is the maximum solar-plant output that may flow into the grid at a given time or over a defined period. Grid operators and utilities use it to manage network limits and avoid congestion. The cap can apply to instantaneous export, specific hours, or annual energy. It is separate from the plant’s generation capacity and should be represented explicitly in every feasibility model.",
+   "body_md": "An export cap limits what reaches the grid. It does not limit how much electricity the plant can generate or use on site.\n\nA solar plant may produce more power than the grid connection accepts at that moment. The difference may be:\n\n- stored in a battery;\n- used behind the meter;\n- curtailed; or\n- exported later, if the connection rules allow it.\n\nThe export limit is therefore part of the electrical design, not only the grid agreement. Its duration matters. A firm capacity limit applies at all times. A time-based limit applies during named hours. An annual energy cap limits the total exported volume over a year.\n\nLumen8’s utility-scale workflow uses the export cap when sizing storage and simulating dispatch. The storage stage reports dispatch rather than assuming batteries absorb every constrained export."
+  },
+  {
+   "h2": "Worked example: a 50 MW solar plant with a 30 MW export cap",
+   "answer": "For a worked example, suppose a 50 MW solar plant has a 30 MW export cap. At noon, generation reaches 50 MW. The plant can export 30 MW, subject to site load and other constraints. The remaining 20 MW must be stored, used locally, or curtailed. Whether storage is economic depends on the cap’s duration, battery costs, alternative loads, and the value of exported energy. These project-specific inputs require confirmation.",
+   "body_md": "Assume the following illustrative project inputs:\n\n| Input | Illustrative value |\n|---|---:|\n| Solar capacity | 50 MW |\n| Instantaneous grid export limit | 30 MW |\n| Solar output at the constrained hour | 50 MW |\n| Maximum export at that hour | 30 MW |\n| Output above the export limit | 20 MW |\n\nThe arithmetic is:\n\n```text\n50 MW solar output − 30 MW export limit = 20 MW constrained output\n```\n\nThat 20 MW may have several destinations:\n\n1. Charge a battery, subject to power and energy limits.\n2. Serve local load.\n3. Be curtailed.\n4. Be exported in another period if the cap permits it.\n\nThe example does not establish battery size or project value. Those require the hourly profile, cap schedule, battery duration and efficiency, local demand, tariff, and interconnection conditions. The values are illustrative. A real study takes them from the project site, grid code, cap schedule, hourly solar profile, local load, tariff, battery specification and interconnection terms."
+  },
+  {
+   "h2": "How an export cap affects battery sizing",
+   "answer": "An export cap creates a reason to store energy only when it is worth doing. The battery must absorb constrained generation, deliver it later, or both. Its required power and energy capacity depend on how long the cap binds, the shape of solar production, and local demand. A short cap may require high power. A prolonged cap may require more energy capacity.",
+   "body_md": "Storage sizing must test when export is constrained, not just the plant’s peak output.\n\nThe analysis should compare at least three cases:\n\n- no battery;\n- a battery sized for power-limited export; and\n- a battery sized for both power and energy constraints.\n\nThe result should include the value of stored energy, battery cost, degradation assumptions, round-trip losses, and any restrictions on charging from the grid.\n\nIn Lumen8’s utility-scale workflow, battery sizing responds to the export cap and tariff shape. Dispatch is simulated. Any immature storage assumptions are shown rather than hidden, including degradation, charging rules and tariff shape."
+  },
+  {
+   "h2": "How an export cap affects feasibility and revenue",
+   "answer": "An export cap can reduce exported energy, revenue, and project value even when solar generation is strong. The effect depends on whether the cap binds during high-price or low-price hours, how much energy is stored, and whether the plant can serve other demand. A feasibility study should report the constrained profile, curtailed energy, export revenue, and the change in NPV and IRR.",
+   "body_md": "The financial model should distinguish:\n\n- installed solar capacity;\n- gross generation;\n- electricity used on site;\n- electricity charged into storage;\n- electricity exported;\n- export curtailed; and\n- curtailment caused by the cap.\n\nThis matters because revenue is tied to delivered energy, not nameplate capacity. A project with a large PV system can still have modest export revenue when the connection is constrained.\n\nThe study should also show whether the cap is a hard limit or a variable operating constraint. A utility may accept a higher cap after network reinforcement, but that option should remain separate from the base case.\n\nFor the worked example, the 20 MW constrained at one hour cannot be converted into annual revenue without an hourly generation profile, the cap schedule and a price basis."
+  },
+  {
+   "h2": "What data does Lumen8 need to model an export cap?",
+   "answer": "Lumen8 needs the connection limit, when it applies, the project boundary, hourly resource data, local demand, storage inputs, and the commercial tariff. The export-cap source should be recorded in the study assumptions. If the limit comes from a utility offer or grid-code document, that document should be attached to the study record.",
+   "body_md": "For a solar feasibility study, collect:\n\n- the maximum export limit in MW;\n- whether the limit is instantaneous, time-based, or annual;\n- the hours or periods to which it applies;\n- site load and any priority of consumption;\n- battery power, duration, efficiency, and operating limits;\n- the tariff and settlement rules;\n- any grid-code, congestion, or curtailment conditions; and\n- the date and source of each assumption.\n\nLumen8 states the data sources and assumptions used in each study. Study customers also receive access to the platform for the relevant study area during the study."
+  },
+  {
+   "h2": "How to include the export cap in a solar feasibility study",
+   "answer": "An export-cap analysis should begin with the site boundary and grid rules, then model hourly generation, local demand, storage dispatch, export, and curtailment. The study should test the base cap and any documented alternative. Results should include the energy balance, constrained hours, battery requirement, revenue effect, and unresolved assumptions.",
+   "body_md": "A sound sequence is:\n\n1. Confirm the site boundary and grid jurisdiction.\n2. Record the export-cap value, duration, and source.\n3. Build the hourly solar and load profile.\n4. Apply the cap in dispatch.\n5. Size storage against the constrained profile.\n6. Calculate export revenue and project finance.\n7. Report curtailment, unresolved warnings, and sensitivity cases.\n\nLumen8 provides a fixed-price feasibility study for utility-scale solar and storage. The price is set in the statement of work after a scoping call and billed by milestone."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is an export cap for a solar plant?",
+   "a": "An export cap is the maximum amount of electricity a solar plant may send into the grid. It may apply at every moment, during specified hours, or as an annual limit. It is separate from installed solar capacity and must be represented in hourly dispatch, storage sizing, and revenue calculations."
+  },
+  {
+   "q": "Does an export cap mean a solar plant cannot generate more electricity?",
+   "a": "No. An export cap limits grid delivery, not generation. Excess electricity may charge a battery, serve local demand, be exported later if allowed, or be curtailed. The effect on project value depends on the cap schedule, local demand, storage, and energy prices."
+  },
+  {
+   "q": "Can a battery remove an export cap constraint?",
+   "a": "A battery can reduce or defer constrained exports when it has enough power and energy capacity. It may charge during the constrained period and discharge later. It cannot remove the physical connection limit, and it may be uneconomic if the cap is short, infrequent, or linked to low-price hours."
+  },
+  {
+   "q": "How should an engineer size storage against an export cap?",
+   "a": "Use an hourly generation and load profile, then identify every period when export exceeds the limit. Size battery power for the binding constraint and duration for the energy needed. Test operating alternatives, including curtailment, local use, and later export, against battery costs and revenue."
+  },
+  {
+   "q": "Does Lumen8 model the export cap in solar feasibility studies?",
+   "a": "Yes. Lumen8’s utility-scale workflow includes the export cap when sizing storage and simulating dispatch. The study records its data sources and assumptions. A fixed price and milestone schedule are set in the statement of work after a scoping call."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "solar feasibility study guide",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "How to include the export cap in a solar feasibility study"
+  },
+  {
+   "anchor": "solar battery sizing and export cap guide",
+   "url": "/guides/solar-battery-sizing-export-cap/",
+   "where": "How an export cap affects battery sizing"
+  },
+  {
+   "anchor": "glossary of planning terms",
+   "url": "/glossary/",
+   "where": "What data does Lumen8 need to model an export cap?"
+  },
+  {
+   "anchor": "utility-scale solar and storage design",
+   "url": "/utility-scale.html",
+   "where": "How an export cap affects feasibility and revenue"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "How to include the export cap in a solar feasibility study"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8’s utility-scale workflow uses the export cap when sizing storage and simulating dispatch.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8’s storage stage responds to the export cap and tariff shape, with dispatch simulated rather than assumed.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 sells fixed-price feasibility studies for utility-scale solar and storage, with the price set in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every Lumen8 study names its data sources and assumptions.",
+   "source": "pack"
+  },
+  {
+   "claim": "Worked example: 50 MW output - 30 MW export limit = 20 MW constrained (illustrative).",
+   "source": "computed in Python (lumen8-cleared/sources/l8-055.txt)"
+  },
+  {
+   "claim": "An export cap can be instantaneous, time-based or annual, depending on the connection agreement.",
+   "source": "definition (general usage); no figure"
+  }
+ ],
+ "id": "l8-055",
+ "url": "/glossary/export-cap/",
+ "lang": "en",
+ "type": "glossary"
+}

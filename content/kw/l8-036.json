@@ -1,0 +1,137 @@
+{
+ "title": "What Is a Mini-Grid? Mini-Grid Definition | Lumen8",
+ "meta_description": "What a mini-grid is, how it works, when it beats grid extension, and a worked village example with the numbers behind a solar-and-battery design.",
+ "h1": "What is a mini-grid?",
+ "answer_first": "A mini-grid is a local electricity network that supplies a defined area, often a village, without relying on the main grid. It combines local generation, usually solar, with battery storage and a low-voltage distribution network. Lumen8 sizes these systems with an 8,760-hour energy model before pricing the business case.",
+ "sections": [
+  {
+   "h2": "Mini-grid definition",
+   "answer": "A mini-grid is a localised electricity system that distributes power to homes, businesses and public facilities within a defined area. It may operate independently or alongside a wider grid. Its design must manage local demand, generation, storage, protection and connections itself, rather than assuming continuous central-grid supply.",
+   "body_md": "The term **mini-grid** covers systems of different sizes and arrangements. A village system may combine solar generation, a battery and a low-voltage distribution network. A larger system may include several generation sources and stronger network infrastructure.\n\nA mini-grid is not defined only by its capacity. Its purpose, operating area, network voltage and connection to the wider grid also matter.\n\nThe related term [microgrid](/glossary/microgrid/) describes a similar distributed system. In this glossary, **mini-grid** is used for a local power system that serves a defined community or site, while **microgrid** is treated as a closely related term.\n\nFor planning guidance, see our [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/)."
+  },
+  {
+   "h2": "How a mini-grid works",
+   "answer": "A mini-grid coordinates local generation, energy storage, distribution and consumption. Controllers decide when generation serves demand, when stored energy is used and when connected loads operate. The design must also account for feeder capacity, protection, power quality, maintenance and the operating rules for any connection to the wider grid.",
+   "body_md": "A basic village mini-grid can include:\n\n- local generation, such as solar;\n- battery storage;\n- an inverter or other conversion equipment;\n- low-voltage distribution lines;\n- household and public-facility connections;\n- metering, controls and protection.\n\nThe energy model should simulate the system over the full year. That helps test whether generation and storage can meet demand under different operating conditions. It also gives planners a basis for sizing equipment and estimating costs.\n\nLumen8's rural electrification workflow sizes solar and storage through an 8,760-hour energy model and includes a funding stack, risk register, drawings and data files. See [how Lumen8 plans village mini-grids](/rural-electrification.html)."
+  },
+  {
+   "h2": "Worked mini-grid example",
+   "answer": "Consider a village with 100 unelectrified households. Each household uses 8 kWh per day, so the design load is 100 × 8 = 800 kWh per day. Lumen8's village-sizing model then applies a 1.15 solar oversizing factor, a 0.75 performance ratio and a 0.35 direct-use share to size the array before battery sizing. With 4.5 peak sun hours, the array comes to about 291.5 kWp and the battery to about 1,333 kWh.",
+   "body_md": "Using the default village-sizing method in the Lumen8 platform:\n\n- **Daily load:** 100 households × 8 kWh per household per day = 800 kWh per day.\n- **Solar sizing:** daily load × 1.15 ÷ (peak sun hours × 0.75 performance ratio × energy-path factor).\n- **Energy-path factor:** 0.35 direct-use share + 65% × 0.90 battery round-trip efficiency.\n- **Battery sizing:** daily load × 1.5 days of autonomy ÷ 0.90 depth of discharge.\n\nWith an illustrative 4.5 peak sun hours, the energy-path factor is 0.35 + (1 − 0.35) × 0.90 = 0.935. The array is 800 × 1.15 ÷ (4.5 × 0.75 × 0.935) ≈ 291.5 kWp, and the battery is 800 × 1.5 ÷ 0.90 ≈ 1,333 kWh.\n\nThe daily load and resulting array and battery sizes are model outputs of these inputs, not a final site design. Peak demand, solar resource, electrical layout, reliability requirements, local tariffs, financing and field checks can change the result.\n\nFor a decision-ready study, review the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/) or [request a feasibility study](/studies.html#request)."
+  },
+  {
+   "h2": "Mini-grid vs microgrid",
+   "answer": "Mini-grid and microgrid are often used for similar locally distributed electricity systems. The practical distinction depends on the definitions used by a programme, regulator or lender: scale, technology, operating model and network function can all differ. When comparing options, define each term before comparing cost, reliability or suitability.",
+   "body_md": "A mini-grid and a microgrid can both serve a local area with generation, storage and distribution. A mini-grid is commonly associated with a community or settlement network. A microgrid may be described more broadly as a small, interconnected network capable of operating independently or in parallel with a wider power system.\n\nBecause usage varies, a naming difference does not automatically prove a technical difference. Compare the actual design instead:\n\n- the area and customer connection served;\n- generation and storage capacity;\n- distribution voltage and network layout;\n- operating rules during main-grid outages;\n- protection, metering and service standards;\n- ownership, maintenance and tariff arrangements.\n\nSee [microgrid](/glossary/microgrid/) for the sibling term and [the mini-grid glossary index](/glossary/) for related definitions."
+  },
+  {
+   "h2": "When a mini-grid is the right option",
+   "answer": "A mini-grid is often suitable where extending the main grid is distant, expensive or slower than local service delivery. The right choice still requires comparison with grid extension, standalone systems and other supply options. Demand, distance, terrain, reliability needs, tariffs, ownership and financing can change the result.",
+   "body_md": "A planner should compare mini-grids with at least these alternatives:\n\n1. **Grid extension** where a connection is feasible within the required delivery period.\n2. **Standalone systems** where each household or facility can be served without a shared local network.\n3. **Other local supply options** where they meet the required service and financial terms.\n\nThe comparison should use the same demand assumptions and service objectives. It should also identify which inputs are measured, modelled or still need field verification.\n\nOur guide explains [how to plan least-cost electrification](/guides/least-cost-electrification-planning/) and [how grid extension compares with mini-grids](/guides/grid-extension-vs-mini-grid/)."
+  },
+  {
+   "h2": "Planning a mini-grid",
+   "answer": "A sound mini-grid plan starts with demand and geography, then tests resource availability, hourly supply, network design, costs, tariffs and funding. It should record assumptions, data sources and uncertainty. A feasibility study should show which sites should proceed and which need more investigation before investment.",
+   "body_md": "A planning workflow normally covers:\n\n- load and demand growth;\n- settlement boundaries and demand density;\n- solar or other generation resources;\n- hourly generation and storage simulation;\n- electrical concept and protection;\n- capital and operating costs;\n- tariffs and affordability;\n- funding options;\n- environmental, social and implementation risks;\n- field surveys and next-stage recommendations.\n\nLumen8 offers a fixed-price feasibility study set in the statement of work after a scoping call and billed by milestone. The available tiers are a pre-feasibility screen for one site or district, a feasibility study for one site or cluster, and a programme plan for a country, province or funding programme. See [feasibility study details](/studies.html)."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is the difference between a mini-grid and a microgrid?",
+   "a": "The terms often overlap and may describe similar local electricity networks. The practical difference depends on the programme or regulator's definitions, especially scale, operating model and network function. Compare the area served, generation and storage, distribution system, operating rules and service requirements rather than relying on the labels alone."
+  },
+  {
+   "q": "Does a mini-grid need battery storage?",
+   "a": "Not necessarily. Battery storage can improve service when demand does not match local generation, support evening or night loads and reduce the size of other equipment. The correct configuration depends on hourly demand, available resources, reliability requirements, tariffs and cost. Some mini-grids may use a generation mix without batteries."
+  },
+  {
+   "q": "How much does a mini-grid cost?",
+   "a": "Cost depends on the area, customer demand, generation, storage, network length, terrain, local prices, tariffs, financing and required service level. Lumen8 does not publish a generic mini-grid price. Its feasibility study is fixed-price per study, set in the statement of work after a scoping call and billed by milestone."
+  },
+  {
+   "q": "How long does a mini-grid feasibility study take?",
+   "a": "A pre-feasibility screen for one site or district takes 2 to 3 weeks. A full feasibility study for one site or cluster takes 4 to 8 weeks. A programme plan for a country, province or funding programme takes 6 to 12 weeks. The statement of work fixes the dates."
+  },
+  {
+   "q": "Can a mini-grid connect to the main electricity grid?",
+   "a": "Yes. A mini-grid may operate independently, connect in parallel, or be designed for future interconnection. The operating rules, protection, power-quality requirements and commercial arrangements must be established. Grid arrival also affects whether off-grid investment should proceed, so grid timing should be checked."
+  },
+  {
+   "q": "What data is needed to plan a mini-grid?",
+   "a": "Useful inputs include the site boundary, demand and usage profile, nearby grid infrastructure, solar or other resource data, tariffs, financing assumptions and local constraints. Lumen8 can use satellite, weather, grid and census data for missing inputs. Every study names its sources, assumptions and uncertainty."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "Mini-grid definition"
+  },
+  {
+   "anchor": "how Lumen8 plans village mini-grids",
+   "url": "/rural-electrification.html",
+   "where": "How a mini-grid works"
+  },
+  {
+   "anchor": "request a feasibility study",
+   "url": "/studies.html#request",
+   "where": "Worked mini-grid example"
+  },
+  {
+   "anchor": "microgrid",
+   "url": "/glossary/microgrid/",
+   "where": "Mini-grid vs microgrid"
+  },
+  {
+   "anchor": "mini-grid glossary index",
+   "url": "/glossary/",
+   "where": "Mini-grid vs microgrid"
+  },
+  {
+   "anchor": "how to plan least-cost electrification",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "When a mini-grid is the right option"
+  },
+  {
+   "anchor": "how grid extension compares with mini-grids",
+   "url": "/guides/grid-extension-vs-mini-grid/",
+   "where": "When a mini-grid is the right option"
+  },
+  {
+   "anchor": "feasibility study details",
+   "url": "/studies.html",
+   "where": "Planning a mini-grid"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "A mini-grid is a localised electricity network that supplies a defined area and may operate independently or alongside the wider grid.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8's rural electrification workflow sizes solar and storage through an 8,760-hour energy model and includes a funding stack, risk register, report and data files.",
+   "source": "pack"
+  },
+  {
+   "claim": "Village-sizing defaults: 8 kWh per household per day, 1.15 PV oversize, 0.75 performance ratio, 0.35 direct-use share, 0.90 round-trip efficiency, 4.5 peak sun hours if missing, battery = daily load x 1.5 days / 0.90 DoD.",
+   "source": "pack (Desa energy map: js/sim/sizing.js)"
+  },
+  {
+   "claim": "Worked example: 800 kWh/day, about 291.5 kWp PV and 1,333 kWh battery.",
+   "source": "computed in Python from the pack defaults (lumen8-cleared/sources/l8-036.txt)"
+  },
+  {
+   "claim": "Lumen8 offers a fixed-price feasibility study set in the statement of work after a scoping call and billed by milestone; tiers and typical times as on studies.html.",
+   "source": "pack"
+  }
+ ],
+ "id": "l8-036",
+ "url": "/glossary/mini-grid/",
+ "lang": "en",
+ "type": "glossary"
+}

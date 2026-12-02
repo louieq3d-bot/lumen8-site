@@ -1,0 +1,145 @@
+{
+ "title": "Results-Based Financing Mini-Grids | Lumen8",
+ "meta_description": "Understand RBF mini-grid verification, payout per connection, and grant, equity, and debt funding stacks before planning a project.",
+ "h1": "How results-based financing works for mini-grids",
+ "answer_first": "Results-based financing pays a mini-grid provider for verified service outcomes, often a working connection, rather than financing equipment upfront. A finance team usually combines grants, sponsor equity, and debt, then contracts the provider to deliver agreed results. DARES and Mission 300 provide programme context, but their funding terms must be checked against the applicable source documents.",
+ "sections": [
+  {
+   "h2": "What is results-based financing for a mini-grid?",
+   "answer": "Results-based financing, or RBF, is a funding arrangement in which a financier pays for verified results rather than installed assets alone. For a mini-grid, the contract may pay a fixed amount for each working connection or another defined service outcome. The provider usually needs working capital, equity, or a bridge facility before payment arrives.",
+   "body_md": "The core structure has four parties and four steps:\n\n1. **The sponsor** builds or operates the mini-grid and signs the results-based contract.\n2. **The financier** commits to an outcome, such as a paid connection or service delivered to an eligible household.\n3. **The verifier** checks the result against agreed evidence and measurement rules.\n4. **The payment is released** once the result is accepted.\n\nThis differs from a conventional grant. A grant may pay for equipment, civil works or programme delivery. RBF ties at least part of the payment to an outcome after implementation.\n\nThe contract should answer five questions before finance is committed:\n\n- What counts as a verified result?\n- Who performs verification?\n- How often are results measured?\n- What happens if a connection fails or the provider cannot document it?\n- How quickly is an accepted result paid?\n\nLumen8 treats these as planning and financing questions. It can produce a feasibility dossier with source data, assumptions and uncertainty. It is not an independent engineer’s report, a financing commitment or an investment memorandum.\n\nSee the [results-based financing glossary](/glossary/results-based-financing/) for the core term and the [minimum subsidy tender glossary](/glossary/minimum-subsidy-tender/) for the related subsidy definition."
+  },
+  {
+   "h2": "How do RBF verification and payment work?",
+   "answer": "RBF verification converts an operational claim into evidence that the agreed result occurred. The verifier may use customer records, meter data, payment records, service tests or field checks, depending on the contract. A common mini-grid payment structure pays an agreed amount for each verified connection, but the eligible event, evidence standard, payment timing and deductions must be defined in the contract.",
+   "body_md": "A practical RBF workflow is:\n\n| Stage | What happens | Mini-grid example | Finance implication |\n|---|---|---|---|\n| Contract design | Parties define results, evidence and payment rules | One verified household connection | The payment must be objective and auditable |\n| Baseline and setup | The provider records the starting position | Household register and eligible service area | Baseline errors can create payment disputes |\n| Delivery | The provider builds and operates the system | Mini-grid installed and service begins | Equipment funding must precede verified payment |\n| Verification | An agreed party checks the result | Connection count reconciled with records | Evidence quality affects acceptance |\n| Payment | The financier pays the agreed amount | Payout per accepted connection | Payment timing determines the sponsor’s cash need |\n| Discrepancy review | Differences are investigated | Missing record, failed service or duplicate claim | Contract deductions should be predefined |\n\n“Payout per connection” is a useful shorthand, but it is not a universal RBF rate or formula. The actual payment may include conditions, service periods, household eligibility rules, caps, deductions and reporting obligations. No rate is stated here because each programme or tender document sets its own; take the figure from the applicable document and record its year.\n\nA financing model should therefore test cash flow under delayed verification, partial acceptance and disputed results. It should also keep separate:\n\n- capital expenditure on generation, storage, networks and distribution;\n- operating costs and service obligations;\n- pre-payment working capital;\n- verification and administration costs; and\n- grant, equity and debt repayments."
+  },
+  {
+   "h2": "Why do DARES and Mission 300 matter for RBF?",
+   "answer": "DARES Nigeria and Mission 300 provide context for why mini-grids need finance tied to service delivery in underserved markets. Their relevance is not a standard payment formula. Programme documents, targets and results must be checked against the original publisher and year before they are used in an investment model or tender response.",
+   "body_md": "### DARES Nigeria\n\nThe [DARES Nigeria insight](/insights/dares-nigeria/) provides programme context for expanding clean-energy access in underserved Nigerian communities. Its role in an RBF structure must be confirmed from the applicable scheme documents, including whether the proposed project is eligible and which entity can apply.\n\n### Mission 300\n\nThe [Mission 300 insight](/insights/mission-300/) explains the wider initiative for clean-energy access in African countries. Mission 300 provides programme context. It does not, by itself, establish a mini-grid provider’s eligibility, an RBF tariff, a subsidy amount or an obligation on a financier.\n\nThe practical lesson is the same: identify the exact funding window and result contract before relying on expected payments. Broad programme headlines are not investable terms. A lender or investor needs the scheme rules, eligible costs, payment evidence, payment timing and termination or clawback conditions."
+  },
+  {
+   "h2": "Should a mini-grid use grants, equity or debt?",
+   "answer": "A mini-grid funding stack often combines all three. Grants can cover early capital or affordability gaps. Sponsor equity absorbs construction and operating risk. Debt can fund a proven operating asset when contracts and cash flow are strong enough for lenders. The right mix depends on the result contract, construction risk, household revenue, subsidy timing, currency and lender requirements.",
+   "body_md": "A comparison helps separate the roles:\n\n| Funding source | Best fit within the stack | Main strength | Main constraint |\n|---|---|---|---|\n| Grant | Early capital, demonstration, affordability support or a defined RBF payment | Reduces the amount that must be financed commercially | Availability, eligibility, timing and clawback rules |\n| Sponsor equity | Construction, mobilisation and first-loss exposure | Keeps risky development capital in the project | Dilutes returns and increases the sponsor’s cash exposure |\n| Debt | Stable operating assets with contracted or demonstrated revenue | Does not dilute sponsor ownership | Requires repayment from predictable cash flow |\n| RBF payment | Verified service delivery | Can align payment with results | May arrive after construction costs are incurred |\n| Working-capital facility | Timing gap between spending and verified payment | Funds the cash cycle | Adds fees and repayment obligations |\n\nA grant and RBF payment should not be counted twice. If a grant subsidises the connection and the RBF contract pays for the same verified connection, the documents must define which source retains the payment and how that affects debt capacity. This issue must be modelled explicitly rather than resolved by assumption. Check the applicable programme rules on combining grants and RBF before modelling either.\n\nDebt may become suitable after construction when the mini-grid has verified operating data and a credible tariff framework. Before that point, lenders may prefer grant funding, sponsor equity, a concessional facility or a results-based contract with strong counterparty terms. The [performance-based grant glossary](/glossary/performance-based-grant/) explains another structure in which funding depends on delivered outcomes."
+  },
+  {
+   "h2": "How should a mini-grid financier test an RBF proposal?",
+   "answer": "Test the proposal against four questions: can the provider deliver, can the verifier prove it, can the financier pay and can the project survive delayed or disputed results? Build a base case plus downside cases for verification delay, rejected connections, slower revenue collection and equipment replacement. Lumen8 can frame the analysis, site design and programme ranking without presenting the output as a financing opinion.",
+   "body_md": "### 1. Test the operating case\n\nSeparate physical performance from payment performance. A mini-grid may generate and sell energy while still failing a contractual result standard. Check:\n\n- eligible households and the definition of a live connection;\n- minimum service and payment obligations;\n- data availability from meters, billing systems and customer records;\n- outage, repair and replacement obligations;\n- verification frequency and acceptance deadlines; and\n- penalties, deductions and clawback conditions.\n\n### 2. Test cash timing\n\nThe model should show the month in which capital is spent, the month in which a result is verified, and the month in which cash is received. It should also include:\n\n- mobilisation and commissioning costs;\n- working capital for the payment lag;\n- interest and fees on bridge finance;\n- reserve accounts, if required;\n- tariff collection assumptions; and\n- battery and major equipment replacement.\n\n### 3. Test downside cases\n\nAt minimum, review a delay in verification, a lower acceptance rate, delayed subsidy or grant receipts, a collection shortfall and a higher replacement cost. Set each downside value from the project's own contracts and evidence, and record its source and year.\n\n### 4. Match the evidence package\n\nBefore a funding committee, assemble the site boundary, demand evidence, generation and storage concept, network design assumptions, cost build-up, operating assumptions, tariff model, funding map, risk register, verification plan and sensitivity analysis.\n\nLumen8’s [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/) explains how to structure that work. Lumen8 also provides [rural electrification planning](/rural-electrification.html) and [mini-grid feasibility studies](/studies.html). Every study names its data sources, assumptions and uncertainty and is governed by the statement of work and terms of service."
+  },
+  {
+   "h2": "What documents are needed before requesting mini-grid finance?",
+   "answer": "A finance request should include the site or programme boundary, demand and grid information, the proposed mini-grid concept, cost and tariff assumptions, funding sources, verification rules and the main risks. Provide verified inputs where possible. Where information is missing, mark the gap and confirm it in the statement of work rather than filling it with an unsupported assumption.",
+   "body_md": "A useful request package includes:\n\n1. **Site and scope** — coordinates, boundary, village or district, and the decision to be supported.\n2. **Demand and grid** — expected load, existing supply, expected arrival of grid connections and the basis for each input.\n3. **Technical concept** — solar, storage, distribution, backup assumptions and unresolved design questions.\n4. **Cost and revenue** — unit costs, CAPEX and OPEX assumptions, tariffs, affordability and collection assumptions.\n5. **Funding stack** — grant, equity, debt, RBF payment and working-capital sources, including timing.\n6. **Verification plan** — result definition, evidence, verifier, reporting frequency, acceptance and payment process.\n7. **Risks and sensitivities** — delays, rejected results, demand shortfall, currency, equipment replacement and policy changes.\n\nLumen8 can use satellite, weather, grid and census data where appropriate. It fills gaps from those sources and states their origin. Pair this guide with the [minimum subsidy tender glossary](/glossary/minimum-subsidy-tender/) when a public tender sets affordability or service requirements."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is results-based financing for a mini-grid?",
+   "a": "Results-based financing pays a mini-grid provider for verified service outcomes instead of financing equipment alone. A common structure pays an agreed amount for each accepted connection, but the exact result, evidence, frequency, payment timing and deductions depend on the contract. It does not remove construction or operating risk."
+  },
+  {
+   "q": "How is a mini-grid connection verified for an RBF payment?",
+   "a": "Verification may use household registers, meter records, payment records, service tests or field checks, depending on the funding agreement. The verifier must be named in the contract, and the evidence must allow the financier to reproduce the result. No universal verification method or payout rate applies; check the applicable scheme document and year."
+  },
+  {
+   "q": "Do DARES Nigeria and Mission 300 pay for mini-grid connections?",
+   "a": "They provide programme context for expanding clean-energy access in underserved African markets, but neither headline establishes a standard payment amount for an individual mini-grid. Project terms must be checked against the relevant scheme documents. Confirm the applicable funder, eligibility, payment rule, funding window and year before modelling cash flow."
+  },
+  {
+   "q": "Can grants, equity and debt be combined in a mini-grid project?",
+   "a": "Often, yes. Grants can support early capital or affordability, equity can absorb construction risk, and debt can finance a proven operating asset. The stack must follow programme stacking rules, avoid double-counting the same grant or RBF payment, and reflect payment delays, operating performance and lender requirements."
+  },
+  {
+   "q": "What is the main financing risk in an RBF mini-grid?",
+   "a": "The main risk is often timing rather than technical feasibility. The sponsor may fund construction and operations before an eligible result is verified and paid. Delayed verification, rejected connections, disputed records and slow subsidy receipts can create a working-capital shortfall. Model these events separately in the base and downside cases."
+  },
+  {
+   "q": "Does a Lumen8 feasibility study provide a financing opinion?",
+   "a": "No. It is a planning and feasibility study that names its data sources, assumptions and uncertainty. It can support lender and investor review, but lenders may still appoint an independent engineer and make their own credit decision. A fixed scope, price and milestone schedule are set in the statement of work."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "results-based financing glossary",
+   "url": "/glossary/results-based-financing/",
+   "where": "What is results-based financing for a mini-grid?"
+  },
+  {
+   "anchor": "minimum subsidy tender glossary",
+   "url": "/glossary/minimum-subsidy-tender/",
+   "where": "What is results-based financing for a mini-grid?"
+  },
+  {
+   "anchor": "DARES Nigeria insight",
+   "url": "/insights/dares-nigeria/",
+   "where": "Why do DARES and Mission 300 matter for RBF?"
+  },
+  {
+   "anchor": "Mission 300 insight",
+   "url": "/insights/mission-300/",
+   "where": "Why do DARES and Mission 300 matter for RBF?"
+  },
+  {
+   "anchor": "performance-based grant glossary",
+   "url": "/glossary/performance-based-grant/",
+   "where": "Should a mini-grid use grants, equity or debt?"
+  },
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "How should a mini-grid financier test an RBF proposal?"
+  },
+  {
+   "anchor": "rural electrification planning",
+   "url": "/rural-electrification.html",
+   "where": "How should a mini-grid financier test an RBF proposal?"
+  },
+  {
+   "anchor": "mini-grid feasibility studies",
+   "url": "/studies.html",
+   "where": "How should a mini-grid financier test an RBF proposal?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 sells fixed-price feasibility studies for utility-scale solar and storage, mini-grids and rural electrification programmes.",
+   "source": "pack"
+  },
+  {
+   "claim": "A study includes named data sources, assumptions and uncertainty and is governed by the terms of service and statement of work.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 study results are planning and feasibility estimates, not a detailed engineering design or an independent engineer's report.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study customers receive access to the Lumen8 platform for their study area during the study.",
+   "source": "pack"
+  },
+  {
+   "claim": "Feasibility-study prices are fixed per study in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "Feasibility-study delivery includes a scoping call, statement of work, study, delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "A pre-feasibility screen takes 2 to 3 weeks, a feasibility study takes 4 to 8 weeks, and a programme plan takes 6 to 12 weeks.",
+   "source": "pack"
+  }
+ ],
+ "id": "l8-009",
+ "url": "/guides/mini-grid-financing/",
+ "lang": "en",
+ "type": "guide"
+}

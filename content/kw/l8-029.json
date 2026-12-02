@@ -1,0 +1,259 @@
+{
+ "title": "OnSSET / Global Electrification Platform Alternatives | Lumen8",
+ "meta_description": "Compare Lumen8 with OnSSET, the Global Electrification Platform, Energy Access Explorer, VIDA, GEOSIM, GISEle and Odyssey, from their own pages.",
+ "h1": "OnSSET and Global Electrification Platform alternatives",
+ "answer_first": "OnSSET and the Global Electrification Platform support electrification planning and option comparison. Lumen8 adds fixed-price feasibility studies, village-level design, finance and field-ready documents. Energy Access Explorer, VIDA, GEOSIM, GISEle and Odyssey serve distinct planning, data or financing needs. Use OnSSET for open scenario analysis. Use Lumen8 for a managed programme dossier.",
+ "sections": [
+  {
+   "h2": "What OnSSET and the Global Electrification Platform are used for",
+   "answer": "OnSSET is a GIS-based optimisation tool for electrification planning in unserved locations. It supports custom analysis resolution, GIS inputs, technology choices, costs and policies. Its strongest feature is open, modular planning. Use it when comparing electrification options or testing policy assumptions across settlements before detailed project design. The Global Electrification Platform, from the World Bank's ESMAP, publishes standardised least-cost scenarios per country.",
+   "body_md": "OnSSET is a **GIS-based optimisation tool** for energy-access planning and decision-making. Its codebase is flexible and modular. Planners can customise analysis resolution, GIS input data, technology types and costs, and electrification policies. The project is open source. OnSSET says everyone can create models and contribute to its development.\n\nThe **Global Electrification Platform** (GEP) is an initiative of the World Bank's ESMAP. It aims to standardise and simplify the use of geospatial tools to create least-cost electrification plans. A set of standardised scenarios is developed for each country and shown on a web platform that is freely available on energydata.info. The tool identifies the least-cost solution for each unelectrified settlement and gives a high-level overview of the technology mix and the investment needed to reach universal access by 2030. GEP 3.0 adds greenhouse gas emissions to the least-cost pathways through a shadow price of carbon ([World Bank blog, 30 July 2024](https://blogs.worldbank.org/en/energy/the-global-electrification-platform-3-0--more-data-for-more-accu)).\n\n### Where OnSSET is stronger\n\n- Open and modular planning rather than a managed study service.\n- Custom technology, cost and policy assumptions.\n- GIS-led comparison of electrification scenarios.\n- Ready-made, freely viewable country scenarios on the Global Electrification Platform.\n\n### Where Lumen8 is stronger\n\nLumen8 starts with an area and produces a ranked build order, settlement designs, financing structures and field packs. Its studies name their sources and assumptions and include analyst review. This fits the next decision: whether to fund, build or tender a specific programme."
+  },
+  {
+   "h2": "Lumen8 compared with six electrification tools",
+   "answer": "**Lumen8 is strongest when a planner needs a decision dossier, not only a map or screening model. OnSSET and the Global Electrification Platform are strongest for open, free scenario analysis. Energy Access Explorer is strongest for open geospatial planning. VIDA covers many countries with settlement data, GEOSIM and GISEle model networks, and Odyssey handles finance and procurement.**",
+   "body_md": "Each competitor cell below comes from that tool's own public page, checked between **27 November and 2 December 2026**. Where a page does not state something, the cell says so rather than guessing. A missing statement is not evidence that a product lacks a feature.\n\n| Tool | Scope | Openness | Scale | Main outputs | Stronger for |\n|---|---|---|---|---|---|\n| **Lumen8** | Village screening, mini-grid design and rural electrification programmes | Managed platform and paid study service | National screening; site and programme studies | Ranked build order, system sizing, cost and finance model, risk register, maps, report and data files | Moving from portfolio screening to a reviewable programme or site dossier |\n| **OnSSET / Global Electrification Platform** | GIS-based optimisation for electrification planning in unserved locations; GEP publishes standardised least-cost scenarios per country | OnSSET is an open source project; the World Bank describes GEP as open source, publicly available and freely replicable | OnSSET resolution, GIS inputs, technologies, costs and policies can be customised; GEP shows scenarios country by country | Least-cost option per unelectrified settlement, technology mix and investment to reach universal access by 2030; GEP 3.0 adds emissions through a shadow carbon price | Open, customisable comparative analysis and free country-level scenarios |\n| **WRI Energy Access Explorer** | Integrated geospatial energy-access planning | Described as a digital public good | Country, subnational and settlement analysis shown through published projects | Maps, geospatial planning outputs, energy-access investment planning and related datasets | Open geospatial planning, data quality and investment location |\n| **VIDA** | AI-powered geospatial platform for infrastructure: datasets, climate and electrification models, analytics and apps | Commercial platform (contact and log-in); licence terms not stated on its home page | More than 60 countries, per VIDA | Settlement-level answers from national-scale models; plain-language questions about settlements, grids and risk | Settlement-level data and models across many countries |\n| **GEOSIM (IED)** | GIS-based decision support software for rural electrification planning at territory or national scale | Commercial software ordered from IED | Used by organisations, public authorities and institutions in Asia and Africa, per IED | Most cost-effective solutions for electrifying areas, including grid extensions and decentralised renewable projects; four main modules | Government master planning with an established desktop tool |\n| **GISEle (Politecnico di Milano)** | GIS for electrification: geospatial tool for optimal rural electrification strategy | Open source Python tool, Apache License 2.0 | Area-by-area studies run by the user | Load clusters and the least-costly electric network topology to connect people in the area | Open, inspectable network-routing research |\n| **Odyssey** | Financing and procurement platform for clean energy in emerging markets; not a geospatial electrification planning engine | Commercial platform | Active in 45 countries, per Odyssey | Project design and pipeline management, results-based finance, tenders and RFPs, equipment procurement, monitoring and portfolio reporting | Financing, tender and procurement work after project definition |\n\n**Sources:** OnSSET, [onsset.org](https://www.onsset.org); Global Electrification Platform, [World Bank blog on GEP 3.0](https://blogs.worldbank.org/en/energy/the-global-electrification-platform-3-0--more-data-for-more-accu); WRI, [energyaccessexplorer.org](https://www.energyaccessexplorer.org); VIDA, [vida.place](https://www.vida.place); IED, [GEOSIM page](https://www.ied-sa.fr/en/ied-digital-training/planning-sofwares-ied/geosim/); GISEle, [GitHub repository](https://github.com/Energy4Growing/gisele_v01) and [Energy4Growing at Politecnico di Milano](https://www.e4g.polimi.it/?p=524); Odyssey, [odysseyenergysolutions.com](https://www.odysseyenergysolutions.com)."
+  },
+  {
+   "h2": "How to choose between the tools",
+   "answer": "Use OnSSET or Energy Access Explorer when the main task is geospatial scenario planning. Use VIDA for multi-country settlement data, and GEOSIM or GISEle for network-led master planning. Use Odyssey when financing or tenders are the immediate bottleneck. Choose Lumen8 when you need to turn an electrification priority into a costed programme with finance and field documents.",
+   "body_md": "### Choose OnSSET when\n\n- You need an open, modular electrification model.\n- Your team wants to change technology costs, policies or GIS inputs.\n- The output is a comparison of options across settlements.\n\nOnSSET is the strongest fit here for open scenario modelling and policy experimentation.\n\n### Choose Energy Access Explorer when\n\n- Your work centres on geospatial planning and open data.\n- You need to place investment in relation to population, grid and access data.\n- Your team values documented data governance and open planning workflows.\n\nEnergy Access Explorer is stronger where the map, data foundation and planning method are the core deliverable.\n\n### Choose VIDA, GEOSIM or GISEle when\n\n- Their data coverage and outputs fit your geography.\n- You prefer the specific workflow maintained by that project or institution.\n- Your team can operate the tool directly.\n\nVIDA is stronger for settlement-level data across more than 60 countries. GEOSIM is stronger where a ministry or utility wants an established planning tool from IED. GISEle is stronger where a research team wants open, inspectable code for least-cost network routing.\n\n### Choose Lumen8 when\n\n- You need national village screening followed by detailed programme work.\n- You need a design, financial model, risk register and field documents in one dossier.\n- You want an analyst-reviewed study delivered under a fixed price and milestone schedule.\n- Your team needs a managed platform workflow.\n\n### Choose Odyssey when\n\n- The project already has a defined scope and the next task is financing or tendering.\n- You do not need a planning engine to generate the project.\n\nOdyssey is not presented here as a planning peer because its stated role is financing and tender workflow."
+  },
+  {
+   "h2": "What Lumen8 adds after the planning screen",
+   "answer": "Lumen8 connects village ranking to engineering and finance outputs, then hands the result to funders and field teams. A programme plan screens every unelectrified settlement, selects a least-cost option for each, sets a phased build order and includes an investment plan, maps and dashboard access. This extends the work beyond initial scenario comparison.",
+   "body_md": "Lumen8 is a **geospatial planning engine and feasibility-study service**. It covers utility-scale solar and storage, mini-grids and rural electrification programmes. For rural electrification, the platform can screen every unelectrified settlement in a country and rank them using:\n\n- households without power;\n- solar resource;\n- distance from the grid;\n- accessibility;\n- hazard exposure; and\n- demand.\n\nA **Programme plan** then produces a least-cost option for each settlement, covering grid extension, mini-grid or standalone supply. It also provides a phased build order, investment plan, map files and dashboard access. Typical delivery is **6 to 12 weeks**.\n\nFor a smaller scope, a **Feasibility study** covers one site or cluster and includes a layout and electrical concept, an 8,760-hour energy model, storage sizing, CAPEX and OPEX build-up, LCOE, a financial model with funding stack, risk register, report and data files. Typical delivery is **4 to 8 weeks**.\n\nThis is where Lumen8 differs from a screening map. It aims to produce the documents required for the next investment, design and field decisions. The findings remain planning and feasibility estimates rather than a detailed engineering design or an independent engineer’s report."
+  },
+  {
+   "h2": "Lumen8 and open planning tools: a practical boundary",
+   "answer": "Open tools are stronger when your team values source control, custom models and direct control of assumptions. Lumen8 is stronger when you need the engine, analyst review and delivery schedule managed for you. The practical choice depends on whether you want a platform to operate or a managed study to receive.",
+   "body_md": "Open planning tools and managed study services solve different parts of the problem.\n\n**Open tools are stronger when you need:**\n\n- direct control over model configuration;\n- custom data integration;\n- in-house scenario experimentation;\n- direct inspection and modification of the planning workflow; and\n- no managed delivery dependency.\n\n**Lumen8 is stronger when you need:**\n\n- a fixed scope, price and milestone schedule;\n- analyst review of the engine output;\n- coordinated energy, finance, risk and field deliverables;\n- platform access during a study; and\n- a walk-through with the team preparing the next decision.\n\nLumen8’s study customers receive access to the platform for their study area during the study. An agent API is available to teams that want to run the engine from their own tools. The paid service is sold by Lumen8’s Hong Kong company with Paddle as merchant of record.\n\nRead our guide to [least-cost electrification planning](/guides/least-cost-electrification-planning/) before detailed design."
+  },
+  {
+   "h2": "Where each platform is stronger",
+   "answer": "OnSSET is stronger for open, custom scenario modelling. Energy Access Explorer is stronger for geospatial planning and data governance. Lumen8 is stronger when the deliverable must connect screening, design, finance and field execution. VIDA, GEOSIM and GISEle are stronger for data coverage and network-led planning. Odyssey supports financing and tender work.",
+   "body_md": "### OnSSET\n\n**Stronger at:** open-source, modular electrification optimisation with configurable technologies, costs, policies and GIS inputs.\n\n**Lumen8 is stronger at:** delivering a reviewed feasibility or programme dossier with investment sequencing and field documents.\n\n### Energy Access Explorer\n\n**Stronger at:** integrated geospatial planning, public data exploration, documented data governance and investment location.\n\n**Lumen8 is stronger at:** turning a screened village list into site designs, financing cases, construction packs and offline field briefings.\n\n### VIDA, GEOSIM and GISEle\n\n**Stronger at:** VIDA for settlement data and models across more than 60 countries; GEOSIM for least-cost grid-extension and decentralised options at national scale; GISEle for open-source least-cost network topology.\n\n**Lumen8 is stronger at:** a managed, multi-deliverable engagement with a stated schedule and analyst review. This is a service comparison, not a claim that the alternatives cannot perform particular functions.\n\n### Odyssey\n\n**Stronger at:** financing, tenders, procurement and monitoring after a project is defined.\n\n**Lumen8 is stronger at:** producing and reviewing the planning and feasibility basis that financing teams need to examine.\n\nNo tool in this comparison should be treated as a substitute for independent technical review, due diligence or financial close."
+  }
+ ],
+ "comparison_table": {
+  "caption": "Electrification planning and adjacent tools, from each tool's own public pages checked 27 November to 2 December 2026",
+  "columns": [
+   "Tool",
+   "Scope",
+   "Openness",
+   "Scale",
+   "Main outputs",
+   "Stronger for"
+  ],
+  "rows": [
+   [
+    "**Lumen8**",
+    "Village screening, mini-grid design and rural electrification programmes",
+    "Managed platform and paid study service",
+    "National screening; site and programme studies",
+    "Ranked build order, system sizing, cost and finance model, risk register, maps, report and data files",
+    "Moving from portfolio screening to a reviewable programme or site dossier",
+    "Lumen8 fact pack"
+   ],
+   [
+    "**OnSSET / Global Electrification Platform**",
+    "GIS-based optimisation for electrification planning in unserved locations; GEP publishes standardised least-cost scenarios per country",
+    "OnSSET is an open source project; the World Bank describes GEP as open source, publicly available and freely replicable",
+    "OnSSET resolution, GIS inputs, technologies, costs and policies can be customised; GEP shows scenarios country by country",
+    "Least-cost option per unelectrified settlement, technology mix and investment to reach universal access by 2030; GEP 3.0 adds emissions through a shadow carbon price",
+    "Open, customisable comparative analysis and free country-level scenarios",
+    "https://www.onsset.org ; https://blogs.worldbank.org/en/energy/the-global-electrification-platform-3-0--more-data-for-more-accu"
+   ],
+   [
+    "**WRI Energy Access Explorer**",
+    "Integrated geospatial energy-access planning",
+    "Described as a digital public good",
+    "Country, subnational and settlement analysis shown through published projects",
+    "Maps, geospatial planning outputs, energy-access investment planning and related datasets",
+    "Open geospatial planning, data quality and investment location",
+    "https://www.energyaccessexplorer.org"
+   ],
+   [
+    "**VIDA**",
+    "AI-powered geospatial platform for infrastructure: datasets, climate and electrification models, analytics and apps",
+    "Commercial platform (contact and log-in); licence terms not stated on its home page",
+    "More than 60 countries, per VIDA",
+    "Settlement-level answers from national-scale models; plain-language questions about settlements, grids and risk",
+    "Settlement-level data and models across many countries",
+    "https://www.vida.place"
+   ],
+   [
+    "**GEOSIM (IED)**",
+    "GIS-based decision support software for rural electrification planning at territory or national scale",
+    "Commercial software ordered from IED",
+    "Used by organisations, public authorities and institutions in Asia and Africa, per IED",
+    "Most cost-effective solutions for electrifying areas, including grid extensions and decentralised renewable projects; four main modules",
+    "Government master planning with an established desktop tool",
+    "https://www.ied-sa.fr/en/ied-digital-training/planning-sofwares-ied/geosim/"
+   ],
+   [
+    "**GISEle (Politecnico di Milano)**",
+    "GIS for electrification: geospatial tool for optimal rural electrification strategy",
+    "Open source Python tool, Apache License 2.0",
+    "Area-by-area studies run by the user",
+    "Load clusters and the least-costly electric network topology to connect people in the area",
+    "Open, inspectable network-routing research",
+    "https://github.com/Energy4Growing/gisele_v01 ; https://www.e4g.polimi.it/?p=524"
+   ],
+   [
+    "**Odyssey**",
+    "Financing and procurement platform for clean energy in emerging markets; not a geospatial electrification planning engine",
+    "Commercial platform",
+    "Active in 45 countries, per Odyssey",
+    "Project design and pipeline management, results-based finance, tenders and RFPs, equipment procurement, monitoring and portfolio reporting",
+    "Financing, tender and procurement work after project definition",
+    "https://www.odysseyenergysolutions.com"
+   ]
+  ],
+  "as_of": "2026-11",
+  "sources": [
+   "https://www.onsset.org",
+   "https://blogs.worldbank.org/en/energy/the-global-electrification-platform-3-0--more-data-for-more-accu",
+   "https://www.energyaccessexplorer.org",
+   "https://www.vida.place",
+   "https://www.ied-sa.fr/en/ied-digital-training/planning-sofwares-ied/geosim/",
+   "https://github.com/Energy4Growing/gisele_v01",
+   "https://www.e4g.polimi.it/?p=524",
+   "https://www.odysseyenergysolutions.com"
+  ]
+ },
+ "faq": [
+  {
+   "q": "Is Lumen8 an open-source alternative to OnSSET?",
+   "a": "No. Lumen8 is a managed geospatial planning engine and feasibility-study service with paid fixed-price studies. OnSSET is open source and allows users to create models and contribute to development. Choose OnSSET for direct model control; choose Lumen8 for analyst-reviewed programme, design and finance deliverables."
+  },
+  {
+   "q": "What is the main difference between OnSSET and the Global Electrification Platform?",
+   "a": "OnSSET is the open-source GIS optimisation tool for electrification planning. The Global Electrification Platform, an initiative of the World Bank's ESMAP, uses geospatial modelling to publish standardised least-cost scenarios for each country on a free web platform. Use the platform to view ready-made scenarios and OnSSET to build and change your own models."
+  },
+  {
+   "q": "Which tool is best as an Energy Access Explorer alternative?",
+   "a": "Lumen8 is the closest managed alternative when the goal is to move from geospatial screening into village-level system design, finance and field delivery. OnSSET is stronger for open scenario modelling, while Energy Access Explorer is stronger for open geospatial planning and data-governance workflows."
+  },
+  {
+   "q": "Can VIDA or GISEle replace a full feasibility study?",
+   "a": "Not on their own. VIDA provides settlement-level data and models, and GISEle finds the least-costly network topology to connect an area. A Lumen8 Feasibility study adds layout and electrical concepts, hourly modelling, storage sizing, costs, LCOE, finance, risks, reports and data files. It is a feasibility deliverable, not final detailed engineering design."
+  },
+  {
+   "q": "Is Odyssey an electrification planning tool?",
+   "a": "Not a geospatial planning engine. Odyssey describes itself as financial infrastructure for the clean energy transition, with project design and pipeline management, finance, tenders, procurement and monitoring. Use it when financing or tendering is the immediate need. Lumen8 supports the earlier planning and feasibility work that provides the project basis."
+  },
+  {
+   "q": "Which tool should an electrification programme team choose?",
+   "a": "Use OnSSET or Energy Access Explorer for open planning and scenario work. Use Lumen8 when you need managed screening, designs, finance, programme sequencing and field documents in one reviewable dossier. Use Odyssey after the project is defined and ready for funding or tender."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "least-cost electrification planning guide",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "What Lumen8 adds after the planning screen"
+  },
+  {
+   "anchor": "HOMER Pro alternative comparison",
+   "url": "/compare/homer-pro-alternative/",
+   "where": "How to choose between the tools"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "Lumen8 and open planning tools: a practical boundary"
+  },
+  {
+   "anchor": "rural electrification planning",
+   "url": "/rural-electrification.html",
+   "where": "Where each platform is stronger"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 is a geospatial planning engine and feasibility-study service for clean power and energy access.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 offers fixed-price pre-feasibility screens, feasibility studies and programme plans billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Lumen8 programme plan screens every unelectrified settlement, selects a least-cost option for each settlement, and provides a phased build order, investment plan, map files and dashboard access.",
+   "source": "pack"
+  },
+  {
+   "claim": "The typical programme-plan duration is 6 to 12 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "A full feasibility study includes an 8,760-hour energy model, storage sizing, CAPEX and OPEX build-up, LCOE, financial model with funding stack, risk register, report and data files.",
+   "source": "pack"
+  },
+  {
+   "claim": "The typical full feasibility-study duration is 4 to 8 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 study results are planning and feasibility estimates, not detailed engineering design or an independent engineer’s report.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 gives study customers platform access during the study, and an agent API is available.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 can screen every unelectrified settlement and rank it using households without power, solar resource, distance from the grid, accessibility, hazard exposure and demand.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 study customers may use the deliverables for any organisational purpose and share them with lenders, partners, contractors and authorities.",
+   "source": "pack"
+  },
+  {
+   "claim": "OnSSET is a GIS-based optimisation tool for electrification planning in unserved locations.",
+   "source": "https://www.onsset.org"
+  },
+  {
+   "claim": "OnSSET allows analysis resolution, GIS inputs, technology types and costs, and electrification policies to be customised.",
+   "source": "https://www.onsset.org"
+  },
+  {
+   "claim": "OnSSET is open source and says everyone can create models and contribute to development.",
+   "source": "https://www.onsset.org"
+  },
+  {
+   "claim": "Energy Access Explorer is described as a digital public good and open software for integrated geospatial energy-access planning.",
+   "source": "https://www.energyaccessexplorer.org"
+  },
+  {
+   "claim": "GEP is a World Bank ESMAP initiative to standardise least-cost electrification plans; open source, publicly available and freely replicable; standardised scenarios per country on energydata.info; least-cost solution per unelectrified settlement; universal access by 2030; GEP 3.0 adds GHG via a shadow carbon price (blog dated 2024-07-30, fetched 2026-12-02).",
+   "source": "https://blogs.worldbank.org/en/energy/the-global-electrification-platform-3-0--more-data-for-more-accu"
+  },
+  {
+   "claim": "VIDA is an AI-powered geospatial platform for infrastructure, in more than 60 countries; VIDA.place GmbH, Munich (fetched 2026-12-02).",
+   "source": "https://www.vida.place"
+  },
+  {
+   "claim": "GEOSIM is IED decision support software using GIS to plan rural electrification at territory or national scale, four main modules, used in Asia and Africa (fetched 2026-12-02).",
+   "source": "https://www.ied-sa.fr/en/ied-digital-training/planning-sofwares-ied/geosim/"
+  },
+  {
+   "claim": "GISEle is an open source Python-based tool using GIS, terrain analysis and graph theory to find the least-costly network topology; Apache License 2.0; hosted by Energy4Growing at Politecnico di Milano (fetched 2026-12-02).",
+   "source": "https://github.com/Energy4Growing/gisele_v01 ; https://www.e4g.polimi.it/?p=524"
+  },
+  {
+   "claim": "Odyssey: financial infrastructure for the clean energy transition; Plan, Finance (results-based finance, tenders and RFPs), Build (procurement), Operate (monitoring); 45 countries active (fetched 2026-12-02).",
+   "source": "https://www.odysseyenergysolutions.com"
+  }
+ ],
+ "id": "l8-029",
+ "url": "/compare/electrification-planning-tools/",
+ "lang": "en",
+ "type": "compare"
+}
