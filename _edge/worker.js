@@ -160,8 +160,31 @@ function mailFor(to, lead, lines) {
   ].filter((x) => x !== null).join('\r\n');
 }
 
-/** Mail the lead to LEAD_TO, then LEAD_TO_FALLBACK. @returns {Promise<{ok:boolean, to?:string, error?:string}>} */
+/* The company inbox: POST the raw message to every mail server's /ingest at once (as services/mail-worker does in the
+   mothership repo), so the lead shows in LEAD_INBOX (sales@lumen8.ai) in Mothership Mail and EMPIRE. That address cannot
+   be a send_email destination: it routes to the mail-router Worker, and Cloudflare refuses it as "not a verified address".
+   Returns the servers that stored it; [] when not configured (LEAD_INBOX, secrets LEAD_INBOX_URLS + LEAD_INGEST_SECRET). */
+export async function fileInInbox(env, raw, fetchImpl = fetch) {
+  const urls = String(env.LEAD_INBOX_URLS || '').split(/[\s,]+/).filter(Boolean);
+  if (!env.LEAD_INBOX || !env.LEAD_INGEST_SECRET || !urls.length) return [];
+  const body = new TextEncoder().encode(raw);
+  const res = await Promise.allSettled(urls.map(async (u) => {
+    const r = await fetchImpl(`${u.replace(/\/+$/, '')}/ingest`, { method: 'POST', body, signal: AbortSignal.timeout(15000),
+      headers: { 'Content-Type': 'message/rfc822', 'X-Mail-Secret': env.LEAD_INGEST_SECRET,
+        'X-Envelope-To': env.LEAD_INBOX, 'X-Envelope-From': FROM } });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    return u;
+  }));
+  const failed = res.filter((x) => x.status === 'rejected').map((x) => x.reason?.message || 'error');
+  if (failed.length) console.error('lead inbox:', failed.join('; '));
+  return res.filter((x) => x.status === 'fulfilled').map((x) => x.value);
+}
+
+/** File the lead in the company inbox; only when no mail server stores it, mail LEAD_TO, then LEAD_TO_FALLBACK.
+ *  @returns {Promise<{ok:boolean, to?:string, error?:string}>} */
 async function notify(env, lead, lines) {
+  const inbox = oneLine(env.LEAD_INBOX);
+  if (inbox && (await fileInInbox(env, mailFor(inbox, lead, lines))).length) return { ok: true, to: `inbox:${inbox}`, error: null };
   const targets = [...new Set([env.LEAD_TO, env.LEAD_TO_FALLBACK].map((x) => oneLine(x)).filter((x) => EMAIL.test(x)))];
   if (!env.LEAD_MAIL || !targets.length) return { ok: false, error: 'no mail binding or address' };
   const errors = [];

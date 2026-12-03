@@ -273,3 +273,32 @@ test('pages pass through to the origin with security headers; CSP only on HTML',
   assert.equal(css.headers.get('content-security-policy'), null);
   assert.equal(css.headers.get('referrer-policy'), 'strict-origin-when-cross-origin');
 });
+
+test('with the company inbox configured: filed in Mothership Mail on every server, no send_email', async (t) => {
+  const calls = [];
+  t.mock.method(globalThis, 'fetch', async (u, o) => { calls.push([u, o]); return { ok: true }; });
+  const env = envOf({ LEAD_INBOX: 'sales@lumen8.ai', LEAD_INBOX_URLS: 'https://a.example https://b.example/', LEAD_INGEST_SECRET: 'k' });
+  const ctx = ctxOf();
+  const res = await worker.fetch(post(BODY), env, ctx);
+  assert.equal(res.status, 200);
+  await ctx.settle();
+  assert.deepEqual(calls.map(([u]) => u), ['https://a.example/ingest', 'https://b.example/ingest']);
+  assert.equal(calls[0][1].headers['X-Envelope-To'], 'sales@lumen8.ai');
+  assert.equal(calls[0][1].headers['X-Mail-Secret'], 'k');
+  assert.match(new TextDecoder().decode(calls[0][1].body), /^To: <sales@lumen8.ai>$/m);
+  assert.equal(env.LEAD_MAIL.tried.length, 0);
+  assert.equal(env.LEADS_DB.rows[0].notified_to, 'inbox:sales@lumen8.ai');
+});
+
+test('every mail server down: falls back to send_email (the fallback address when sales@ is refused)', async (t) => {
+  t.mock.method(globalThis, 'fetch', async () => ({ ok: false, status: 503 }));
+  t.mock.method(console, 'error', () => {});
+  const env = envOf({ LEAD_INBOX: 'sales@lumen8.ai', LEAD_INBOX_URLS: 'https://a.example', LEAD_INGEST_SECRET: 'k',
+    LEAD_MAIL: fakeMail({ fail: ['sales@lumen8.ai'] }) });
+  const ctx = ctxOf();
+  const res = await worker.fetch(post(BODY), env, ctx);
+  assert.equal(res.status, 200);
+  await ctx.settle();
+  assert.equal(env.LEAD_MAIL.sent.length, 1);
+  assert.equal(env.LEAD_MAIL.sent[0].to, 'owner@example.com');
+});

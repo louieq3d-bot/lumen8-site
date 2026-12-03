@@ -9,6 +9,9 @@
   // (Cloudflare dashboard > Email > Email Routing > Destination addresses).
   "send_email": [{ "name": "LEAD_MAIL", "allowed_destination_addresses": ["sales@lumen8.ai", "louie.q3d@gmail.com"] }],
   "vars": {
+    // LEAD_INBOX: filed in Mothership Mail through /ingest (secrets LEAD_INBOX_URLS, LEAD_INGEST_SECRET); the send_email
+    // targets below are only the fallback (sales@ itself is refused there as unverified, so LEAD_TO_FALLBACK takes it)
+    "LEAD_INBOX": "sales@lumen8.ai",
     "LEAD_TO": "sales@lumen8.ai",
     "LEAD_TO_FALLBACK": "louie.q3d@gmail.com",
     "CONSENT_VERSION": "study-form-notice-2026-11-27",
