@@ -22,6 +22,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import calculators as C  # noqa: E402  (on-page calculators for l8-003, l8-018, l8-022)
 import help_common as hc  # noqa: E402
 import pages as P  # noqa: E402  (HEAD_FONTS, CHROME_TOP, FOOTER, PH: shared chrome)
 from email_off import wrap as email_off  # noqa: E402
@@ -482,6 +483,14 @@ def build_kw(pid: str, p: dict) -> tuple[str, str]:
         if sec == "id" and "/data/" in p["url"]:
             pass
     body = [sections_html(p), cta_html(p, lang), faq_block(p.get("faq"))[0], sources_html(p), related_html(p, p["url"])]
+    scripts = ""
+    if pid in C.CALCS:
+        copy = " ".join([p.get("answer_first", "")] + [s.get("answer", "") + " " + s.get("body_md", "") for s in p["sections"]])
+        miss = C.check_copy(pid, copy)
+        if miss:
+            raise SystemExit("site_pages: worked example out of step with the calculator: " + "; ".join(miss))
+        body.insert(0, C.render(pid))
+        scripts = C.SCRIPT
     t = p.get("type", "guide")
     ld = []
     if t in ("money", "localized-money"):
@@ -505,7 +514,7 @@ def build_kw(pid: str, p: dict) -> tuple[str, str]:
         eyebrow = {"Guide": "Panduan", "Data": "Data", "Lumen8": "Lumen8"}.get(eyebrow, eyebrow)
     page = shell(path, p["title"], p["meta_description"], p["h1"], inline(p.get("answer_first", "")),
                  "\n".join(b for b in body if b), eyebrow, crumbs, ld, lang=lang,
-                 og_type="article" if any(x["@type"] == "Article" for x in ld) else "website")
+                 og_type="article" if any(x["@type"] == "Article" for x in ld) else "website", scripts=scripts)
     return path, page
 
 

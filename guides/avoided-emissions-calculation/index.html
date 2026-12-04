@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Avoided Emissions Calculator for Renewables | Lumen8</title>
+<meta name="description" content="Calculate avoided emissions from renewable generation using annual kWh, a sourced grid emission factor, and a documented screening method.">
+<link rel="canonical" href="https://lumen8.ai/guides/avoided-emissions-calculation/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:title" content="Avoided Emissions Calculator for Renewables | Lumen8">
+<meta property="og:description" content="Calculate avoided emissions from renewable generation using annual kWh, a sourced grid emission factor, and a documented screening method.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lumen8.ai/guides/avoided-emissions-calculation/">
+<meta property="og:site_name" content="Lumen8">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://lumen8.ai/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Avoided Emissions Calculator for Renewables | Lumen8">
+<meta name="twitter:description" content="Calculate avoided emissions from renewable generation using annual kWh, a sourced grid emission factor, and a documented screening method.">
+<meta name="theme-color" content="#04060c">
+<script>(function(){try{if(localStorage.getItem('l8-theme')==='light'){document.documentElement.setAttribute('data-theme','light');document.querySelector('meta[name="theme-color"]').setAttribute('content','#fbfcfe')}}catch(e){}})()</script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tokens.css">
+<link rel="stylesheet" href="/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://lumen8.ai/guides/avoided-emissions-calculation/#webpage", "url": "https://lumen8.ai/guides/avoided-emissions-calculation/", "name": "Avoided Emissions Calculator for Renewables | Lumen8", "description": "Calculate avoided emissions from renewable generation using annual kWh, a sourced grid emission factor, and a documented screening method.", "isPartOf": {"@id": "https://lumen8.ai/#website"}, "inLanguage": "en", "dateModified": "2026-12-02", "breadcrumb": {"@id": "https://lumen8.ai/guides/avoided-emissions-calculation/#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://lumen8.ai/guides/avoided-emissions-calculation/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lumen8.ai/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://lumen8.ai/guides/"}, {"@type": "ListItem", "position": 3, "name": "Avoided Emissions Calculation for Renewable Energy Projects", "item": "https://lumen8.ai/guides/avoided-emissions-calculation/"}]}, {"@type": "Article", "@id": "https://lumen8.ai/guides/avoided-emissions-calculation/#article", "headline": "Avoided Emissions Calculation for Renewable Energy Projects", "description": "Calculate avoided emissions from renewable generation using annual kWh, a sourced grid emission factor, and a documented screening method.", "author": {"@id": "https://lumen8.ai/#organization"}, "publisher": {"@id": "https://lumen8.ai/#organization"}, "datePublished": "2026-12-02", "dateModified": "2026-12-02", "inLanguage": "en", "mainEntityOfPage": {"@id": "https://lumen8.ai/guides/avoided-emissions-calculation/#webpage"}}, {"@type": "FAQPage", "@id": "https://lumen8.ai/guides/avoided-emissions-calculation/#faq", "mainEntity": [{"@type": "Question", "name": "What is the formula for avoided emissions from a renewable energy project?", "acceptedAnswer": {"@type": "Answer", "text": "The base formula is annual tCO2e avoided = (renewable generation in kWh × grid emission factor in kgCO2e per kWh) ÷ 1,000. It assumes renewable generation directly replaces grid electricity. The calculation is a screening estimate, not a verified carbon-credit result."}}, {"@type": "Question", "name": "Which grid emission factor should I use for avoided emissions?", "acceptedAnswer": {"@type": "Answer", "text": "Use the factor for the grid electricity displaced by the project, and record its geography, year, source, and estimation method. Check Lumen8’s grid emission factor data page for the relevant entry. A factor from another grid or year may not represent the project’s location or reporting period."}}, {"@type": "Question", "name": "Does avoided emissions equal carbon credits?", "acceptedAnswer": {"@type": "Answer", "text": "No. The calculation estimates emissions avoided by displacing grid electricity. It does not issue or verify carbon credits. Additionality, attribute ownership, permanence, leakage, double counting, and any applicable approval rules require separate evidence and review."}}, {"@type": "Question", "name": "Should lifecycle emissions be deducted from the result?", "acceptedAnswer": {"@type": "Answer", "text": "Only if the selected method explicitly includes them. The base calculation does not deduct embodied emissions. If you include them, state the lifecycle boundary, source each emission factor, and explain the treatment of degradation, replacement, and other lifecycle effects."}}, {"@type": "Question", "name": "Can I use annual generation from a solar feasibility study?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if the generation figure represents the project period and boundary used in the emissions calculation. Record the source and assumptions with the result. Do not mix annual generation, operating-hour estimates, and lifetime energy without converting them to the same basis."}}, {"@type": "Question", "name": "How should I use the result in a feasibility study?", "acceptedAnswer": {"@type": "Answer", "text": "Use it as a screening input and document generation, factor, geography, year, source, and method. Compare options under consistent assumptions. For investment or compliance decisions, obtain a separate review of the emissions boundary and any claim made from the estimate."}}]}]}</script>
+</head>
+<body class="doc-page">
+<!-- generated by tools/site_pages.py; edit there (or modules.html, content/kw), not here -->
+<div class="progress"></div>
+<div class="orbs"><div class="orb c"></div><div class="orb a"></div><div class="orb v"></div></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Lumen8 home"><img width="1000" height="187" class="wm-d" src="/assets/wordmark.webp" alt="Lumen8"><img width="1000" height="187" class="wm-l" src="/assets/wordmark-ink.webp" alt="" aria-hidden="true" loading="lazy"><span class="tag">Sustainable Development</span></a>
+    <nav class="links">
+      <a href="/utility-scale.html">Utility Scale</a>
+      <a href="/rural-electrification.html">Rural Electrification</a>
+      <span class="has-menu mega-host"><a href="/modules.html">Modules <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a><div class="menu mega">
+        <div class="mm-col" style="--pc:var(--p-power)"><span class="mm-h">Clean power</span>
+          <a href="/utility-scale.html"><img src="/assets/dioramas/sm/utility.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Utility</b><small>Utility-scale solar + storage</small></a>
+          <a href="/modules/wind.html"><img src="/assets/dioramas/sm/wind.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Wind</b><small>Wind atlas and siting</small></a>
+          <a href="/modules/hydro.html"><img src="/assets/dioramas/sm/hydro.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Hydro</b><small>Run-of-river hydropower <em>Early</em></small></a>
+          <a href="/modules/geothermal.html"><img src="/assets/dioramas/sm/geothermal.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Geothermal</b><small>Subsurface heat <em>Early</em></small></a>
+        </div>
+        <div class="mm-col" style="--pc:var(--p-access)"><span class="mm-h">Energy access</span>
+          <a href="/rural-electrification.html"><img src="/assets/dioramas/sm/village.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Village</b><small>Rural electrification</small></a>
+          <a href="/modules/twin.html"><img src="/assets/dioramas/sm/twin.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Behavioural Twin</b><small>Household simulation</small></a>
+        </div>
+        <div class="mm-col" style="--pc:var(--p-land)"><span class="mm-h">Food, land &amp; water</span>
+          <a href="/modules/agriculture.html"><img src="/assets/dioramas/sm/agri.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Agri</b><small>Fields from orbit</small></a>
+          <a href="/modules/aqua.html"><img src="/assets/dioramas/sm/aqua.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Aqua</b><small>Aquaculture <em class="dev">Soon</em></small></a>
+          <a href="/modules/hydroponics.html"><img src="/assets/dioramas/sm/hydroponics.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Hydroponics</b><small>Soil-free growing <em class="dev">Soon</em></small></a>
+        </div>
+        <div class="mm-col" style="--pc:var(--p-trade)"><span class="mm-h">Connectivity &amp; trade</span>
+          <a href="/modules/telecoms.html"><img src="/assets/dioramas/sm/telco.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Telco</b><small>Tower power</small></a>
+          <a href="/modules/maritime.html"><img src="/assets/dioramas/sm/maritime.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Marine</b><small>Ports and shore power</small></a>
+          <a href="/modules/supply.html"><img src="/assets/dioramas/sm/supply.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Supply Chain</b><small>Factory to site <em>Early</em></small></a>
+        </div>
+        <div class="mm-col" style="--pc:var(--p-intel)"><span class="mm-h">Intelligence &amp; impact</span>
+          <a href="/modules/portfolio.html"><img src="/assets/dioramas/sm/portfolio.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Portfolio</b><small>Fleet operations <em>Early</em></small></a>
+          <a href="/modules/jarvis.html"><img src="/assets/dioramas/sm/jarvis.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Jarvis</b><small>Voice intelligence</small></a>
+        </div>
+        <div class="mm-foot"><span>Fourteen modules · five pillars · one engine</span><a href="/modules.html#all">See every module</a></div>
+      </div></span>
+      <a class="platform-link investors-link" href="/investors.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Investors</a>
+      <a class="platform-link" href="https://app.lumen8.ai" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Platform</a>
+    </nav>
+    <div class="nav-cta">
+      <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Day mode" title="Switch to day mode"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 14.6A8.5 8.5 0 0 1 9.4 3.6a8.5 8.5 0 1 0 11 11z"/></svg><span class="knob" aria-hidden="true"></span></button>
+      <a class="btn primary sm" href="/studies.html#request"><span>Request a study</span></a>
+      <button class="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<div class="mobile">
+  <a href="/">Home</a>
+  <a href="/utility-scale.html">Utility Scale</a>
+  <a href="/rural-electrification.html">Rural Electrification</a>
+  <a href="/modules.html">Modules</a>
+  <div class="m-mods">
+    <a href="/utility-scale.html"><img src="/assets/dioramas/sm/utility.webp" alt="" width="144" height="144" loading="lazy">Utility</a>
+    <a href="/modules/wind.html"><img src="/assets/dioramas/sm/wind.webp" alt="" width="144" height="144" loading="lazy">Wind</a>
+    <a href="/modules/hydro.html"><img src="/assets/dioramas/sm/hydro.webp" alt="" width="144" height="144" loading="lazy">Hydro</a>
+    <a href="/modules/geothermal.html"><img src="/assets/dioramas/sm/geothermal.webp" alt="" width="144" height="144" loading="lazy">Geothermal</a>
+    <a href="/rural-electrification.html"><img src="/assets/dioramas/sm/village.webp" alt="" width="144" height="144" loading="lazy">Village</a>
+    <a href="/modules/twin.html"><img src="/assets/dioramas/sm/twin.webp" alt="" width="144" height="144" loading="lazy">Behavioural Twin</a>
+    <a href="/modules/agriculture.html"><img src="/assets/dioramas/sm/agri.webp" alt="" width="144" height="144" loading="lazy">Agri</a>
+    <a href="/modules/aqua.html"><img src="/assets/dioramas/sm/aqua.webp" alt="" width="144" height="144" loading="lazy">Aqua</a>
+    <a href="/modules/hydroponics.html"><img src="/assets/dioramas/sm/hydroponics.webp" alt="" width="144" height="144" loading="lazy">Hydroponics</a>
+    <a href="/modules/telecoms.html"><img src="/assets/dioramas/sm/telco.webp" alt="" width="144" height="144" loading="lazy">Telco</a>
+    <a href="/modules/maritime.html"><img src="/assets/dioramas/sm/maritime.webp" alt="" width="144" height="144" loading="lazy">Marine</a>
+    <a href="/modules/supply.html"><img src="/assets/dioramas/sm/supply.webp" alt="" width="144" height="144" loading="lazy">Supply Chain</a>
+    <a href="/modules/portfolio.html"><img src="/assets/dioramas/sm/portfolio.webp" alt="" width="144" height="144" loading="lazy">Portfolio</a>
+    <a href="/modules/jarvis.html"><img src="/assets/dioramas/sm/jarvis.webp" alt="" width="144" height="144" loading="lazy">Jarvis</a>
+  </div>
+  <a href="/investors.html">Investors</a>
+  <a href="https://app.lumen8.ai" rel="noopener">Platform</a>
+  <a href="/studies.html#request">Request a study</a>
+</div>
+
+<main>
+<section class="section tight doc">
+  <div class="wrap">
+    <nav class="doc-crumbs" aria-label="Breadcrumb"><a href="/guides/">Guides</a></nav>
+    <span class="eyebrow">Guide</span>
+    <h1 class="h-l">Avoided Emissions Calculation for Renewable Energy Projects</h1>
+    <p class="lead">Calculate avoided emissions from a renewable energy project by multiplying annual generation in kWh by the selected grid emission factor in kgCO2e per kWh, then dividing by 1,000. The result is annual tCO2e avoided. Lumen8 provides a screening calculation, not verified carbon credits.</p>
+    <div class="doc-body">
+<section class="calc" data-calc="emissions" aria-labelledby="calc-h">
+<h2 id="calc-h">Avoided emissions calculator</h2>
+<form class="calc-form" id="calc-form-l8-018" novalidate><label class="calc-f calc-wide" for="calc-pick"><span>Grid factor from the table on <a href="/data/grid-emission-factors/">grid emission factors</a></span><select id="calc-pick" data-pick="factor"><option value="0.677" selected>Indonesia, intermittent (solar, wind): 0.677 kg CO2/kWh</option><option value="0.637">Indonesia, firm (hydro, geothermal): 0.637 kg CO2/kWh</option><option value="0.551">Malaysia, intermittent (solar, wind): 0.551 kg CO2/kWh</option><option value="0.47">Malaysia, firm (hydro, geothermal): 0.47 kg CO2/kWh</option><option value="0.543">Philippines, intermittent (solar, wind): 0.543 kg CO2/kWh</option><option value="0.489">Philippines, firm (hydro, geothermal): 0.489 kg CO2/kWh</option><option value="0.428">Thailand, intermittent (solar, wind): 0.428 kg CO2/kWh</option><option value="0.39">Thailand, firm (hydro, geothermal): 0.39 kg CO2/kWh</option><option value="0.732">Timor-Leste, intermittent (solar, wind): 0.732 kg CO2/kWh</option><option value="0.63">Timor-Leste, firm (hydro, geothermal): 0.63 kg CO2/kWh</option><option value="0.385">Vietnam, intermittent (solar, wind): 0.385 kg CO2/kWh</option><option value="0.356">Vietnam, firm (hydro, geothermal): 0.356 kg CO2/kWh</option><option value="0.478">Kenya, intermittent (solar, wind): 0.478 kg CO2/kWh</option><option value="0.317">Kenya, firm (hydro, geothermal): 0.317 kg CO2/kWh</option><option value="0.477">Nigeria, intermittent (solar, wind): 0.477 kg CO2/kWh</option><option value="0.395">Nigeria, firm (hydro, geothermal): 0.395 kg CO2/kWh</option><option value="">Your own factor</option></select><small>Combined margin, IFI Dataset of Default Grid Factors v2.0 (July 2019), national grids, CO2 only. Pick a factor that matches your grid, year and technology.</small></label><label class="calc-f" for="calc-kwh"><span>Annual renewable generation</span><span class="calc-in"><input id="calc-kwh" name="kwh" type="number" inputmode="decimal" min="0" step="any" value="100000" required aria-describedby="calc-kwh-u"><b id="calc-kwh-u">kWh per year</b></span></label><label class="calc-f" for="calc-factor"><span>Grid emission factor</span><span class="calc-in"><input id="calc-factor" name="factor" type="number" inputmode="decimal" min="0" step="any" value="0.677" required aria-describedby="calc-factor-u"><b id="calc-factor-u">kg per kWh</b></span><small>Pick a factor above or type your own; state its source, year and gas basis beside the result.</small></label></form>
+<dl class="calc-out" aria-live="polite"><div class="calc-o calc-main"><dt>Avoided emissions</dt><dd><output data-out="t" data-dp="1" data-usd="0" for="calc-form-l8-018">67.7</output> <span class="calc-u">tonnes per year</span></dd></div><div class="calc-o"><dt>Avoided emissions</dt><dd><output data-out="kg" data-dp="0" data-usd="0" for="calc-form-l8-018">67,700</output> <span class="calc-u">kg per year</span></dd></div></dl>
+<p class="calc-msg" role="status" hidden></p>
+<p class="calc-note">Screening estimate, not engineering design. The default inputs are illustrative values that show the arithmetic; replace them with figures for your own site.</p>
+</section>
+<h2 id="what-the-avoided-emissions-calculator-calculates">What the avoided emissions calculator calculates</h2>
+<p class="answer">The calculator estimates annual emissions avoided when renewable generation replaces grid electricity. It uses renewable generation in kWh, a grid emission factor in kgCO2e per kWh, and a stated calculation method. Its output is annual tCO2e avoided for early-stage screening, not a verified carbon credit or an accounting claim.</p>
+<p>The calculator estimates the emissions of the grid electricity that the renewable generation displaces. In the base method the renewable project's own emissions are counted as zero; lifecycle emissions are only deducted if the selected method says so.</p>
+<p>Use it for early project screening. It can help compare project concepts, frame a later emissions assessment, and identify which inputs need better data.</p>
+<p>The output is <b>annual tCO2e avoided</b>. It is not a verified carbon-credit quantity, registry result, or independent verification.</p>
+
+<h2 id="how-to-calculate-avoided-emissions-from-renewable-generation">How to calculate avoided emissions from renewable generation</h2>
+<p class="answer">To calculate avoided emissions, first determine the project’s annual generation in kWh. Multiply that generation by the grid emission factor in kgCO2e per kWh. Divide by 1,000 to convert kilograms to tonnes. The result is the project’s estimated annual tCO2e avoided under the selected method.</p>
+<p>Use this calculation:</p>
+<p><b>Annual tCO2e avoided = (renewable generation in kWh × grid emission factor in kgCO2e per kWh) ÷ 1,000</b></p>
+<p>Keep the units consistent:</p>
+<ul><li>Generation is measured in kWh.</li><li>The emission factor is measured in kgCO2e per kWh.</li><li>The multiplication gives kgCO2e.</li><li>Dividing by 1,000 gives tCO2e.</li></ul>
+<p>The generation figure, emission factor, factor year, source, geography, and method should remain visible beside the result.</p>
+<h3 id="worked-example-with-the-default-inputs">Worked example with the default inputs</h3>
+<p>The calculator opens with 100,000 kWh a year of solar generation and the Indonesian grid factor for intermittent energy from the IFI dataset, 677 gCO2/kWh, which is 0.677 kgCO2 per kWh:</p>
+<ul><li>100,000 kWh × 0.677 kgCO2/kWh = 67,700 kgCO2</li><li>67,700 ÷ 1,000 = <b>67.7 tCO2 a year</b></li></ul>
+<p>The generation figure is illustrative. The IFI factors cover CO2 only, so a result built on them is in tCO2, not tCO2e. Use a CO2e factor if your reporting needs tCO2e.</p>
+
+<h2 id="which-grid-emission-factor-should-i-use">Which grid emission factor should I use?</h2>
+<p class="answer">Use the grid emission factor for the electricity system that the project displaces, with a stated year and source. A factor from another country or year can distort the result. Review Lumen8’s grid emission factor data page for the relevant factor, source, and vintage before running the calculation.</p>
+<p>The grid emission factor converts displaced grid electricity into an emissions estimate. Its source and year matter because grid mix changes over time and differs between systems.</p>
+<p>Before calculating:</p>
+<ul><li>Confirm the <b>geography</b> of the displaced grid electricity.</li><li>Check the <b>year</b> of the factor.</li><li>Read the <b>source and boundary</b> behind the factor.</li><li>State whether the factor is observed, estimated, or modelled.</li><li>Keep the selected factor visible beside the calculation.</li></ul>
+<p>Review <a href="/data/grid-emission-factors/">grid emission factor data</a> for the relevant source, year, and geography. The calculator lists the same national combined-margin factors from the IFI Dataset of Default Grid Factors v2.0 (July 2019): eight countries, each with a factor for intermittent energy such as solar and wind and one for firm energy such as hydro and geothermal. You can also type your own factor. The <a href="/glossary/avoided-emissions/">avoided emissions glossary entry</a> explains the core concept and its relationship to other emissions terms.</p>
+
+<h2 id="calculation-method-and-assumptions">Calculation method and assumptions</h2>
+<p class="answer">The base method is annual generation multiplied by a grid emission factor. It assumes the renewable generation replaces grid electricity on a one-for-one basis. It does not model grid imports, exports, curtailment, lifecycle emissions, marginal rather than average factors, or changes in the grid mix unless those factors are added to the method.</p>
+<p>The calculator should display the method beside the result. For the base calculation, it records:</p>
+<ul><li>Annual renewable generation in kWh.</li><li>Grid emission factor in kgCO2e per kWh.</li><li>Factor geography.</li><li>Factor year.</li><li>Factor source.</li><li>Calculation method.</li><li>Result in annual tCO2e.</li></ul>
+<p>The standard method is:</p>
+<pre><code>Annual tCO2e avoided = (renewable generation in kWh × grid emission factor in kgCO2e per kWh) ÷ 1,000</code></pre>
+<p>This is a direct displacement calculation. It assumes every unit of renewable generation replaces a unit of grid generation. If that assumption does not fit the project, use a different method and document it. Do not present the base result as a marginal-grid estimate or a lifecycle result.</p>
+
+<h2 id="what-this-calculation-does-not-prove">What this calculation does not prove</h2>
+<p class="answer">The result is a screening estimate, not a verified carbon credit. It does not by itself establish additionality, ownership of the environmental attribute, permanence, leakage, double counting, host-country approval, or compliance with a reporting standard. Those questions require separate evidence and review.</p>
+<p>The main limits are:</p>
+<ul><li><b>No automatic additionality check.</b> The calculation does not establish that the project caused an emissions reduction that would not otherwise occur.</li><li><b>No lifecycle boundary.</b> Operational grid emissions are represented, but embodied emissions are not deducted unless the selected method does so explicitly.</li><li><b>No dynamic grid treatment.</b> A single annual factor does not show hourly matching or changes in grid intensity.</li><li><b>No attribute ownership check.</b> The calculation does not confirm who owns or can claim the environmental attribute.</li><li><b>No credit verification.</b> It does not issue, validate, register, or price carbon credits.</li><li><b>Data quality affects the result.</b> Generation, geography, factor year, source, and method must be recorded with the output.</li></ul>
+<p>Treat the answer as an early-stage emissions estimate for planning. Use it to compare project options and define the next evidence step. Do not describe it as a verified credit or claim that it meets a regulatory or voluntary reporting standard.</p>
+
+<h2 id="connect-the-emissions-estimate-to-project-planning">Connect the emissions estimate to project planning</h2>
+<p class="answer">An avoided emissions estimate is one input to project planning, not the project business case on its own. Lumen8’s solar feasibility guide explains how resource, yield, cost, and finance fit together. The carbon impact page shows how emissions accounting fits into Lumen8’s wider planning workflow.</p>
+<p>Start with the question the project team needs to answer:</p>
+<ul><li><b>Screening:</b> Compare several project concepts using consistent inputs.</li><li><b>Feasibility:</b> Test whether the emissions estimate changes under different generation, grid-factor, or method assumptions.</li><li><b>Review:</b> Ask an independent specialist to confirm the boundary, data, attribution, and any claim made from the result.</li></ul>
+<p>For the wider workflow, read the <a href="/guides/solar-feasibility-study/">solar feasibility study guide</a> and review <a href="/carbon-impact.html">Lumen8 carbon impact</a>. Request a Lumen8 study when you need the screening work packaged with site selection, system design, cost, finance, and documented assumptions.</p>
+
+<div class="doc-summary"><p>Request a study</p><p><a class="btn primary" href="/studies.html#request"><span>Request a study</span></a></p></div>
+
+<h2 id="faq">Questions</h2>
+<div class="faq">
+<details><summary>What is the formula for avoided emissions from a renewable energy project?<i></i></summary><p>The base formula is annual tCO2e avoided = (renewable generation in kWh × grid emission factor in kgCO2e per kWh) ÷ 1,000. It assumes renewable generation directly replaces grid electricity. The calculation is a screening estimate, not a verified carbon-credit result.</p></details>
+<details><summary>Which grid emission factor should I use for avoided emissions?<i></i></summary><p>Use the factor for the grid electricity displaced by the project, and record its geography, year, source, and estimation method. Check Lumen8’s grid emission factor data page for the relevant entry. A factor from another grid or year may not represent the project’s location or reporting period.</p></details>
+<details><summary>Does avoided emissions equal carbon credits?<i></i></summary><p>No. The calculation estimates emissions avoided by displacing grid electricity. It does not issue or verify carbon credits. Additionality, attribute ownership, permanence, leakage, double counting, and any applicable approval rules require separate evidence and review.</p></details>
+<details><summary>Should lifecycle emissions be deducted from the result?<i></i></summary><p>Only if the selected method explicitly includes them. The base calculation does not deduct embodied emissions. If you include them, state the lifecycle boundary, source each emission factor, and explain the treatment of degradation, replacement, and other lifecycle effects.</p></details>
+<details><summary>Can I use annual generation from a solar feasibility study?<i></i></summary><p>Yes, if the generation figure represents the project period and boundary used in the emissions calculation. Record the source and assumptions with the result. Do not mix annual generation, operating-hour estimates, and lifetime energy without converting them to the same basis.</p></details>
+<details><summary>How should I use the result in a feasibility study?<i></i></summary><p>Use it as a screening input and document generation, factor, geography, year, source, and method. Compare options under consistent assumptions. For investment or compliance decisions, obtain a separate review of the emissions boundary and any claim made from the estimate.</p></details>
+</div>
+
+<h2 id="sources">Sources</h2>
+<ul class="doc-list"><li><a href="https://unfccc.int/sites/default/files/resource/Harmonized_Grid_Emission_factor_data_set.pdf" rel="noopener">unfccc.int</a>: IFI Dataset of Default Grid Factors v2.0 (July 2019): combined margin for intermittent energy, Indonesia 677 gCO2/kWh; the dataset is CO2 only.</li></ul>
+
+<h2 id="related">Related</h2>
+<ul class="doc-list"><li><a href="/data/grid-emission-factors/">grid emission factor data</a></li><li><a href="/glossary/avoided-emissions/">avoided emissions glossary entry</a></li><li><a href="/guides/solar-feasibility-study/">solar feasibility study guide</a></li><li><a href="/carbon-impact.html">Lumen8 carbon impact</a></li></ul>
+
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid wide">
+      <div class="foot-brand"><img width="1000" height="272" class="lk-d" src="/assets/lockup.webp" alt="Lumen8 · Sustainable Development" loading="lazy"><img width="1000" height="272" class="lk-l" src="/assets/lockup-ink.webp" alt="" aria-hidden="true" loading="lazy"><p>The sustainable development platform: clean power, food, water and connectivity, designed, financed and verified from a single coordinate.</p></div>
+      <div><h5>Platform</h5><ul><li><a href="/">Home</a></li><li><a href="/utility-scale.html">Utility Scale</a></li><li><a href="/rural-electrification.html">Rural Electrification</a></li><li><a href="/modules.html#all">Every module</a></li><li><a href="/guides/">Guides</a></li><li><a href="/glossary/">Glossary</a></li><li><a href="https://app.lumen8.ai" rel="noopener">Sign in</a></li><li><!--email_off--><a href="mailto:hello@lumen8.ai">hello@lumen8.ai</a><!--/email_off--></li></ul></div>
+      <div><h5>Clean power &amp; access</h5><ul><li><a href="/utility-scale.html">Utility</a></li><li><a href="/modules/wind.html">Wind</a></li><li><a href="/modules/hydro.html">Hydro</a></li><li><a href="/modules/geothermal.html">Geothermal</a></li><li><a href="/rural-electrification.html">Village</a></li><li><a href="/modules/twin.html">Behavioural Twin</a></li></ul></div>
+      <div><h5>Food, land &amp; water</h5><ul><li><a href="/modules/agriculture.html">Agri</a></li><li><a href="/modules/aqua.html">Aqua</a></li><li><a href="/modules/hydroponics.html">Hydroponics</a></li></ul></div>
+      <div><h5>Trade &amp; intelligence</h5><ul><li><a href="/modules/telecoms.html">Telco</a></li><li><a href="/modules/maritime.html">Marine</a></li><li><a href="/modules/supply.html">Supply Chain</a></li><li><a href="/modules/portfolio.html">Portfolio</a></li><li><a href="/modules/jarvis.html">Jarvis</a></li></ul></div>
+    </div>
+    <div class="foot-word" data-reveal="fade" role="img" aria-label="LUMEN8"></div>
+    <nav class="foot-legal" aria-label="Legal"><a href="/help/">Help</a><a href="/studies.html">Feasibility studies</a><a href="/legal.html">Legal</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/dpa.html">DPA</a><a href="/subprocessors.html">Subprocessors</a><a href="/refunds.html">Cancellation and refunds</a><a href="/imprint.html">Legal notice</a></nav>
+    <div class="foot-bar"><span>© 2026 LUMEN8 · SUSTAINABLE DEVELOPMENT PLATFORM</span><span>DESIGN · FINANCE · BUILD · VERIFY · <a href="#" data-ph-consent-open style="color:inherit">COOKIE SETTINGS</a></span></div>
+  </div>
+</footer>
+
+<script src="/assets/posthog-consent.js" data-ph-key="phc_BJAzzcRZorRZ3Ckbyc3LoSvkJ2iXQYQzyJqZ5YiPY4Pb" data-ph-company="lumen8" data-ph-surface="site" data-ph-privacy="/privacy.html" defer></script>
+<script src="/site.js"></script>
+<script src="/js/calc.js" defer></script>
+</body>
+</html>

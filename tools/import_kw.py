@@ -21,10 +21,9 @@ sys.stdout.reconfigure(encoding="utf-8")
 # Bahasa Indonesia pages: lint-clean, but the reviewer found machine-translation debris (stray Chinese tokens, mixed
 # English) in them; they wait for a native speaker's read before they are indexed.
 HOLD = {"l8-031": "Bahasa: native review", "l8-032": "Bahasa: native review", "l8-033": "Bahasa: native review",
-        "l8-035": "Bahasa: native review",
-        # tool-copy pages written for an on-page calculator the site does not have yet
-        "l8-003": "tool copy: describes a calculator that is not built", "l8-018": "tool copy: describes a calculator that is not built",
-        "l8-022": "tool copy: describes a calculator that is not built"}
+        "l8-035": "Bahasa: native review"}
+# l8-003, l8-018 and l8-022 (tool copy) were held until their calculators existed; they now render with the forms in
+# tools/calculators.py and js/calc.js.
 
 index = {r["id"]: r for r in json.loads((STAGE / "lumen8" / "index.json").read_text(encoding="utf-8"))}
 OUT.mkdir(parents=True, exist_ok=True)

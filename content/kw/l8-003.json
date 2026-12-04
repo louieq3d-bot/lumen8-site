@@ -1,0 +1,125 @@
+{
+ "title": "Mini-Grid Cost per Connection Calculator | Lumen8",
+ "meta_description": "Estimate mini-grid capex per connection from solar kWp, battery kWh, connections and your own unit costs, with the method and a worked example.",
+ "h1": "Mini-grid cost per connection",
+ "answer_first": "Use this mini-grid cost calculator to estimate capital cost per connection from solar capacity, battery storage, the number of connections and your own unit costs. It returns total capex, capex per connection and all-in capex per kWp. Treat the result as an early planning number, not an investment decision. A feasibility study then tests demand, tariffs, funding, risks and site conditions.",
+ "sections": [
+  {
+   "h2": "What this mini-grid cost calculator tells you",
+   "answer": "The calculator adds up mini-grid capital expenditure from the system you describe and divides it by the number of connections. Enter installed solar capacity, battery capacity, connection count and unit costs. The result helps compare concepts before detailed engineering. It does not include final site surveys, interconnection costs, operating costs, taxes, financing charges or procurement quotes.",
+   "body_md": "Mini-grid cost per connection is a useful early comparison measure. It gives you one capital figure to test against another design or programme.\n\nThe calculator takes four groups of inputs:\n\n- **Solar:** capacity in kWp and installed cost per kWp\n- **Battery storage:** capacity in kWh and installed cost per kWh\n- **Network:** number of connections and distribution network and connection cost per connection\n- **Other costs:** powerhouse, development, logistics and contingency, as a percentage of the three lines above\n\nThe outputs are **capex per connection**, total capex and all-in capex per kWp of solar. The default values in the form are illustrative. They show the arithmetic; they are not quotes, regional prices or benchmarks. Replace them with your own figures or supplier quotes.\n\nThis is a planning tool, not a detailed engineering model. For the full scope of a feasibility study, move to the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/)."
+  },
+  {
+   "h2": "How to estimate mini-grid capex per connection",
+   "answer": "Start with a preliminary system definition, not a procurement quote. Enter the planned solar capacity in kWp, battery energy in kWh and the expected number of connections, then a unit cost for each. The calculator adds the cost lines, applies the percentage for other costs and divides the total by connections. Review the method before comparing results.",
+   "body_md": "### 1. Define the system\n\nUse the capacity required to serve the expected demand. If the values are not yet available, use the method in the [mini-grid sizing guide](/guides/mini-grid-sizing/). Do not treat a round-number system size as a final design.\n\n### 2. Count connections consistently\n\nEnter the number of connections that will be served. Keep the denominator consistent across design options. A comparison between a small, high-cost system and a larger, lower-cost system per connection can be misleading if the service level differs.\n\n### 3. Enter unit costs for the location\n\nUnit costs move with local labour, logistics, terrain, import routes, taxes and supply conditions. Use quotes or recent project costs from the same country where you have them. The calculator does not hold a regional price table, and its defaults are not prices for any country.\n\n### 4. Read the outputs\n\nUse the capex-per-connection figure for internal comparisons between options with the same scope. Use all-in capex per kWp to compare system sizes.\n\n### 5. Decide what to study next\n\nA screening number starts the study. The study is the decision. If the result changes the business case, request a [feasibility study](/studies.html)."
+  },
+  {
+   "h2": "Method and worked example",
+   "answer": "Capex is the sum of the solar, battery and network cost lines, plus a percentage for other costs. Capex per connection divides that total by the number of connections; capex per kWp divides it by installed solar capacity. Compare the result only with a benchmark from a named publisher and year whose geography and cost scope match yours.",
+   "body_md": "### Calculation method\n\n```text\nsolar      = solar kWp x installed cost per kWp\nbattery    = battery kWh x installed cost per kWh\nnetwork    = connections x network and connection cost per connection\ntotal capex = (solar + battery + network) x (1 + other costs % / 100)\ncapex per connection = total capex / connections\ncapex per kWp        = total capex / solar kWp\n```\n\n### Worked example with the default inputs\n\nThe calculator opens with illustrative inputs, not benchmark values:\n\n- 60 kWp of solar at USD 1,000 per kWp: USD 60,000\n- 200 kWh of batteries at USD 400 per kWh: USD 80,000\n- 300 connections at USD 500 per connection for the network: USD 150,000\n- The three lines sum to USD 290,000; other costs at 20% add USD 58,000\n\nTotal capex is USD 348,000. Divided by 300 connections, that is **USD 1,160 per connection**. Divided by 60 kWp, it is USD 5,800 per kWp of solar, all in.\n\n### Solar mini-grid cost per kW\n\nThe all-in capex per kWp answers the question **solar mini-grid cost per kW** as a screening ratio. It is not the cost of the solar modules, because it carries batteries, the network and other project costs.\n\n### Benchmarks\n\nFor a **mini-grid capex per connection benchmark**, use a named, dated source. ESMAP, AMDA and GET.invest are relevant places to check; record the edition, year, geography and cost scope next to any figure you use.\n\nFor context on the cost of electricity rather than capex, the World Bank and ESMAP reported in 2022 that the cost of electricity generated by solar mini grids had gone down from $0.55/kWh in 2018 to $0.38/kWh. That is a cost per kilowatt-hour over the system's life, not a capex-per-connection figure, so do not compare it directly with the calculator output.\n\n### Method note\n\nThe result depends on the capacity definition, connection count and unit costs you enter. It should not be compared with a lender model, tender price or construction-approval estimate without reconciling scope."
+  },
+  {
+   "h2": "What the calculator leaves out",
+   "answer": "The screening result excludes several decisions that can materially change project cost. These include demand growth, network design, land and access, grid connection, backup generation, procurement price, financing, tax, construction risk and operating costs. Use the output to prioritise options, then test the chosen option through a formal mini-grid feasibility study.",
+   "body_md": "The calculator does not resolve:\n\n- hourly demand and solar-to-load matching;\n- battery operating strategy and replacement timing;\n- distribution-network length and connection-level service;\n- site access, land and permits;\n- grid or mini-grid interconnection requirements;\n- detailed electrical design and protection;\n- equipment quotations and supplier terms;\n- financing, tax, subsidy and tariff treatment;\n- operating costs, maintenance and contingencies.\n\nFor tariff and affordability work, use the [mini-grid tariff guide](/guides/mini-grid-tariffs/). For scope and decision gates, use the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/). Lumen8 also provides [rural electrification planning](/rural-electrification.html) across settlements and programme priorities."
+  },
+  {
+   "h2": "Turn the screening number into a study",
+   "answer": "A capex-per-connection estimate is enough to compare concepts, but not enough to approve a project. A feasibility study tests demand, technical design, cost, tariffs, funding, grid arrival, environmental constraints and delivery risk. Lumen8 scopes each study after a short call and fixes the deliverables, dates, milestones and price in the statement of work.",
+   "body_md": "The next step is a scoped [feasibility study](/studies.html). It can cover one site, a cluster of sites, or a country, province or funding programme. Each study names its data sources, assumptions and uncertainty.\n\nThe cost per connection remains a useful summary in the study. The decision will also depend on whether households can afford the tariff, how the system interacts with the grid, which risks remain and whether the funding structure closes."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "How do I calculate mini-grid capex per connection?",
+   "a": "Add the installed cost of solar (kWp times cost per kWp), batteries (kWh times cost per kWh) and the distribution network and connections (connections times cost per connection). Add other costs such as the powerhouse, development and contingency. Divide the total by the number of connections. It is a screening metric for comparing concepts, not a final budget or a lender-approved cost."
+  },
+  {
+   "q": "Is capex per connection better than solar mini-grid cost per kW?",
+   "a": "It depends on the decision. Capex per connection reflects the service and connection count assumed by the design. Cost per kWp supports comparisons between system sizes and technology concepts. Use both, but keep the system boundaries and connection assumptions aligned. Neither output includes all project costs without further study."
+  },
+  {
+   "q": "Which benchmark should I use for mini-grid cost per connection?",
+   "a": "Use a benchmark from a named publisher and year, such as ESMAP, AMDA or GET.invest, after checking its geography, date, financing terms and included costs. Record the figure, publisher and year next to the result. Do not mix a grant-funded benchmark with an all-in commercial cost."
+  },
+  {
+   "q": "Does the mini-grid cost calculator include grid connection costs?",
+   "a": "No. Connection to a main grid or to another mini-grid depends on the site, distance, voltage and utility process, and the calculator has no line for it. Add it under other costs only if you have a site-specific estimate; otherwise test it in the detailed study."
+  },
+  {
+   "q": "What makes two capex-per-connection estimates comparable?",
+   "a": "Use the same capacity definition, service level, connection count, regional cost basis and cost boundary. Check whether each estimate includes batteries, distribution network, installation, logistics, tax, contingency, grid works and soft costs. Without that alignment, two numbers can appear comparable while covering different project scopes."
+  },
+  {
+   "q": "Is a mini-grid feasibility study necessary after using the calculator?",
+   "a": "Yes, if the result will support funding, procurement or construction. The calculator helps compare concepts. A feasibility study tests demand, design, cost, tariffs, funding, grid arrival, environmental constraints and delivery risk. A screening number starts the study. The study is the decision."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "What this mini-grid cost calculator tells you"
+  },
+  {
+   "anchor": "mini-grid sizing guide",
+   "url": "/guides/mini-grid-sizing/",
+   "where": "How to estimate mini-grid capex per connection"
+  },
+  {
+   "anchor": "feasibility study",
+   "url": "/studies.html",
+   "where": "How to estimate mini-grid capex per connection"
+  },
+  {
+   "anchor": "mini-grid tariff guide",
+   "url": "/guides/mini-grid-tariffs/",
+   "where": "What the calculator leaves out"
+  },
+  {
+   "anchor": "rural electrification planning",
+   "url": "/rural-electrification.html",
+   "where": "What the calculator leaves out"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The calculator takes solar kWp, battery kWh, connections and unit costs and returns total capex, capex per connection and all-in capex per kWp.",
+   "source": "calculator on this page (tools/calculators.py, js/calc.js)"
+  },
+  {
+   "claim": "A capex-per-connection result is a screening number rather than a final investment decision.",
+   "source": "pack"
+  },
+  {
+   "claim": "A feasibility study tests demand, technical design, cost, tariffs, funding, grid arrival, environmental constraints and delivery risk.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 sells fixed-price feasibility studies whose scope, deliverables, dates, milestones and fixed price are set in a statement of work after a scoping call.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every study names its data sources and assumptions and is governed by the terms of service and statement of work.",
+   "source": "pack"
+  },
+  {
+   "claim": "The cost of electricity generated by solar mini grids went down from $0.55/kWh in 2018 to $0.38/kWh (World Bank / ESMAP, 2022).",
+   "source": "https://www.worldbank.org/en/news/press-release/2022/09/27/solar-mini-grids-could-power-half-a-billion-people-by-2030-if-action-is-taken-now (World Bank press release, 27 September 2022)"
+  },
+  {
+   "claim": "Worked example with the default inputs: 60 x 1,000 = 60,000; 200 x 400 = 80,000; 300 x 500 = 150,000; sum 290,000; x 1.20 = 348,000; / 300 = 1,160 per connection; / 60 = 5,800 per kWp.",
+   "source": "computed in Python (lumen8-cleared/sources/l8-003.txt); matches the calculator output"
+  }
+ ],
+ "id": "l8-003",
+ "url": "/guides/mini-grid-cost/",
+ "lang": "en",
+ "type": "tool-copy"
+}
