@@ -23,6 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import calculators as C  # noqa: E402  (on-page calculators for l8-003, l8-018, l8-022)
+import gap_explorer as G  # noqa: E402  (free electrification-gap explorer, L8-GRO-06)
 import help_common as hc  # noqa: E402
 import pages as P  # noqa: E402  (HEAD_FONTS, CHROME_TOP, FOOTER, PH: shared chrome)
 from email_off import wrap as email_off  # noqa: E402
@@ -246,6 +247,7 @@ def published_urls() -> set[str]:
             urls.add(u + "index.html")
     for sec in {kw_section(p) for pid, p in KW.items() if pid not in MERGE} - {None}:
         urls.add(f"/{sec}/")
+    urls |= {G.URL, G.PATH}
     return urls
 
 
@@ -574,6 +576,12 @@ def build() -> dict[str, str]:
         files[path] = page
         if kw_section(p):
             by_sec.setdefault(kw_section(p), []).append((pid, p))
+    url = "https://lumen8.ai" + G.URL
+    files[G.PATH] = shell(G.PATH, G.TITLE, G.DESC, G.H1,
+                          "Pick a province to see its unelectrified villages and households, rank all the published "
+                          "provinces, and screen what connecting them would cost. Free, no sign-up.",
+                          G.body(), "Free tool", [("Data", "https://lumen8.ai/data/")], G.ld(url), scripts=G.SCRIPT)
+    by_sec.setdefault("data", []).append(("gap-explorer", {"url": G.URL, "h1": G.H1, "meta_description": G.DESC}))
     for sec, members in by_sec.items():
         path, page = build_hub(sec, members, intros.get(sec))
         files[path] = page
@@ -596,6 +604,7 @@ def main() -> None:
         f = ROOT / path.lstrip("/")
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_text(email_off(text), encoding="utf-8", newline="\n")
+    (ROOT / G.JSON_PATH.lstrip("/")).write_text(json.dumps(G.data(), indent=1) + "\n", encoding="utf-8", newline="\n")
     loc = lambda p: "https://lumen8.ai" + (p[:-len("index.html")] if p.endswith("/index.html") else p)
     sm = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
     block = "".join(f"  <url><loc>{loc(p)}</loc><lastmod>{UPDATED_ISO}</lastmod></url>\n" for p in sorted(files))

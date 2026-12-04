@@ -1,0 +1,62 @@
+{
+ "updated": "2026-12-04",
+ "register": {
+  "label": "PLN register of villages without electricity, as loaded in the Lumen8 village module (November 2026)",
+  "study": "https://lumen8.ai/data/indonesia-unelectrified-villages/",
+  "provinces": 36,
+  "villages": 8493,
+  "households": 2631482,
+  "pln_households": 1817894,
+  "unelectrified": 813588,
+  "villages_zero_pct": 4715,
+  "villages_no_gap": 2954
+ },
+ "provinces": [
+  {
+   "name": "Papua Pegunungan",
+   "villages": 2139,
+   "unelectrified": 144934
+  },
+  {
+   "name": "Papua Tengah",
+   "villages": 956,
+   "unelectrified": 178358
+  },
+  {
+   "name": "Nusa Tenggara Timur",
+   "villages": 727,
+   "unelectrified": 70620
+  },
+  {
+   "name": "Kalimantan Barat",
+   "villages": 598,
+   "unelectrified": 86226
+  },
+  {
+   "name": "Papua Barat Daya",
+   "villages": 444,
+   "unelectrified": 45773
+  }
+ ],
+ "rest": {
+  "name": "Other 31 provinces (combined)",
+  "villages": 3629,
+  "unelectrified": 287677,
+  "provinces": 31
+ },
+ "wdi": {
+  "indicator": "EG.ELC.ACCS.ZS",
+  "value": 99.9,
+  "year": 2024,
+  "rural": 99.7,
+  "rural_year": 2024,
+  "updated": "2026-11-11",
+  "url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=ID",
+  "source": "World Bank, World Development Indicators"
+ },
+ "defaults": {
+  "cost_per_connection_usd": 1160,
+  "cost_source": "https://lumen8.ai/guides/mini-grid-cost/"
+ },
+ "note": "Only the five provinces the study publishes are listed individually; the other 31 are one combined row."
+}
