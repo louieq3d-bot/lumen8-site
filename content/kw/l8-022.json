@@ -1,0 +1,116 @@
+{
+ "title": "Telecom Tower Solar Hybrid Savings | Lumen8",
+ "meta_description": "Estimate diesel and grid savings from a solar-battery telecom tower hybrid using load, fuel price, grid hours and solar yield.",
+ "h1": "Telecom Tower Solar Diesel Hybrid Savings",
+ "answer_first": "A telecom tower solar hybrid savings estimate starts from the tower's average load in kW, the hours of grid supply per day, the diesel price and the solar yield. The calculator adds the generator's fuel use per kWh, the grid tariff and the system cost, then shows diesel litres and US dollars saved a year and simple payback. Treat it as a screening estimate before site-specific engineering.",
+ "sections": [
+  {
+   "h2": "What does a telecom tower solar hybrid calculator estimate?",
+   "answer": "The calculator estimates the annual value of replacing diesel generation and purchased grid electricity with a solar-battery system at a telecom tower. It takes average load, grid hours, diesel price, generator fuel use, grid tariff, solar size and yield and system cost, then reports litres and US dollars saved and simple payback. It is a screening estimate, not an operating forecast.",
+   "body_md": "Telecom towers often combine a grid connection with a diesel backup generator. Adding solar and batteries can reduce generator runtime and purchased electricity. The amount depends on the tower's load profile, solar resource, storage size and local tariffs.\n\nLumen8's telecom module finds towers running on diesel, ranks which are worth converting and gives each a load profile, a carbon saving and a procurement-ready pack per cluster. The calculator on this page turns first-pass inputs into a clear savings estimate before a deeper study is commissioned. Read more in [Lumen8 telecom tower screening](/telecom.html)."
+  },
+  {
+   "h2": "How to use the savings calculator",
+   "answer": "Enter the tower's average load in kW, the hours of grid supply per day, the delivered diesel price and the generator's fuel use per kWh. Add the grid tariff, the solar size and its usable yield, the installed system cost and the added operating cost. The calculator returns diesel litres saved, US dollars saved and simple payback.",
+   "body_md": "Use consistent units and one tariff period for the comparison:\n\n1. Enter the average load in **kW**.\n2. Enter the daily **grid hours**; use zero for an off-grid tower that runs on diesel alone.\n3. Enter the **diesel price** per litre delivered to site and the generator's **fuel use per kWh**, from its datasheet at its real loading or from fuel records.\n4. Enter the **grid tariff** per kWh.\n5. Enter the proposed **solar size** in kWp and the **usable yield** in kWh per kWp per year, after system and battery losses.\n6. Enter the **installed system cost** and the **added operating cost** a year.\n7. Review litres saved, US dollars saved and simple payback.\n\nFor a multi-tower decision, run the calculator for each site before combining results. A tower with good solar may support a different design from one with a weak grid connection and a large diesel share.\n\nThe [Lumen8 telecom tower module](/telecom.html) ranks diesel-running sites by how well they suit a solar-plus-battery system and gives each a load profile and a carbon saving, which helps you shortlist before the calculator is used at scale."
+  },
+  {
+   "h2": "How the savings estimate is calculated",
+   "answer": "The tower's annual energy is its average load times 8,760 hours. The grid supplies its share of the day and the generator covers the rest. Usable solar energy, capped at the tower's demand, replaces diesel generation first and then grid purchases. Litres saved follow from the generator's fuel use per kWh, and savings from the entered prices.",
+   "body_md": "```text\nannual energy       = load kW x 8,760 h\ndiesel energy       = annual energy x (24 - grid hours) / 24\ngrid energy         = annual energy - diesel energy\nusable solar        = min(kWp x yield, annual energy)\ndiesel kWh replaced = min(usable solar, diesel energy)\ngrid kWh replaced   = min(usable solar - diesel kWh replaced, grid energy)\nlitres saved        = diesel kWh replaced x litres per kWh\nUSD saved           = litres saved x diesel price + grid kWh replaced x tariff\nnet savings         = USD saved - added operating cost\nsimple payback      = system cost / net savings\n```\n\nSolar replacing diesel first assumes the battery is large enough to carry solar energy into the hours without grid supply. With a small battery, or outages mostly at night, part of the solar will replace grid power instead and diesel savings fall. Simple payback does not include generator maintenance savings, battery replacement, financing, tax or depreciation.\n\n### Worked example with the default inputs\n\nThe calculator opens with illustrative inputs, not market prices: a 2 kW tower load, 12 hours of grid supply a day, diesel at USD 1.20 per litre, a generator using 0.5 litres per kWh, a grid tariff of USD 0.15 per kWh, 10 kWp of solar with a usable yield of 1,400 kWh per kWp a year, a system cost of USD 30,000 and USD 300 a year of added operating cost.\n\n- Annual energy: 2 kW × 8,760 h = 17,520 kWh, of which the generator supplies 8,760 kWh and the grid 8,760 kWh\n- Usable solar: 10 kWp × 1,400 = 14,000 kWh, which replaces all 8,760 kWh of diesel generation and 5,240 kWh of grid purchases\n- Diesel saved: 8,760 kWh × 0.5 = **4,380 litres a year**, worth USD 5,256\n- Grid saved: 5,240 kWh × USD 0.15 = USD 786\n- Savings: USD 6,042 a year; after USD 300 of operating cost, USD 5,742\n- Simple payback: USD 30,000 ÷ USD 5,742 = **5.2 years**"
+  },
+  {
+   "h2": "Assumptions to confirm before using the result",
+   "answer": "Confirm that the load is representative, grid tariffs match the site's actual billing, and diesel runs only when the grid is unavailable. Check that the battery can carry solar into the outage hours, and count battery degradation and replacement, inverter replacement, maintenance and fuel handling. The result is most useful when the same assumptions are used for each tower.",
+   "body_md": "At minimum, check these assumptions:\n\n- The load and operating hours cover normal tower demand.\n- The grid price and diesel price reflect the selected calculation period.\n- The solar yield and system losses are suitable for the site.\n- The generator's fuel use per kWh matches its real loading; generators run at light load burn more fuel per kWh.\n- Storage duration is sufficient for the intended outage period.\n- Battery replacement and inverter maintenance are included where material.\n- Generator servicing, fuel logistics and remote-site operating costs are not understated.\n\nThe calculator cannot confirm battery condition, generator reliability, land tenure, tower structural capacity or local electrical requirements. Those checks belong in the technical study."
+  },
+  {
+   "h2": "When to move from screening to a feasibility study",
+   "answer": "Move to a feasibility study when the screening result is attractive but the tower has uncertain demand, unreliable grid service, major diesel costs or a substantial battery requirement. The study can test operating assumptions, cost the system, identify red flags and produce a reviewable report with data files.",
+   "body_md": "A screening result is enough for an initial go or no-go decision. It is not enough for procurement, installation or financing.\n\nRequest a **pre-feasibility screen** for one site or district when the first question is whether the project should progress. Choose a **feasibility study** for a site or cluster that may proceed to design and investment. A **programme plan** is suited to a country, province or funding programme covering multiple villages and sites.\n\nLumen8's study process covers a scoping call, statement of work, study, delivery and review. Review the [feasibility studies page](/studies.html) for tier details, deliverables and timing. Study results are planning and feasibility estimates that name their data sources and assumptions; they are not a detailed engineering design or an independent engineer's report."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What inputs are needed to estimate telecom tower solar hybrid savings?",
+   "a": "Enter the average tower load in kW, daily grid hours, diesel price, the generator's fuel use per kWh, the grid tariff, the solar size and usable yield, the installed system cost and the added operating cost. The calculator then estimates diesel and grid energy replaced, annual litres and US dollars saved, and simple payback."
+  },
+  {
+   "q": "Is a telecom tower solar savings calculator suitable for investment approval?",
+   "a": "No. It is a screening tool for comparing assumptions and identifying promising towers. It does not replace a detailed feasibility study, site assessment, equipment quotation or independent engineering review. A study is appropriate when the tower may proceed to procurement, financing or construction."
+  },
+  {
+   "q": "How accurate is the estimated payback period?",
+   "a": "The estimate is only as reliable as its inputs and assumptions. Load variation, fuel logistics, tariffs, battery degradation, maintenance, generator efficiency and solar yield can materially change the result. Review each assumption and replace generic values with site or operator data before relying on the payback figure."
+  },
+  {
+   "q": "Can the calculator compare solar-battery and diesel-only operation?",
+   "a": "Yes. Set grid hours to zero for a tower that runs on diesel alone; the result then shows the diesel a solar-battery system replaces. For a grid-connected tower, enter its daily grid hours so the calculator splits the load between grid and generator. Keep the load, tariff period and other assumptions the same when you compare towers."
+  },
+  {
+   "q": "What does a Lumen8 telecom feasibility study include?",
+   "a": "Lumen8's telecom screening covers a tower's solar-battery fit, its load profile, a diesel-displacement carbon model and a procurement-ready pack per cluster. For the wider study process and available deliverables, see the [Lumen8 feasibility studies page](/studies.html)."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "Lumen8 telecom tower screening",
+   "url": "/telecom.html",
+   "where": "What does a telecom tower solar hybrid calculator estimate?"
+  },
+  {
+   "anchor": "Lumen8 telecom tower module",
+   "url": "/telecom.html",
+   "where": "How to use the savings calculator"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "When to move from screening to a feasibility study"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies page",
+   "url": "/studies.html",
+   "where": "What does a Lumen8 telecom feasibility study include?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The calculator takes load, grid hours, diesel price, generator fuel use, grid tariff, solar size and yield, system cost and operating cost and returns litres and US dollars saved and payback.",
+   "source": "calculator on this page (tools/calculators.py, js/calc.js)"
+  },
+  {
+   "claim": "Lumen8's telecom module supports tower screening, a 24-hour site load curve and power model, a diesel-displacement carbon model, lead clustering and a procurement-ready pack per cluster.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 offers a pre-feasibility screen for one site or district, a feasibility study for one site or cluster, and a programme plan for a country, province or funding programme.",
+   "source": "pack"
+  },
+  {
+   "claim": "The study process consists of a scoping call, statement of work, study, delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 study results are planning and feasibility estimates that name their data sources and assumptions; they are not a detailed engineering design or an independent engineer's report.",
+   "source": "pack"
+  },
+  {
+   "claim": "The telecom tower module scores each site for how well it suits a solar-plus-battery system and ranks diesel-running towers.",
+   "source": "pack"
+  },
+  {
+   "claim": "Worked example: 2 x 8,760 = 17,520 kWh; diesel 8,760 kWh; solar 14,000 kWh; grid replaced 5,240 kWh; 4,380 litres; USD 5,256 + 786 = 6,042; net 5,742; payback 5.2 years.",
+   "source": "computed in Python (lumen8-cleared/sources/l8-022.txt); matches the calculator output"
+  }
+ ],
+ "id": "l8-022",
+ "url": "/guides/telecom-tower-solar-hybrid/",
+ "lang": "en",
+ "type": "tool-copy"
+}

@@ -1340,3 +1340,27 @@ body{font-size:15.5px;line-height:1.58}
 .doc-crumbs a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor}
 .doc-body .answer{margin:.2rem 0 .9rem;font-weight:500;color:var(--ink)}
 .doc-body table caption{caption-side:top;text-align:left;font-size:.85rem;opacity:.8;padding:0 0 .4rem}
+
+/* on-page screening calculators (tools/calculators.py + js/calc.js) */
+.calc{border:1px solid var(--line-2);border-radius:var(--r);padding:clamp(16px,3vw,26px);background:var(--panel);margin:8px 0 34px}
+.doc-body .calc h2{margin:0 0 14px}
+.calc-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px 18px}
+.calc-f{display:grid;gap:6px;align-content:start;font-size:14px;color:var(--ink)}
+.calc-wide{grid-column:1/-1}
+.calc-f small{font-size:12.5px;line-height:1.45;color:var(--muted)}
+.calc-in{display:flex;align-items:stretch;border:1px solid var(--line-2);border-radius:10px;background:rgba(var(--fg-rgb),.04);overflow:hidden}
+.calc-in:focus-within,.calc-f select:focus{outline:2px solid var(--cyan);outline-offset:1px}
+.calc-in input{flex:1;min-width:0;font:inherit;font-size:15px;color:var(--ink);background:transparent;border:0;padding:10px 12px;outline:0}
+.calc-in input[aria-invalid=true]{color:#f87171}
+.calc-in b{display:flex;align-items:center;padding:0 12px;font-family:var(--font-m);font-weight:400;font-size:12px;color:var(--muted);border-left:1px solid var(--line-2);white-space:nowrap}
+.calc-f select{font:inherit;font-size:15px;color:var(--ink);background:rgba(var(--fg-rgb),.04);border:1px solid var(--line-2);border-radius:10px;padding:10px 12px;width:100%}
+.calc-f select option{color:#0b1324;background:#fff}
+.calc-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin:20px 0 0}
+.calc-o{border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:rgba(var(--fg-rgb),.02)}
+.calc-o dt{font-size:12.5px;color:var(--muted)}
+.calc-o dd{margin:2px 0 0;font-family:var(--font-d);font-size:18px;color:var(--ink)}
+.calc-main{grid-column:1/-1;border-color:var(--cyan)}
+.calc-main dd{font-size:clamp(24px,3vw,32px)}
+.calc-u{font-family:var(--font-b);font-size:13px;color:var(--muted)}
+.calc-msg{margin:12px 0 0;font-size:14px;color:#f87171}
+.calc-note{margin:14px 0 0;font-size:13px;color:var(--muted)}

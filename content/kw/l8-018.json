@@ -1,0 +1,129 @@
+{
+ "title": "Avoided Emissions Calculator for Renewables | Lumen8",
+ "meta_description": "Calculate avoided emissions from renewable generation using annual kWh, a sourced grid emission factor, and a documented screening method.",
+ "h1": "Avoided Emissions Calculation for Renewable Energy Projects",
+ "answer_first": "Calculate avoided emissions from a renewable energy project by multiplying annual generation in kWh by the selected grid emission factor in kgCO2e per kWh, then dividing by 1,000. The result is annual tCO2e avoided. Lumen8 provides a screening calculation, not verified carbon credits.",
+ "sections": [
+  {
+   "h2": "What the avoided emissions calculator calculates",
+   "answer": "The calculator estimates annual emissions avoided when renewable generation replaces grid electricity. It uses renewable generation in kWh, a grid emission factor in kgCO2e per kWh, and a stated calculation method. Its output is annual tCO2e avoided for early-stage screening, not a verified carbon credit or an accounting claim.",
+   "body_md": "The calculator estimates the emissions of the grid electricity that the renewable generation displaces. In the base method the renewable project's own emissions are counted as zero; lifecycle emissions are only deducted if the selected method says so.\n\nUse it for early project screening. It can help compare project concepts, frame a later emissions assessment, and identify which inputs need better data.\n\nThe output is **annual tCO2e avoided**. It is not a verified carbon-credit quantity, registry result, or independent verification."
+  },
+  {
+   "h2": "How to calculate avoided emissions from renewable generation",
+   "answer": "To calculate avoided emissions, first determine the project’s annual generation in kWh. Multiply that generation by the grid emission factor in kgCO2e per kWh. Divide by 1,000 to convert kilograms to tonnes. The result is the project’s estimated annual tCO2e avoided under the selected method.",
+   "body_md": "Use this calculation:\n\n**Annual tCO2e avoided = (renewable generation in kWh × grid emission factor in kgCO2e per kWh) ÷ 1,000**\n\nKeep the units consistent:\n\n- Generation is measured in kWh.\n- The emission factor is measured in kgCO2e per kWh.\n- The multiplication gives kgCO2e.\n- Dividing by 1,000 gives tCO2e.\n\nThe generation figure, emission factor, factor year, source, geography, and method should remain visible beside the result.\n\n### Worked example with the default inputs\n\nThe calculator opens with 100,000 kWh a year of solar generation and the Indonesian grid factor for intermittent energy from the IFI dataset, 677 gCO2/kWh, which is 0.677 kgCO2 per kWh:\n\n- 100,000 kWh × 0.677 kgCO2/kWh = 67,700 kgCO2\n- 67,700 ÷ 1,000 = **67.7 tCO2 a year**\n\nThe generation figure is illustrative. The IFI factors cover CO2 only, so a result built on them is in tCO2, not tCO2e. Use a CO2e factor if your reporting needs tCO2e."
+  },
+  {
+   "h2": "Which grid emission factor should I use?",
+   "answer": "Use the grid emission factor for the electricity system that the project displaces, with a stated year and source. A factor from another country or year can distort the result. Review Lumen8’s grid emission factor data page for the relevant factor, source, and vintage before running the calculation.",
+   "body_md": "The grid emission factor converts displaced grid electricity into an emissions estimate. Its source and year matter because grid mix changes over time and differs between systems.\n\nBefore calculating:\n\n- Confirm the **geography** of the displaced grid electricity.\n- Check the **year** of the factor.\n- Read the **source and boundary** behind the factor.\n- State whether the factor is observed, estimated, or modelled.\n- Keep the selected factor visible beside the calculation.\n\nReview [grid emission factor data](/data/grid-emission-factors/) for the relevant source, year, and geography. The calculator lists the same national combined-margin factors from the IFI Dataset of Default Grid Factors v2.0 (July 2019): eight countries, each with a factor for intermittent energy such as solar and wind and one for firm energy such as hydro and geothermal. You can also type your own factor. The [avoided emissions glossary entry](/glossary/avoided-emissions/) explains the core concept and its relationship to other emissions terms."
+  },
+  {
+   "h2": "Calculation method and assumptions",
+   "answer": "The base method is annual generation multiplied by a grid emission factor. It assumes the renewable generation replaces grid electricity on a one-for-one basis. It does not model grid imports, exports, curtailment, lifecycle emissions, marginal rather than average factors, or changes in the grid mix unless those factors are added to the method.",
+   "body_md": "The calculator should display the method beside the result. For the base calculation, it records:\n\n- Annual renewable generation in kWh.\n- Grid emission factor in kgCO2e per kWh.\n- Factor geography.\n- Factor year.\n- Factor source.\n- Calculation method.\n- Result in annual tCO2e.\n\nThe standard method is:\n\n```text\nAnnual tCO2e avoided = (renewable generation in kWh × grid emission factor in kgCO2e per kWh) ÷ 1,000\n```\n\nThis is a direct displacement calculation. It assumes every unit of renewable generation replaces a unit of grid generation. If that assumption does not fit the project, use a different method and document it. Do not present the base result as a marginal-grid estimate or a lifecycle result."
+  },
+  {
+   "h2": "What this calculation does not prove",
+   "answer": "The result is a screening estimate, not a verified carbon credit. It does not by itself establish additionality, ownership of the environmental attribute, permanence, leakage, double counting, host-country approval, or compliance with a reporting standard. Those questions require separate evidence and review.",
+   "body_md": "The main limits are:\n\n- **No automatic additionality check.** The calculation does not establish that the project caused an emissions reduction that would not otherwise occur.\n- **No lifecycle boundary.** Operational grid emissions are represented, but embodied emissions are not deducted unless the selected method does so explicitly.\n- **No dynamic grid treatment.** A single annual factor does not show hourly matching or changes in grid intensity.\n- **No attribute ownership check.** The calculation does not confirm who owns or can claim the environmental attribute.\n- **No credit verification.** It does not issue, validate, register, or price carbon credits.\n- **Data quality affects the result.** Generation, geography, factor year, source, and method must be recorded with the output.\n\nTreat the answer as an early-stage emissions estimate for planning. Use it to compare project options and define the next evidence step. Do not describe it as a verified credit or claim that it meets a regulatory or voluntary reporting standard."
+  },
+  {
+   "h2": "Connect the emissions estimate to project planning",
+   "answer": "An avoided emissions estimate is one input to project planning, not the project business case on its own. Lumen8’s solar feasibility guide explains how resource, yield, cost, and finance fit together. The carbon impact page shows how emissions accounting fits into Lumen8’s wider planning workflow.",
+   "body_md": "Start with the question the project team needs to answer:\n\n- **Screening:** Compare several project concepts using consistent inputs.\n- **Feasibility:** Test whether the emissions estimate changes under different generation, grid-factor, or method assumptions.\n- **Review:** Ask an independent specialist to confirm the boundary, data, attribution, and any claim made from the result.\n\nFor the wider workflow, read the [solar feasibility study guide](/guides/solar-feasibility-study/) and review [Lumen8 carbon impact](/carbon-impact.html). Request a Lumen8 study when you need the screening work packaged with site selection, system design, cost, finance, and documented assumptions."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is the formula for avoided emissions from a renewable energy project?",
+   "a": "The base formula is annual tCO2e avoided = (renewable generation in kWh × grid emission factor in kgCO2e per kWh) ÷ 1,000. It assumes renewable generation directly replaces grid electricity. The calculation is a screening estimate, not a verified carbon-credit result."
+  },
+  {
+   "q": "Which grid emission factor should I use for avoided emissions?",
+   "a": "Use the factor for the grid electricity displaced by the project, and record its geography, year, source, and estimation method. Check Lumen8’s grid emission factor data page for the relevant entry. A factor from another grid or year may not represent the project’s location or reporting period."
+  },
+  {
+   "q": "Does avoided emissions equal carbon credits?",
+   "a": "No. The calculation estimates emissions avoided by displacing grid electricity. It does not issue or verify carbon credits. Additionality, attribute ownership, permanence, leakage, double counting, and any applicable approval rules require separate evidence and review."
+  },
+  {
+   "q": "Should lifecycle emissions be deducted from the result?",
+   "a": "Only if the selected method explicitly includes them. The base calculation does not deduct embodied emissions. If you include them, state the lifecycle boundary, source each emission factor, and explain the treatment of degradation, replacement, and other lifecycle effects."
+  },
+  {
+   "q": "Can I use annual generation from a solar feasibility study?",
+   "a": "Yes, if the generation figure represents the project period and boundary used in the emissions calculation. Record the source and assumptions with the result. Do not mix annual generation, operating-hour estimates, and lifetime energy without converting them to the same basis."
+  },
+  {
+   "q": "How should I use the result in a feasibility study?",
+   "a": "Use it as a screening input and document generation, factor, geography, year, source, and method. Compare options under consistent assumptions. For investment or compliance decisions, obtain a separate review of the emissions boundary and any claim made from the estimate."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "grid emission factor data",
+   "url": "/data/grid-emission-factors/",
+   "where": "Which grid emission factor should I use?"
+  },
+  {
+   "anchor": "avoided emissions glossary entry",
+   "url": "/glossary/avoided-emissions/",
+   "where": "Which grid emission factor should I use?"
+  },
+  {
+   "anchor": "solar feasibility study guide",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "Connect the emissions estimate to project planning"
+  },
+  {
+   "anchor": "Lumen8 carbon impact",
+   "url": "/carbon-impact.html",
+   "where": "Connect the emissions estimate to project planning"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The avoided emissions calculator uses renewable generation, a grid emission factor, and a stated method to produce annual tCO2e avoided.",
+   "source": "pack"
+  },
+  {
+   "claim": "The base formula is annual tCO2e avoided = (renewable generation in kWh × grid emission factor in kgCO2e per kWh) ÷ 1,000.",
+   "source": "pack"
+  },
+  {
+   "claim": "The calculation is an early-stage screening estimate and is not a verified carbon credit.",
+   "source": "pack"
+  },
+  {
+   "claim": "Grid emission factors must include a stated geography, year, source, and method.",
+   "source": "pack"
+  },
+  {
+   "claim": "The base method assumes renewable generation replaces grid electricity on a one-for-one basis and does not automatically model lifecycle emissions, hourly matching, or a changing grid mix.",
+   "source": "pack"
+  },
+  {
+   "claim": "The calculation does not establish additionality, ownership of environmental attributes, permanence, leakage, double counting, host-country approval, or compliance with a reporting standard.",
+   "source": "pack"
+  },
+  {
+   "claim": "IFI Dataset of Default Grid Factors v2.0 (July 2019): combined margin for intermittent energy, Indonesia 677 gCO2/kWh; the dataset is CO2 only.",
+   "source": "https://unfccc.int/sites/default/files/resource/Harmonized_Grid_Emission_factor_data_set.pdf (IFI TWG, 2019)"
+  },
+  {
+   "claim": "Worked example: 100,000 kWh x 0.677 kgCO2/kWh = 67,700 kgCO2 = 67.7 tCO2.",
+   "source": "computed in Python (lumen8-cleared/sources/l8-018.txt); matches the calculator output"
+  }
+ ],
+ "id": "l8-018",
+ "url": "/guides/avoided-emissions-calculation/",
+ "lang": "en",
+ "type": "tool-copy"
+}
