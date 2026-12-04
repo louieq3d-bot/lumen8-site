@@ -1,0 +1,122 @@
+{
+ "title": "Mini-Grid ESCO Tender Contract Guide | Lumen8",
+ "meta_description": "Specify a mini-grid ESCO tender with clear availability, savings, payment, verification, term and exit terms before inviting bids.",
+ "h1": "Mini-Grid ESCO Tender and Performance Contract",
+ "answer_first": "A mini-grid ESCO tender should define measurable service and performance obligations before award. Specify availability, saved energy or fuel, the payment formula, verification method, contract term, renewal rights and exit arrangements. Include data access, reporting duties, measurement boundaries and remedies for missed targets.",
+ "sections": [
+  {
+   "h2": "What should a mini-grid ESCO tender include?",
+   "answer": "A mini-grid ESCO tender should define the asset, customer scope, baseline, service levels and payment mechanics in one package. It should state who owns and operates the system, how performance is measured, who verifies results, when payments occur and how either party can exit. Clear definitions reduce disputes between the buyer, ESCO and customers.",
+   "body_md": "A procurement document should make the required outcome measurable before suppliers bid. It should also explain what happens after the initial term ends.\n\nInclude these core terms:\n\n- **Asset and site scope.** Identify the mini-grid, service area, connected loads and included equipment. State whether the ESCO owns, finances, operates or maintains the system.\n- **Service obligation.** Define required availability and response times for faults. State how planned outages and force majeure are treated.\n- **Performance baseline.** Set the fuel, electricity or operating cost before the ESCO took control. Define adjustments for load growth, tariffs, weather and other agreed changes.\n- **Measurement boundary.** State which meters, generators, batteries, loads and customer categories are included in the calculation.\n- **Reporting and data access.** Give the ESCO access to operating data needed for measurement. Give the buyer access to records needed for audit.\n- **Payment formula.** Define the payment rate, savings share, deduction formula, invoice evidence and payment timing.\n- **Verification.** Name the method, frequency, reporting period, responsible party and treatment of missing or disputed data.\n- **Term and exit.** Set the initial term, extension options, transfer conditions, early termination events and treatment of outstanding equipment and debt.\n\nThe tender should also identify the documents that form part of the contract. These normally include the technical specification, financial model, baseline statement, service-level schedule, measurement plan, data-access rules and exit plan.\n\nReview the wider funding context in the [mini-grid financing guide](/guides/mini-grid-financing/)."
+  },
+  {
+   "h2": "How should availability and service performance be defined?",
+   "answer": "Availability should be measured against a defined service period and stated as a percentage, with clear treatment of planned maintenance, grid outages and customer-caused interruptions. The contract should also set fault response and restoration times. Broad terms such as reliable service should be replaced with measurable obligations.",
+   "body_md": "Define the denominator before defining the target. Specify the reporting period, included hours and events that do not count against availability. Keep planned maintenance separate from unplanned failure.\n\nA practical service schedule can include:\n\n| Term | What the tender should specify |\n|---|---|\n| Availability | Target percentage, measurement window and excluded events |\n| Fault response | Time from notice to attendance |\n| Fault restoration | Target restoration time by severity |\n| Planned outage | Advance notice, approved window and maximum duration |\n| Energy service | Expected supply during the agreed operating envelope |\n| Safety | Incident reporting, isolation and emergency response duties |\n| Customer complaints | Reporting channel, service target and escalation route |\n\nA savings target does not establish whether customers receive a reliable service. Keep service availability and commercial performance as separate obligations. A supplier must not achieve savings by restricting supply."
+  },
+  {
+   "h2": "Should payment use saved energy or saved fuel?",
+   "answer": "The payment formula should match the energy source and the baseline. A diesel-backed mini-grid may use litres of diesel avoided. A grid-connected or renewable mini-grid may use electricity delivered or cost savings. The formula should state who bears fuel-price movements and how additional demand affects the baseline.",
+   "body_md": "For a fuel-based formula, define litres saved as:\n\n**Baseline fuel use − adjusted actual fuel use**\n\nState the baseline period, approved test procedure, minimum operating conditions and corrections for weather, load and other agreed variables. Use actual invoiced fuel quantities where possible. Price the saved litres using a stated tariff schedule or index.\n\nFor an energy-based formula, the parties must decide whether payment is based on:\n\n- electricity delivered to customers;\n- avoided grid purchases;\n- avoided diesel generation;\n- cost savings against an adjusted baseline; or\n- a fixed service fee with a separate performance component.\n\nThe formula should address fuel or tariff volatility. One option is to share movements through a published adjustment. Another is to use fixed rates during the base term and reopen them at a defined review point.\n\nDo not mix gross savings and net savings in one invoice. Gross savings describe the benefit before fees, financing costs or performance deductions. Net savings show the amount available for payment under the agreed formula."
+  },
+  {
+   "h2": "How should verification and evidence work?",
+   "answer": "Verification should identify the meter, data source, calculation method and reporting period before award. For fuel savings, use metered or invoiced consumption and a baseline inspection. For energy savings, use calibrated meters and time-aligned data. The contract should also require access for independent checks and define how disputed results are resolved.",
+   "body_md": "The verification method depends on the result being paid. The contract should not rely on the ESCO's narrative alone.\n\n### Saved litres of fuel\n\n- Compare baseline fuel use with actual fuel use from calibrated meters or invoices.\n- Record operating hours, generator loading and service interruptions.\n- Adjust the baseline for agreed changes in demand or operating conditions.\n- Reconcile fuel purchases, storage movements and generator consumption.\n\n### Saved electricity\n\n- Use calibrated meters at agreed boundaries.\n- Align interval data for generation, storage, auxiliary load, delivery and customer consumption.\n- Apply the loss and adjustment rules stated in the contract.\n- Preserve raw meter data and calculation files for the audit period.\n\n### Service performance\n\n- Record outage start and restoration times from the monitoring or incident system.\n- Separate planned maintenance, grid unavailability, force majeure and ESCO-caused outages.\n- Publish a calculation that links each deduction to the underlying event.\n\nName who performs routine verification. For a material tender, state that results may also be checked by an independent verifier. Set access times, record retention, calibration requirements and the process for resolving a disputed invoice.\n\nState the required meter accuracy, calibration interval and audit retention period in the tender."
+  },
+  {
+   "h2": "How should term, renewal and exit be structured?",
+   "answer": "The contract should set the initial term, renewal options and every exit route. It should explain what happens when the ESCO misses performance targets, the buyer terminates early, equipment fails or the project is sold. Transfer terms should cover equipment, contracts, data, licences, debt obligations and customer records.",
+   "body_md": "A mini-grid ESCO contract normally needs an initial term long enough to amortise the financed assets and establish reliable operating history. State the minimum term that the buyer or the financing structure requires.\n\nSpecify:\n\n- the start and end dates;\n- any extension option and notice period;\n- whether renewal changes tariffs, targets or ownership terms;\n- termination for persistent performance failure;\n- termination for prolonged force majeure or loss of the site;\n- treatment of outstanding customer payments;\n- transfer or removal of equipment;\n- assignment, change of control and lender step-in rights, as the lenders require;\n- handover of operating data, licences and maintenance records; and\n- responsibility for defects and environmental obligations at exit.\n\nA performance bond, parent-company undertaking or retention may be used where the buyer needs protection. The tender should not present them as interchangeable. Their scope and release conditions should be precise. State the required security, its amount and its release conditions."
+  },
+  {
+   "h2": "What should bidders submit with an ESCO tender?",
+   "answer": "Bidders should submit a complete commercial and technical response against the same contract terms. The response should show the proposed tariff, payment formula, baseline method, operating plan, maintenance approach, verification data and exit assumptions. Comparable site data should support every performance claim, with measured and modelled figures labelled separately.",
+   "body_md": "Require bidders to return:\n\n1. **Commercial schedule.** Tariff, fixed charges, savings share, invoice schedule and proposed adjustments.\n2. **Technical plan.** Equipment, operating strategy, maintenance, spare parts and fault response.\n3. **Baseline method.** Data period, meter plan, adjustment rules and calculation method.\n4. **Performance evidence.** Comparable operating data, with measured and modelled figures labelled separately.\n5. **Verification plan.** Metering, reporting frequency, data retention and independent access.\n6. **Ownership and financing.** Asset ownership, funding structure, security and transfer conditions.\n7. **Exit plan.** Handover process, equipment condition, data transfer and unresolved obligations.\n\nAsk each bidder to state which assumptions drive its price. This lets the buyer compare proposals without treating different scopes or baselines as equivalent.\n\nCompare the options in the [mini-grid financing guide](/guides/mini-grid-financing/). Define a [performance-based grant](/glossary/performance-based-grant/) separately if grants support the project."
+  },
+  {
+   "h2": "How can a tender reduce payment disputes?",
+   "answer": "A tender reduces disputes when it fixes definitions before bidding. The buyer, ESCO and verifier should use the same meter boundaries, baseline, adjustments, reporting periods and invoice calculation. Unresolved inputs should have a stated rule. A short payment statement should show each line from gross savings to the amount paid.",
+   "body_md": "Attach a worked calculation sheet to the tender. It should show:\n\n- baseline quantity and price;\n- adjusted baseline;\n- measured actual use;\n- verified saving;\n- gross payment entitlement;\n- service deductions or adjustments;\n- taxes and other stated charges;\n- net amount payable.\n\nSet invoice dates and payment due dates. Require supporting records with each invoice. State whether a disputed amount suspends the whole payment or only the disputed part.\n\nUse a formal change-control process. Any change to the site, equipment, operating strategy, baseline or measurement method should be recorded before it affects performance payments. Where the change was caused by the ESCO, the contract should state how the adjustment is calculated."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is a mini-grid ESCO performance contract?",
+   "a": "It is a contract in which an energy service company invests in, operates or maintains a mini-grid and receives payment tied to agreed service and performance outcomes. The contract should define availability, the savings or energy baseline, the payment formula, measurement evidence, the term and exit conditions."
+  },
+  {
+   "q": "Should an ESCO mini-grid contract use energy savings or fuel savings?",
+   "a": "Use the measure linked to the counterfactual. Diesel-dependent systems often measure litres of fuel avoided. Grid-connected or renewable systems may use delivered electricity, avoided grid purchases or cost savings. The tender must fix the baseline, adjustment rules, meter boundary, tariff treatment and verification method."
+  },
+  {
+   "q": "How is a mini-grid ESCO performance payment verified?",
+   "a": "Use calibrated meters, invoices and operating records. For fuel savings, reconcile baseline and actual consumption with generator operation and storage movements. For electricity savings, align generation, storage, losses and delivery data. Preserve the raw data, apply agreed adjustments and provide a documented calculation for each invoice."
+  },
+  {
+   "q": "What happens if an ESCO misses its performance target?",
+   "a": "The contract should state the consequence before award. Common options include payment deductions, a cure period, additional service obligations, replacement of equipment or personnel, a performance bond draw, termination and handover. Persistent failure should trigger a defined exit process rather than an open-ended dispute."
+  },
+  {
+   "q": "How long should a mini-grid ESCO contract run?",
+   "a": "The term should cover equipment financing, commissioning, stable operating performance and a review of actual savings. It should also allow early termination and extension. The appropriate length depends on the asset, funding structure, customer agreement and local requirements. Confirm any minimum term the buyer or lender requires."
+  },
+  {
+   "q": "What happens when a mini-grid ESCO contract ends?",
+   "a": "The exit schedule should define ownership transfer or removal of equipment, settlement of customer accounts, assignment of warranties and maintenance contracts, handover of data and licences, and responsibility for defects. It should also cover outstanding debt, security releases, performance claims and environmental obligations."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "mini-grid financing guide",
+   "url": "/guides/mini-grid-financing/",
+   "where": "What should a mini-grid ESCO tender include?"
+  },
+  {
+   "anchor": "performance-based grant definition",
+   "url": "/glossary/performance-based-grant/",
+   "where": "What should bidders submit with an ESCO tender?"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "How can a tender reduce payment disputes?"
+  },
+  {
+   "anchor": "mini-grid tariff design",
+   "url": "/guides/mini-grid-tariffs/",
+   "where": "Related"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "A mini-grid ESCO tender should specify availability, saved energy or fuel, payment formulas, verification, term, renewal and exit conditions.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 feasibility studies cover mini-grids and rural electrification programmes.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 feasibility studies are fixed-price engagements set after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 offers pre-feasibility screens, feasibility studies and programme plans.",
+   "source": "pack"
+  },
+  {
+   "claim": "Meter accuracy, calibration interval, audit retention period, minimum contract term, lender step-in rights and security conditions are not specified in the fact pack.",
+   "source": "[CHECK]"
+  }
+ ],
+ "id": "lum2-054",
+ "url": "/guides/mini-grid-esco-tender/",
+ "lang": "en",
+ "type": "guide"
+}

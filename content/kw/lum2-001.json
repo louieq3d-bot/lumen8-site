@@ -1,0 +1,153 @@
+{
+ "title": "Mini-Grid CAPEX and OPEX Planning | Lumen8",
+ "meta_description": "Plan mini-grid CAPEX, OPEX, replacement reserves and financing costs with a structured model for informed investment decisions.",
+ "h1": "Mini-Grid CAPEX and OPEX Planning",
+ "answer_first": "Mini-grid CAPEX and OPEX planning requires separating upfront construction costs, recurring operating costs, replacement reserves and financing costs. A complete model also connects system size, service demand, tariffs, funding assumptions and the analysis period. Lumen8 feasibility studies include these cost structures, with the assumptions and sources stated.",
+ "sections": [
+  {
+   "h2": "What belongs in a mini-grid financial model?",
+   "answer": "A mini-grid financial model should separate initial CAPEX, recurring OPEX, replacement reserves and financing costs. Each layer should connect to the same system design and demand assumptions. This makes the model easier to update when the design, tariff, funding structure or operating plan changes.",
+   "body_md": "Start with the system boundary. A mini-grid may include generation, storage, power conversion, distribution, metering, billing, control systems, communications and customer connections. The boundary determines which costs belong in the model.\n\nThen connect the costs to three questions:\n\n1. **What must be built?** CAPEX covers the assets needed to serve the planned load.\n2. **What must be maintained and replaced?** OPEX and replacement reserves cover the operating life of those assets.\n3. **How will the project be funded?** Financing costs reflect the chosen capital structure and payment schedule.\n\nKeep the model auditable. Record each input, its unit, source, date and status. Distinguish measured data, modelled estimates and user-supplied assumptions. A change in demand or battery duration can affect several cost lines at once.\n\nLumen8's feasibility-study process follows a scoping call, statement of work, study, and delivery and review. Every study names its sources and assumptions."
+  },
+  {
+   "h2": "CAPEX: the cost to build the mini-grid",
+   "answer": "Mini-grid CAPEX includes the equipment, balance-of-system assets and delivery costs needed to construct and commission the system. It should also include the engineering, procurement and construction work required for the site. Keep the bill itemised so suppliers, contractors or lenders can replace assumptions with current quotations.",
+   "body_md": "A practical CAPEX structure includes these categories:\n\n| CAPEX category | Items to include | Planning note |\n|---|---|---|\n| Generation | Solar modules, wind equipment, inverters, hydro or diesel plant | Match capacity to the energy model |\n| Storage | Batteries, enclosures, thermal management and battery management systems | State the assumed operating life and replacement cycle |\n| Power conversion and controls | Inverters, switchgear, protection, control and communications | Confirm site-specific requirements |\n| Distribution | Lines, poles, transformers, cable and earthing | Reflect network length and local design rules |\n| Balance of system | Mounting, civil works, buildings, security and monitoring | Keep site assumptions visible |\n| Customer connections | Meters, service drops and connection works | Define whether these are included in the project boundary |\n| Installation and commissioning | Freight, erection, testing and commissioning | Separate local logistics where possible |\n| Project delivery | Engineering, permits, procurement support and construction management | Record whether each cost is included |\n| Contingency | Allowance for uncertainty in scope, quantities and prices | State the basis and whether it is added before or after other costs |\n\nDo not use one blended capital-cost figure for every decision. An itemised bill of materials lets the team replace catalogue values with current supplier quotations and see which results change.\n\nFor external benchmarks, record the publisher, geography and year next to each figure, and keep a benchmark out of the model until all three are known."
+  },
+  {
+   "h2": "OPEX: the cost of running the mini-grid",
+   "answer": "Mini-grid operating costs cover the recurring work needed to keep the system available and billable. Core categories include fuel, maintenance, operations labour, management, insurance, site costs, metering and billing, communications and security. Each category should reflect the selected operating model rather than a generic percentage.",
+   "body_md": "Use an OPEX schedule that shows quantity, unit rate and frequency. For example, state the annual fuel volume and price separately rather than entering one combined assumption.\n\nA useful operating-cost structure is:\n\n- **Fuel:** diesel purchases for backup generation, adjusted for runtime and expected efficiency.\n- **Operations and maintenance:** routine inspections, cleaning, testing, corrective repairs and preventive maintenance.\n- **Labour:** technician and operator time, including on-call coverage for remote systems.\n- **Management and administration:** metering, billing, customer service, reporting and regulatory administration.\n- **Insurance:** property, equipment and liability cover required under the operating model.\n- **Site and access:** land payments, access fees, security and site services where applicable.\n- **Communications:** control, monitoring and payment-system connectivity.\n- **Spares and consumables:** stocked parts, lubricants and replacement items consumed under normal operation.\n\nWhere possible, separate fixed and variable operating costs. Fixed costs continue regardless of short-term output. Variable costs rise with energy served, fuel use or customer activity. This distinction helps test performance under different demand and tariff scenarios.\n\nExternal operating-cost references should retain their basis. Do not quote an unverified maintenance percentage as a universal rule. Record the publisher, geography and year of any operating-cost reference you use."
+  },
+  {
+   "h2": "Replacement reserves and the full lifecycle cost",
+   "answer": "Replacement reserves protect the mini-grid budget for assets that must be renewed during the planning period. Batteries, inverters, meters, communications equipment and other major components can have different replacement cycles. Reserve amounts should follow each asset's expected service life, replacement specification and actual unit cost.",
+   "body_md": "A lifecycle model should include the replacement year, equipment quantity, replacement cost and any removal or installation cost. It should also show whether the reserve is:\n\n- **Funded annually**, through a reserve account or tariff allowance;\n- **Set aside at project completion**, then drawn against replacement events; or\n- **Included in the financing plan**, with the repayment profile adjusted over time.\n\nDo not treat all replacement costs as annual maintenance. That can hide a large cash requirement in the middle of the project life. Test the budget under both the base replacement date and an earlier failure scenario where evidence supports it.\n\nThe mini-grid feasibility study should connect replacements to the energy model. If battery duration, cycling patterns, ambient conditions or dispatch rules change, the replacement assumption may change with them. State the remaining assumptions and any unresolved uncertainty.\n\nA practical review schedule covers:\n\n1. First replacement date by asset.\n2. Replacement quantity and specification.\n3. Unit cost and escalation basis.\n4. Installation, logistics and disposal cost.\n5. Funding treatment.\n6. Effect on cash flow, tariffs and financial returns."
+  },
+  {
+   "h2": "Financing costs belong in the model, but not in CAPEX",
+   "answer": "Financing costs are the cost of using borrowed or other non-equity capital. They include interest, lender fees and other charges that affect project cash flow. Keep them separate from CAPEX and OPEX so reviewers can compare operating economics, financing terms and risk without changing the engineering estimate.",
+   "body_md": "Record the following financing assumptions:\n\n- Capital mix and amount funded by debt or other financial instruments.\n- Interest rate and whether it is fixed, variable or inflation-linked.\n- Tenor and repayment profile.\n- Arrangement, commitment and administration fees.\n- Security and reserve requirements, including performance securities.\n- Currency exposure and any hedging cost.\n- Default, grace-period and repayment assumptions where relevant.\n- Subsidy, grant or results-based payment terms, including the conditions attached to each payment.\n\nModel financing cash flows separately from the technical model. This makes it easier to change the debt tenor, rate or funding mix without changing CAPEX. It also lets reviewers see which tariff supports debt service and operating costs after reserve contributions.\n\nDo not treat grant or subsidy income as certain until the relevant award conditions are documented. Results-based finance may depend on delivered performance and verified results. For programme-specific terms and lender requirements, take each financing cost from the programme or lender document and record the instrument, publisher and year."
+  },
+  {
+   "h2": "Build CAPEX, OPEX and financing into one decision model",
+   "answer": "The total mini-grid cost case combines CAPEX, discounted OPEX, replacement reserves and financing cash flows over the same analysis period. The result should produce transparent project metrics and tariff tests, not one unexplained total. Each output should identify its main assumptions and sensitivity.",
+   "body_md": "A consistent model follows this sequence:\n\n1. Define the project boundary and planning period.\n2. Size generation, storage and distribution from the demand and service assumptions.\n3. Build an itemised CAPEX estimate.\n4. Add fixed, variable and fuel-related OPEX.\n5. Add scheduled replacement reserves.\n6. Add debt service, fees and other financing cash flows.\n7. Set revenue assumptions from the tariff and connection structure.\n8. Calculate annual cash flow and project metrics.\n9. Test the main cost, demand and tariff sensitivities.\n\nThe result may include total lifecycle cost, discounted cost per unit of energy, capital cost per connection, annual operating cost, reserve contribution, minimum cash balance and debt-service coverage. The required metric depends on the decision and contract structure.\n\nKeep the bridge visible:\n\n**Total project requirement = CAPEX + PV of OPEX + PV of replacements + financing cash flows − operating revenue and other confirmed income**\n\nThis is a planning equation, not a claim about project approval or lender acceptance. A lender may appoint an independent engineer and apply its own assumptions.\n\nLumen8 mini-grid feasibility studies include an 8,760-hour energy model with losses, storage sizing, CAPEX and OPEX build-up, LCOE, a financial model with a funding stack, a risk register, a report and data files.\n\nFor cost per connection, see [mini-grid cost per connection](/guides/mini-grid-cost/)."
+  },
+  {
+   "h2": "What a Lumen8 mini-grid feasibility study includes",
+   "answer": "A Lumen8 feasibility study includes the technical design, energy model, storage sizing, CAPEX and OPEX build-up, LCOE, financial model, funding stack, risk register, report and data files. It also considers grid connection or the mini-grid concept. Results are planning and feasibility estimates with their sources and assumptions stated.",
+   "body_md": "The scope depends on the tier selected:\n\n| Study tier | Scope | Typical time |\n|---|---|---|\n| Pre-feasibility screen | One site or one district; resource and constraint screen, indicative layout and size, yield range, cost and tariff range, red flags and short report | 2 to 3 weeks |\n| Feasibility study | One site or cluster; layout, electrical concept, 8,760-hour model, storage, connection concept, CAPEX and OPEX, LCOE, finance, risk register, report and data files | 4 to 8 weeks |\n| Programme plan | Country, province or funding programme; settlement screening, least-cost option, build order, investment plan, map files and dashboard access | 6 to 12 weeks |\n\n**Price:** Fixed price per study, set in the statement of work after a scoping call. Billed by milestone.\n\nThe study does not replace a detailed engineering design or an independent engineer's report. It is built to support the next decision and give a reviewing engineer material to check.\n\nReview the [mini-grid feasibility study methodology](/guides/mini-grid-feasibility-study/) and [Lumen8 feasibility studies](/studies.html) before scoping the work."
+  },
+  {
+   "h2": "A practical checklist before the model is approved",
+   "answer": "Before approving a mini-grid cost model, confirm that scope, quantities, unit rates, operating assumptions, replacement cycles and financing terms agree across every section. Test whether revenue covers operating costs, reserve contributions and debt service. Keep unresolved inputs visible rather than hiding them inside a contingency or blended rate.",
+   "body_md": "Use this checklist:\n\n- **Scope:** All included assets and interfaces are listed.\n- **CAPEX:** Quantities, unit rates, logistics, installation and contingency are visible.\n- **OPEX:** Fixed, variable and fuel costs are separated.\n- **Reserves:** Replacement dates, quantities and funding treatment are explicit.\n- **Demand:** The energy model and customer assumptions match the tariff design.\n- **Revenue:** Tariffs, connection charges and other income are documented.\n- **Finance:** Rates, fees, tenor, currency and repayment terms are recorded.\n- **Cash flow:** Funding timing matches the construction and operating schedule.\n- **Sensitivity:** Demand, capital cost, fuel cost, tariff and financing assumptions are tested.\n- **Evidence:** Every external figure has a publisher, geography, year and verification status.\n\nIf a figure is unavailable, list it as an open input with the publisher and year still needed, rather than filling the gap with a guess.\n\nReview [mini-grid tariffs and affordability](/guides/mini-grid-tariffs/) alongside the cost model. For funding structures, see [mini-grid financing options](/guides/mini-grid-financing/)."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is included in mini-grid CAPEX?",
+   "a": "Mini-grid CAPEX normally includes generation, storage, power conversion, controls, distribution, balance-of-system assets, customer connections, installation, commissioning and delivery costs. Project engineering, permits and contingency may also belong in CAPEX if they are paid as part of construction. State the exact boundary in the estimate and link it to the energy model."
+  },
+  {
+   "q": "What is included in mini-grid OPEX?",
+   "a": "Mini-grid OPEX includes recurring fuel, maintenance, labour, metering, billing, communications, insurance, site, security, management and consumables costs. A useful model separates fixed costs from variable costs and shows quantities, rates and frequency. This makes it possible to test how costs change with output, customer numbers or diesel runtime."
+  },
+  {
+   "q": "Should replacement reserves be included in OPEX?",
+   "a": "Replacement reserves should be shown separately or as a clearly identified component of lifecycle costs. They cover future asset replacement and should match the expected replacement year, quantity, unit cost and funding method. Hiding major replacements inside a generic annual maintenance rate can obscure a significant future cash requirement."
+  },
+  {
+   "q": "How do financing costs affect a mini-grid financial model?",
+   "a": "Financing costs include interest, fees and other charges connected with the chosen funding structure. They affect annual cash flow, debt-service coverage and the tariff required by the project. Keep them separate from CAPEX and OPEX so reviewers can change the rate, tenor or capital mix without altering the engineering estimate."
+  },
+  {
+   "q": "What is the difference between total mini-grid cost and LCOE?",
+   "a": "Total mini-grid cost describes the project requirement across CAPEX, OPEX, replacements and financing. LCOE expresses discounted lifetime cost per unit of energy. Both can be useful, but they answer different questions. A programme may need cost per connection while an operator may need tariff, liquidity and debt-service metrics."
+  },
+  {
+   "q": "Can Lumen8 calculate mini-grid CAPEX and OPEX?",
+   "a": "Lumen8 feasibility studies include a CAPEX and OPEX build-up, an 8,760-hour energy model, storage sizing, LCOE, a financial model with a funding stack, a risk register, a report and data files. The scope and fixed price are set after a 30-minute scoping call and documented in the statement of work."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "mini-grid cost per connection",
+   "url": "/guides/mini-grid-cost/",
+   "where": "Build CAPEX, OPEX and financing into one decision model"
+  },
+  {
+   "anchor": "mini-grid financing options",
+   "url": "/guides/mini-grid-financing/",
+   "where": "Financing costs belong in the model, but not in CAPEX"
+  },
+  {
+   "anchor": "mini-grid tariffs and affordability",
+   "url": "/guides/mini-grid-tariffs/",
+   "where": "A practical checklist before the model is approved"
+  },
+  {
+   "anchor": "mini-grid feasibility study methodology",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "What a Lumen8 mini-grid feasibility study includes"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "What a Lumen8 mini-grid feasibility study includes"
+  },
+  {
+   "anchor": "mini-grid feasibility study request",
+   "url": "/studies.html#request",
+   "where": "What a Lumen8 mini-grid feasibility study includes"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 feasibility studies include an 8,760-hour energy model with losses, storage sizing, CAPEX and OPEX build-up, LCOE, a financial model with a funding stack, a risk register, a report and data files.",
+   "source": "pack"
+  },
+  {
+   "claim": "The pre-feasibility screen covers one site or one district and takes 2 to 3 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "The feasibility study covers one site or cluster and takes 4 to 8 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "The programme plan covers a country, province or funding programme and takes 6 to 12 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Fixed price per study, set in the statement of work after a scoping call. Billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The scoping call lasts 30 minutes.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 studies name their data sources and assumptions and are governed by the terms of service and statement of work.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Lumen8 study is a planning and feasibility study rather than a detailed engineering design or an independent engineer's report.",
+   "source": "pack"
+  },
+  {
+   "claim": "External mini-grid CAPEX, OPEX and financing benchmark figures require publisher, geography and year verification.",
+   "source": "[CHECK]"
+  }
+ ],
+ "id": "lum2-001",
+ "url": "/guides/mini-grid-capex-opex/",
+ "lang": "en",
+ "type": "guide"
+}

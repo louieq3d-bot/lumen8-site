@@ -1,0 +1,139 @@
+{
+ "title": "How to Optimize Mini-Grid Battery Dispatch | Lumen8",
+ "meta_description": "Learn how to optimize mini-grid battery dispatch with clear operating modes, state-of-charge limits, service priorities, and repeatable tests.",
+ "h1": "How to Optimize Mini-Grid Battery Dispatch",
+ "answer_first": "To optimize mini-grid battery dispatch, define the operating objective, model hourly demand and available generation, then schedule charging and discharging under power, state-of-charge, reserve, and equipment constraints. Test the policy against normal, peak, low-resource, outage, and degraded-battery conditions before selecting it.",
+ "sections": [
+  {
+   "h2": "What does battery dispatch mean in a mini-grid?",
+   "answer": "Battery dispatch is the operating rule that decides when the battery charges, when it discharges, and how much energy it supplies in each interval. It can support evening demand, reduce peak generation, absorb renewable output, or protect essential loads during outages. The objective should reflect the required service rather than maximize battery use.",
+   "body_md": "Dispatch sits between system sizing and operations. Sizing asks how much generation and storage the mini-grid needs. Dispatch asks how those assets should operate once the system is running.\n\nA dispatch policy needs three parts:\n\n1. **An objective.** Define what good operation must achieve.\n2. **Operating rules.** State when the battery should charge, discharge, hold reserve, or remain idle.\n3. **Constraints.** Apply limits for battery power, state of charge, reserve, cycling, generator operation, and grid exchange.\n\nThe operating objective should reflect the service the project must provide. Common objectives include:\n\n- Meet customer demand at the agreed service level.\n- Minimize fuel use or generator starts.\n- Protect a reserve for essential loads.\n- Reduce renewable curtailment.\n- Limit battery wear when customer service is already secure.\n\nThese objectives can conflict. Using more daytime renewable energy may leave less stored energy for the evening. Holding more reserve may increase fuel use. The dispatch policy must make those trade-offs explicit.\n\nDispatch also needs the demand, generation, generator, and storage inputs established during planning. It does not replace them. See the [mini-grid sizing guide](/guides/mini-grid-sizing/) for the upstream design context."
+  },
+  {
+   "h2": "Which dispatch objectives should a mini-grid operator prioritize?",
+   "answer": "Start with essential customer service, then add the commercial, reserve, emissions, or battery-life objective that matters most. The final priority order must reflect the site's load profile and operating obligations. A facility with critical loads may need a protected reserve even when preserving it raises operating costs.",
+   "body_md": "Begin with the service obligation. Essential loads and the agreed customer service level come first. Then add the secondary objectives that affect commercial performance.\n\nA practical hierarchy is:\n\n1. Meet essential demand.\n2. Meet all demand up to the agreed service level.\n3. Maintain the required reserve.\n4. Minimize operating cost, fuel use, or emissions.\n5. Limit battery cycling when the earlier conditions are secure.\n\nAdapt the hierarchy to the project. A village mini-grid with productive-use loads may prioritize daytime energy for productive activity. A cold-chain load may need a stronger reserve target. A backup-focused installation may place availability ahead of fuel savings.\n\nDo not import generic thresholds. A target for reserve duration, minimum state of charge, service reliability, or fuel consumption needs a project-specific basis. Record that basis next to each target.\n\nLumen8 feasibility studies state their assumptions and uncertainties so the team can review the trade-offs. Read the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/) to see how a study is scoped."
+  },
+  {
+   "h2": "What operating modes should a mini-grid battery use?",
+   "answer": "A practical battery policy separates renewable absorption, peak support, protected reserve, and idle modes. Switching depends on demand, generation, grid status, battery power, and state of charge. A hybrid mini-grid may add generator mode, but generator start and stop rules must protect service, reserve, and equipment limits.",
+   "body_md": "Separate the modes so each rule can be tested. Thresholds depend on the mini-grid, but the operating modes should remain distinct.\n\n| Operating mode | Battery action | Typical trigger | Main purpose |\n|---|---|---|---|\n| Renewable absorption | Charge within power and state-of-charge limits | Surplus generation and charging headroom remain | Use renewable output and prepare for later demand |\n| Peak support | Discharge to serve load | Demand exceeds available generation by the defined threshold | Reduce peak generation, starts, or fuel use |\n| Protected reserve | Hold or restore a protected energy floor | The system is secure but the reserve is below target | Protect critical service |\n| Idle | Limit charging and discharge | Service is secure and another mode adds little value | Avoid unnecessary cycling and losses |\n\nThe modes must not conflict. Renewable absorption must stop before the battery reaches its effective charging ceiling. Peak support must not drain the protected reserve. Reserve mode may constrain charging when necessary, but only if that action does not compromise customer service.\n\nA hybrid mini-grid can add a generator mode. The controller starts the generator when demand, renewable output, battery power, and reserve cannot meet the operating rule. It stops the generator when the battery can serve the load without violating minimum state of charge or other equipment limits.\n\nThis is a testable control structure. It is not a claim that a particular controller or software product delivers a specific result."
+  },
+  {
+   "h2": "How should state-of-charge constraints shape battery dispatch?",
+   "answer": "State-of-charge limits define the battery's usable operating range. A lower limit can protect an outage reserve, while an upper limit prevents overcharging and preserves room for more renewable power. Effective limits should also reflect conversion losses, temperature effects, available energy, and the accuracy of the battery energy estimate.",
+   "body_md": "State-of-charge constraints prevent the dispatch schedule from relying on energy the battery cannot deliver.\n\nAt minimum, distinguish:\n\n- A technical maximum that the battery cannot exceed.\n- A normal charging ceiling used during routine operation.\n- A minimum state of charge for normal service.\n- A protected reserve floor for outages.\n- A recovery threshold used after reserve service.\n\nUsable energy may be lower than the indicated state of charge when converter losses, battery losses, temperature, or estimation error are considered. Test the schedule with an appropriate operating margin rather than assuming perfect knowledge of the battery state.\n\nReserve mode also needs recovery logic. After an outage, the controller should restore the protected reserve before returning to peak support if the reserve is still below target. Recovery must remain within the available charging and load conditions.\n\nTake operating thresholds from the battery supplier, design review, or verified operating rule. If those documents are unavailable, list the threshold as an open input rather than presenting a generic value as an engineering limit."
+  },
+  {
+   "h2": "What other constraints must a battery dispatch model enforce?",
+   "answer": "A dispatch model must enforce battery and inverter power limits, generator operating limits, grid exchange limits, ramp limits, schedules, and equipment availability. It should also represent customer load priorities and outages. Without these constraints, a simulated schedule may look attractive but remain impossible for the real mini-grid to execute.",
+   "body_md": "State of charge is only one part of the model. The dispatch calculation should also include:\n\n- Maximum charging and discharging power.\n- Inverter capacity and efficiency.\n- Generator minimum and maximum stable output.\n- Minimum runtime and start limits, where relevant.\n- Grid import and export limits.\n- Charging and discharging ramp limits.\n- Environmental and operating schedules.\n- Equipment outages and maintenance windows.\n- Priorities among customer groups and critical loads.\n\nAn hourly interval may be enough for an early feasibility screen. It can still hide short demand peaks, rapid changes in renewable output, and the response needed to protect critical services. Compare the hourly result with a finer interval where load or equipment behaviour requires it.\n\nPrevent simultaneous charging and discharging unless the equipment configuration explicitly requires both. Otherwise, the model can create avoidable losses and distort operating-cost or fuel comparisons.\n\nFor related planning methods, review [mini-grid demand assessment](/guides/mini-grid-demand-assessment/) and the [mini-grid glossary](/glossary/mini-grid/)."
+  },
+  {
+   "h2": "What data is needed to test a mini-grid battery dispatch strategy?",
+   "answer": "Testing a dispatch strategy requires hourly demand, available generation, grid or generator status, battery and inverter limits, state-of-charge rules, efficiency, load priorities, and a representative test period. The test set should include normal, peak, low-resource, outage, and degraded-battery conditions, with every input and result kept traceable.",
+   "body_md": "A dispatch policy cannot be judged from one load profile or a smooth daily average. Build a test set that covers the conditions the system will face.\n\n### Minimum input set\n\n- Hourly or sub-hourly customer demand.\n- Load profiles for critical and productive-use customers.\n- Available solar generation under normal and low-resource conditions.\n- Generator minimum, maximum, and ramp limits.\n- Battery capacity, usable energy, power limits, and efficiency.\n- State-of-charge thresholds and reserve rules.\n- Grid import, export, and outage rules.\n- Operating costs for fuel, grid purchases, maintenance, and battery replacement.\n- Equipment availability and planned maintenance.\n\n### Test cases\n\n1. **Normal day.** Check the energy balance and routine switching.\n2. **Peak-demand period.** Check whether the battery reduces the largest demand blocks.\n3. **Low-resource period.** Check whether reserve and critical loads remain protected.\n4. **Outage.** Check the load-shedding order and reserve restoration.\n5. **Generator outage.** Check the response when planned generation is unavailable.\n6. **Degraded battery.** Check service with less usable energy and power.\n7. **Excess renewable generation.** Check whether charging stops at the effective ceiling without wasteful cycling.\n\nMeasure service as well as cost. Useful outputs include unmet demand, hours with essential loads supplied, reserve shortfalls, fuel consumed, renewable generation used, curtailed energy, and battery equivalent full cycles. Any benchmark or acceptance threshold needs its source and year recorded.\n\nKeep every run reproducible. Record the input files, assumptions, operating rules, policy settings, and software version so the team can identify what changed."
+  },
+  {
+   "h2": "How do you compare battery dispatch strategies fairly?",
+   "answer": "Compare dispatch policies with the same demand, generation, equipment, prices, and outage assumptions. Change one policy at a time, then test every policy against the same scenarios. Report customer service, operating cost, reserve performance, renewable use, and battery wear. A lower-cost rule is not better if it reduces service or weakens outage response.",
+   "body_md": "A fair comparison changes the dispatch policy without changing the mini-grid or the assumptions around it. Keep these inputs fixed:\n\n- Demand profile and critical-load priority.\n- Solar and generator availability.\n- Battery and inverter parameters.\n- Grid conditions.\n- Fuel and electricity prices.\n- Outage schedule.\n- Evaluation period.\n\nThen compare policy families such as:\n\n- Peak shaving only.\n- Renewable absorption first.\n- Critical-load reserve first.\n- Operating-cost minimization.\n- A combined priority rule with explicit trade-offs.\n\nUse the same measures for every policy. Customer service and unmet demand should lead the comparison. Then review operating cost, fuel use, renewable curtailment, reserve performance, and battery cycling.\n\nThe policy may need separate rules for normal operation, outages, maintenance, and emergency conditions. Test every transition. A policy that works on an average day may cycle repeatedly, start the generator unnecessarily, or fail to restore reserve after an outage.\n\nLumen8 feasibility studies use hourly energy models and record their assumptions. [Request a study](/studies.html#request) if you need the strategy tested for a defined site or programme."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "How do you optimize mini-grid battery dispatch?",
+   "a": "Define the operating objective, model demand and available generation, and apply explicit charging and discharging rules. Enforce state-of-charge, power, reserve, generator, grid, ramp, and equipment constraints. Compare policies over normal, peak, low-resource, outage, and degraded-battery cases. Select the policy that meets service obligations while controlling cost, emissions, and battery wear."
+  },
+  {
+   "q": "What is the best operating mode for a mini-grid battery?",
+   "a": "There is no single best mode for every interval. Use renewable absorption when surplus generation is available, peak support when it reduces an expensive demand block, protected reserve to preserve critical service, and idle mode when cycling adds little value. Switch modes using explicit demand, generation, grid, power, and state-of-charge conditions."
+  },
+  {
+   "q": "Should a mini-grid battery always charge when solar power is available?",
+   "a": "No. Charging should stop when the battery reaches its effective charging ceiling, the inverter cannot accept more power, export limits apply, or another service objective outweighs additional renewable use. The policy should account for conversion losses and prevent simultaneous charging and discharging unless the equipment arrangement requires it."
+  },
+  {
+   "q": "What data is required to test battery dispatch strategies?",
+   "a": "The test set should include hourly demand, load priorities, available generation, generator and grid limits, battery capacity, power limits, efficiency, state-of-charge rules, reserve targets, operating costs, and outage conditions. Include normal, peak, low-resource, outage, generator-outage, degraded-battery, and excess-renewable cases. Record every input and policy setting."
+  },
+  {
+   "q": "How do you choose a minimum state of charge for a mini-grid battery?",
+   "a": "Choose it from the required service and battery constraints, not from a generic rule. Separate normal service from the protected reserve used during outages. Account for converter losses, temperature effects, usable energy, and estimation error. Confirm supplier limits and the project reserve requirement. Until those are confirmed, treat the value as an open input."
+  },
+  {
+   "q": "Does battery dispatch optimization replace mini-grid sizing?",
+   "a": "No. Sizing determines generation and storage capacity. Dispatch determines how that equipment operates over time. Test both together because dispatch rules can change the value of storage, and operating constraints can expose a poorly sized system. Use the sizing guide to establish the design, then test dispatch against that design and its alternatives."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "mini-grid sizing guide",
+   "url": "/guides/mini-grid-sizing/",
+   "where": "What does battery dispatch mean in a mini-grid?"
+  },
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "Which dispatch objectives should a mini-grid operator prioritize?"
+  },
+  {
+   "anchor": "mini-grid demand assessment",
+   "url": "/guides/mini-grid-demand-assessment/",
+   "where": "What other constraints must a battery dispatch model enforce?"
+  },
+  {
+   "anchor": "mini-grid glossary",
+   "url": "/glossary/mini-grid/",
+   "where": "What other constraints must a battery dispatch model enforce?"
+  },
+  {
+   "anchor": "Request a study",
+   "url": "/studies.html#request",
+   "where": "How do you compare battery dispatch strategies fairly?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "A Lumen8 mini-grid feasibility study includes an 8,760-hour energy model with losses and storage sizing.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Lumen8 mini-grid feasibility study can include a grid-connection or mini-grid concept, CAPEX and OPEX build-up, a financial model, a risk register, a report, and data files.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every Lumen8 study names its data sources and assumptions.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 feasibility studies have three tiers: Pre-feasibility screen, Feasibility study, and Programme plan.",
+   "source": "pack"
+  },
+  {
+   "claim": "A pre-feasibility screen takes 2 to 3 weeks, a feasibility study takes 4 to 8 weeks, and a programme plan takes 6 to 12 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 study pricing is fixed per study, set in the statement of work after a scoping call, and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "Mini-grid studies are built on the Lumen8 engine and include an analyst review and walk-through.",
+   "source": "pack"
+  },
+  {
+   "claim": "No specific dispatch algorithm, software output, benchmark, or project operating threshold is claimed in this guide.",
+   "source": "[CHECK]"
+  }
+ ],
+ "id": "lum2-065",
+ "url": "/guides/mini-grid-battery-dispatch-strategy/",
+ "lang": "en",
+ "type": "guide"
+}

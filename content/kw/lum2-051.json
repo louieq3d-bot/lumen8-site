@@ -1,0 +1,132 @@
+{
+ "title": "Solar Pre-Construction Milestones | Lumen8",
+ "meta_description": "Plan milestones between solar feasibility and financial close, covering land, permits, grid connection, PPA, financing and EPC procurement.",
+ "h1": "Solar project pre-construction milestones",
+ "answer_first": "Solar project pre-construction milestones connect feasibility approval to financial close. They cover land rights, permits, grid connection, power purchase terms, lender due diligence, financing approval and EPC procurement. Each workstream needs a named owner, required output, predecessor and lead-time risk so one delay does not move the close date unnoticed.",
+ "sections": [
+  {
+   "h2": "What milestones come after a solar feasibility study?",
+   "answer": "The next milestones convert a feasible concept into a financeable project. Teams confirm land control, complete permit and grid studies, negotiate the PPA, run lender due diligence, approve financing, tender the EPC contract and satisfy the conditions for financial close. The sequence varies by jurisdiction and project. Each decision needs a date, owner, dependency and evidence of completion.",
+   "body_md": "A feasibility study establishes whether a project can proceed and defines its design, cost and financial case. It does not by itself secure land, permits, grid capacity, a power sale, financing or an EPC contract.\n\nAfter the study, the sponsor must turn the preferred concept into an investment-ready project. A practical milestone plan separates six workstreams:\n\n1. Land and site control.\n2. Permits and environmental approvals.\n3. Grid connection.\n4. Offtake and PPA.\n5. Financing and lender due diligence.\n6. EPC procurement and contract award.\n\nThe sponsor should also manage the design baseline, approval register, decision log, document index, issue tracker and schedule risk register. These controls prevent one team from changing the design or assumptions while another team closes a contract or financing package.\n\n> **Scope note:** This is a planning framework, not a jurisdiction-specific legal or procurement schedule. Fit it to the project's jurisdiction, structure and required approval list."
+  },
+  {
+   "h2": "Milestone 1: Confirm land rights and site control",
+   "answer": "Land diligence should establish whether the sponsor can control the proposed site for the required development period. The work includes title and boundary checks, access rights, encumbrances, land classification, community interests and the form of acquisition. Financial close should not proceed unless the required land rights are secured or governed by an agreed, credible condition-precedent process.",
+   "body_md": "The feasibility team may have assessed terrain, access and an indicative layout. Before close, the sponsor needs an enforceable position on the land.\n\n### Typical outputs\n\n- Verified site boundary and coordinates.\n- Title, tenure and ownership report.\n- Access, wayleave and utility-rights review.\n- Encumbrance and land-use checks.\n- Community and landowner engagement record.\n- Land acquisition option, lease, purchase agreement or equivalent instrument.\n- Site-control condition tied to financing or construction.\n\n### Dependency\n\nThe site boundary must be fixed before the layout can be frozen. The grid connection study, permit applications, EPC scope and cost model then use the same design basis.\n\n### Lead-time risk\n\nLand negotiations can take longer than expected when ownership is fragmented, access rights are missing or community consultation is required. A boundary change can force updates to the layout, yield model, cable routes, permits and connection application. Treat any unresolved land issue as a schedule risk until the final instrument is signed and the financing documents reflect it.\n\nSee the separate guide to [solar land and permits due diligence](/guides/solar-land-and-permits-due-diligence/) for the diligence scope behind this milestone."
+  },
+  {
+   "h2": "Milestone 2: Complete permits and environmental approvals",
+   "answer": "Permitting converts a design concept into a project that may be built. The sponsor must identify every approval tied to land use, construction, energy generation, environmental requirements and local authority consent. Permit timing depends on a complete application, accurate design information and early coordination with authorities. An approval should not be treated as secured until the permit or written determination has been issued.",
+   "body_md": "Start with an approvals register. For each item, record the authority, application date, statutory review period if known, documents required, consultation dependencies and the milestone affected by delay.\n\n### Typical outputs\n\n- Confirmed approval list.\n- Land-use and construction approvals.\n- Environmental or impact-screening decisions.\n- Heritage or environmental clearances where applicable.\n- Roads, drainage, noise and other construction consents.\n- Conditions attached to each approval.\n- Permit conditions transferred into the EPC scope and cost plan.\n\n### Dependency\n\nApplications normally depend on the land boundary, ownership evidence, layout and environmental information. If the site or design changes, the permit team must confirm whether a variation or new application is required.\n\n### Lead-time risk\n\nStatutory review periods do not include the time needed to prepare a complete application. Consultation, revised drawings and authority comments can add further delay. Permit conditions can also affect construction method, cost or operating conditions, so they must be passed to the EPC tender.\n\nConfirm the exact permit list, issuing authority and statutory timetable for the project jurisdiction."
+  },
+  {
+   "h2": "Milestone 3: Secure the grid connection position",
+   "answer": "The grid workstream must establish whether the network can accept the planned export at the required capacity and timing. That requires an application, technical studies and a connection offer or equivalent agreement. The offer should align with the project’s export limit, delivery date, design assumptions and construction programme. Milestone dates should not be set independently of the network operator’s process.",
+   "body_md": "A grid connection offer is a commercial commitment between the project and the network operator. Its value depends on the technical and commercial terms accepted by both parties.\n\n### Typical outputs\n\n- Connection application and completed data room.\n- Single-line concept and export assumptions.\n- Network and generation connection studies.\n- Agreed export capacity and operating envelope.\n- Construction, commissioning and energisation requirements.\n- Connection offer with fees, security, timetables and conditions.\n- Negotiation and execution of the connection agreement.\n\n### Dependency\n\nThe connection team needs project capacity, export limit, technology, operating profile and site information. EPC pricing and PPA delivery obligations depend on the connection position. If the network operator changes the export limit or requires network reinforcement, yield, storage, cost and financing may all need revision.\n\n### Lead-time risk\n\nConnection studies, reinforcement decisions, commercial negotiations and security payments can move independently of construction procurement. Track each as a separate milestone. Do not treat a preliminary network position as a secured connection offer.\n\nThe [solar grid connection study guide](/guides/solar-grid-connection-study/) covers the technical inputs to this stage."
+  },
+  {
+   "h2": "Milestone 4: Negotiate and execute the PPA or other offtake",
+   "answer": "The offtake agreement must convert expected generation into a revenue entitlement for the project. Negotiation covers price, term, volume, settlement, curtailment, change in law, termination and other project-specific terms. The PPA should be coordinated with the connection offer, financing assumptions and operating plan. Signed terms must match the numbers used in the financial model.",
+   "body_md": "The sponsor should define the required commercial outcome before drafting begins. Legal, commercial and finance teams need one agreed revenue basis.\n\n### Typical outputs\n\n- Agreed heads of terms.\n- Draft PPA and supporting schedules.\n- Settled pricing, volume, term and indexation mechanics.\n- Credit, payment security and termination terms.\n- Consistency check against the financial model.\n- Board or investment-committee approval.\n- Executed PPA before the required financial-close condition.\n\n### Dependency\n\nThe financial model depends on the PPA’s commercial terms. The PPA delivery date depends on grid readiness. Security packages may depend on credit approval. Any change to price, volume or timing can affect lender ratios and the financing structure.\n\n### Lead-time risk\n\nLegal drafting, counterparty approval and internal governance can take longer than technical negotiations. Start the commercial terms before the full contract is ready. Keep a decision log so each change is reflected in the model and all supporting reports.\n\nRead [how to structure a solar offtake agreement](/guides/solar-offtake-agreement/) for the commercial workstream."
+  },
+  {
+   "h2": "Milestone 5: Complete lender due diligence and financing approval",
+   "answer": "Lender due diligence checks whether the project has the land, permits, contracts, design and financial model required for investment. The financing process should convert those inputs into approved facilities, conditions precedent, security documents and drawdown requirements. The finance model must use the same price, yield, cost, schedule and contract assumptions as feasibility and procurement.",
+   "body_md": "Lenders usually appoint their own independent engineer for financial close. Lumen8 study deliverables are designed so that the numbers can be checked, but the study remains a planning and feasibility product rather than an independent engineer’s report.\n\n### Typical outputs\n\n- Information memorandum or lender data room.\n- Financial model with agreed assumptions.\n- Technical review by the appointed independent engineer.\n- Environmental, legal, tax and insurance diligence.\n- Credit-approved term sheet.\n- Final facility agreements and security package.\n- Conditions-precedent list with owners and dates.\n- Board approvals and lender credit approval.\n\n### Dependency\n\nLender diligence depends on a stable project scope. A changed capacity, export limit, PPA price, EPC price or land parcel can reopen earlier work. Financial close depends on satisfaction of the conditions precedent, not merely receipt of the term sheet.\n\n### Lead-time risk\n\nTechnical, legal and insurance reviews often run in parallel, but findings can affect the model or contracts. Maintain a single assumptions register and issue log across the sponsor, advisers, lender and independent engineer.\n\nFor the originating feasibility work, see [solar feasibility studies](/guides/solar-feasibility-study/) and [request a Lumen8 study](/studies.html#request)."
+  },
+  {
+   "h2": "Milestone 6: Tender the EPC contract and award it",
+   "answer": "EPC tendering should produce a contract aligned with the design, grid offer, permits, PPA and financing package. The tender needs a clear scope, technical requirements, battery and balance-of-system assumptions, price structure, delivery programme and acceptance tests. Award should follow evaluation, clarification, client approval and lender review. Contract signature should not precede unresolved conditions that bidders were required to price.",
+   "body_md": "The EPC workstream converts the approved concept into an executable construction contract. Tender documents must give bidders enough information to price the same scope.\n\n### Typical outputs\n\n- Tender basis and scope of supply.\n- Required technical information and bidder question process.\n- Commercial schedule and evaluation criteria.\n- Clarifications and addenda.\n- Clarified bids, evaluation report and recommendation.\n- Negotiation and client approval.\n- EPC contract, performance securities and agreed programme.\n- Lender acceptance where required.\n\n### Dependency\n\nThe EPC scope depends on the frozen layout and equipment basis. It depends on grid requirements, permit conditions, PPA operating assumptions and lender technical requirements. Tender prices then feed the final funding requirement and financial model.\n\n### Lead-time risk\n\nIssue of the tender package can be delayed by unresolved design or permit questions. Clarifications may reveal that bidders priced different assumptions. Addenda must therefore be controlled and reflected consistently in the financial model.\n\nA practical milestone is not “tender issued.” Use separate dates for issue, bid receipt, clarification close, award recommendation, client approval, lender acceptance and contract signature."
+  },
+  {
+   "h2": "How to build the milestone schedule",
+   "answer": "Build the schedule from dependencies, not a generic calendar. Start with the required financial-close date, work backwards through financing, PPA, grid, permits and land, then place the EPC tender around a frozen scope. Every milestone should have an owner, predecessor, required output, planned date and risk allowance. Use an early-works or long-lead review to test whether the sequence is realistic.",
+   "body_md": "### Recommended schedule fields\n\n| Field | What it should record |\n|---|---|\n| Milestone | The specific decision, approval or signed deliverable |\n| Owner | One accountable person or organisation |\n| Predecessor | The work that must finish first |\n| Required output | The document, approval or decision needed to proceed |\n| Baseline date | The agreed internal target |\n| Forecast date | The current expected date |\n| Status | Not started, in progress, at risk, complete or blocked |\n| Risk action | The action needed to protect the date |\n\n### Dependency and risk tests\n\nAsk six questions at every gate:\n\n1. What decision is due?\n2. Which document or approval proves completion?\n3. Who owns it?\n4. What must happen first?\n5. Which later milestone changes if it slips?\n6. What is the earliest credible recovery action?\n\nUse interface dates where teams are not ready to commit to full durations. For example, land may remain subject to conditions precedent while the grid team works against the proposed boundary. Keep that conditional status visible. It should not be recorded as complete.\n\n### Financial-close readiness review\n\nBefore close, hold one integrated review across land, permits, grid, PPA, finance and EPC. Confirm that every critical assumption is consistent across the design, contracts, financial model, construction schedule and lender materials. Record unresolved items as named conditions with owners and dates.\n\nSet the gates, approval dates and lead-time allowances for the specific project."
+  },
+  {
+   "h2": "What happens between feasibility and financial close?",
+   "answer": "Between feasibility and financial close, the sponsor converts the selected concept into a complete transaction package. It secures land rights, obtains permits, establishes the grid connection position, executes the PPA, completes lender due diligence, secures financing and awards the EPC contract. Every commercial and technical assumption must remain consistent across those documents.",
+   "body_md": "The period is not simply administrative work. Each workstream creates a dependency for the next:\n\n**Feasibility concept → land and site control → design freeze → permits and grid applications → connection and permit outcomes → PPA negotiation → lender review → final EPC tender → financing approval → financial close.**\n\nSome tasks can overlap, but sequence depends on the project and jurisdiction. A change to the site boundary can affect permits, grid studies, EPC scope and lender review. A change to the export limit can affect yield, revenue and debt capacity. A late PPA can delay financial close. A weak tender package can expose an unfunded cost gap.\n\nThe sponsor should maintain one decision log, one assumptions register and one integrated schedule. Separate team trackers may help day-to-day delivery, but they should feed the same baseline.\n\nFor the full feasibility-to-delivery process, compare the [solar feasibility study](/guides/solar-feasibility-study/) with the milestone plan on this page."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "How long does it take to get from solar feasibility to financial close?",
+   "a": "There is no single universal timetable. Duration depends on land negotiations, permitting, grid studies, PPA negotiation, lender diligence and EPC procurement. Build the schedule backwards from the target close date, record dependencies and use project-specific lead times. Confirm the network operator's timetable for the jurisdiction before fixing the duration."
+  },
+  {
+   "q": "Should the EPC tender happen before or after financial close?",
+   "a": "It depends on the procurement strategy and financing conditions. Some sponsors tender early to establish price certainty. Others wait until the scope, permits, grid position and funding package are sufficiently settled. The key control is that the tender scope and contract conditions reflect the same assumptions used in financing and the PPA."
+  },
+  {
+   "q": "What is the most common schedule risk before financial close?",
+   "a": "A common risk is an unresolved cross-workstream assumption. A change in land, export limit, permit condition, PPA term or EPC price can reopen another workstream. Use an integrated assumptions register, a decision log and a single milestone schedule to expose those dependencies early."
+  },
+  {
+   "q": "Does a feasibility study complete the permits, grid agreement or PPA?",
+   "a": "No. A feasibility study supports the investment and planning decision by defining the concept, costs, assumptions and key risks. Separate workstreams still need to secure permits, the grid connection position, the PPA, financing and the EPC contract before the relevant close conditions are satisfied."
+  },
+  {
+   "q": "When should the EPC contract be signed?",
+   "a": "Contract signature should occur when the awarded scope, price, programme and technical requirements are agreed and the required sponsor and lender approvals are complete. Record the award recommendation, approval, lender acceptance and signature as separate milestones so the true close position remains visible."
+  },
+  {
+   "q": "How should a project plan for grid-connection delay?",
+   "a": "Track the application, study completion, offer, negotiation and executed agreement as separate dates. Link each to the PPA delivery obligation, EPC programme and financing timetable. Do not treat a preliminary network position as a secured connection offer, and review the effect of any export or timing change before accepting it into the financial model."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "solar feasibility studies",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "Milestone 5: Complete lender due diligence and financing approval"
+  },
+  {
+   "anchor": "solar land and permits due diligence",
+   "url": "/guides/solar-land-and-permits-due-diligence/",
+   "where": "Milestone 1: Confirm land rights and site control"
+  },
+  {
+   "anchor": "solar grid connection study",
+   "url": "/guides/solar-grid-connection-study/",
+   "where": "Milestone 3: Secure the grid connection position"
+  },
+  {
+   "anchor": "how to structure a solar offtake agreement",
+   "url": "/guides/solar-offtake-agreement/",
+   "where": "Milestone 4: Negotiate and execute the PPA or other offtake"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "A Lumen8 pre-feasibility screen includes an indicative layout and size, yield range, cost and tariff range, red flags and a short report.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Lumen8 feasibility study includes a layout and electrical concept, an 8,760-hour energy model with losses, storage sizing, CAPEX and OPEX, LCOE, a financial model with funding stack, a risk register, report and data files.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 studies are planning and feasibility estimates that name their data sources and assumptions; they are not detailed engineering designs or independent engineer reports.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lenders usually appoint their own independent engineer for financial close.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 feasibility studies have a fixed price per study, set in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-051",
+ "url": "/guides/solar-construction-milestone-plan/",
+ "lang": "en",
+ "type": "guide"
+}
