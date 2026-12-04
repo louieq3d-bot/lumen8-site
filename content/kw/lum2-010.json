@@ -1,0 +1,131 @@
+{
+ "title": "Mini-Grid Environmental and Social Due Diligence | Lumen8",
+ "meta_description": "Learn how to screen land, livelihoods, community impacts, stakeholders and environmental risks during mini-grid feasibility work.",
+ "h1": "Mini-grid environmental and social due diligence",
+ "answer_first": "Mini-grid environmental and social due diligence screens land, ecological, livelihood, community and stakeholder risks before a project advances. It is a structured feasibility step, not a final legal determination. Applicable local experts must confirm site-specific requirements, permits and community processes. A screening result does not imply compliance, approval or lender acceptance.",
+ "sections": [
+  {
+   "h2": "What mini-grid environmental and social due diligence covers",
+   "answer": "Environmental and social due diligence checks whether a proposed mini-grid may create material ecological, land, livelihood, community or stakeholder risks. The screening should identify the issue, available evidence, affected people, likely impact, mitigation options and unresolved questions. Final determinations need the relevant local legal, land, environmental and social specialists.",
+   "body_md": "Use due diligence to support a go, revise, defer or stop decision. Do not treat a completed screen as approval.\n\nThe core screening areas are:\n\n- **Environmental conditions:** sensitive habitats, water resources, erosion, drainage, flood exposure, waste and construction impacts.\n- **Land and tenure:** parcel boundaries, ownership, customary or communal rights, leases, access routes and disputes.\n- **Livelihoods:** reliance on land, fishing, grazing, forest products, local businesses or other resources affected by construction or operation.\n- **Community effects:** benefits, burdens, affordability, safety, health, disruption and the distribution of impacts.\n- **Stakeholders:** affected households, vulnerable groups, local authorities, landowners, operators, utilities, civil society and other relevant groups.\n\nFor each issue, record the evidence, affected parties, potential consequence, mitigation, responsible specialist, decision needed and next step. Flag conflicts between evidence instead of hiding them.\n\nFor the wider feasibility workflow, see the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/)."
+  },
+  {
+   "h2": "Environmental screening for the proposed site and works",
+   "answer": "Environmental screening should test whether the site, access route, generation equipment, distribution network and construction footprint may affect sensitive resources. It should also identify seasonal constraints, pollution risks and measures needed to prevent material harm. Specialist assessment is required where evidence suggests a potentially significant impact.",
+   "body_md": "Start with the project footprint rather than a generic environmental checklist. Include:\n\n- the mini-grid site and secure perimeter;\n- solar, battery and generation areas;\n- overhead distribution lines or underground cables;\n- access roads and construction staging;\n- substations, meters, control equipment and service connections;\n- temporary land take, laydown areas and waste storage;\n- operating procedures involving fuel, chemicals, batteries and maintenance.\n\nScreen for ecological and physical constraints such as sensitive habitat, protected areas, forest and vegetation, wetlands, rivers and water supply, steep slopes, erosion, sediment runoff, flood exposure, lightning and wildfire. Also consider noise, heat, lighting, electromagnetic exposure and any local requirement for setback or protection of community facilities.\n\nDo not infer that low-impact characteristics are zero-impact characteristics. Record the baseline, the change proposed, the duration of the effect and the mitigation. The [mini-grid site selection guide](/guides/mini-grid-site-selection/) covers physical siting; this screening determines whether the proposed footprint creates material environmental issues that need further work."
+  },
+  {
+   "h2": "Land, access and tenure screening",
+   "answer": "Land diligence must establish who controls the land needed for the project and whether the proposed footprint conflicts with documented or customary rights. It should identify gaps in boundaries, titles, leases, easements, access rights and disputes. Because tenure problems can affect both construction and operation, unresolved claims must be visible before investment or procurement decisions.",
+   "body_md": "Prepare a parcel and rights schedule for the site and associated works. It should cover:\n\n- the land parcel and coordinates;\n- documented owner or holder of rights;\n- lease, consent, easement or access arrangements;\n- rights held by local communities, farmers, herders or other users;\n- overlapping claims, encumbrances and disputes;\n- restrictions on trees, buildings, sacred or culturally important areas;\n- access for construction, maintenance and emergency response;\n- land required for distribution infrastructure, not only the central mini-grid site.\n\nFlag any difference between maps, documents and local knowledge. Do not treat an apparently titled parcel as free of community rights. Confirm customary and communal interests through locally appropriate participation.\n\nRecord the current status, evidence, unresolved question, mitigation and decision holder for every rights issue. A cleared desktop screen does not replace confirmation by an appropriately qualified local land specialist."
+  },
+  {
+   "h2": "Livelihood and resource-use screening",
+   "answer": "Livelihood screening identifies whether the project could reduce access to land, water, forest products, grazing, fishing or local economic activity. It should also examine who may gain from construction, electricity service or productive use. Displacement, loss of access and unequal benefit distribution require project-specific assessment and consultation with affected groups.",
+   "body_md": "Review the livelihoods that depend on the area and resources affected by the project. Consider:\n\n- formal ownership and informal or customary use;\n- farming, livestock, fishing, collection of forest products and other resource use;\n- access routes and seasonal use of common land;\n- local businesses and services affected by construction or operation;\n- changes in energy costs, income, prices or access to markets;\n- effects on women, children, older people, people with disabilities and other groups who may have less influence in household or community decisions;\n- conflict or competition between different users.\n\nDescribe the potential loss or benefit, the people exposed, scale, duration, likelihood and proposed response. Responses can include access arrangements, compensation or livelihood restoration principles, local hiring, benefit-sharing, procurement measures and design changes. Avoid promising benefits or restoration until the affected group, baseline and responsible decision process are defined.\n\nWhere project impacts may be significant, seek advice from local livelihood and social specialists before relying on the screen."
+  },
+  {
+   "h2": "Community impact and social licence screening",
+   "answer": "Community screening asks whether affected people understand the proposal, recognize its benefits and burdens, and can influence decisions that affect them. It should examine inclusion, safety, affordability, grievance pathways, local concerns and the distribution of benefits. Early warning signals require action; a community engagement plan alone does not resolve them.",
+   "body_md": "Assess how the mini-grid may affect nearby and connected communities:\n\n- who receives service and who may be excluded;\n- views on the site, technology, operator and tariff;\n- safety concerns related to batteries, electrical works and construction;\n- effects on health, noise, light, traffic and local access;\n- affordability and the reliability of promised service;\n- benefits for local workers, businesses and institutions;\n- transparency of construction and operating arrangements;\n- mechanisms for complaints, grievances and remedy.\n\nUse proportionate engagement to identify concerns, not to secure agreement. Document who participated, who did not, what evidence was received and how the design or programme may change. Give special attention to groups that may be affected without participating in ordinary meetings.\n\nRecord early-warning indicators such as unresolved objections, exclusion from benefits, misleading expectations, disputed land claims, safety anxiety or weak grievance arrangements. These findings should change the next decision, mitigation plan or timing of the project. Lumen8 provides screening and feasibility analysis; it does not grant social licence or replace locally led engagement."
+  },
+  {
+   "h2": "Stakeholder identification and consultation plan",
+   "answer": "A stakeholder map should identify parties affected by or able to influence the mini-grid, the interest they hold, their influence, the expected engagement method and the project phase involved. Consultation should begin early enough to influence design and funding decisions. Record responses and show how they affect decisions, limitations and unresolved disagreements.",
+   "body_md": "Build the map before site selection is treated as final. Separate groups where useful, such as households with different tariff needs, land users, operators, local government, regulators, schools, clinics, businesses, utilities and vulnerable or underserved households. Include institutions responsible for roads, water, land and public safety where relevant.\n\nFor each stakeholder, record:\n\n- relationship to the project;\n- direct or indirect effect;\n- interest, influence and likely attitude;\n- information needed;\n- appropriate engagement method and decision owner;\n- timing relative to design, procurement, construction and operation;\n- issue raised, response and resulting change.\n\nThe [mini-grid community engagement guide](/guides/mini-grid-community-engagement/) provides the wider engagement workflow. In due diligence, the stakeholder map should feed directly into design, land, livelihood, cost and risk decisions."
+  },
+  {
+   "h2": "How to present ESH findings in a feasibility study",
+   "answer": "A feasibility study should separate observed facts, modelled findings, stakeholder claims and unresolved questions. Each material issue needs an impact description, affected people, evidence, likelihood, consequence, mitigation, residual risk and named decision owner. The conclusion should state what is cleared, conditional or still open without implying legal or lender approval.",
+   "body_md": "Use a concise ESH register with this structure:\n\n| Field | What to record |\n|---|---|\n| Issue | Clear description of the environmental or social risk |\n| Evidence | Observation, document, model or stakeholder account and its limits |\n| Affected area or people | Location, households, groups, livelihoods or resources affected |\n| Potential consequence | Direction, scale and duration of the effect |\n| Mitigation | Design change, procedure, engagement action or further study |\n| Residual risk | Remaining exposure after the proposed response |\n| Decision | Clear, conditional, defer or stop, with the reason |\n| Owner and date | Person or specialist responsible and next deadline |\n\nKeep facts, assumptions and stakeholder claims distinct. Where information conflicts, show the disagreement and do not convert it into a false consensus. State which findings require local legal advice, environmental specialists, biodiversity review, land due diligence, livelihood assessment, consultation or engagement.\n\nThe final study conclusion should say that the screening is planning support. It should not describe the project as compliant, approved or accepted unless the applicable authority, lender or independent reviewer has made that determination."
+  },
+  {
+   "h2": "Questions to resolve before advancing the project",
+   "answer": "Before advancing, confirm that land rights, environmental constraints, livelihood effects, community concerns and stakeholder responsibilities have named owners and evidence. High-impact or disputed issues should move to specialist review and consultation. The go-forward decision should explain what was checked, what remains open and how residual risks will be managed.",
+   "body_md": "A review meeting should test:\n\n1. Does the project footprint avoid clearly sensitive locations, or require specialist assessment?\n2. Are land rights documented for the site, access route and distribution assets?\n3. Could the project affect informal, customary or communal resource use?\n4. Are safety, health, affordability and service-quality concerns understood?\n5. Have affected groups been identified and given a meaningful route to influence decisions?\n6. Is there a grievance process with responsible staff, response times and escalation?\n7. Are mitigation costs included in the project model?\n8. Are residual risks assigned to decision owners with dates?\n9. Which findings require local expertise or authority confirmation?\n10. Can the project proceed, proceed with conditions, pause for evidence or stop?\n\nA [request for a feasibility study](/studies.html#request) can scope this work with the relevant team. No determination should rely on this guide alone."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is mini-grid environmental and social due diligence?",
+   "a": "It is a structured review of environmental conditions, land and tenure, livelihoods, community effects and stakeholder interests before a mini-grid project advances. It identifies material risks, evidence gaps, mitigation and unresolved decisions. It supports planning and does not itself provide legal approval, compliance certification, lender acceptance or social licence."
+  },
+  {
+   "q": "What should a mini-grid ESH screening include?",
+   "a": "A practical screen should cover sensitive environmental features, the full project footprint, land and access rights, informal or customary resource use, livelihood effects, community safety and affordability, stakeholder concerns and grievance arrangements. Each finding should state the evidence, affected people, potential consequence, mitigation, residual risk and decision owner."
+  },
+  {
+   "q": "Who should perform the environmental and social due diligence?",
+   "a": "The project team should coordinate the screen, while qualified local specialists confirm applicable legal, environmental, biodiversity, land, livelihood and social requirements. Affected communities and other stakeholders should contribute through appropriate engagement. Local expertise is essential where impacts are material, sensitive or disputed."
+  },
+  {
+   "q": "Is a desktop environmental and social screen enough?",
+   "a": "No. A desktop screen can organize known information, map constraints and identify gaps. It cannot replace site inspection, legal review, specialist assessment or consultation where material issues may exist. The required depth depends on the location, project footprint, affected communities and the risks identified during screening."
+  },
+  {
+   "q": "How should community concerns affect mini-grid feasibility?",
+   "a": "Community concerns should become recorded findings linked to design, land, cost, schedule or operating decisions. Use engagement to understand effects and test responses, not to present objections as resolved. Safety, exclusion, affordability, land disputes and misleading expectations should receive named mitigations, owners and escalation paths."
+  },
+  {
+   "q": "Does Lumen8 provide a compliant or approved ESH assessment?",
+   "a": "No compliance or approval claim is implied. Lumen8 can incorporate environmental and social screening into mini-grid feasibility work and document findings, assumptions and unresolved questions. Applicable local experts and relevant authorities must make site-specific legal and regulatory determinations."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "What mini-grid environmental and social due diligence covers"
+  },
+  {
+   "anchor": "mini-grid site selection guide",
+   "url": "/guides/mini-grid-site-selection/",
+   "where": "Environmental screening for the proposed site and works"
+  },
+  {
+   "anchor": "mini-grid community engagement guide",
+   "url": "/guides/mini-grid-community-engagement/",
+   "where": "Stakeholder identification and consultation plan"
+  },
+  {
+   "anchor": "request for a feasibility study",
+   "url": "/studies.html#request",
+   "where": "Questions to resolve before advancing the project"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 offers pre-feasibility screens, feasibility studies and programme plans for mini-grids and rural electrification programmes.",
+   "source": "pack"
+  },
+  {
+   "claim": "A feasibility study includes an 8,760-hour energy model, cost and finance work, risk registers, reports and data files.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every study names its data sources and assumptions.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study customers receive platform access during the study, and an agent API is available.",
+   "source": "pack"
+  },
+  {
+   "claim": "Feasibility-study pricing is fixed per study, set in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "No compliance or approval claim is implied; final site-specific determinations require applicable local expertise.",
+   "source": "[CHECK]"
+  }
+ ],
+ "id": "lum2-010",
+ "url": "/guides/mini-grid-environmental-social-due-diligence/",
+ "lang": "en",
+ "type": "guide"
+}

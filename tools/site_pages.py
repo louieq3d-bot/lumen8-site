@@ -212,7 +212,7 @@ SECTION_LEAD = {
 
 def load_kw() -> dict[str, dict]:
     pages = {}
-    for f in sorted(KW_DIR.glob("l8-*.json")) if KW_DIR.is_dir() else []:
+    for f in sorted([*KW_DIR.glob("l8-*.json"), *KW_DIR.glob("lum2-*.json")]) if KW_DIR.is_dir() else []:
         p = json.loads(f.read_text(encoding="utf-8"))
         pages[f.stem] = p
     return pages

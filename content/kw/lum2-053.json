@@ -1,0 +1,124 @@
+{
+ "title": "Run-of-River Hydro Design Flow and Head | Lumen8",
+ "meta_description": "How design flow, net head and hydraulic losses set run-of-river hydro output, and how a flow study tests seasonal reliability and dry-period performance.",
+ "h1": "Run-of-River Hydro Design Flow and Head",
+ "answer_first": "Run-of-river hydro sizing links design flow, usable head and hydraulic losses to installed power and annual energy. Flow duration curves show how often a given flow is exceeded, while seasonal and reliability tests show whether the plant can meet demand and run through dry periods. A design should test more than one flow case before equipment is chosen.",
+ "sections": [
+  {
+   "h2": "How design flow and head determine plant output",
+   "answer": "Available power depends on design flow, gross head and hydraulic losses. Net head is gross head minus those losses, and the power at the turbine depends on flow, net head, turbine efficiency and generator efficiency. A plant must also pass the selected flow through its waterway, so design flow cannot simply be the annual average.",
+   "body_md": "For preliminary sizing, the relationship is:\n\n\\[\nP = \\rho g Q H_{net} \\eta\n\\]\n\nWhere:\n\n- \\(P\\) is mechanical power at the turbine shaft.\n- \\(Q\\) is design flow in cubic metres per second.\n- \\(H_{net}\\) is usable head after hydraulic losses.\n- \\(\\eta\\) combines turbine and generator efficiency.\n- \\(rho\\) and \\(g\\) convert flow and head into power.\n\nThe first step is to establish gross head: the elevation difference between the intake and the powerhouse, based on surveyed site geometry. Gross head is not the head available to the turbine. Losses come from penstock friction, bends, valves, trash racks, inlet losses and the intake structure.\n\nThe study should calculate:\n\n\\[\nH_{net} = H_{gross} - h_{losses}\n\\]\n\nA hydraulic design then tests the design flow through the full waterway. This reveals whether the selected flow produces excessive velocity, head loss or turbine operating conditions outside the expected range.\n\nAnnual energy needs another step. Multiply power by the hours for which flow and head support it, then apply expected availability and other electrical constraints. The result differs from a simple calculation on installed capacity, because a run-of-river plant does not normally run at rated output through the year."
+  },
+  {
+   "h2": "How to size a run of river plant",
+   "answer": "Size the plant around the power and energy required, not the highest flow on a map. Test candidate design flows, calculate net head and losses for each, compare turbine and generator options, and weigh annual output, seasonal shortfall, capital cost and operating constraints. That is where the flow and head method meets equipment selection.",
+   "body_md": "A defensible sizing sequence:\n\n1. **Set the operating objective.** State the required load, annual energy, firm capacity, minimum operating hours or intended use of the electricity.\n2. **Build candidate flow cases.** Include low-flow, representative and high-flow conditions rather than one headline flow.\n3. **Calculate net head for each case.** Check losses through the intake, penstock, waterway and control equipment.\n4. **Check hydraulic feasibility.** Review velocity, losses, turbine inlet conditions and power delivered at each flow level.\n5. **Select equipment.** Compare turbine and generator combinations for efficiency, capital cost, operating range and maintainability.\n6. **Model annual operation.** Simulate hourly or daily flow and head, subject to minimum environmental flow and operating rules.\n7. **Test energy and reliability.** Quantify annual generation, seasonal shortages, expected outages and performance in dry periods.\n8. **Check the cost case.** Compare capital and operating costs for the selected design against demand and revenue assumptions.\n\nThe selected design flow should explain why it was chosen. It may reflect a balance between energy yield, equipment cost, seasonal reliability, environmental constraints and the capacity the load needs. A flow that maximises annual energy can produce an uneconomic turbine for the site.\n\nFor the general method, see [how to assess a micro-hydro site](/guides/micro-hydro-site-assessment/)."
+  },
+  {
+   "h2": "The role of flow duration curves",
+   "answer": "A flow duration curve ranks stream flow from high to low and shows the percentage of time a flow is exceeded. It supports seasonal analysis, flow-duration scenarios and initial sizing. It does not show the order in which flows occur, so pair it with a time series when testing energy production, operating continuity and dry-period risk.",
+   "body_md": "A flow duration curve answers a distribution question. At a selected flow, it gives the percentage of the year during which stream flow is expected to meet or exceed that value. That makes it useful for comparing candidate designs and identifying how often low-flow conditions may constrain output.\n\nTypical uses:\n\n- estimating how often selected flow levels are available;\n- selecting preliminary design-flow cases;\n- comparing flow reliability across seasons;\n- identifying persistent low-flow periods;\n- checking whether proposed equipment can operate at useful loads.\n\nA flow duration curve removes chronological order. Two years can share an annual distribution and still differ in dry seasons, flood sequences and short critical periods. That matters for a plant serving a load or operating under environmental-flow rules.\n\nUse the curve to frame the design and a dated time series to test operation. Where records are short or uncertain, state the confidence in the flow estimates and identify the next measurement needed. The Lumen8 Hydro module reports flow percentiles and grades the confidence of its estimates, and names the cheapest next step where further field data would improve the result."
+  },
+  {
+   "h2": "Seasonality and reliability tests for a hydro study",
+   "answer": "A run-of-river study should test energy yield and operating continuity across seasons. Simulate flow and head through the year, apply operating and environmental constraints, and show output during dry periods. Then test sensitivity to uncertain flow, head, availability and demand before presenting a single annual result.",
+   "body_md": "### Seasonal operating test\n\nModel the changing relationship between flow and head through the year. Wet-season peaks may produce more energy than the plant can absorb, while dry-season flows may push output below demand. If the project includes storage, test how the operating level changes across seasons.\n\nFor each period, record at least:\n\n- design and available flow;\n- gross and net head;\n- turbine operating point;\n- mechanical and electrical output;\n- hours of operation;\n- energy generated;\n- demand served or unmet;\n- operating constraints and warnings.\n\n### Dry-period test\n\nDo not report only average annual output. Test a defined low-flow period and identify when the plant falls below its firm output. If the plant cannot meet the load, state whether the response is reduced operation, another source, demand management or a change in design.\n\n### Reliability test\n\nReliability is more than annual energy. Check sensitivity to:\n\n- uncertain flow estimates;\n- uncertain head or survey values;\n- hydraulic losses;\n- availability and forced outages;\n- planned maintenance;\n- turbine operating range;\n- changes in load;\n- environmental-flow requirements.\n\nReport a clear range or case comparison. A single expected value can hide the seasonal constraints that decide whether the plant is useful.\n\n### Environmental-flow interaction\n\nReserve the required environmental flow before calculating usable generation. Show the effect of that constraint on seasonal output rather than leaving it in a separate environmental note."
+  },
+  {
+   "h2": "What a run-of-river hydro study should deliver",
+   "answer": "The study should connect hydrology, hydraulics, equipment and financial outputs in one traceable design. State the selected design flow, gross and net head, loss assumptions, seasonal output, reliability results, equipment concept, cost basis and unresolved field checks, so reviewers can test the result rather than accept a headline capacity figure.",
+   "body_md": "A useful run-of-river design pack contains:\n\n| Design element | Required content |\n|---|---|\n| Hydrology | Flow record, flow duration cases, seasonal profile, confidence and data gaps |\n| Head | Survey basis, gross head, loss calculation and net head |\n| Waterway | Intake, conveyance route, losses, velocity and operating constraints |\n| Plant | Installed capacity, unit configuration, operating range and annual energy |\n| Reliability | Dry-period output, outage assumptions, sensitivity and warnings |\n| Environment | Environmental-flow rule and its effect on generation |\n| Economics | CAPEX, OPEX, tariff basis, LCOE and financing assumptions |\n| Field programme | Missing surveys or measurements needed before the next decision |\n\nEvery headline number should connect to its assumptions. A flow estimate should identify its evidence grade. A head value should identify the survey basis. A cost should state whether it is a benchmark or a sourced quote. An energy estimate should disclose the period and operating rules used.\n\nThe Lumen8 Hydro module runs this sequence through catchment, flow, scheme, build, cost, finance and pack stages. It is early access, and the reviews of catchment tracing and detailed design still say so."
+  },
+  {
+   "h2": "Next steps for a run-of-river hydro design",
+   "answer": "Start with the site and the decision, then test flow and head assumptions before selecting equipment. A 30-minute scoping call can establish the catchment, the proposed scheme, the inputs on hand and the outputs required. Scope, deliverables, dates, milestones and a fixed price are set in the statement of work before work starts.",
+   "body_md": "For a first conversation, prepare:\n\n- the river reach or area of interest;\n- any flow records, surveys or head measurements;\n- the intended operating use of the plant;\n- known environmental constraints;\n- access and field-work limitations;\n- the decision the study must support.\n\nLumen8 offers three study tiers:\n\n- **Pre-feasibility screen:** one site or one district, typically 2 to 3 weeks.\n- **Feasibility study:** one site or a cluster, typically 4 to 8 weeks.\n- **Programme plan:** a country, province or funding programme, typically 6 to 12 weeks.\n\nThe price is a fixed price per study, set in the statement of work after a scoping call and billed by milestone.\n\n[Request a study](/studies.html#request) or review the [Hydro module](/hydro.html) before the scoping call."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is the difference between gross head and net head in run-of-river hydro?",
+   "a": "Gross head is the elevation difference between the intake and the powerhouse. Net head is gross head minus hydraulic losses, including friction and losses through intake components, valves and bends. Net head is the head available to drive the turbine, so it belongs in the power calculation."
+  },
+  {
+   "q": "How do you choose a design flow for a run-of-river plant?",
+   "a": "Start with the energy and operating requirement, then test low, representative and high flow cases against net head, losses, turbine operating range and seasonal output. The selected design flow should balance annual energy, firm capacity, equipment cost, environmental constraints and performance in dry periods."
+  },
+  {
+   "q": "Why are flow duration curves used in hydro feasibility studies?",
+   "a": "A flow duration curve shows how often a stream is expected to exceed a selected flow. It helps compare design cases and spot persistent low-flow conditions. Because it removes the order of events, pair it with a time series when testing annual energy and operating reliability."
+  },
+  {
+   "q": "Is annual energy enough to size a run-of-river hydro plant?",
+   "a": "No. Annual energy can hide a weak dry season. A study should also test monthly or seasonal output, minimum operating flow, outage assumptions, environmental-flow constraints and the ability to meet demand. Reliability is the more useful test than a single annual average."
+  },
+  {
+   "q": "What field data is needed before finalising flow and head?",
+   "a": "The study should identify missing work rather than imply that desktop estimates are final. That can include a longer flow record, a staff gauge, a head survey, channel measurements and site access checks. The aim is to test whether the selected design still holds under field conditions."
+  },
+  {
+   "q": "What does a Lumen8 run-of-river hydro study include?",
+   "a": "Scope depends on the project. It can cover catchment, flow and confidence grade, gross and net head, hydraulic losses, scheme layout, plant output, cost, finance and a construction pack. Every study names its data sources, assumptions and uncertainty."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "how to assess a micro-hydro site",
+   "url": "/guides/micro-hydro-site-assessment/",
+   "where": "How to size a run of river plant"
+  },
+  {
+   "anchor": "Hydro module",
+   "url": "/hydro.html",
+   "where": "What a run-of-river hydro study should deliver"
+  },
+  {
+   "anchor": "Request a study",
+   "url": "/studies.html#request",
+   "where": "Next steps for a run-of-river hydro design"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Available power in a run-of-river scheme depends on design flow, gross head, hydraulic losses and turbine and generator efficiency.",
+   "source": "[CHECK]"
+  },
+  {
+   "claim": "Net head is gross head minus hydraulic losses.",
+   "source": "[CHECK]"
+  },
+  {
+   "claim": "A flow duration curve ranks flow values and shows the percentage of time a selected flow is exceeded; it does not preserve the order of events, so a time series is needed for annual energy and operating continuity tests.",
+   "source": "[CHECK]"
+  },
+  {
+   "claim": "The Lumen8 Hydro module reports flow percentiles, grades flow confidence A to E, names the cheapest next step for better flow data, and runs catchment, flow, scheme, build, cost, finance and pack stages.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Hydro module is early access, Indonesia first, and its detailed design, lender finance and regional site atlas are next.",
+   "source": "pack"
+  },
+  {
+   "claim": "Pre-feasibility screen, Feasibility study and Programme plan have typical times of 2 to 3 weeks, 4 to 8 weeks and 6 to 12 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "The study price is fixed per study, set in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The scoping call lasts 30 minutes and is followed by the statement of work, the study, and delivery and review.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-053",
+ "url": "/guides/hydro-run-of-river-dimensions/",
+ "lang": "en",
+ "type": "guide"
+}

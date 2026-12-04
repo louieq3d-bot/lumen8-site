@@ -1,0 +1,154 @@
+{
+ "title": "Solar Plant Grid Code Checklist | Lumen8",
+ "meta_description": "Review a solar plant connection against a jurisdiction-neutral grid code checklist covering voltage, protection, power quality, metering, testing, and documentation.",
+ "h1": "Solar plant grid code checklist",
+ "answer_first": "A solar plant grid code checklist should verify the connection rules that apply to voltage, frequency, protection, power quality, active-power controls, metering, testing, and documentation. Use this jurisdiction-neutral list to prepare the connection study and identify missing inputs. It is not a grid code and does not confirm compliance.",
+ "sections": [
+  {
+   "h2": "What does a solar grid code checklist cover?",
+   "answer": "A solar plant grid code checklist covers the technical and documentary conditions for connecting a plant to a power system. The review should cover voltage, frequency, protection, power quality, dispatch, metering, commissioning, testing, and operating records. Each item must be checked against the applicable utility or system-operator requirements before a compliance claim is made.",
+   "body_md": "Use this checklist for a utility-scale solar project during grid connection planning. It helps a developer, engineer, investor, or grid-services lead structure the questions that must be answered before the design is fixed.\n\nThe list is jurisdiction-neutral. It does not reproduce a grid code, define local voltage limits, or state that a plant complies. Obtain the governing code and connection agreement for the specific site, then record the requirement, design response, supporting evidence, owner, and status.\n\nFor a broader technical review, start with the [solar feasibility study guide](/guides/solar-feasibility-study/). For connection feasibility and sequence, see the [solar grid connection study guide](/guides/solar-grid-connection-study/)."
+  },
+  {
+   "h2": "How should the grid code checklist be structured?",
+   "answer": "Structure the checklist as a traceability register. Record each requirement, the applicable document and version, the design response, the evidence, responsible party, open issue, and verification status. This makes gaps visible and keeps assumptions separate from confirmed connection requirements. Keep every unresolved item visible until the relevant authority or utility closes it.",
+   "body_md": "Use one row per requirement. The minimum fields are:\n\n| Field | What to record |\n|---|---|\n| Requirement ID | A unique reference for the requirement |\n| Topic | Voltage, frequency, protection, power quality, dispatch, metering, testing, or documentation |\n| Source | Governing code, utility rule, connection agreement, or written instruction |\n| Version and date | The document version reviewed |\n| Applicability | Confirmed, proposed, not applicable, or needs confirmation |\n| Design response | The proposed plant or grid configuration |\n| Evidence | Calculation, drawing, test, or correspondence |\n| Owner | Party responsible for closing the item |\n| Status | Open, in review, submitted, or closed |\n| Date closed | Date on which the agreed evidence was accepted |\n\nKeep a separate assumption register. A modelled value, an indicative utility note, or an unconfirmed verbal instruction is not a confirmed requirement. Flag these differences during design review. A planning estimate should also be described as an estimate, not as a code limit."
+  },
+  {
+   "h2": "Voltage and frequency requirements",
+   "answer": "Voltage and frequency checks should establish the permitted operating range at the point of connection, applicable voltage level, neutral configuration, grounding arrangement, and treatment of voltage rise, voltage drop, and power-flow limits. Frequency requirements should cover normal operation, ride-through events, restoration, and control response. Confirm each value against the applicable grid code.",
+   "body_md": "### Connection basis\n\n- Record the point of connection and the voltage level on each side of the transformer.\n- State the system configuration, including grounding, neutral, and earthing arrangements where they affect the design.\n- Identify whether the requirement applies continuously, during faults, during island operation, or during restoration.\n- Record the applicable voltage and frequency ranges, with the source and document version.\n- Confirm whether plant-level equipment requirements differ from the point-of-connection requirements.\n\n### Power-flow and voltage studies\n\n- Define the generation and export profile used for the study.\n- Include the plant operating mode, reactive capability, power factor range, and any storage or auxiliary load.\n- Identify whether studies must cover minimum and maximum demand, seasonal conditions, planned outages, and credible contingencies.\n- Record voltage rise, voltage drop, and short-circuit results at the required study points.\n- State the study software, model source, assumptions, and convergence status.\n- Attach the network model and the connection agreement model, and document differences.\n- List every mitigation required by the study, such as voltage control, transformer tap settings, reactive support, or operating restrictions.\n- Obtain written confirmation of the final operating envelope after any mitigation.\n\nDo not use the example ranges or limits in another project. Local requirements control, and the responsible engineer must confirm them."
+  },
+  {
+   "h2": "Protection requirements",
+   "answer": "The protection review should cover faults within the plant, faults at the connection point, loss of grid, abnormal voltage and frequency, anti-islanding, breaker duties, relay coordination, and restoration. Record the protection philosophy, settings, equipment ratings, coordination study, and any operating restrictions. Keep the final settings controlled and traceable.",
+   "body_md": "### Protection philosophy\n\n- Confirm the plant boundary and identify every electrical component included in the protection study.\n- Define the protection ownership at the boundary, including responsibilities on the developer, network, and plant sides.\n- Record the required functions for the voltage level and connection configuration.\n- Confirm whether dedicated or redundant protection is required.\n- Document the agreed operating mode for each feeder and transformer.\n\n### Studies and settings\n\n- Provide fault-level studies for the required operating scenarios.\n- Provide coordination studies covering the relevant plant and network protection.\n- Confirm breaker, disconnector, current transformer, voltage transformer, relay, and communications requirements.\n- Record the method and authority for anti-islanding protection.\n- Define the protection response to loss of grid, under-frequency, over-frequency, under-voltage, and over-voltage conditions.\n- Identify the trip and restoration sequence for normal and abnormal conditions.\n- Record whether settings must be submitted, witnessed, tested, approved, or returned to the utility.\n- Maintain version control for relay settings and approved drawings.\n- List unresolved assumptions and required field measurements.\n\nA protection schedule without source documents, coordinated settings, and test evidence is incomplete. Do not describe it as approved unless the responsible authority has confirmed approval."
+  },
+  {
+   "h2": "Power quality requirements",
+   "answer": "A power quality review should establish the permitted voltage variation, frequency variation, harmonic distortion, flicker, unbalance, DC injection, and rapid changes caused by the solar plant. The study must use the applicable assessment method, agreed operating conditions, and connection point. Record mitigation, test methods, and any post-connection monitoring obligation.",
+   "body_md": "### Harmonics\n\n- Identify the applicable harmonic voltage and current limits.\n- Define the background harmonic network model and measurement period.\n- State whether the assessment is based on simulation, measurement, or both.\n- Record the harmonic aggregation method, including resonance and network impedance assumptions.\n- Identify the inverter control settings and filtering assumptions.\n- Report compliance and non-compliance with the same test basis.\n- Record any mitigation, such as active power control, detuning, filtering, or operating limits.\n\n### Flicker and voltage fluctuation\n\n- Confirm the applicable flicker assessment method and reference impedance.\n- Define the worst-case operating scenario, including rapid changes in output.\n- Record the assumed ramp rate and any control response.\n- List corrective measures and the evidence required at commissioning.\n\n### Other study topics\n\n- Confirm limits for voltage unbalance, DC injection, and negative-sequence effects.\n- State the assessment frequency and any update trigger, such as a plant or network modification.\n- Confirm whether background data must be measured on site.\n- Define the harmonic-monitoring period, measurement points, instrumentation accuracy, and reporting format.\n- Establish the baseline for post-connection comparison.\n- Require the design package to include assumptions, exclusions, calculated margins, unresolved issues, and a clear responsibility matrix."
+  },
+  {
+   "h2": "Grid code requirements for dispatch and control",
+   "answer": "Dispatch and control requirements determine how the solar plant must behave during normal operation, disturbances, curtailment, restoration, and grid emergencies. The checklist should identify active-power limits, ramp rates, reactive capability, voltage control, frequency response, plant controller requirements, dispatch commands, restoration rules, and telemetry. Confirm the required control hierarchy and operating modes.",
+   "body_md": "### Plant capability\n\n- Record permitted active-power export limits and the conditions that apply.\n- Define whether output may be limited to zero or must remain above a specified operating level.\n- State ramp-rate requirements and the measurement interval.\n- Confirm reactive power or power-factor capability at the connection point.\n- Define voltage-control modes, control targets, deadbands, and time responses.\n- Document frequency-response capability, including the required operating range and response duration.\n- Confirm whether energy storage, reserve, black-start, or grid-forming capability is required. Do not assume these features from the presence of solar-plus-storage equipment.\n\n### Dispatch and communications\n\n- Identify who may issue dispatch instructions and through which approved channel.\n- Define acknowledgement, response, telemetry, and reporting obligations.\n- Record the plant controller logic, dispatch modes, and mode-change sequence.\n- Specify communication protocol, interface, sampling, availability, cybersecurity, and testing requirements.\n- Define the operating state required after a network outage and reconnection.\n- Confirm manual fallback and loss-of-communications procedures.\n- Record prohibited operating states and the restoration steps for each.\n\n### Testing\n\n- Add controller set-point tests, dispatch tests, ramp tests, voltage-control tests, and frequency-response tests to the commissioning plan.\n- Define pass criteria and the evidence required from each test."
+  },
+  {
+   "h2": "Metering and settlement requirements",
+   "answer": "Metering requirements should cover the metering boundary, measurement points, meter class, data capture, time synchronization, telemetry, loss adjustments, access arrangements, and ownership. The checklist must also define how energy is settled between export and import, how adjustments are recorded, and how meter data is reconciled with plant controllers. Confirm all requirements in writing.",
+   "body_md": "- Confirm each physical and contractual meter location.\n- Identify whether revenue, operational, or compliance meters are required at each point.\n- Record the required meter class, accuracy, redundancy, and communication method.\n- Define measured variables, units, direction, sampling interval, and data retention.\n- Confirm clock-synchronization requirements and the reference used.\n- Record ownership, installation, testing, sealing, calibration, maintenance, and replacement responsibilities.\n- State how meter outages, invalid data, estimated values, and disputes are handled.\n- Identify where tax, loss, or other adjustments apply, but do not assume a local rate.\n- Define the route from meter data to settlement and dispute handling.\n- Reconcile meter identifiers, serial numbers, and locations in the final design.\n- Confirm whether revenue-meter data must be available to the plant controller, system operator, or settlement party.\n\nCross-check the metering diagram against the single-line diagram, protection boundary, commercial boundary, and final connection agreement. A mismatch can change which party owns each loss and which data can be used for settlement."
+  },
+  {
+   "h2": "Testing and commissioning checklist",
+   "answer": "Testing and commissioning should demonstrate that the plant complies with the confirmed connection conditions through document review, factory tests, site tests, energisation checks, protection tests, power-quality tests, controller tests, metering tests, and operating demonstrations. Each procedure needs a purpose, method, acceptance criterion, witness requirement, result, and disposition of deviations. Do not mark a test complete before evidence is accepted.",
+   "body_md": "### Before energisation\n\n- Confirm the final design package, drawings, settings, studies, and risk controls are available.\n- Check equipment certificates, transport records, inspection records, and installation completion.\n- Confirm switching schedules, exclusion zones, emergency contacts, and operating procedures.\n- Verify the protection settings and communications configuration against controlled records.\n- Confirm the metering installation and required calibrations.\n\n### Site tests\n\n- Test transformer, switchgear, earthing, insulation, phase sequence, and polarity as applicable.\n- Confirm relay operation, trip targets, breaker timing, auto-reclose functions, and restoration sequences.\n- Test the plant controller in each required operating mode.\n- Test dispatch commands, set points, ramp behavior, voltage control, frequency response, and communication loss handling.\n- Conduct harmonic, flicker, unbalance, and voltage-quality tests at the required measurement point.\n- Verify the metering point, direction, register, data path, time synchronization, and communications.\n- Record pre-energisation baseline data for comparison after operation.\n\n### Evidence\n\nFor every test, record the procedure, equipment used, test conditions, expected result, measured result, acceptance criterion, witness, date, photographs, exceptions, corrective action, and formal closure. A pass in one operating mode does not confirm every required mode."
+  },
+  {
+   "h2": "Documentation and design review requests",
+   "answer": "The documentation request should collect the governing requirements and the evidence needed for design, connection, commissioning, and operation. Typical requests include the applicable grid code, connection process, technical standards, protection requirements, commissioning rules, forms, witness procedures, and deliverable templates. Assign each request to a named party and a due date, and mark unresolved items clearly.",
+   "body_md": "### Request from the utility or system operator\n\n- The applicable grid code and supporting technical standards.\n- Connection application process, forms, fees, and submission sequence.\n- Voltage-level, metering, protection, power-quality, dispatch, telemetry, and commissioning requirements.\n- Required network studies, data, models, drawings, equipment schedules, and witness forms.\n- Operating agreement, dispatch-control requirements, restoration rules, and training obligations.\n- Protection settings approval process, test procedures, and acceptance records.\n- Metering, settlement, data-access, cybersecurity, and communications requirements.\n- Required templates for study reports, commissioning reports, and as-built documents.\n\n### Maintain internally\n\n- A requirements matrix linked to every design calculation and drawing.\n- A design-basis report stating assumptions, exclusions, and model versions.\n- A decision log for technical assumptions and requested concessions.\n- A comment register with owner, due date, and closure evidence.\n- A drawing and model register with revision status.\n- A risk register for unresolved grid, protection, and performance issues.\n- An evidence index for submissions, approvals, test results, and accepted assumptions.\n\nLumen8 feasibility studies name their data sources and assumptions and are planning and feasibility estimates. They are not detailed engineering design, a grid code, or an independent engineer's report. For a paid study, the price is fixed per study in the statement of work after a scoping call and billed by milestone."
+  },
+  {
+   "h2": "How can Lumen8 support the grid code review?",
+   "answer": "Lumen8 supports the engineering and financial planning around a solar grid connection study. Its utility-scale workflow covers site, resource, terrain, layout, electrical design, yield, storage, cost, finance, and documents. The platform also flags assumptions and uncleared warnings. It does not replace the applicable grid code or determine legal compliance.",
+   "body_md": "Lumen8 can help structure the site, power system, export limit, storage, cost, and financial assumptions that a grid connection review depends on. The utility-scale workflow records the design assumptions and produces reviewable outputs for engineering review. Where the relevant function is still being developed, the platform labels that limitation rather than presenting it as complete.\n\nThe practical sequence is:\n\n1. Complete the [solar feasibility study](/guides/solar-feasibility-study/) to define the project decision, site, expected output, and initial grid assumptions.\n2. Use the [solar grid connection study guide](/guides/solar-grid-connection-study/) to test connection feasibility and identify the information needed from the network.\n3. Apply this checklist as the standards and evidence register.\n4. Submit the confirmed requirements to the responsible engineer and utility for formal review.\n\nFor a scoped feasibility study, request a fixed-price statement of work through [Request a study](/studies.html#request)."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What should a solar plant grid code checklist include?",
+   "a": "Include voltage and frequency limits, connection voltage and grounding, protection, power quality, dispatch and plant controls, metering, commissioning tests, and documentary submissions. Record the governing source, version, applicable limit, design response, evidence, owner, and status for every item. This list organizes the review but does not establish compliance."
+  },
+  {
+   "q": "Is this checklist a grid code?",
+   "a": "No. It is a jurisdiction-neutral review framework. A grid code sets binding or applicable technical rules for a particular power system. You must obtain the current code and applicable connection agreement for the project location, then map each requirement to the plant design and supporting evidence."
+  },
+  {
+   "q": "Who should complete the solar grid code review?",
+   "a": "The project engineer should lead the technical review, with the developer, grid-services team, legal adviser, and utility or system operator contributing where their roles require it. Confirm the review lead in the project responsibility matrix. Do not treat an indicative assessment as a formal utility acceptance."
+  },
+  {
+   "q": "What evidence is needed for grid connection approval?",
+   "a": "Evidence normally includes the applicable requirement register, design drawings, electrical models, power-flow, fault, protection, and power-quality studies, equipment specifications, relay settings, commissioning procedures, metering plans, test certificates, and completed witness records. The exact list depends on the connection process and must be confirmed with the responsible utility."
+  },
+  {
+   "q": "When should the grid code review start?",
+   "a": "Start before the electrical design and commercial assumptions are fixed. The connection boundary, export limit, reactive requirements, protection philosophy, and dispatch rules can change the plant layout, storage, cost, and financial case. Record unresolved questions early and carry them into the design and commissioning plan."
+  },
+  {
+   "q": "Can Lumen8 confirm that our solar plant complies with grid code requirements?",
+   "a": "No. Lumen8 supports feasibility and engineering planning, records assumptions, and helps identify missing inputs and warnings. It does not reproduce or replace the applicable grid code. Formal confirmation must come through the responsible engineer and the utility or system operator under the applicable connection process."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "solar feasibility study guide",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "What does a solar grid code checklist cover?"
+  },
+  {
+   "anchor": "solar grid connection study guide",
+   "url": "/guides/solar-grid-connection-study/",
+   "where": "What does a solar grid code checklist cover?"
+  },
+  {
+   "anchor": "solar feasibility study",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "How can Lumen8 support the grid code review?"
+  },
+  {
+   "anchor": "solar grid connection study guide",
+   "url": "/guides/solar-grid-connection-study/",
+   "where": "How can Lumen8 support the grid code review?"
+  },
+  {
+   "anchor": "Request a study",
+   "url": "/studies.html#request",
+   "where": "How can Lumen8 support the grid code review?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The checklist is jurisdiction-neutral and does not claim compliance.",
+   "source": "pack"
+  },
+  {
+   "claim": "The checklist covers voltage, frequency, protection, power quality, dispatch, metering, testing, and documentation.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8's utility-scale workflow covers site, resource, terrain, layout, electrical design, yield, storage, cost, finance, and documents.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 flags assumptions and uncleared warnings rather than presenting an incomplete function as finished.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 study results are planning and feasibility estimates that name their data sources and assumptions; they are not a detailed engineering design, a grid code, or an independent engineer's report.",
+   "source": "pack"
+  },
+  {
+   "claim": "A feasibility study is priced per study after a scoping call, set as a fixed price in the statement of work, and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Utility module includes electrical design and standards-based checks with failures reported.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Utility module uses approximations for grid-code profiles outside Indonesia.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-063",
+ "url": "/guides/solar-grid-code-checklist/",
+ "lang": "en",
+ "type": "standard"
+}

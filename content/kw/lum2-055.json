@@ -1,0 +1,181 @@
+{
+ "title": "Mini-Grid Feasibility Study for Small Islands | Lumen8",
+ "meta_description": "Plan an island mini-grid with seasonal demand, logistics, resilience and system alternatives. Get a fixed-price study from Lumen8.",
+ "h1": "Mini-grid feasibility study for small island projects",
+ "answer_first": "A mini-grid feasibility study for a small island tests whether an isolated electricity system can serve demand through the year, survive supply and transport disruption, and work better than grid extension or another off-grid option. It covers seasonal demand, fuel and spare-parts logistics, resilience, and system alternatives before you commit to a design.",
+ "sections": [
+  {
+   "h2": "What a small island mini-grid feasibility study must settle",
+   "answer": "An island study has to answer five questions before design work starts: how demand changes by season, how fuel and spare parts reach the island, what the system does when supply or transport fails, which generation and storage options are realistic, and whether a grid connection or standalone system fits better. Each answer becomes an input to the model, not a note at the end.",
+   "body_md": "Island projects carry a different risk profile from mainland mini-grids. The electricity system does not stop at the island boundary. Fuel, inverters, batteries, transformers and specialist labour may all arrive by sea or air. The lead time between a purchase order and a working asset may be longer than the construction schedule.\n\nThe feasibility study therefore treats logistics as a design input. It sets out what the island needs over its operating life, how those items would reach the site, and what happens to the electricity supply if a shipment is delayed or a critical component fails.\n\nThe study also tests the demand profile across the year. Tourism, fishing, seasonal processing, school hours, health facilities and household use can shift through the year. A single average load hides the months that size the generator, the battery and the reserve margin.\n\nFinally, the study compares the alternatives that are actually available to the island. It does not assume that one technology wins before the resource, transport route, maintenance capacity and demand pattern have been tested."
+  },
+  {
+   "h2": "Seasonal demand and load variation on an island",
+   "answer": "Island load must be modelled hour by hour and checked by season, not represented by one daily average. The study separates household demand from commercial, public-service and productive uses, then tests lean, normal and peak conditions. Months with fishing closures, tourism peaks, school holidays or supply interruptions each get their own load case, so the battery and generation set cover the year rather than the average month.",
+   "body_md": "Start with a demand register. For every load, record the end use, who uses it, when it runs, and whether the load is essential. A clinic, a cold store, a water pump and household lighting do not carry the same consequence when they fail.\n\nBuild separate seasonal cases from that register. A small island may face more than one demand pattern:\n\n- a tourism season that lifts evening and overnight loads;\n- a fishing season with early starts and refrigeration loads;\n- a wet season with lower demand but harder access to maintenance;\n- a public-service load that must run when the commercial load falls.\n\nThe hourly model then runs across the full year. Loss of supply events and seasonal demand shifts are carried through to the generation, storage and cash-flow results. That makes the risk visible before the design is frozen.\n\nIf the island has no reliable metering history, state that clearly. The demand assumptions then become named inputs with a confidence grade, and field measurement can be listed as the next step. Do not present a modelled load as measured demand."
+  },
+  {
+   "h2": "Island logistics, fuel supply and spare parts",
+   "answer": "Logistics can decide whether an otherwise sound design works. The study sets out the fuel, storage, spare parts and specialist support each island needs, the transport route, the delivery lead time, and the stock needed to cover a missed shipment. It also tests the cost of carrying more working capital on the island than on a mainland site.",
+   "body_md": "The logistics section answers four questions for the island:\n\n1. **What must arrive?** Fuel, lubricants, module spares, inverter and battery spares, control equipment, and the tools the local team needs.\n2. **How does it arrive?** Sea, air or a combination. Each route brings its own schedule, handling and storage constraints.\n3. **When does it arrive?** Lead times set the inventory that must sit on the island before the system starts.\n4. **What happens if it does not arrive?** The design needs a contingency for the period between the failed delivery and the replacement.\n\nThe study should compare at least two supply arrangements where the island allows it. A larger local fuel stock lowers delivery frequency but ties up capital and needs safe storage. More frequent deliveries lower stored inventory but increase exposure to transport delays and price movement.\n\nRecord the basis for every logistics figure. Where a shipping lead time or freight rate has not been confirmed for the route, mark it for verification and show the effect on the case. The point is not a confident number. The point is a decision the island owner can test."
+  },
+  {
+   "h2": "Resilience for storms, salt, heat and supply interruption",
+   "answer": "Resilience on an island is a set of operating scenarios, not a single reliability claim. The study tests the loss of a generating unit, delayed fuel, a damaged inverter, battery temperature limits, salt exposure and access constraints during severe weather. It then shows which loads are protected, which are dropped first and how long the system can hold each operating state.",
+   "body_md": "Start with the island's own outage history and access conditions. Ask how long it takes to reach the site after severe weather, whether roads or landing places flood, and which components have needed replacement before.\n\nThen model the failures that matter to the load plan:\n\n- one generating unit unavailable while the others carry the essential load;\n- a fuel delivery missed by the agreed buffer period;\n- a battery string taken out of service;\n- an inverter fault during a high-demand period;\n- access restricted after a storm;\n- high ambient temperature or salt exposure reducing equipment performance.\n\nThe result should be a staged response: what the system carries, what it sheds and at what point, and what the local team must do to restore service. Include the fuel and parts that must be held on the island for that sequence to work.\n\nUse the island's design conditions and equipment ratings. If no site-specific wind, corrosion or temperature study is available, mark the assumption for verification rather than attaching a generic durability claim."
+  },
+  {
+   "h2": "System alternatives: grid extension, standalone or a hybrid",
+   "answer": "The right island system is the option with the best fit for demand, resources, logistics and the commercial structure. The study compares grid extension, a standalone mini-grid and a hybrid in one framework: energy served, capital cost, operating cost, outage exposure, delivery lead time and the conditions each option needs. It also tests whether deferring grid extension changes the answer.",
+   "body_md": "An island feasibility study should not begin by assuming an off-grid system. It should compare the options the island can actually procure.\n\n**Grid extension** may have a higher upfront cost but remove fuel logistics and operating cost. The case must include the line route, connection obligations, the date the connection could enter service and the tariff that would apply. The timing matters: a long connection date can make a standalone system the lower-risk choice for the first years.\n\n**A standalone mini-grid** removes dependence on a grid connection but places more responsibility on fuel, maintenance and spares. The case must show what happens when fuel prices move or the island has one qualified technician.\n\n**A hybrid** can combine a grid connection with local generation and storage. It gives the island a transition option when grid arrival timing is uncertain, but it needs a clear dispatch rule and a tariff that covers the cost of the assets installed.\n\nWhere comparison inputs are not yet available, the study can still structure the alternatives and show which missing fact changes the choice. That is more useful than a single design presented as settled."
+  },
+  {
+   "h2": "Deliverables, inputs and the study process",
+   "answer": "Lumen8 delivers the island study in three forms: a pre-feasibility screen, a full feasibility study and a programme plan. The process runs from a 30-minute scoping call to a statement of work, then the study, then delivery and review. Every study names its data sources, assumptions and uncertainty, and the deliverables belong to the customer once paid.",
+   "body_md": "Lumen8 offers three study tiers:\n\n| Tier | Scope | Typical time |\n|---|---|---|\n| Pre-feasibility screen | One site or one district, to decide whether to go further | 2 to 3 weeks |\n| Feasibility study | One site or a cluster you intend to build | 4 to 8 weeks |\n| Programme plan | A country, province or funding programme | 6 to 12 weeks |\n\n**Pre-feasibility screen.** A resource and constraint screen, indicative layout and size, yield range, cost and tariff range, red flags and a short report.\n\n**Feasibility study.** Layout and electrical concept, an 8,760-hour energy model with losses, storage sizing, grid-connection or mini-grid concept, CAPEX and OPEX build-up, LCOE, a financial model with a funding stack, a risk register, a report and data files.\n\n**Programme plan.** Every unelectrified settlement screened and ranked, the least-cost option for each settlement, a phased build order, an investment plan, map files and dashboard access.\n\n**Price.** Fixed price per study, set in the statement of work after a scoping call. Billed by milestone.\n\n**What Lumen8 needs.** The site boundary or area of interest as KMZ, shapefile or coordinates. What you already know about demand and the grid, tariff and financing assumptions. A contact who can answer questions. Lumen8 fills the rest from satellite, weather, grid and census data and states where each input came from.\n\nFor the general method, read the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/). For the sizing stage, see [mini-grid sizing guidance](/guides/mini-grid-sizing/). The [feasibility studies page](/studies.html) lists the full scope."
+  },
+  {
+   "h2": "How to commission an island feasibility study",
+   "answer": "Bring the island boundary, the decision you need to make, and the best available demand and supply information. A 30-minute scoping call fixes the question, the deliverables, the dates, the milestones and the price. The statement of work is signed before work starts, and the study is built so an independent engineer can check the numbers at financial close.",
+   "body_md": "Start with the decision. Do you need to know whether the island has a viable mini-grid, compare it with grid extension, size a system for investment, or build a multi-island programme? Each decision needs a different tier and a different set of inputs.\n\nThen assemble the material:\n\n- the island boundary or coordinates;\n- existing load data, or a register of end uses where no metering exists;\n- fuel type, delivery arrangements and any local storage limits;\n- known outage history and access constraints;\n- tariff, financing and currency assumptions you must use;\n- the decision-maker and the date the answer is needed.\n\nDuring delivery, Lumen8 provides the report, data files and a walk-through. Corrections are handled within the acceptance window. Study customers can also use the Lumen8 platform for their study area during the study.\n\nLumen8 studies are planning and feasibility work. They name data sources, assumptions and uncertainty. Lenders may appoint their own independent engineer for financial close, so the deliverables are structured for that check."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What makes a small island mini-grid study different from a mainland study?",
+   "a": "An island study tests supply and transport dependency as part of the design. It sets out fuel and spare-parts logistics, delivery lead times, local storage, storm access, salt and heat exposure, and the consequences of a missed shipment. It also compares grid extension, standalone and hybrid options against the island's actual procurement options."
+  },
+  {
+   "q": "What inputs do you need for an island mini-grid feasibility study?",
+   "a": "Lumen8 needs the island boundary or area of interest, what you know about demand and the grid, any tariff and financing assumptions, and a contact who can answer questions. Fuel supply, outage history and access constraints are especially useful for an island. Lumen8 fills remaining gaps from satellite, weather, grid and census data and names each source."
+  },
+  {
+   "q": "How long does a small island mini-grid feasibility study take?",
+   "a": "A pre-feasibility screen for one site or district takes 2 to 3 weeks. A full feasibility study takes 4 to 8 weeks. A programme plan for a country, province or funding programme takes 6 to 12 weeks. The statement of work fixes the dates for your study."
+  },
+  {
+   "q": "What does an island mini-grid feasibility study cost?",
+   "a": "The price is a fixed price per study, set in the statement of work after a scoping call, and billed by milestone. The scope, deliverables, dates, milestones and price are agreed before work starts, so the island team knows the commercial terms before committing."
+  },
+  {
+   "q": "Does the study compare a mini-grid with grid extension?",
+   "a": "Yes, where grid extension is a realistic option for the island. The study compares the alternatives in one framework, including energy served, capital and operating cost, outage exposure, delivery lead time and commercial structure. Where a grid connection date or tariff is unconfirmed, that input is flagged for verification."
+  },
+  {
+   "q": "Who owns the study results?",
+   "a": "You do. Once paid, you may use the deliverables for any purpose of your organisation and share them with lenders, partners, contractors and authorities. Every study also names its data sources, assumptions and uncertainty."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "Deliverables, inputs and the study process"
+  },
+  {
+   "anchor": "mini-grid sizing guidance",
+   "url": "/guides/mini-grid-sizing/",
+   "where": "Deliverables, inputs and the study process"
+  },
+  {
+   "anchor": "feasibility studies page",
+   "url": "/studies.html",
+   "where": "Deliverables, inputs and the study process"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 offers a pre-feasibility screen, a feasibility study and a programme plan.",
+   "source": "pack"
+  },
+  {
+   "claim": "A pre-feasibility screen covers one site or one district and takes 2 to 3 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "A feasibility study covers one site or a cluster and takes 4 to 8 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "A programme plan covers a country, province or funding programme and takes 6 to 12 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study pricing is a fixed price per study, set in the statement of work after a scoping call, billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The process is scoping call, statement of work, study, delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "The scoping call is 30 minutes.",
+   "source": "pack"
+  },
+  {
+   "claim": "The feasibility study includes an 8,760-hour energy model with losses, storage sizing, CAPEX and OPEX build-up, LCOE, a financial model with funding stack, risk register, report and data files.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 needs the site boundary or area of interest as KMZ, shapefile or coordinates, along with demand and grid information, tariff and financing assumptions and a contact.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 fills remaining inputs from satellite, weather, grid and census data and states where each input came from.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every study names its data sources and assumptions and is governed by the terms of service and statement of work.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study results are planning and feasibility estimates, not a detailed engineering design or an independent engineer's report.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lenders usually still appoint their own independent engineer for financial close, and the deliverables are built so that engineer can check every number.",
+   "source": "pack"
+  },
+  {
+   "claim": "Customers own the deliverables once paid and may use and share them.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study customers get platform access for their study area during the study.",
+   "source": "pack"
+  },
+  {
+   "claim": "An island logistics section must cover fuel, spare parts, transport route, lead time, contingency stock and working capital.",
+   "source": "[CHECK]"
+  },
+  {
+   "claim": "Island resilience scenarios include generation loss, missed fuel delivery, inverter or battery fault, storm access restrictions, heat and salt exposure.",
+   "source": "[CHECK]"
+  },
+  {
+   "claim": "Grid extension, standalone mini-grid and hybrid are the standard alternatives compared in an island study.",
+   "source": "[CHECK]"
+  },
+  {
+   "claim": "Lumen8 can model loss of supply and seasonal demand shifts through to generation, storage and cash-flow results.",
+   "source": "[CHECK]"
+  },
+  {
+   "claim": "The comparison framework includes energy served, capital cost, operating cost, outage exposure, delivery lead time and commercial conditions for each option.",
+   "source": "[CHECK]"
+  },
+  {
+   "claim": "Lumen8 corrects deliverables within the acceptance window.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-055",
+ "url": "/guides/mini-grid-feasibility-study-for-small-islands/",
+ "lang": "en",
+ "type": "guide"
+}

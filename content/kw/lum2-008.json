@@ -1,0 +1,141 @@
+{
+ "title": "Mini-Grid Tariff Affordability Analysis | Lumen8",
+ "meta_description": "Test a mini-grid tariff against household usage, connection terms, spending capacity and productive-use revenue without unsupported thresholds.",
+ "h1": "How to test mini-grid tariff affordability",
+ "answer_first": "A mini-grid tariff affordability analysis tests whether customers can use the service without spending too much of their available income. Compare the tariff with expected consumption, connection and payment terms, household spending capacity, and productive-use revenue. Willingness-to-pay evidence can inform the tariff, but it does not prove affordability.",
+ "sections": [
+  {
+   "h2": "What mini-grid tariff affordability analysis tests",
+   "answer": "Mini-grid tariff affordability analysis asks whether a proposed tariff fits household spending capacity, expected electricity use, and each customer's connection and payment terms. It also tests whether productive-use revenue changes the business case without shifting unreasonable costs onto households. The result should state its assumptions, not apply an unexplained pass or fail rule.",
+   "body_md": "A tariff can look affordable per unit of electricity while remaining difficult for a household to pay in practice. Connect four elements in the analysis:\n\n- **Expected usage:** how much energy households will consume and when.\n- **Connection and payment terms:** who pays, how often, and whether charges apply at connection, per month, or per unit of energy.\n- **Household affordability:** the expected bill in the context of the customer's spending capacity and payment circumstances.\n- **Productive-use revenue:** income enabled by reliable power, assessed separately from household affordability.\n\nDo not publish unsupported affordability thresholds as universal rules. State the household assumptions, tariff structure, consumption cases, and sensitivity results for the project being assessed.\n\nThe [Lumen8 guide to mini-grid tariffs](/guides/mini-grid-tariffs/) explains the wider tariff-setting structure."
+  },
+  {
+   "h2": "Start with the tariff and customer connection model",
+   "answer": "Write the tariff in the form each customer will experience. Separate fixed charges, energy charges, connection charges, taxes, deposits, and payment obligations. Map each charge to its connection and payment model. A tariff cannot be compared fairly until service entitlement, metering, and payment timing are clear.",
+   "body_md": "Create a tariff specification before testing affordability. Record:\n\n| Item | Question to answer |\n|---|---|\n| Energy charge | How is each unit of electricity charged? |\n| Fixed charge | Is there a recurring service or capacity charge? |\n| Connection charge | Must the customer pay an upfront connection cost? |\n| Deposit | Is a deposit required, refundable, or tied to the service level? |\n| Metering | Is consumption measured remotely, locally, or estimated? |\n| Payment | Is payment prepaid, postpaid, periodic, or collected through another channel? |\n| Service entitlement | What usage or capacity is included, if anything? |\n| Taxes and levies | Which charges are passed through to customers? |\n\nTest the same tariff under relevant connection models. A prepaid customer can face different cash-flow pressure from a postpaid customer. A low-use household can spend a larger share of its bill on fixed charges than a high-use household. These differences belong in the main analysis.\n\nUse the [Lumen8 mini-grid demand assessment](/guides/mini-grid-demand-assessment/) to establish the demand inputs that should precede this test."
+  },
+  {
+   "h2": "Test usage cases instead of applying one consumption assumption",
+   "answer": "Use several plausible consumption cases when project data supports them. Show the bill and effective unit price under each case. Include changes caused by seasonal demand, productive equipment, customer adaptation, service interruptions, and load growth. One average consumption assumption can conceal affordability pressure for low-use or low-income households.",
+   "body_md": "For each connection model, calculate expected bills using the proposed tariff and each relevant usage case. Keep the assumptions explicit. Include:\n\n- household consumption before and after connection;\n- productive equipment operating hours;\n- seasonal changes in demand;\n- time for customers to adapt usage;\n- service interruptions or unavailable periods;\n- load growth as productive uses expand.\n\nShow bills in energy units and local currency. If the tariff includes fixed charges, also show the effective charge per unit at each usage level. This exposes cases where the headline tariff looks simple while the effective unit price changes with consumption.\n\nFor a programme-level assessment, review [Lumen8 rural electrification planning](/rural-electrification.html). Its approach combines village ranking, system design, tariff scenarios, and affordability modelling."
+  },
+  {
+   "h2": "Separate affordability evidence from willingness-to-pay evidence",
+   "answer": "Willingness-to-pay evidence shows what people say they may pay or how they respond to price scenarios. Affordability analysis asks whether the expected tariff fits the customer's spending capacity and payment circumstances. The two can inform each other, but neither substitutes for the other. Record each evidence source's method, date, coverage, and limitations.",
+   "body_md": "Use willingness-to-pay evidence to construct tariff scenarios. It may include stated-preference surveys, choice experiments, price-sensitivity interviews, or observed payment behaviour. State what each source can and cannot establish.\n\nDo not describe willingness-to-pay findings as proof that a tariff is affordable. Do not treat a household budget assessment as proof that customers accept the tariff. Keep both questions visible:\n\n1. **Can customers afford the tariff?** Compare expected bills with relevant spending capacity and payment constraints.\n2. **Will customers accept the tariff?** Use evidence about preferences, behaviour, and responses to the proposed structure.\n\nWhere survey data is used, record the population covered, sample size, question wording, collection method, and date. If those details are unavailable, mark the evidence as incomplete rather than generalising it to all customers."
+  },
+  {
+   "h2": "Measure household affordability without unsupported thresholds",
+   "answer": "No single affordable-tariff threshold applies to every mini-grid. Report the expected tariff bill relative to the relevant household spending capacity, then test how that result changes under different consumption, connection, and payment cases. Any threshold used for a specific project must be identified and justified rather than presented as a universal rule.",
+   "body_md": "A practical affordability test has four parts:\n\n1. **Affordability measure:** state the measure, such as the expected bill as a share of the customer's relevant spending capacity.\n2. **Customer groups:** show relevant groups rather than one blended average.\n3. **Usage cases:** test low, central, and high consumption where supported by data.\n4. **Sensitivity:** change the assumptions that most affect the result, including energy use, fixed charges, payment timing, and income or expenditure estimates.\n\nLabel modelled household-income, poverty, and expenditure values as modelled unless they are measured. Some village economic baselines in Lumen8 are modelled from broader provincial inputs, so they should not be presented as official village statistics.\n\nThe output should show the tariff burden, its assumptions, and the changes that would materially improve affordability. Do not reduce the decision to an unexplained colour rating or unsupported cutoff."
+  },
+  {
+   "h2": "Include productive-use revenue without hiding household costs",
+   "answer": "Productive-use revenue can improve a mini-grid business case when reliable electricity helps customers generate income. It should not be treated as money that automatically makes the household tariff affordable. Show revenue, operating costs, ownership, demand risk, and timing separately. Then test whether any net revenue contribution lowers the tariff required from households.",
+   "body_md": "Productive-use revenue should be included only where the project evidence establishes plausible uses. For each material use, document:\n\n- equipment and expected operating hours;\n- energy demand and load shape;\n- revenue or cost savings;\n- equipment ownership;\n- share of revenue available to the mini-grid operator;\n- operating costs, including fuel, labour, maintenance, and replacement;\n- effect of unreliable service on output;\n- sensitivity to demand, utilisation, and equipment downtime.\n\nShow productive-use revenue in the operating model and the household affordability test separately. A household should not subsidise an untested business case. If net productive-use income reduces the operator's revenue requirement, test whether that reduction can flow through to a lower household tariff.\n\nFor the wider operating and revenue model, use [Lumen8 mini-grid feasibility studies](/guides/mini-grid-feasibility-study/)."
+  },
+  {
+   "h2": "Check tariff impact across customers and over time",
+   "answer": "A tariff impact assessment should show who pays, what service they receive, and how the result changes as the mini-grid develops. Examine low- and high-use households, new and existing customers, and customers with different productive-use exposure. Include implementation effects such as connection charges, meter changes, prepaid balances, and early-service disruption.",
+   "body_md": "Build the impact view around customer differences, not only averages.\n\n| Customer group | Affordability question |\n|---|---|\n| Low-use household | Do fixed charges make the effective unit price high? |\n| High-use household | Does consumption materially increase the bill? |\n| New connection | Are upfront charges manageable alongside equipment costs? |\n| Existing customer | Does tariff escalation coincide with changes in service or usage? |\n| Productive-use customer | Is business income attributed correctly to the operator? |\n| Prepaid customer | Does payment timing create short-term arrears? |\n\nReview the analysis at planned operating stages. Initial tariffs may support early connection and system uptake, while later tariffs may reflect changed costs, demand, or service conditions. Make each stage's tariff, service, and customer assumptions explicit.\n\nThe [Lumen8 mini-grid feasibility study](/guides/mini-grid-feasibility-study/) can add the demand, system, cost, and financial context needed to assess the tariff case."
+  },
+  {
+   "h2": "Present the decision and evidence trail",
+   "answer": "A useful affordability result presents the proposed tariff, bills under each demand case, the household affordability measure, productive-use assumptions, and the sensitivities that change the answer. It should identify missing evidence and distinguish a tariff that works as proposed, one that needs adjustment, and one that needs more research before a decision.",
+   "body_md": "Use a compact decision record:\n\n- proposed tariff and customer payment model;\n- expected usage cases;\n- household affordability results;\n- willingness-to-pay evidence and its limits;\n- productive-use revenue and operating assumptions;\n- scenario and sensitivity results;\n- missing data and next research step;\n- recommended tariff decision.\n\nAvoid labels that imply approval, certification, or lender acceptance unless the evidence supports them. A planning result can remain decision-useful when its assumptions and uncertainty are visible.\n\nTo commission a scoped analysis, [request a study](/studies.html#request). Lumen8 offers fixed-price studies, with the scope, deliverables, dates, milestones, and price set in the statement of work after a scoping call."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is the difference between tariff affordability and willingness to pay?",
+   "a": "Affordability asks whether a customer can meet the expected bill given relevant spending capacity and payment circumstances. Willingness to pay asks what price a customer may accept based on preferences or observed behaviour. Survey evidence can inform the latter but does not prove the former. A sound analysis keeps both questions and their evidence separate."
+  },
+  {
+   "q": "What data does a mini-grid tariff affordability analysis need?",
+   "a": "It needs the full tariff structure, expected consumption, connection and payment terms, relevant household spending capacity, and evidence of customer price preferences. Add productive-use assumptions when reliable electricity may generate business income. Record the method, date, coverage, and limitations of each input, and label modelled household values clearly."
+  },
+  {
+   "q": "Should an affordable mini-grid tariff be the same for every household?",
+   "a": "Not necessarily. One tariff can affect households differently because consumption, connection charges, payment timing, and productive-use benefits vary. A uniform tariff may remain simple, but the analysis should show its effect on low-use, high-use, new, and existing customers. Any tariff differentiation should be transparent and tested against the project's commercial and social objectives."
+  },
+  {
+   "q": "How does productive-use revenue affect tariff affordability?",
+   "a": "Productive-use revenue can reduce the revenue required from households if the operator captures enough net income from productive activity. It should not be assumed to do so. Test equipment demand, operating hours, ownership, costs, downtime, utilisation, and revenue timing separately. Then show any resulting tariff change and its effect on household bills."
+  },
+  {
+   "q": "How many tariff cases should a mini-grid study test?",
+   "a": "The right number depends on uncertainty in demand, connection models, and customer payment behaviour. Test the cases that can change the decision, including different usage levels and relevant connection or payment arrangements. Avoid false precision: identify which assumptions drive the result and where better field evidence could change the recommendation."
+  },
+  {
+   "q": "Can Lumen8 test a proposed mini-grid tariff?",
+   "a": "Yes. A Lumen8 feasibility study can include the demand, system, cost, tariff, affordability, funding, and risk context for a mini-grid or rural electrification programme. The scope and fixed price are set in the statement of work after a scoping call. [Request a study](/studies.html#request) to define the area and decision to support."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "Lumen8 guide to mini-grid tariffs",
+   "url": "/guides/mini-grid-tariffs/",
+   "where": "What mini-grid tariff affordability analysis tests"
+  },
+  {
+   "anchor": "Lumen8 mini-grid demand assessment",
+   "url": "/guides/mini-grid-demand-assessment/",
+   "where": "Start with the tariff and customer connection model"
+  },
+  {
+   "anchor": "Lumen8 rural electrification planning",
+   "url": "/rural-electrification.html",
+   "where": "Test usage cases instead of applying one consumption assumption"
+  },
+  {
+   "anchor": "Lumen8 mini-grid feasibility studies",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "Include productive-use revenue without hiding household costs"
+  },
+  {
+   "anchor": "Lumen8 mini-grid feasibility study",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "Check tariff impact across customers and over time"
+  },
+  {
+   "anchor": "request a study",
+   "url": "/studies.html#request",
+   "where": "Present the decision and evidence trail"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 offers fixed-price pre-feasibility screens, feasibility studies, and programme plans for mini-grids and rural electrification programmes.",
+   "source": "pack"
+  },
+  {
+   "claim": "A study's scope, deliverables, dates, milestones, and fixed price are set in the statement of work after a scoping call.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 village planning includes tariff scenarios and affordability modelling alongside village ranking and system design.",
+   "source": "pack"
+  },
+  {
+   "claim": "Some village income, poverty, and development indicators in the village map are modelled from broader provincial inputs rather than measured village statistics.",
+   "source": "pack"
+  },
+  {
+   "claim": "The related business-model URL in the page specification is not in the complete allowed URL list.",
+   "source": "[CHECK]"
+  },
+  {
+   "claim": "No unsupported tariff threshold, tariff amount, consumption figure, affordability cutoff, revenue estimate, customer result, certification, approval, or lender-acceptance claim is included.",
+   "source": "[CHECK]"
+  }
+ ],
+ "id": "lum2-008",
+ "url": "/guides/mini-grid-tariff-affordability/",
+ "lang": "en",
+ "type": "guide"
+}

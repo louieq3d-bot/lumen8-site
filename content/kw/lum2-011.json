@@ -1,0 +1,137 @@
+{
+ "title": "Electrification Cost-Benefit Analysis Guide | Lumen8",
+ "meta_description": "Compare electrification options using service outputs, lifecycle costs, avoided costs, economic benefits, distribution and sensitivity tests in this guide.",
+ "h1": "Electrification Cost-Benefit Analysis",
+ "answer_first": "An electrification cost-benefit analysis compares grid extension, mini-grid and standalone options against a common baseline and appraisal period. It covers service outputs, lifecycle costs, avoided costs, economic benefits, distributional effects and sensitivity analysis. Benefits need not all be monetised, and the appraisal does not by itself certify a project.",
+ "sections": [
+  {
+   "h2": "What an electrification cost-benefit analysis includes",
+   "answer": "An electrification CBA compares the resources required for each option with the economic value and service improvements it creates. It covers the appraisal period, service outputs, capital and operating costs, avoided costs, economic benefits, distributional effects and uncertainty. Financial returns and funding sources belong in a separate business-case or financing review.",
+   "body_md": "A useful cost-benefit analysis applies the same appraisal period and evaluation boundary to every option. Start with the decision that the analysis must support: select a technology, compare locations, prioritise investments or test whether a programme should proceed.\n\nInclude these core elements:\n\n- **Service outputs:** households connected, electricity delivered, hours of service, peak demand served, productive-use capacity and service reliability.\n- **Investment and operating costs:** generation, storage, distribution, connections, land, engineering, procurement, operations, maintenance, replacement and end-of-life costs.\n- **Avoided costs:** spending no longer required on kerosene, batteries, candles, diesel generation, phone charging, central-grid purchases or service interruptions.\n- **Economic benefits:** changes in productive activity, time savings, health, education, business output, local economic activity and the value of improved energy services.\n- **Distributional effects:** who receives the service, who pays, which households gain or lose access, and whether benefits reach remote or low-income communities.\n- **Sensitivity analysis:** changes to demand, tariffs, costs, service levels, reliability, replacement timing and discount assumptions.\n\nKeep financing instruments, lender requirements and investment returns out of the economic CBA. Address them through the [rural electrification business case](/guides/rural-electrification-business-case/) and the [mini-grid financing guide](/guides/mini-grid-financing/).\n\nFor wider option selection, use [least-cost electrification planning](/guides/least-cost-electrification-planning/) before completing the economic appraisal."
+  },
+  {
+   "h2": "Define service outputs before monetising benefits",
+   "answer": "Start with the physical and social services delivered by each electrification option. Record outputs in units that can be checked, such as households supplied, annual electricity delivered, reliable service hours, peak load served and productive-use capacity. This prevents the appraisal from mixing outputs, financial returns and claimed social benefits in one comparison.",
+   "body_md": "Service outputs establish what each option is intended to deliver. Without them, a positive benefit estimate can conceal a weak service outcome.\n\nA framework can include:\n\n| Service dimension | Example measure | Appraisal use |\n|---|---|---|\n| Access | Households connected | Extent of service expansion |\n| Energy service | Annual electricity delivered | Scale of energy output |\n| Reliability | Hours of service or interruption frequency | Quality of the service |\n| Capacity | Peak demand served | Ability to support growth and productive use |\n| Distribution | Connected premises per distribution line | Programme efficiency |\n| Inclusion | Share of benefits reaching priority households | Distributional assessment |\n\nMeasure each output from a stated baseline and reporting period. Record whether the estimate is measured, modelled or assumed. Do not count the same benefit twice. For example, avoided generator fuel and improved business output may be linked, but they should not be added without checking that the calculation does not count the same underlying change twice.\n\nThe [Village rural electrification module](/rural-electrification.html) links village-level service and system outputs within a broader programme-planning workflow. Its results remain planning and feasibility estimates, not detailed engineering design."
+  },
+  {
+   "h2": "Calculate costs and avoided costs consistently",
+   "answer": "Calculate the full lifecycle cost of each option over the appraisal period, then compare it with the costs avoided by better energy services. Include capital works, operating costs, replacement, logistics, distributed generation fuel, grid purchases and residual value. State the discount rate, cost year and currency before comparing totals.",
+   "body_md": "A defensible CBA separates undiscounted expenditure from the present value of lifecycle costs. Keep the same assumptions where they affect the comparison, then show where an option needs a different assumption.\n\nFor each option, record:\n\n1. Capital and connection costs.\n2. Fuel, power purchase, operating and maintenance costs.\n3. Logistics and maintenance access costs.\n4. Battery, inverter or other replacement costs within the appraisal period.\n5. End-of-life, decommissioning or residual-value assumptions.\n6. The discount rate, base year and currency.\n\nAvoided costs should be calculated against the credible baseline. A rural household may currently spend on kerosene, candles, batteries, phone charging or diesel generation. A programme may also avoid outage losses or reduce centralised supply requirements. Use measured spending where available and mark modelled or assumed values clearly.\n\nDo not treat every avoided household expense as a societal saving if the same cash flow is already counted as project revenue or another benefit elsewhere. The CBA and the [rural electrification business case](/guides/rural-electrification-business-case/) should reconcile, but they should also remain analytically distinct."
+  },
+  {
+   "h2": "Assess economic benefits without forcing every value into money",
+   "answer": "Economic benefits include changes in productive activity, time use, health, education, business performance and local economic activity. Report valued benefits, unpriced benefits and evidence gaps separately. When a benefit is monetised, show the method, baseline, attribution rule and sensitivity range rather than presenting one value as certain.",
+   "body_md": "Benefits should be tied to the service output that causes them. A reliable power supply may support longer operating hours or better equipment. Better household lighting may affect study time or reduce exposure to hazardous alternatives. These links require evidence and should not be presented as automatic outcomes.\n\nUse three benefit categories:\n\n- **Monetised economic benefits:** values included in the benefit-cost calculation.\n- **Unpriced economic benefits:** changes with a plausible welfare or economic meaning but no defensible monetary value in the current appraisal.\n- **Indicative or unverified benefits:** claims that require field evidence, user research or partner data before they can influence the decision.\n\nFor each monetised benefit, document:\n\n- The before-and-after baseline.\n- The link between the service output and the benefit.\n- The population or assets affected.\n- The valuation method and price year.\n- The share attributed to the project.\n- A conservative range and sensitivity test.\n\nWhere a benchmark figure is needed, check the relevant publisher for the latest figure, year and methodology. Do not use an unsupported tariff, cost, time-saving or productivity assumption."
+  },
+  {
+   "h2": "Make distributional effects visible",
+   "answer": "Distributional analysis asks who receives electricity services, who bears costs and how impacts differ by household or location. Compare service access, affordability, reliability and productive-use benefits across groups. This can change the preferred option even when its total benefit-cost ratio is similar to an alternative.",
+   "body_md": "A programme can have a positive aggregate economic case while still leaving important groups behind. Distribution should therefore be assessed within the CBA, not treated as an afterthought.\n\nConsider the following groups where data allows:\n\n- Households by service level and income proxy.\n- Remote communities and settlements with difficult logistics.\n- Households dependent on kerosene, candles, batteries or diesel generation.\n- Businesses, farms and public services that may receive different service levels.\n- Locations where the project creates local jobs, land effects or other burdens.\n\nReport each group's access, expected burden and main benefits. Distinguish direct beneficiaries from people exposed to construction, land or operating effects. Avoid describing modelled household attributes as measured local facts.\n\nThe [rural electrification business case](/guides/rural-electrification-business-case/) is the right place to examine commercial structure and tariffs. The CBA should retain the distributional question: whether the proposed service and tariff burden are acceptable and fairly distributed."
+  },
+  {
+   "h2": "Test sensitivity and uncertainty",
+   "answer": "Sensitivity analysis shows whether the appraisal changes when key assumptions move. Test demand, unit costs, connection costs, fuel prices, tariffs, replacement timing, discount rate, reliability, monetised benefit values and implementation delays. Use one-at-a-time tests for transparency and scenario analysis for combined changes, then document what would reverse the decision.",
+   "body_md": "Do not rely on one central case. Create a base case and a defined set of alternatives. For each variable, state the range and why it is plausible. Record both the financial measure and the service or distributional outcome affected.\n\nUseful tests include:\n\n- Lower demand or a longer connection lead time.\n- Higher capital, operating, logistics or replacement costs.\n- Lower avoided costs than the baseline suggests.\n- A higher or lower discount rate.\n- Lower service reliability or a delayed commissioning date.\n- Smaller monetised benefits or weaker attribution.\n- A change in the share of benefits reaching priority households.\n\nFor the decision to remain robust, more than one plausible assumption combination should support the same option. If results change easily, state the decision triggers. Examples include securing a lower cost, collecting field demand data, improving the tariff structure, adding storage or waiting for the grid.\n\nUse [least-cost electrification planning](/guides/least-cost-electrification-planning/) to establish the option set. Do not let the planning screen determine the CBA conclusion before the economic, distributional and uncertainty tests are complete."
+  },
+  {
+   "h2": "Present the decision and evidence gaps",
+   "answer": "Present the recommended option, rejected alternatives, calculation period, assumptions, sensitivity results and unresolved evidence. A clear appraisal should show what decision is supportable, what would change it and which claims still need verification. It should not describe a project as certified, approved or assured of meeting financing criteria.",
+   "body_md": "A decision-ready CBA contains four layers:\n\n1. **Option:** what was compared, including the baseline and counterfactual.\n2. **Economics:** lifecycle costs, avoided costs, benefits, net present value and benefit-cost ratio, if applicable.\n3. **Distribution:** service access, burdens, benefits and effects on priority groups.\n4. **Decision:** selected option, conditions, sensitivity findings and evidence gaps.\n\nState the result with its boundaries. A positive planning ratio does not remove uncertainty in demand, costs, attribution or implementation. A study does not become certified or approved through a particular score or mode.\n\nUse the [feasibility studies service](/studies.html) when you need a site, cluster or programme assessment built from the Lumen8 engine. The study scope, deliverables, timing and fixed-price process are set in the statement of work."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What should an electrification cost-benefit analysis compare?",
+   "a": "Compare grid extension, mini-grid and standalone options where relevant. Apply the same appraisal period, baseline and cost assumptions. Include service outputs, lifecycle costs, avoided costs, economic benefits, distributional effects and sensitivity tests for every shortlisted option."
+  },
+  {
+   "q": "What is the difference between an electrification CBA and a financial business case?",
+   "a": "A CBA evaluates economic and social costs and benefits. A financial business case evaluates cash flows, project returns, tariffs and funding requirements. The two views can share technical assumptions, but a positive CBA does not approve financing or certify a project."
+  },
+  {
+   "q": "Should every electrification benefit be converted into money?",
+   "a": "No. Report monetised benefits, credible unpriced benefits and unverified claims separately. For each monetised value, show its baseline, valuation method, attribution, price year and sensitivity range. Unsupported assumptions should not influence the recommendation."
+  },
+  {
+   "q": "Which avoided costs matter most in a rural electrification CBA?",
+   "a": "Potential categories include kerosene, candles, batteries, phone charging, diesel generation and central-grid purchases. Calculate each against a credible baseline and check that the same saving is not also counted as revenue or another benefit."
+  },
+  {
+   "q": "How should distributional effects enter the analysis?",
+   "a": "Report who receives the service, who bears costs and which groups gain stronger access, affordability or productive-use benefits. Include remote communities and low-income households where data supports it. Distribution can change the decision even when total benefits and costs are similar."
+  },
+  {
+   "q": "Does a positive CBA mean the project is ready for financing?",
+   "a": "No. A CBA supports an economic decision, but it does not certify the project or satisfy lender requirements. Financial close may require separate engineering, contractual, tariff and financing review. Use the [mini-grid financing guide](/guides/mini-grid-financing/) for that work."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "least-cost electrification planning",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "What an electrification cost-benefit analysis includes"
+  },
+  {
+   "anchor": "rural electrification business case",
+   "url": "/guides/rural-electrification-business-case/",
+   "where": "Calculate costs and avoided costs consistently"
+  },
+  {
+   "anchor": "mini-grid financing guide",
+   "url": "/guides/mini-grid-financing/",
+   "where": "What an electrification cost-benefit analysis includes"
+  },
+  {
+   "anchor": "Village rural electrification module",
+   "url": "/rural-electrification.html",
+   "where": "Define service outputs before monetising benefits"
+  },
+  {
+   "anchor": "least-cost electrification option screening",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "Test sensitivity and uncertainty"
+  },
+  {
+   "anchor": "feasibility studies service",
+   "url": "/studies.html",
+   "where": "Present the decision and evidence gaps"
+  },
+  {
+   "anchor": "mini-grid financing guide",
+   "url": "/guides/mini-grid-financing/",
+   "where": "Frequently asked questions"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 offers feasibility studies for utility-scale solar and storage, mini-grids and rural electrification programmes.",
+   "source": "pack"
+  },
+  {
+   "claim": "A study names its data sources and assumptions and is a planning and feasibility study rather than a detailed engineering design or independent engineer's report.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 study customers receive platform access for their study area during the study.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study pricing is fixed per study, set in the statement of work after a scoping call, and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8's rural electrification workflow ranks villages and develops mini-grid designs and programme dossiers.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-011",
+ "url": "/guides/electrification-cost-benefit-analysis/",
+ "lang": "en",
+ "type": "guide"
+}

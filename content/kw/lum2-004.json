@@ -1,0 +1,165 @@
+{
+ "title": "Rural Electrification Investment Case Guide | Lumen8",
+ "meta_description": "Build a rural electrification investment case using service goals, capital and operating needs, tariff assumptions, subsidy gaps and sensitivities.",
+ "h1": "How to build a rural electrification investment case",
+ "answer_first": "A rural electrification investment case connects service objectives to capital and operating needs, customer revenue, subsidy requirements and decision risks. Start with the service promise, then cost the required system and compare realistic collections with funding needs. Test demand, cost, tariff, collection, support and grid-arrival assumptions before making an approval decision.",
+ "sections": [
+  {
+   "h2": "What a rural electrification investment case must show",
+   "answer": "A rural electrification investment case must show five things: the service objective, the capital and operating requirement, the revenue or tariff assumption, the subsidy or funding gap, and the sensitivity of the result. It should also record the assumptions behind each line. The case should end with a clear decision: proceed, change the scope, phase the programme or gather more evidence.",
+   "body_md": "Start with the decision the case must support. Is the programme a single mini-grid, a cluster of sites or a national programme? Who will fund it? What evidence will that funder expect?\n\nA rural electrification business case links two parts:\n\n- **Service.** Which settlements receive power? What service level is targeted? Which households, businesses or public facilities are included?\n- **Money.** What must be spent? What revenue can the programme collect? What funding remains necessary? Which assumptions could change the decision?\n\nKeep the objectives consistent. A programme focused on productive use may need a different design and tariff treatment from one focused on household service. State each objective instead of blending them into one return figure.\n\nDo not fill gaps with round numbers. Record the missing input, the person or organisation responsible for closing it and the expected date."
+  },
+  {
+   "h2": "Step 1: Define the service objective",
+   "answer": "Define the service objective before sizing anything. State which settlements are included, how many households and businesses each should serve, the service level to deliver and the operating period. Separate existing demand, expected growth and productive use. For larger programmes, also state the prioritisation rule so reviewers can understand and test the build order.",
+   "body_md": "Write the service objective so a government team, funder and operator can interpret it in the same way. Specify:\n\n1. **Geography.** Name the settlements, area and grid or off-grid context.\n2. **Customers.** State the households, businesses and public facilities included. Distinguish current customers from planned connections.\n3. **Service level.** Define the energy service, consumption basis, reliability assumption and operating hours where relevant.\n4. **Timeline.** Set the construction sequence, commissioning schedule and operating period.\n5. **Inclusion rules.** Explain who qualifies and how new customers are treated.\n\nSeparate existing consumption, expected demand growth and productive use. Each stream may require different system sizing, tariff treatment and revenue assumptions.\n\nFor a national or provincial programme, the service objective becomes a prioritisation rule. Lumen8 can rank settlements using six signals: households without power, solar resource, distance from the grid, accessibility, hazard exposure and demand. Record the weights so a reviewer can test the build order line by line. Read more about [rural electrification planning](/rural-electrification.html)."
+  },
+  {
+   "h2": "Step 2: Build capital and operating requirements",
+   "answer": "Build the capital requirement from the design that serves the stated objective, not from a generic cost per connection. Include generation, storage, distribution, balance of system, grid or mini-grid interfaces, logistics, installation and commissioning. Add the full operating requirement, including maintenance, replacement reserves, insurance, administration, metering and any fuel or grid purchases.",
+   "body_md": "### Capital requirement\n\nThe capital requirement should follow the programme design. Each site or cluster should identify:\n\n- generation and storage;\n- distribution or mini-grid equipment;\n- civil works and balance of system;\n- grid-connection works, where relevant;\n- transport, logistics and site preparation;\n- engineering, surveying, design and supervision;\n- metering, control and communications;\n- contingency and risks recorded in the risk register.\n\nLumen8 village dossiers include a bill of quantities with sourced components, pole schedules, drawings, logistics routes and an offline field briefing. Utility-scale studies produce an itemised bill of materials with regional cost multipliers. Catalogue prices are not tender prices. Replace relevant lines with current quotations before a final funding decision.\n\n### Operating requirement\n\nThe operating requirement covers the life of the asset, not only its first year. Include:\n\n- routine maintenance and field service;\n- battery, inverter and other major replacement reserves;\n- fuel and grid purchases where they apply;\n- insurance, security and land costs;\n- metering, billing and customer service;\n- programme management and monitoring;\n- transfer or decommissioning arrangements where relevant.\n\nA 25-year model needs a replacement schedule and escalation basis for each cost line. If diesel backup is included, model its operating path and the point when it leaves the service model. If grid extension is included, show its capital cost and the period of grid supply.\n\nKeep capital and operating requirements separate before combining them in the annual cash flow. The [mini-grid cost guide](/guides/mini-grid-cost/) sets out the capital cost build-up per connection."
+  },
+  {
+   "h2": "Step 3: Set revenue and tariff assumptions",
+   "answer": "Set revenue from the tariff customers can reasonably pay, the expected collection rate and the service volume that supports both. Separate residential, business and public-sector tariffs where they differ. Show the relationship between tariff, affordability and subsidy need. Do not quote a headline tariff as a universal rate or treat a grant as revenue unless the financial model receives it that way.",
+   "body_md": "The revenue assumption should be built from four inputs:\n\n1. tariff per unit or connection;\n2. units sold or connections served;\n3. collection rate; and\n4. active connections in each period.\n\nState the tariff basis. It may include energy charges, a fixed charge, a connection charge or a blended structure. Test it against affordability. A tariff needed for financial balance but beyond what customers can pay represents a subsidy requirement, not durable revenue.\n\nUse willingness-to-pay evidence where it exists and label it. Separate what a customer can afford from what a customer will pay. Record the source, date and method for each input.\n\nFor a mini-grid, address connection treatment, social tariff blocks, prepayment, metering and collection arrangements. A single flat rate may be simple to explain but may not recover costs from higher-use customers.\n\nRun at least three tariff scenarios:\n\n- one constrained by affordability;\n- one based on the operator's cost-recovery need; and\n- one recommended balance.\n\nShow the funding gap under each. Keep the alternatives visible instead of hiding them behind one tariff. The [mini-grid tariffs guide](/guides/mini-grid-tariffs/) explains tariff design and affordability."
+  },
+  {
+   "h2": "Step 4: Size the subsidy and funding gap",
+   "answer": "Size the subsidy as the difference between the programme's delivery cost and the revenue it can reasonably collect after applying the relevant tariff policy. Separate the unfunded capital requirement from the annual operating shortfall. Then test whether the gap should be covered by a capital grant, operating subsidy, tariff adjustment or revised service scope. Record the source, conditions and period of each funding commitment.",
+   "body_md": "The funding gap has two parts:\n\n- **Capital gap.** The portion of capital requirements not covered by equity, debt, customer contributions or other capital sources.\n- **Operating gap.** The annual shortfall after realistic revenue, including any subsidy needed to maintain service.\n\nShow both. A programme can appear affordable on capital but fail to cover its operating costs. The reverse is also possible.\n\nFor each subsidy requirement, answer four questions:\n\n1. Who provides it?\n2. How much is needed in each period?\n3. What conditions attach to the funding?\n4. What happens when the support ends?\n\nThen test alternative responses:\n\n- lower the tariff and accept a larger public contribution;\n- raise the tariff where willingness-to-pay evidence supports it;\n- change the service scope or build order;\n- phase the programme; or\n- combine smaller settlements to share delivery, monitoring and operating costs.\n\nA funding gap is not a funding plan. Identify the required instrument, its conditions and the evidence still needed. Lumen8 can match programme funding instruments to sites and prepare application drafts from the analysis, but it does not commit funding or replace the funding decision. The [mini-grid financing guide](/guides/mini-grid-financing/) covers the instruments in more detail."
+  },
+  {
+   "h2": "Step 5: Test the sensitivities",
+   "answer": "Test the assumptions that can change the investment decision, not every model input. A practical set covers demand and connection take-up, capital and operating cost, tariff, collection rate, subsidy timing, grid arrival and resilience events. Present each change by naming the input, its tested range and its effect on the funding gap and service outcome.",
+   "body_md": "A sensitivity table turns the base case into a decision tool. For each assumption, show the base value, the tested range and the effect on the outcome.\n\n| Assumption | What to test | Why it matters |\n| --- | --- | --- |\n| Demand and active connections | Slower take-up or stronger productive use | Changes energy sold and revenue timing |\n| Capital cost | Equipment, logistics and civil works | Changes the capital requirement |\n| Operating cost | Maintenance, replacement and fuel | Changes annual costs and reserves |\n| Tariff and collection rate | Affordable tariff or weaker collections | Changes revenue and the subsidy gap |\n| Subsidy timing | Delayed or staged disbursement | Changes funding needs and the construction plan |\n| Grid arrival | Earlier or later connection | Changes the useful life and design of off-grid investment |\n| Resilience events | Outages, floods or seismic events | Changes design cost and service assumptions |\n\nShow both the funding gap and service outcome under each case. If the programme remains workable after the stress case, state that. If it does not, identify the required response: a smaller phase, different tariff, more support or a revised service objective.\n\nAvoid an unexplained downside figure. A reviewer needs to know which assumption moved, how much it moved and what changed in the investment case."
+  },
+  {
+   "h2": "The decision the case should end with",
+   "answer": "End the investment case with a decision, not a summary. State whether the programme should proceed, proceed in phases, be resized or wait for specific evidence. Name the conditions: tariff structure, subsidy commitment, procurement route and unresolved technical or social checks. The Lumen8 programme plan can include settlement screening, a phased build order, an investment plan, map files and dashboard access.",
+   "body_md": "A complete case answers five questions in the same order:\n\n1. What service is delivered?\n2. Who receives it?\n3. What does it cost to build and operate?\n4. How is it paid for?\n5. What must change for the result to hold?\n\nClose with the conditions for approval. A reviewed case may still require a signed subsidy commitment, a procurement strategy, a grid-connection study, an environmental and social assessment or further field work.\n\nLumen8 offers three study tiers:\n\n| Study tier | Scope | Typical time |\n| --- | --- | --- |\n| Pre-feasibility screen | One site or one district | 2 to 3 weeks |\n| Feasibility study | One site or a cluster | 4 to 8 weeks |\n| Programme plan | A country, province or funding programme | 6 to 12 weeks |\n\nA programme plan screens every unelectrified settlement in scope, ranks the least-cost option for each settlement, sets a phased build order and prepares an investment plan, map files and dashboard access. The study process starts with a 30-minute scoping call, followed by a statement of work, the study, and delivery and review.\n\nFixed price per study, set in the statement of work after a scoping call. Billed by milestone.\n\nUse [least-cost electrification planning](/guides/least-cost-electrification-planning/) to select and sequence technology options. The [feasibility study service](/studies.html) defines the available deliverables and study tiers."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is the difference between a rural electrification investment case and a feasibility study?",
+   "a": "A feasibility study tests whether a site or programme is technically and economically workable and provides the supporting evidence. A rural electrification investment case turns that evidence into a funding decision. It connects service objectives to capital and operating needs, tariffs and collections, subsidy requirements, sensitivities and explicit approval conditions."
+  },
+  {
+   "q": "How do I calculate the subsidy needed for a rural electrification programme?",
+   "a": "Start with the annual cost of delivering the agreed service and subtract realistic revenue from tariffs and collections after applying the relevant tariff policy. The remainder is the operating gap. Calculate the unfunded capital requirement separately. Then test both gaps against cost, demand, collection and subsidy-timing sensitivities before presenting them to funders."
+  },
+  {
+   "q": "Should a rural electrification investment case include grid extension?",
+   "a": "Include grid extension when it is a credible service option. Compare its capital cost, operating requirement and connection timing with mini-grid and standalone options on the same basis. Treat grid arrival as a sensitivity because an earlier connection can shorten the useful operating period of an off-grid asset."
+  },
+  {
+   "q": "What tariff assumptions should a rural electrification business case use?",
+   "a": "Use the tariff structure customers can pay, the connections expected in each period and a collection rate supported by evidence. Separate household, business and public-service tariffs where they differ. Compare an affordability-constrained case, a cost-recovery case and a recommended balance. Show the subsidy gap under each rather than relying on one headline tariff."
+  },
+  {
+   "q": "Which sensitivities matter most in a rural electrification investment case?",
+   "a": "Start with demand and connection take-up, capital cost, operating and replacement cost, tariff, collection rate, subsidy timing and grid arrival. Add site-specific hazards where they affect cost or service continuity. Name each input change, show the range tested and explain its effect on the funding gap and service outcome."
+  },
+  {
+   "q": "Can Lumen8 prepare the investment case for a village programme?",
+   "a": "Yes. Lumen8 can screen and rank settlements, compare least-cost options, size systems, model tariffs and affordability, match funding instruments and prepare the deliverables agreed in the statement of work. A programme plan includes a phased build order and investment plan. The scoping call defines the final scope, dates, milestones and fixed price."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "rural electrification planning",
+   "url": "/rural-electrification.html",
+   "where": "Step 1: Define the service objective"
+  },
+  {
+   "anchor": "mini-grid tariffs guide",
+   "url": "/guides/mini-grid-tariffs/",
+   "where": "Step 3: Set revenue and tariff assumptions"
+  },
+  {
+   "anchor": "mini-grid financing guide",
+   "url": "/guides/mini-grid-financing/",
+   "where": "Step 4: Size the subsidy and funding gap"
+  },
+  {
+   "anchor": "least-cost electrification planning",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "The decision the case should end with"
+  },
+  {
+   "anchor": "feasibility study service",
+   "url": "/studies.html",
+   "where": "The decision the case should end with"
+  },
+  {
+   "anchor": "Request a study",
+   "url": "/studies.html#request",
+   "where": "The decision the case should end with"
+  },
+  {
+   "anchor": "mini-grid cost guide",
+   "url": "/guides/mini-grid-cost/",
+   "where": "Related"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 feasibility studies have three tiers: Pre-feasibility screen, Feasibility study and Programme plan.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Pre-feasibility screen covers one site or one district and takes 2 to 3 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Feasibility study covers one site or a cluster and takes 4 to 8 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Programme plan covers a country, province or funding programme and takes 6 to 12 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Programme plan screens every unelectrified settlement in scope, ranks the least-cost option for each settlement, sets a phased build order and prepares an investment plan, map files and dashboard access.",
+   "source": "pack"
+  },
+  {
+   "claim": "The study process includes a 30-minute scoping call, a statement of work, the study, and delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study pricing is fixed per study, set in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 ranks settlements using six signals: households without power, solar resource, distance from the grid, accessibility, hazard exposure and demand.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 village dossiers include a bill of quantities with sourced components, pole schedules, drawings, logistics routes and an offline field briefing.",
+   "source": "pack"
+  },
+  {
+   "claim": "The utility-scale workflow produces an itemised bill of materials with regional cost multipliers.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 matches programme funding instruments to sites and prepares application drafts from the analysis.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8's rural electrification module models ability to pay, willingness to pay and three tariff scenarios.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-004",
+ "url": "/guides/rural-electrification-business-case/",
+ "lang": "en",
+ "type": "guide"
+}

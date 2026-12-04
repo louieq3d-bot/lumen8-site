@@ -1,0 +1,145 @@
+{
+ "title": "Gender Impact Assessment for Mini-Grids | Lumen8",
+ "meta_description": "Assess gender outcomes in mini-grid planning, including access, decision-making, employment, safety, affordability and participation.",
+ "h1": "Gender impact assessment for mini-grids",
+ "answer_first": "A gender impact assessment for mini-grids examines how electricity access and project decisions affect women, men, and groups with different needs. It reviews service access, decision-making, employment, safety, affordability, and participation in planning. The assessment uses available evidence and local consultation to identify gaps. It does not ensure that any project will produce equal outcomes.",
+ "sections": [
+  {
+   "h2": "What a mini-grid gender impact assessment measures",
+   "answer": "A mini-grid gender impact assessment reviews six connected areas: access to electricity, participation in decisions, employment and income opportunities, physical and digital safety, affordability, and inclusion throughout planning. It compares different groups using local evidence rather than one household average. The result is a set of findings, risks, recommended safeguards, and indicators for later review.",
+   "body_md": "The assessment should be designed around the project’s operating model and affected communities. Start with who may receive a connection, who may be denied one, and who bears the cost of expanding the network.\n\nUse six assessment areas:\n\n- **Access:** Who can connect, and who faces physical, financial, administrative, or social barriers?\n- **Decision-making:** Who can influence tariffs, service rules, project design, complaints, and future investment?\n- **Employment and income:** Who can obtain paid work, training, procurement opportunities, or income from productive uses of electricity?\n- **Safety:** How do lighting hours, appliance use, travel, public spaces, and operations affect safety for different groups?\n- **Affordability:** Can each relevant group afford a connection and expected consumption without reducing essential spending?\n- **Participation:** Who was consulted, who was absent, and who can still shape decisions after construction?\n\nDo not present these as automatic outcomes. Record the evidence, the effect of the project model, and the uncertainty."
+  },
+  {
+   "h2": "How to collect gender-disaggregated evidence",
+   "answer": "Start with evidence that can be separated by gender and other locally relevant characteristics. Useful sources include customer records, connection applications, tariff and affordability data, complaint logs, employment records, consultation notes, and structured interviews. Label missing data and modelled values. Do not infer a person’s gender, household role, income, or safety experience from a map or satellite image.",
+   "body_md": "A useful evidence table records each indicator, its population, collection method, date, responsible owner, and confidence level. Include users and non-users, as well as people who declined a connection.\n\nRecommended evidence includes:\n\n- applications and connections by gender, where this has been collected;\n- reasons for rejection, delayed connection, or disconnection;\n- tariff, connection-charge, and appliance-affordability assumptions;\n- household decision-making roles and control over service payments;\n- training, construction, operations, maintenance, and supplier participation;\n- safety incidents, complaints, and unresolved maintenance issues;\n- attendance and influence in community meetings;\n- feedback received through separate and accessible consultation channels.\n\nUse local language and formats that make participation practical. Schedule meetings at times and places that different groups can attend. Provide options beyond the formal meeting where possible.\n\nDo not treat a household as a single gender unit. Where a service is shared, record who controls the connection, who manages daily expenditure, and who benefits from particular uses of electricity."
+  },
+  {
+   "h2": "How to assess access, affordability, and decision-making",
+   "answer": "Access and affordability should be tested together. Compare connection eligibility, upfront charges, expected bills, service quality, and productive-use opportunities across groups. Decision-making should be tested through participation, not head counts alone. Record who sets priorities, approves tariffs, resolves complaints, and influences later investment, then examine whether those roles are accessible and meaningful.",
+   "body_md": "### Access\n\nReview the customer journey from awareness to a working service:\n\n1. Is information available in locally used languages and accessible formats?\n2. Can a customer apply without unnecessary identity, land, credit, or approval barriers?\n3. Is the tariff and connection process clear before commitment?\n4. Is the delivered service reliable enough to support the intended use?\n5. Are new households and changing needs covered by a fair reconnection process?\n\nCompare outcomes, not only the number of connections. A lower connection count can reflect weak demand, affordability, service quality, or lack of awareness. The assessment should distinguish these causes.\n\n### Affordability\n\nTest the full household or business cash flow rather than the energy tariff alone. Include the connection charge, meter or service fees, relevant taxes, expected consumption, and the cost of necessary appliances. Where expenditure data are available, compare the energy burden with essential household spending.\n\nAvoid a single national threshold as proof of affordability. The relevant test depends on local income sources, cash-flow timing, price changes, and the cost of not connecting.\n\n### Decision-making\n\nMap who has influence before and after the mini-grid starts. Include household decisions, community priorities, operator tariff choices, complaint handling, and governance. Participation should influence an identified decision, not only appear in meeting attendance records."
+  },
+  {
+   "h2": "How to assess employment, safety, and participation",
+   "answer": "Employment assessment should track access to paid roles, training, contracting, and productive-use opportunities. Safety assessment should examine changes in lighting, travel, public spaces, appliance use, and operations for different groups. Participation assessment should record who helped define the project, who reviewed the design, who can alter decisions, and which groups remain underrepresented.",
+   "body_md": "### Employment and income\n\nReview whether women and men can enter the project’s value chain in different ways. Separate:\n\n- local construction and maintenance roles;\n- technical and supervisory positions;\n- operator and service roles;\n- business activity enabled by reliable electricity;\n- supplier and procurement participation.\n\nDo not count training attendance as employment. Do not count unpaid work as an equal substitute for paid work unless the assessment states that choice explicitly. Track wages, contract length, working conditions, safety equipment, and progression.\n\n### Safety\n\nCompare the baseline with the expected mini-grid condition. Consider:\n\n- the timing and reach of lighting;\n- travel to markets, schools, health facilities, water points, and work;\n- safety of electrical connections and appliances;\n- increased activity around generation or distribution assets;\n- safety during construction and maintenance;\n- digital and personal safety where devices or connectivity expand exposure.\n\nA reduction in one risk does not establish an overall safety benefit. Report who receives the change and who may face new exposure.\n\n### Participation\n\nUse a participation trail. It should show who was consulted, the questions raised, the response, the resulting change, and unresolved concerns. Include people who do not use electricity and people who face barriers to attending meetings.\n\nParticipation indicators can include representation by gender, accessibility accommodations, number of influence points, response to raised concerns, and continued participation after construction. These indicators do not prove equality on their own."
+  },
+  {
+   "h2": "How to turn findings into project actions and indicators",
+   "answer": "Convert each material finding into an action, owner, deadline, and indicator. Actions may change connection rules, consultation, employment plans, tariff design, safety controls, or complaint handling. Indicators should be tracked before construction, during commissioning, and after operation. Report results with the same gender and group distinctions used in the baseline.",
+   "body_md": "A practical findings register includes:\n\n| Field | What to record |\n|---|---|\n| Finding | The observed or expected gap and affected group |\n| Evidence | Source, date, coverage, and uncertainty |\n| Consequence | Effect on access, income, safety, or influence |\n| Action | Specific project response |\n| Owner | Named role responsible for delivery |\n| Deadline | Date or project milestone |\n| Indicator | Measurable change |\n| Status | Open, in progress, complete, or not accepted |\n\nSuggested indicators include:\n\n- connection acceptance and activation rates by group;\n- connection charge and tariff burden indicators;\n- share of relevant roles and contracts held by different groups;\n- training completion followed by paid participation;\n- safety complaints, incidents, and resolution time;\n- participation across project stages;\n- changes in household control over energy spending;\n- share of complaints resolved through accessible channels.\n\nUse baseline, target, actual, and review date fields. Where targets are set with communities, record the basis. A target is a management commitment, not evidence that an outcome has occurred."
+  },
+  {
+   "h2": "When to commission a gender-inclusive mini-grid study",
+   "answer": "Commission an assessment when the mini-grid changes household access or cost, creates paid work, alters public safety, depends on community consent, or serves groups with known participation barriers. It is also useful before tariff design, procurement, commissioning, and major expansion. Lumen8 can scope a fixed-price feasibility study around the project geography and the decision the client needs to make.",
+   "body_md": "The most useful study begins with a clear decision. Common decisions include:\n\n- which locations or communities to prioritise;\n- which tariff and connection model to use;\n- whether a mini-grid, grid extension, or standalone system fits local conditions;\n- how a programme should sequence investment;\n- what social, economic, and environmental safeguards to include;\n- which indicators to monitor after implementation.\n\nLumen8 offers three study tiers:\n\n- **Pre-feasibility screen:** one site or district, typically 2 to 3 weeks.\n- **Feasibility study:** one site or cluster intended for construction, typically 4 to 8 weeks.\n- **Programme plan:** a country, province, or funding programme, typically 6 to 12 weeks.\n\nThe process starts with a 30-minute scoping call. Lumen8 then prepares a statement of work covering scope, deliverables, dates, milestones, and a fixed price. The study follows, then delivery and review.\n\nPricing is fixed per study, set in the statement of work after a scoping call and billed by milestone. Results identify their sources, assumptions, and uncertainty. They are planning and feasibility estimates, not an independent engineer’s report or a promise of social outcomes.\n\nSee the [least-cost electrification planning guide](/guides/least-cost-electrification-planning/) for the wider planning context and the [Lumen8 mini-grid feasibility study service](/guides/mini-grid-feasibility-study/) for the study structure. The [rural electrification planning page](/rural-electrification.html) explains how Lumen8 supports village screening, design, finance, and construction planning."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What should a mini-grid gender impact assessment include?",
+   "a": "Include six areas: access to connections, decision-making power, employment and income opportunities, safety, affordability, and participation in planning. Use disaggregated evidence, local consultation, and a clear record of uncertainty. Compare the expected project condition with the baseline and assign actions and indicators to each material finding."
+  },
+  {
+   "q": "How can a mini-grid project measure affordability by gender?",
+   "a": "Compare connection charges, expected bills, service fees, appliance requirements, and the share of household spending needed for electricity across relevant groups. Include non-users and people who delayed or declined a connection. Treat gender as one part of the analysis, alongside income, household role, location, disability, and other locally relevant distinctions."
+  },
+  {
+   "q": "Does more participation by women prove gender equality?",
+   "a": "No. Participation measures can show who was heard and whether their input changed a decision. They do not prove equal access, income, safety, or control over electricity. A stronger assessment links participation to project decisions, then tracks service, financial, employment, and safety outcomes separately."
+  },
+  {
+   "q": "What safety outcomes should a mini-grid assessment examine?",
+   "a": "Examine lighting hours and coverage, travel to essential services, electrical safety, construction and maintenance risks, activity around project assets, and exposure linked to increased device use. Compare the baseline with the expected operating condition. Record who gains safety and who could face new risks."
+  },
+  {
+   "q": "Can satellite imagery show gender impacts?",
+   "a": "No. Satellite imagery can help observe built infrastructure and changes over time, but it cannot establish who controls electricity spending, who holds a job, who feels safe, or who influenced a decision. Those findings need consented interviews, service records, project administration data, and inclusive consultation."
+  },
+  {
+   "q": "When should the assessment happen?",
+   "a": "Start during feasibility and programme prioritisation, before final connection rules, tariffs, procurement, or community commitments. Repeat it during commissioning and operation using the same indicator definitions. Early assessment can change the design; later review shows whether intended safeguards are working."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "least-cost electrification planning guide",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "When to commission a gender-inclusive mini-grid study"
+  },
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "When to commission a gender-inclusive mini-grid study"
+  },
+  {
+   "anchor": "rural electrification planning page",
+   "url": "/rural-electrification.html",
+   "where": "When to commission a gender-inclusive mini-grid study"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "When to commission a gender-inclusive mini-grid study"
+  },
+  {
+   "anchor": "mini-grid financing guide",
+   "url": "/guides/mini-grid-financing/",
+   "where": "How to assess access, affordability, and decision-making"
+  },
+  {
+   "anchor": "mini-grid community engagement guide",
+   "url": "/guides/mini-grid-community-engagement/",
+   "where": "How to assess employment, safety, and participation"
+  },
+  {
+   "anchor": "carbon impact page",
+   "url": "/carbon-impact.html",
+   "where": "How to turn findings into project actions and indicators"
+  },
+  {
+   "anchor": "Request a study",
+   "url": "/studies.html#request",
+   "where": "When to commission a gender-inclusive mini-grid study"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 offers pre-feasibility screens for one site or district, typically taking 2 to 3 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 offers feasibility studies for one site or cluster, typically taking 4 to 8 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 offers programme plans for a country, province, or funding programme, typically taking 6 to 12 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study pricing is fixed per study, set in the statement of work after a scoping call, and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The study process is a scoping call, statement of work, study, and delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every study names its data sources and assumptions.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 results are planning and feasibility estimates rather than an independent engineer’s report.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-022",
+ "url": "/guides/energy-access-gender-impact/",
+ "lang": "en",
+ "type": "guide"
+}

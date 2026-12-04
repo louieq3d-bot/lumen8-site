@@ -1,0 +1,99 @@
+{
+ "title": "Load Factor Definition in Electricity | Lumen8",
+ "meta_description": "Learn the load factor definition in electricity, how it affects mini-grid sizing and cost, and how it differs from capacity factor.",
+ "h1": "Load Factor Definition in Electricity",
+ "answer_first": "Load factor is average electricity load over a specified period divided by peak load during that period. It shows how consistently demand uses available capacity. In a mini-grid, load factor helps connect average demand with the capacity needed to serve peaks. Capacity factor is different: it measures actual energy output relative to maximum possible output.",
+ "sections": [
+  {
+   "h2": "Load Factor Definition in Electricity",
+   "answer": "Load factor is the average load over a chosen period divided by the peak load during that period, expressed as a decimal or percentage. It indicates how steadily demand is used across the period. A load factor of 0.60 means average load is 60% of peak load. The selected period and peak definition must be stated for the result to be meaningful.",
+   "body_md": "The calculation is:\n\n**Load factor = average load ÷ peak load**\n\nIf average demand is 600 kW and peak demand is 1,000 kW, the load factor is **0.60**, or **60%**.\n\nThe period matters. A daily load factor and a monthly load factor can differ because daily peaks and average demand change. The peak basis should also be defined. A study should state whether peak load means the highest measured demand in the period or the design peak after applying a diversity factor.\n\nLoad factor is a planning measure used alongside energy-access and electricity-system analysis. It describes the relationship between average demand and peak demand. It does not replace the full load profile."
+  },
+  {
+   "h2": "Why Load Factor Matters for Mini-Grid Sizing",
+   "answer": "Load factor affects mini-grid sizing because it connects average demand with peak capacity. A low load factor can mean sharp peaks sit above a relatively low average, requiring more generation, inverter or battery capacity than daily energy demand alone suggests. It also shapes operating costs because equipment must cover peaks even when average output is lower.",
+   "body_md": "Sizing begins with energy demand, but installed capacity must also meet peak load. Load factor provides a compact measure of the relationship between those needs. A low factor may indicate that the mini-grid must carry short, high peaks. A high factor suggests demand is spread more evenly.\n\nFor battery planning, the calculation must also use the timing of demand. Load factor alone does not show when peaks occur, how long they last or whether solar generation can serve them. A detailed load profile is therefore needed for a defensible design.\n\nCost estimates also reflect these operating conditions. Capacity sized for peak demand adds capital cost. Unused capacity can reduce the economic return of the system. Lumen8 mini-grid designs use hour-by-hour demand, generation and storage dispatch.\n\nRead the [mini-grid sizing guide](/guides/mini-grid-sizing/) for the wider sizing method. The [electricity-access glossary](/glossary/) collects related definitions for planning work."
+  },
+  {
+   "h2": "Load Factor vs Capacity Factor",
+   "answer": "Load factor describes demand: average load divided by peak load. Capacity factor describes actual output: energy generated over a period divided by the energy possible at maximum output over the same period. Load factor helps size demand-side equipment. Capacity factor describes how a generating asset performs against its available capability.",
+   "body_md": "These terms describe different parts of an electricity system:\n\n| Term | Numerator | Denominator | What it describes |\n|---|---|---|---|\n| **Load factor** | Average load over a period | Peak load during the period | How demand varies relative to its peak |\n| **Capacity factor** | Actual energy generated | Energy possible at maximum output over the same period | How a generating asset performs against its maximum capability |\n\nFor example, a mini-grid may have a load factor of 0.50 because demand peaks twice the daily average. Its solar system may have a different capacity factor because weather, available solar hours and system limits restrict energy production.\n\nThe denominator is the key distinction. Load factor concerns the load. Capacity factor concerns generation. Neither metric should replace the other in a sizing or investment case.\n\nSee [capacity factor](/glossary/capacity-factor/) for the generation-side definition. The [glossary index](/glossary/) explains related planning terms."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is the load factor definition in electricity?",
+   "a": "Load factor is average electricity load over a specified period divided by peak load during that period. For example, an average load of 600 kW and a peak load of 1,000 kW produce a load factor of 0.60, or 60%. The period and peak definition should be stated with the result."
+  },
+  {
+   "q": "Is a higher load factor better?",
+   "a": "A higher load factor generally means demand is more consistent relative to peak demand. It can reduce the amount of capacity needed to cover short peaks. It does not ensure lower total cost, because generation cost, load shape, equipment choice, battery requirements and local conditions still determine the system design."
+  },
+  {
+   "q": "How is load factor different from capacity factor?",
+   "a": "Load factor divides average demand by peak demand. Capacity factor divides actual energy generated by the energy possible at maximum output over the same period. The first describes demand. The second describes generation performance. They answer different questions and should not be used interchangeably."
+  },
+  {
+   "q": "How is load factor used in mini-grid sizing?",
+   "a": "It helps connect average demand with the peak capacity the system must serve. A low load factor may indicate sharp peaks and a need for additional generation, inverter or battery capacity. Hour-by-hour load and dispatch analysis is still needed because load factor does not show when peaks occur or how long they last."
+  },
+  {
+   "q": "Can load factor be expressed as a percentage?",
+   "a": "Yes. Multiply the decimal result by 100. An average load of 600 kW divided by a peak load of 1,000 kW gives 0.60, or 60%. Record the measurement period and the definition of peak used because changing either can change the result."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "mini-grid sizing guide",
+   "url": "/guides/mini-grid-sizing/",
+   "where": "Why Load Factor Matters for Mini-Grid Sizing"
+  },
+  {
+   "anchor": "electricity-access glossary",
+   "url": "/glossary/",
+   "where": "Why Load Factor Matters for Mini-Grid Sizing"
+  },
+  {
+   "anchor": "capacity factor",
+   "url": "/glossary/capacity-factor/",
+   "where": "Load Factor vs Capacity Factor"
+  },
+  {
+   "anchor": "glossary index",
+   "url": "/glossary/",
+   "where": "Load Factor vs Capacity Factor"
+  },
+  {
+   "anchor": "feasibility studies",
+   "url": "/studies.html#request",
+   "where": "Why Load Factor Matters for Mini-Grid Sizing"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Load factor is average load over a period divided by peak load during that period.",
+   "source": "pack"
+  },
+  {
+   "claim": "Load factor helps connect average demand with the capacity required to serve peaks in a mini-grid.",
+   "source": "pack"
+  },
+  {
+   "claim": "Capacity factor describes actual energy output relative to maximum possible output over the same period.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 mini-grid systems are sized through hour-by-hour demand, generation and storage dispatch.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-050",
+ "url": "/glossary/load-factor/",
+ "lang": "en",
+ "type": "glossary"
+}

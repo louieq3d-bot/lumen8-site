@@ -25,10 +25,13 @@ HOLD = {"l8-031": "Bahasa: native review", "l8-032": "Bahasa: native review", "l
 # l8-003, l8-018 and l8-022 (tool copy) were held until their calculators existed; they now render with the forms in
 # tools/calculators.py and js/calc.js.
 
-index = {r["id"]: r for r in json.loads((STAGE / "lumen8" / "index.json").read_text(encoding="utf-8"))}
+# wave 1 ids are l8-NNN (lumen8/index.json); wave 2 ids are lum2-NNN (wave2/lumen8/index.json, staged into lumen8-cleared
+# by lumen8-cleared/stage_wave2.py). Wave-2 Bahasa pages and pages with an open [CHECK] are not staged yet.
+WAVES = [("l8-", STAGE / "lumen8" / "index.json"), ("lum2-", STAGE / "wave2" / "lumen8" / "index.json")]
+index = {r["id"]: r for _, f in WAVES for r in json.loads(f.read_text(encoding="utf-8"))}
 OUT.mkdir(parents=True, exist_ok=True)
 done, skipped = [], []
-for v in sorted((CLEARED / "verdicts").glob("l8-*.json")):
+for v in sorted(f for pre, _ in WAVES for f in (CLEARED / "verdicts").glob(pre + "*.json")):
     verdict = json.loads(v.read_text(encoding="utf-8"))
     pid = v.stem
     if verdict.get("verdict") != "publish":
@@ -48,7 +51,7 @@ for v in sorted((CLEARED / "verdicts").glob("l8-*.json")):
     page.update({"id": pid, "url": spec["url"], "lang": spec["lang"], "type": spec["type"]})
     (OUT / f"{pid}.json").write_text(json.dumps(page, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     done.append(pid)
-for f in OUT.glob("l8-*.json"):
+for f in [f for pre, _ in WAVES for f in OUT.glob(pre + "*.json")]:
     if f.stem not in done:
         f.unlink()
 print(f"import_kw: {len(done)} imported")

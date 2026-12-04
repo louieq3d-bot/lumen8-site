@@ -1,0 +1,134 @@
+{
+ "title": "Shore Power Technical Options for Ports | Lumen8",
+ "meta_description": "Compare shore power voltage, frequency and connection options for ports, with guidance on retrofits, generator displacement and berth design.",
+ "h1": "Shore power technical options for ports",
+ "answer_first": "Shore power at a port connects a vessel to an onshore electricity supply through medium-voltage or low-voltage distribution, then steps voltage and frequency down to the vessel’s required service level. The right option depends on vessel needs, berth infrastructure, available grid capacity, connection sequence and the retrofit limits of both ship and port.",
+ "sections": [
+  {
+   "h2": "What shore power options should a port engineer compare?",
+   "answer": "Compare the supply path, not just the plug. A port should assess medium-voltage and low-voltage distribution, vessel-side voltage and frequency requirements, converters where needed, the shore-to-ship connection sequence, protection and metering, and the ability of the berth to meet the vessel’s load. The preferred option must fit the ships expected at the berth and the port’s existing electrical infrastructure.",
+   "body_md": "A shore power system has four connected parts: the port’s electricity supply, shore-side distribution and conversion equipment, the connection equipment at the berth, and the vessel-side receiving system. A change in any part can affect capital cost, operating procedure and reliability.\n\nThe main comparison dimensions are:\n\n- **Supply voltage:** whether the berth receives medium voltage from the port network or low voltage from a local transformer.\n- **Service voltage and frequency:** what the connected vessel can accept, and whether conversion is needed.\n- **Connection method:** how the vessel and port exchange start, readiness and safety signals.\n- **Power quality:** voltage variation, frequency, harmonics, fault levels and earthing arrangements.\n- **Berth capacity:** available power, connection points, cable reach and simultaneous connections.\n- **Retrofit constraints:** space, weight, cable handling, existing shipboard systems and planned vessel service life.\n\nA berth should not be designed around one vessel class alone. Equipment should support the vessel mix expected during the berth’s operating life. Lumen8’s [ports and shore-power workspace](/ports.html) can assess berth conditions and place shore-power equipment in a 3D berth twin."
+  },
+  {
+   "h2": "How does shore power supply work at a port?",
+   "answer": "The port supplies electricity from the grid or another approved source through shore-side switchgear and transformers. Equipment at the berth conditions the electricity for the vessel. The ship and port then complete a controlled connection, exchange readiness and protection signals, and energize vessel loads only after both sides confirm that the connection is safe.",
+   "body_md": "A practical shore power sequence has five stages:\n\n1. **Preparation:** the vessel requests connection and confirms that its auxiliary generators can be shut down safely.\n2. **Berth readiness:** the port checks that the outgoing feeder, protection, earthing, cable and connection point are available.\n3. **Connection:** crew members on both sides connect the mechanical and electrical interfaces using the agreed procedure.\n4. **Energisation:** shore-side equipment conditions the supplied voltage and frequency for the vessel’s service requirements before load transfer.\n5. **Operation:** the vessel runs selected hotel and cargo loads from shore power while the on-board generators remain available for emergency and manoeuvring requirements.\n\nThe exact sequence and electrical interface must be agreed between the port and vessel operator. They should be recorded in operating procedures, testing protocols and emergency arrangements.\n\nStart-up power is not the only design issue. Hotels, cargo equipment, cold-chain systems and shore charging can create different demand profiles. The feeder and berth equipment should therefore be assessed against coincident load, not only a vessel’s maximum generator rating."
+  },
+  {
+   "h2": "Which shore power voltage and frequency options are available?",
+   "answer": "Ports may receive medium voltage and distribute it at the berth, or use low voltage from transformers near the quay. The vessel-side service may use a different voltage or frequency from the port supply. Equipment can provide a direct connection where compatible or conversion where required. The applicable ship, installation and port requirements must be confirmed for each project.",
+   "body_md": "### Supply-side options\n\n**Medium-voltage connection**\n\nA medium-voltage supply can reduce distribution losses over longer distances and support a larger berth load. It requires suitable switchgear, protection, transformer capacity and a defined switching strategy. It may suit established port networks with spare electrical capacity.\n\n**Low-voltage connection**\n\nLow voltage is easier to terminate and operate at a local berth. It normally requires one or more transformers close to the quay. The installation must allow safe access, cable routing and maintenance without disrupting port operations.\n\n### Vessel-side options\n\nA vessel may need an AC connection at the voltage and frequency used by its auxiliary electrical system. If the shore system and ship requirements do not match, frequency conversion or other conversion equipment may be needed. Converter sizing depends on the loads to be supplied and the required operating envelope.\n\n### Standards check\n\nThis page does not assert that a particular voltage or frequency is mandated for every port or vessel. Requirements depend on the applicable national rules, the vessel class, the utility connection, port electrical standards and the terms of the connection agreement. Record the governing requirement in the project specification before selecting equipment.\n\nEstablish the load that each voltage and conversion option must serve with a shore-power demand assessment first."
+  },
+  {
+   "h2": "How should the shore-to-ship connection be engineered?",
+   "answer": "The connection must coordinate mechanical, electrical and procedural controls across both organizations. It should define how the cable is handled, how grounding is established, when supply is permitted, what signals confirm readiness and how a fault or interrupted supply is handled. The arrangement should also protect personnel, the vessel and the port network during every operating state.",
+   "body_md": "The connection arrangement should address:\n\n- **Mechanical compatibility:** cable type, connector arrangement, cable reach, vessel-side handling and assistance required during connection.\n- **Grounding and bonding:** the agreed grounding sequence before energisation and the treatment of the connection during normal operation.\n- **Protection:** fault levels, overload response, isolation and access arrangements for shore and ship equipment.\n- **Control and status:** confirmation that the vessel is ready, the berth feeder is available, the connection is complete and shore supply may begin.\n- **Protection against backfeed:** clear boundaries for power sources and operating states.\n- **Emergency response:** instructions for disconnection, loss of supply, equipment failure and movement of the vessel while connected.\n- **Testing:** commissioning tests, periodic checks and records of interface changes.\n\nConnection equipment should be positioned so a vessel can connect without creating an obstruction to mooring, cargo handling or emergency access. Cable route length should also account for vessel movement, gangway placement and changes in tide or water level.\n\nA port may need more than one physical connection point to serve different berth faces or vessel classes. The business case then connects these engineering choices to demand, cost and revenue assumptions."
+  },
+  {
+   "h2": "What retrofit constraints matter for older ships and ports?",
+   "answer": "Retrofit limits can determine whether a berth is technically and commercially viable. Ship-side work may include a new connection point, cable-handling equipment, protective devices, control logic and changes to auxiliary machinery. Port-side work may include a new transformer, switchgear, subsea or shore cabling, civil works and berth safety provisions.",
+   "body_md": "### Ship-side constraints\n\nAn older vessel may lack a suitable connection system, adequate cable reach, modern protection, compatible controls or safe access for connection crews. Space and weight can restrict equipment placement. Retrofitting also creates a ship-availability issue while the vessel is out of service.\n\nThe vessel’s onboard generators should remain available for emergency use, manoeuvring and other duties that cannot be transferred safely to shore supply. Shore power can displace generator running hours and fuel use where the vessel and operating procedures permit, but it does not remove the generator from the vessel’s safety role.\n\n### Port-side constraints\n\nA berth may lack spare feeder capacity, a suitable transformer, space for switchgear or a safe connection area. Civil works may be needed for ducts, foundations and access. Work near an operating quay also has to account for vessel operations, cargo handling and emergency routes.\n\n### Planning implications\n\nRecord which assets require retrofit and which are already suitable. Separate vessel-specific work from berth infrastructure that can serve several ship classes. Use vessel interviews and berth surveys before placing the connection point or selecting cable equipment.\n\nThese technical options should be assessed with the actual berth geometry, electrical supply and expected vessel roster."
+  },
+  {
+   "h2": "How much on-board generator operation can shore power displace?",
+   "answer": "Shore power can displace generator operation for the loads covered by the shore connection while the vessel is berthed. The practical displacement depends on the connection rating, vessel load schedule, operating practice and any hotel-load limits. Emergency generation remains part of the vessel’s safety arrangements and should not be counted as displaced capacity.",
+   "body_md": "Begin with the vessel’s load profile during the berth window. Separate continuous hotel loads, intermittent cargo loads, peak demand and equipment that cannot operate on shore supply. Then compare that profile with the available berth power and the connection rating.\n\nThe operating plan should state:\n\n- when the vessel connects;\n- which generators are shut down or placed on standby;\n- which loads are transferred;\n- how generator restart is handled if shore supply is lost; and\n- how operational limits affect cargo handling or schedules.\n\nA fuel and emissions estimate should use the actual operating profile, available connection capacity and local fuel assumptions. Do not assume that a vessel’s full installed generator capacity is displaced for the whole berth stay.\n\nFor the terms used on this page, see the [onshore power supply glossary entry](/glossary/onshore-power-supply/)."
+  },
+  {
+   "h2": "How do you select the best technical option for a berth?",
+   "answer": "Select the option that matches the expected vessel loads, connection standard, berth conditions and port electrical system. Compare direct and converted supply routes, available transformer and feeder capacity, connection reliability, civil works and vessel retrofit needs. Then test the selected arrangement against normal operation, peak load, outages and emergency response.",
+   "body_md": "Use this sequence:\n\n1. **Define the vessel requirement:** voltage, frequency, maximum connection rating, connection type and operating profile.\n2. **Audit the berth:** existing transformers, switchgear, feeder route, civil space, cable access and connection position.\n3. **Screen supply options:** direct connection, transformer-fed low voltage, or conversion where the service requirements justify it.\n4. **Check compatibility:** protection, grounding, controls, power quality and emergency operating arrangements.\n5. **Price the retrofit:** separate port infrastructure from vessel-specific changes and recurring operating costs.\n6. **Test operations:** run commissioning cases, including loss of supply and protection trips.\n7. **Document the decision:** record inputs, assumptions, open warnings and the basis for the selected option.\n\nLumen8 offers [feasibility studies](/studies.html#request) for port energy projects. The service uses a fixed price per study, set in the statement of work after a scoping call and billed by milestone."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What are the main shore power technical options for a port?",
+   "a": "Ports can use medium-voltage supply with berth-level distribution, low-voltage supply from local transformers, or a converted arrangement where the ship’s service voltage or frequency differs from the port supply. Selection depends on vessel requirements, available feeder capacity, connection equipment, protection and the expected load profile. No single option suits every berth or vessel class."
+  },
+  {
+   "q": "Does shore power have to use one fixed voltage and frequency?",
+   "a": "The correct arrangement depends on the applicable ship, installation and port requirements, plus the terms agreed between the vessel and port. Some ships can accept a direct service connection. Others need local transformers or frequency-conversion equipment. The project specification should state the governing standard rather than assume a universal requirement."
+  },
+  {
+   "q": "Can shore power fully replace a vessel’s onboard generators?",
+   "a": "It can displace generator operation for suitable loads while the vessel is connected and berthed. It does not remove the need for emergency and manoeuvring generation. The achievable displacement depends on connection capacity, vessel demand, operating procedures and whether the generators can remain on standby without conflicts."
+  },
+  {
+   "q": "What makes an older ship difficult to connect to shore power?",
+   "a": "Common constraints include no connection point, unsuitable cable reach, limited space for control and protection equipment, and an auxiliary electrical system that cannot accept the intended service. Each ship may also need operational changes for safe shutdown, emergency restart and loss of supply. A vessel survey should confirm the retrofit scope."
+  },
+  {
+   "q": "How should a port choose between medium-voltage and low-voltage supply?",
+   "a": "Compare the expected berth load and future vessel mix with the port’s existing distribution network. Medium voltage may suit larger or longer distribution routes but needs suitable switchgear and protection. Low voltage may simplify local distribution but requires transformer capacity near the berth. Installed cost, losses, maintenance and expansion options belong in the comparison."
+  },
+  {
+   "q": "What should a shore power feasibility study include?",
+   "a": "It should define the vessel load and service requirements, inspect the berth’s electrical supply and connection constraints, compare technical options, identify ship and port retrofits, and test the selected arrangement against operation and emergency cases. Lumen8’s study also names its inputs, assumptions and uncertainty so an independent reviewer can check the results."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "ports and shore-power workspace",
+   "url": "/ports.html",
+   "where": "What shore power options should a port engineer compare?"
+  },
+  {
+   "anchor": "feasibility studies",
+   "url": "/studies.html#request",
+   "where": "How do you select the best technical option for a berth?"
+  },
+  {
+   "anchor": "onshore power supply",
+   "url": "/glossary/onshore-power-supply/",
+   "where": "Related"
+  },
+  {
+   "anchor": "Lumen8 ports and shore power",
+   "url": "/modules/maritime.html",
+   "where": "Related"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8's ports workspace can assess berth conditions and design a shore-power installation with a costed business case.",
+   "source": "pack"
+  },
+  {
+   "claim": "The port dossier includes Traffic, Load, Money, Emissions, Grid and Evidence tabs.",
+   "source": "pack"
+  },
+  {
+   "claim": "The berth twin supports placing a shore-power unit, adding a pit, routing cable, berthing a ship and running a year of simulation.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 feasibility studies have a scoping call, statement of work, study, delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Lumen8 study has a fixed price set in the statement of work after a scoping call and is billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every Lumen8 study names its data sources and assumptions.",
+   "source": "pack"
+  },
+  {
+   "claim": "No particular shore-power voltage or frequency is mandated for every port or vessel in this guide.",
+   "source": "[CHECK: applicable national, vessel, port and connection requirements]"
+  },
+  {
+   "claim": "The proposed shore-power grid connection page is a related guide but is not currently in the allowed URL list.",
+   "source": "[CHECK: URL approval for /guides/shore-power-grid-connection/]"
+  }
+ ],
+ "id": "lum2-037",
+ "url": "/guides/port-shore-power-technical-options/",
+ "lang": "en",
+ "type": "guide"
+}

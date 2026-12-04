@@ -1,0 +1,160 @@
+{
+ "title": "Mini-Grid Power Quality Requirements | Lumen8",
+ "meta_description": "A mini-grid feasibility study must cover voltage, frequency, harmonics, protection and earthing. What to specify, and why it moves the tariff and payback.",
+ "h1": "Mini-grid power quality requirements for a feasibility study",
+ "answer_first": "Mini-grid power quality requirements cover five areas a feasibility study must document: voltage variation and regulation, frequency, harmonics, protection coordination and earthing. They decide whether household appliances run correctly, whether the inverter and battery stay within limits, and whether the mini-grid earns the tariff the study assumes. Each one belongs in the electrical concept, not in a later construction package.",
+ "sections": [
+  {
+   "h2": "What mini-grid power quality requirements cover",
+   "answer": "A feasibility study's power quality section covers five areas: the allowed voltage variation and how the inverter regulates it, the frequency range and drift, harmonic distortion and inverter behaviour, protection coordination and earthing. Each area answers a different risk. Voltage decides whether appliances run at all. Frequency decides whether clocks and motors hold. Harmonics decide whether the inverter trips. Protection and earthing decide whether a fault is cleared safely.",
+   "body_md": "Power quality is a quality-of-service question. It sits between the sizing calculation and the operations agreement: the size of the inverter and battery sets how much power the system can pass, and the power quality section sets how clean and how stable that power is when it arrives.\n\nFor a mini-grid, five topics have to appear in the feasibility study.\n\n1. **Voltage variation and regulation.** Steady-state band at the load bus, voltage drop along the low-voltage network, and the regulation method at the inverter.\n2. **Frequency.** Allowed band, and what happens to the battery state of charge when generation and load do not match over an hour or a day.\n3. **Harmonics.** Total harmonic distortion and the individual limits that apply, and how the inverter behaves when the load is a mix of household and commercial appliances.\n4. **Protection.** Coordination across inverter, battery, switchgear and the interconnect to the grid or to an upstream feeder.\n5. **Earthing.** System earthing arrangement, grounding of the inverter and battery cabinets, and the earth electrode and its resistance.\n\nThese are the same five topics that appear in the utility-scale electrical stage, where they are handled as a single-line diagram, a cable schedule, protection coordination and an earthing study with standards-based checks and reported failures. For a mini-grid, the same structure applies, scaled to the village network rather than to a plant.\n\nNote where this fits in the wider workflow. A mini-grid feasibility study covers layout and electrical concept, an 8,760-hour energy model with losses, storage sizing, a grid-connection or mini-grid concept, and a CAPEX and OPEX build-up. The power quality content belongs in the electrical concept step, because a later correction to the protection or earthing design changes the bill of materials and the capital cost.\n\nIf you want the sizing logic first, read [how to size a mini-grid](/guides/mini-grid-sizing/)."
+  },
+  {
+   "h2": "Why voltage variation decides whether appliances work",
+   "answer": "Voltage variation decides whether a household appliance runs at all. Motors, compressors and electronics in an unserved village are often older, so they run at the low end of the allowed band and draw more current. That extra current heats cables and connectors, pulls the inverter away from its operating point, and turns a load switch into a trip. Set the voltage band before the network is drawn, not after.",
+   "body_md": "Rural household demand is not the demand of a new build. A village that has waited for grid connection accumulates appliances over decades: refrigerators, rice cookers, water pumps, television sets, small welding equipment near a workshop. Many are old and many sit near the bottom of the permitted voltage band.\n\nThat matters because the study has to answer a specific question: at the load bus, at the end of the longest feeder, at the worst hour of the year, does voltage stay inside the band the equipment can tolerate?\n\nThe study should state:\n\n- the steady-state voltage band at the load bus, and the regulation method the inverter uses to hold it;\n- the voltage drop along the low-voltage network, which is a function of conductor size and run length;\n- the behaviour when the inverter has to hold voltage on its own, which happens whenever the grid is not there to do it;\n- the starting behaviour of large motors, which pull a step change in current;\n- the result of a full-load serving run with the feeder at its longest.\n\nTwo failure modes sit behind the requirement. One is overvoltage at the bus when the inverter is running on a light load and the batteries are full. The other is undervoltage deep in the network when a pump or compressor starts. The first damages electronics. The second makes motors run hot, draws more current, and eventually trips the inverter.\n\nBecause the answer changes the design, it changes the capital cost. Conductor uprating, a transformer stage, a voltage regulation device and a reactive capability all sit in the CAPEX build-up. A study that leaves the voltage question open leaves the CAPEX build-up open too, and with it the tariff, the LCOE and the funding case.\n\nThe rural electrification platform already treats this as a design problem rather than a spreadsheet problem. The village digital twin rebuilds buildings, roads and terrain from satellite imagery and draws the low-voltage network house by house, then checks it against code. That per-household check is where the voltage drop question gets answered."
+  },
+  {
+   "h2": "Frequency, harmonics and inverter behaviour",
+   "answer": "Frequency is the second quality-of-service topic, and in an island mini-grid the study has to state the band and what the battery does when generation and load drift apart over an hour or a day. Harmonics are the third: the study should state total harmonic distortion, individual harmonic limits and the inverter's own behaviour under a mixed household and commercial load, because current distortion is what pushes an inverter into a trip.",
+   "body_md": "### Frequency\n\nOn a grid-connected site, frequency is set by the utility. On an isolated mini-grid, the inverter and battery set it, so the study has to state the allowed band, the control mode that holds it, and the energy consequences when they drift apart.\n\nThe hourly model is the right place to answer this. The mini-grid feasibility study runs an 8,760-hour energy model with losses, which gives the surplus and deficit pattern hour by hour. That pattern tells you whether the battery has to cycle more than its warranty assumes, and whether a diesel backup, if there is one, has to carry the peak. The dispatch consequence shows up directly in O&M and in the fuel line of the cost build-up.\n\n### Harmonics\n\nHousehold loads are not sinusoidal. Inverters and electronic loads create current distortion, and the distortion travels back into the inverter and the battery. The study should cover:\n\n- the total harmonic distortion limit applied at the load bus;\n- the individual harmonic limits, and which ones the inverter and the network are most exposed to;\n- the inverter's stated behaviour under distorted load, including protection behaviour and any derating;\n- the effect of a large single-phase load, such as a water pump or a workshop, on the network;\n- the filter or reactive requirement, if one is needed, and its cost and its effect on the CAPEX build-up.\n\nThe point is not that a village has a sophisticated load. The point is that a single oversized single-phase load changes the electrical concept, and the study either identifies it or leaves the design exposed to it.\n\nBoth topics also connect to how the design is verified. The engineering output in the platform is a single-line diagram, a cable schedule, protection coordination and an earthing study, with standards-based checks and failures reported rather than hidden. Where a check cannot be cleared, the pack lists it as an uncleared warning instead of assuming a pass."
+  },
+  {
+   "h2": "Protection coordination and earthing",
+   "answer": "Protection coordination decides whether a fault on one feeder is cleared by that feeder alone or by the whole mini-grid, and whether the inverter shuts down when it should. Earthing decides whether the metalwork is safe when a fault occurs and whether the system holds a stable reference voltage. Both are cost items as well as safety items, and both belong in the study's risk register.",
+   "body_md": "### Protection\n\nProtection coordination in a mini-grid is not a copy of a grid substation scheme, because the inverter is not a generator in the classical sense and the battery is a second source. The study has to state:\n\n- the fault levels assumed at each point in the network;\n- the protection device and its settings at the inverter, the battery, the distribution board and the point of common coupling where a grid interconnect exists;\n- the discrimination between feeders, so a fault on one street does not darken the whole village;\n- the inverter's own protection behaviour under overvoltage, undervoltage, overcurrent and loss of grid;\n- the reset and restart behaviour, which decides how long a customer is off supply after a transient fault.\n\nFor a grid-connected mini-grid, the protection boundary with the utility is a separate negotiation, and the study should say plainly whether that agreement exists, what the utility requires at the point of connection, and what remains open.\n\n### Earthing\n\nThe earthing question is short and concrete: what is the system earthing arrangement, where is the neutral bonded, what is the earth electrode and what is its resistance, and how are the inverter and battery enclosures bonded. A village network with overhead distribution and steel poles has an earthing design that depends on local soil resistivity and the availability of a good electrode site, and that is a site-specific field question, not a default.\n\nProtection and earthing both carry cost. Switchgear, protection relays, grounding materials and installation labour all sit in the CAPEX build-up. They also carry risk, because uncleared protection or earthing items belong in the risk register with a named owner and a date. Every study in the feasibility service names its data sources and its assumptions, and carries a risk register alongside the financial model.\n\nThe platform treats voltage, protection and earthing as separate stages on the utility side for the same reason: each one is checkable on its own, and each one can fail on its own."
+  },
+  {
+   "h2": "What power quality does to appliance performance and revenue",
+   "answer": "Power quality reaches revenue through three routes: how many appliances actually work, how much energy the system has to produce to deliver the same service, and how many service hours the mini-grid loses to trips. The study therefore has to carry power quality into the tariff, the O&M line and the payback, not leave it in a technical annex. Appliance performance and revenue are two ends of the same calculation.",
+   "body_md": "A feasibility study is a financial document with a technical spine. Power quality sits on that spine, and the mechanism is straightforward.\n\n**Appliance performance.** Voltage below the band means compressors and motors run hot, draw more current, age faster and fail earlier. Overvoltage means electronics fail. Harmonics mean inverter trips and premature inverter replacement. Frequency drift means clock-based and motor-based loads misbehave. In each case the customer experiences the failure as the mini-grid's fault, not as an old appliance's fault.\n\n**Energy.** A distribution network with poor voltage regulation delivers less useful energy per kilowatt-hour generated, because the system has to run harder and longer to serve the same load. Where a study models the loss chain explicitly, this shows up in the loss bridge between gross and net output rather than being hidden in a single blended factor.\n\n**Availability.** Protection that trips on the whole system instead of one feeder converts a local fault into a village-wide outage. That affects the number of service hours in the year and, in a village where the mini-grid is the only source of electricity, the number of hours of refrigeration, milling, pumping and phone charging that actually work.\n\n**Revenue.** All three feed the same lines in the study. The tariff is set from the cost of delivering service, and the cost of delivering service includes the conductor, switchgear, protection, earthing and any filter that power quality requires. The O&M line includes the replacement of equipment that fails early because of power quality. The payback and the funding stack move with those numbers.\n\nThat is why power quality belongs in the feasibility study rather than in a later design package. The rural electrification dossier puts system design and drawings, tariffs and affordability, and the grid arrival signal in the same run, so a change in the electrical concept re-runs the finance instead of sitting beside it.\n\nFor the wider method, see how we approach a [mini-grid feasibility study](/guides/mini-grid-feasibility-study/) and what the study actually returns."
+  },
+  {
+   "h2": "How to check the power quality content of a study",
+   "answer": "Check five things in the electrical concept: a stated voltage band and regulation method, a voltage drop result at the worst load bus, a frequency band with the battery response, harmonic limits with the inverter behaviour, and a protection and earthing section with the open items named. A study that answers all five with numbers has covered power quality. A study that lists them without results has not.",
+   "body_md": "When you review a mini-grid feasibility study, the power quality section is short to check.\n\n1. **Voltage.** Is there a stated band at the load bus, a regulation method, and a voltage drop figure at the end of the longest feeder at full load? If the drop is described as acceptable without a number, ask for the number.\n2. **Frequency.** Is there a band, and is the response to a generation-load imbalance described in terms of battery cycling and any backup carry?\n3. **Harmonics.** Are total harmonic distortion and individual limits stated, and is the inverter's behaviour under distorted load named, with any derating?\n4. **Protection.** Is there a coordination scheme, a device list with settings, and the inverter's fault behaviour? For a grid interconnect, is the utility's requirement at the point of connection stated as agreed or open?\n5. **Earthing.** Is the arrangement, the electrode and the resistance stated, and is the electrode location flagged as a site-specific field item?\n\nThen trace it into the money. The items that arise from the answers, such as uprated conductor, a regulation device, a filter or added switchgear, should appear in the CAPEX build-up. If the electrical concept names a requirement and the cost build-up does not carry it, one of the two is wrong.\n\nAsk for the same treatment of uncertainty. Where a check cannot be cleared, it should appear as an uncleared warning with an owner, and in the risk register. A study that names its data sources and assumptions is easier to review than one that presents everything as settled.\n\nThe [feasibility study service](/studies.html) sets out the three tiers, the timeline and what each deliverable contains."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What are the main power quality requirements for a mini-grid?",
+   "a": "The main requirements are a stated voltage variation band at the load bus with a regulation method, a frequency band with the battery's response to imbalance, harmonic distortion limits and inverter behaviour under distorted load, protection coordination across inverter, battery and switchgear, and a system earthing arrangement with electrode resistance. A feasibility study should answer all five with figures and name what stays open."
+  },
+  {
+   "q": "Do mini-grids have to meet the same power quality rules as the utility grid?",
+   "a": "Not automatically. A grid-connected mini-grid has to meet the utility's requirements at the point of connection, which is a separate agreement, and the study should say whether that agreement exists. An isolated mini-grid sets its own voltage and frequency band, but household appliances still have to run, so the band still needs to be stated, defended and checked against the network design."
+  },
+  {
+   "q": "Why do harmonics matter for a village mini-grid?",
+   "a": "Because a village load is a mix of household appliances, and one oversized single-phase load such as a water pump or workshop can distort current enough to affect the inverter. Current distortion can push an inverter toward a trip or a derating. The study should state total harmonic distortion, the individual limits, the inverter behaviour under distorted load, and the cost of any filter that turns out to be needed."
+  },
+  {
+   "q": "How much does power quality change the cost of a mini-grid?",
+   "a": "It changes the bill of materials, so it changes capital cost, tariff, LCOE and payback. Uprated conductor, a regulation device, additional switchgear, protection relays, grounding materials and filters all come from the power quality answers. That is why the electrical concept sits in the feasibility study: a later change to protection or earthing changes the cost build-up and the whole financial case with it."
+  },
+  {
+   "q": "What should a feasibility study leave open rather than assume?",
+   "a": "The earthing electrode and its resistance depend on local soil resistivity and an electrode site that has to be identified in the field. Utility requirements at a point of connection are an agreement that may not yet exist. Where these items are open, they should appear in the risk register with an owner and a date, not as assumed values inside the model."
+  },
+  {
+   "q": "Does the Lumen8 engineering output actually check these items?",
+   "a": "The platform's engineering work includes a single-line diagram, a cable schedule, protection coordination and an earthing study, with standards-based checks and failures reported rather than suppressed. On the village side, the digital twin rebuilds buildings, roads and terrain from satellite imagery, draws the low-voltage network house by house and checks it against code. The electrical concept in a mini-grid feasibility study follows the same structure."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "how to size a mini-grid",
+   "url": "/guides/mini-grid-sizing/",
+   "where": "What mini-grid power quality requirements cover"
+  },
+  {
+   "anchor": "mini-grid feasibility study",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "What power quality does to appliance performance and revenue"
+  },
+  {
+   "anchor": "feasibility study service",
+   "url": "/studies.html",
+   "where": "How to check the power quality content of a study"
+  },
+  {
+   "anchor": "rural electrification planning",
+   "url": "/rural-electrification.html",
+   "where": "Why voltage variation decides whether appliances work"
+  },
+  {
+   "anchor": "utility-scale solar and storage design",
+   "url": "/utility-scale.html",
+   "where": "Frequency, harmonics and inverter behaviour"
+  },
+  {
+   "anchor": "mini-grid cost",
+   "url": "/guides/mini-grid-cost/",
+   "where": "What power quality does to appliance performance and revenue"
+  },
+  {
+   "anchor": "mini-grid demand assessment",
+   "url": "/guides/mini-grid-demand-assessment/",
+   "where": "Why voltage variation decides whether appliances work"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Mini-grid feasibility study tiers and typical time: pre-feasibility screen 2 to 3 weeks, feasibility study 4 to 8 weeks, programme plan 6 to 12 weeks",
+   "source": "pack"
+  },
+  {
+   "claim": "Feasibility study deliverables include layout and electrical concept, 8,760-hour energy model with losses, storage sizing, grid-connection or mini-grid concept, CAPEX and OPEX build-up, LCOE, financial model with funding stack, risk register, report and data files",
+   "source": "pack"
+  },
+  {
+   "claim": "Study price is a fixed price per study, set in the statement of work after a scoping call, billed by milestone",
+   "source": "pack"
+  },
+  {
+   "claim": "The utility-scale studio electrical stage covers single-line diagram, cable schedule, protection coordination and earthing study with standards-based checks and failures reported",
+   "source": "pack"
+  },
+  {
+   "claim": "Utility-scale output is a fourteen-tab engineering pack with DXF and LandXML exports and a 3D site model",
+   "source": "pack"
+  },
+  {
+   "claim": "The village digital twin rebuilds building footprints, roads and terrain from satellite imagery and draws the low-voltage network house by house, checked against code",
+   "source": "pack"
+  },
+  {
+   "claim": "Village solar and storage sizing dispatches across 8,760 hours for 25 years with yield reported from P50 through P99",
+   "source": "pack"
+  },
+  {
+   "claim": "Village dossiers include priority ranking, funding stack and grants, hazard and climate, grid arrival and a construction pack",
+   "source": "pack"
+  },
+  {
+   "claim": "Every study names its data sources and assumptions and is governed by the terms of service and statement of work",
+   "source": "pack"
+  },
+  {
+   "claim": "Study customers get access to the Lumen8 platform for their study area during the study",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 publishes guides on mini-grid sizing, cost and demand assessment",
+   "source": "pack"
+  },
+  {
+   "claim": "Specific voltage band, harmonic limit and earthing resistance figures",
+   "source": "[CHECK: standard and edition, jurisdiction, and the limit values]"
+  }
+ ],
+ "id": "lum2-047",
+ "url": "/guides/mini-grid-power-quality/",
+ "lang": "en",
+ "type": "guide"
+}
