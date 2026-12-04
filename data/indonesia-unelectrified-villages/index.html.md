@@ -45,7 +45,7 @@ Together the top five provinces by unelectrified households hold 525,911 of the 
 
 The register also records terrain. Highland is the largest class with 3,095 villages, followed by lowland (1,639), mixed (740), mountain-coast (733), dry-hilly (727), coastal (698), dense (440) and island (421). Terrain matters because it drives logistics cost and, often, whether grid extension or a local system is cheaper.
 
-The full province table, with distance to the predicted grid, solar resource, accessibility and least-cost option for every province, will be added to this page once the village module run has been reviewed.
+The full province table, with distance to the predicted grid, solar resource, accessibility and least-cost option for every province, will be added to this page once the village module run has been reviewed. Meanwhile, the free [electrification-gap explorer](https://lumen8.ai/data/electrification-gap-explorer/) puts the published province figures in a sortable table with a screening estimate of the investment to connect them.
 
 ## How our count differs from ESDM's 5,700 villages
 

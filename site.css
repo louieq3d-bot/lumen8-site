@@ -1364,3 +1364,10 @@ body{font-size:15.5px;line-height:1.58}
 .calc-u{font-family:var(--font-b);font-size:13px;color:var(--muted)}
 .calc-msg{margin:12px 0 0;font-size:14px;color:#f87171}
 .calc-note{margin:14px 0 0;font-size:13px;color:var(--muted)}
+/* electrification-gap explorer (/data/electrification-gap-explorer/) */
+.gap-sort{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left;display:inline-flex;gap:6px;align-items:baseline}
+.gap-sort:focus-visible{outline:2px solid var(--cyan);outline-offset:2px;border-radius:4px}
+.gap-sort span{display:inline-block;width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid var(--muted);opacity:.5;align-self:center}
+th[aria-sort] .gap-sort span{border-top-color:var(--cyan);opacity:1}
+th[aria-sort=ascending] .gap-sort span{border-top:0;border-bottom:5px solid var(--cyan)}
+#gap-table tfoot th,#gap-table tfoot td{color:var(--muted)}

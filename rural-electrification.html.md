@@ -106,7 +106,7 @@ A first programme
 
 ## From a region to a build order.
 
-A national programme is a list with reasons. These are the four steps that produce it, and each one leaves a document behind.
+A national programme is a list with reasons. These are the four steps that produce it, and each one leaves a document behind. To size the gap first, the free [electrification-gap explorer](https://lumen8.ai/data/electrification-gap-explorer/) ranks Indonesia's published province figures and screens the investment.
 
 01 · SCREEN
 
