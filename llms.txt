@@ -136,3 +136,8 @@ engineering design or an independent engineer's report.
 - [Energy Access Impact Simulation (Behavioural Twin) | Lumen8](https://lumen8.ai/modules/twin.html): Simulate how village households and businesses behave before and after electrification, with paired counterfactuals, placebo tests and signed impact indicators.
 - [Wind Farm Siting and Turbine Selection Software | Lumen8](https://lumen8.ai/modules/wind.html): Wind resource at four hub heights, turbine selection from 174 models, net annual energy and wake losses for small wind farms in Southeast Asia: the Lumen8 wind module.
 <!-- site_pages:end -->
+
+## Markdown copies
+
+- Every public page has a clean Markdown copy of its main content at the same URL plus `.md`: for example [/modules.html.md](https://lumen8.ai/modules.html.md), [/index.html.md](https://lumen8.ai/index.html.md) for the home page and [/guides/mini-grid-sizing/index.html.md](https://lumen8.ai/guides/mini-grid-sizing/index.html.md) for a page served at a folder URL.
+- [llms-full.txt](https://lumen8.ai/llms-full.txt): the home, studies, utility-scale, rural electrification, modules, mini-grids and guides pages as one Markdown file.
