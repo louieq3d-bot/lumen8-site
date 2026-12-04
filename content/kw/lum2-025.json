@@ -1,0 +1,159 @@
+{
+ "title": "SDG 7 Contribution Method for Energy Projects | Lumen8",
+ "meta_description": "How to estimate a mini-grid or solar project's contribution to SDG 7 indicators: data, denominators, baselines, additionality and limits.",
+ "h1": "How to estimate SDG 7 project contribution",
+ "answer_first": "Estimate a project's SDG 7 contribution by matching project outputs to each indicator, then dividing by a stated denominator, subtracting a counterfactual baseline, and reporting the result as an estimate with its uncertainty. The method below covers data requirements, denominators, additionality and limits. It is not a formal validation or attribution claim.",
+ "sections": [
+  {
+   "h2": "What SDG 7 measures and what your project can move",
+   "answer": "SDG 7 is framed around access to electricity, renewable energy share and energy intensity, under targets 7.1, 7.2 and 7.3 ([UN SDG indicator metadata](https://unstats.un.org/sdgs/metadata/?Text=&Goal=7&Target=)). A mini-grid or solar project contributes mainly through households and businesses gaining a new or better connection. The method needs an explicit indicator, a unit, a baseline and a denominator before any number is written.",
+   "body_md": "SDG 7 asks three things of the energy system. The indicator titles below are quoted from the [UN SDG indicator metadata](https://unstats.un.org/sdgs/metadata/?Text=&Goal=7&Target=):\n\n- **Access to electricity** (target 7.1, indicator 7.1.1, “Proportion of population with access to electricity”): the share of people with access, and by difference the number of people without it.\n- **Renewable energy share** (target 7.2, indicator 7.2.1, “Renewable energy share in the total final energy consumption”).\n- **Energy intensity** (target 7.3, indicator 7.3.1, “Energy intensity measured in terms of primary energy and GDP”): energy use per unit of GDP.\n\nA village mini-grid or a solar-plus-storage plant moves access first. It can contribute to the renewable share when generation displaces diesel or grid electricity, and to energy intensity only indirectly, through how much energy the served households then use.\n\nBefore any calculation, fix four things:\n\n1. **Indicator.** Which of the three targets is being claimed.\n2. **Unit.** People, households, connections, kWh, or a percentage point.\n3. **Baseline.** What the same indicator looked like without the project.\n4. **Denominator.** What the result is a share of.\n\nWrite those four down on one page. If a number cannot be attached to all four, it is a project output, not an SDG 7 contribution.\n\nEvery figure you publish should name the data source, the vintage and who produced it. Lumen8 studies name their data sources and assumptions in the statement of work, and the platform's carbon layer reports avoided tonnes against the baseline it replaces. The same discipline applies to SDG 7."
+  },
+  {
+   "h2": "Data requirements before you can calculate anything",
+   "answer": "Four input groups are needed: household and population counts for the served area, the pre-project energy supply and its cost, the post-project system output, and the national or district denominator the indicator is expressed against. Where an input is modelled rather than measured, say so and give the method. Unknown inputs stay unknown rather than being filled with a plausible number.",
+   "body_md": "Gather these before you build the model:\n\n**Served population.** Household counts for the area the system will serve, and how many of those households currently have no connection. Lumen8's village register carries household counts and unelectrified households per village, and its priority ranking is built on those counts. Where a settlement is not in the register, you need a field or administrative count, with its date.\n\n**Baseline supply.** What serves the area today: grid connection, no supply, diesel generator, kerosene lamp. For each, record hours of availability, reliability and the price paid.\n\n**System output.** Annual energy delivered, the number of new connections, and any productive use the system enables. Connection counts come from commissioning records, not from the design.\n\n**Denominator.** The population of the administrative unit the indicator is reported against, and the total final energy consumption if you are working on the renewable share. Take the population figure for the reporting unit from the national census or statistics office, and state its source and year.\n\n**Rules for the inputs.**\n\n- State the vintage of every input. A household count from two years ago is not a current count.\n- Flag modelled inputs. Income, poverty and development-status figures in the platform are modelled from provincial inputs, not measured per village, and the platform labels them as such.\n- Keep a gap register: what is missing, and how it affects the result.\n- Leave unknowns as unknowns. Do not substitute a national average for a village figure without saying so.\n\nThe Lumen8 feasibility study deliverables for a programme plan already screen every unelectrified settlement, rank it, and give the least-cost option per settlement, so the population and denominator inputs for a national programme can come from one run. See [the rural electrification planning page](/rural-electrification.html) for how that ranking works."
+  },
+  {
+   "h2": "Choosing the denominator and avoiding inflated claims",
+   "answer": "The denominator decides how large the claim looks. Use the same population and energy boundaries the reporting frame uses, state whether the result covers a village, a district or a country, and report the numerator and denominator side by side. A percentage point on a small area is not the same as a percentage point on a country, and should never be read as one.",
+   "body_md": "Three common denominator errors weaken an SDG 7 claim:\n\n**Using a project service area as the denominator.** A mini-grid connecting all 300 households in its own service area serves 100 percent of that area. As a share of the district that is a fraction of a percent. Report both: the share of the served area served, and the share of the reporting unit served.\n\n**Mixing an energy percentage with a population percentage.** A renewable share of final consumption has an energy denominator. A connection count has a population denominator. They do not add together.\n\n**Ignoring the counterfactual.** If the grid would have connected the village within three years, the project's near-term contribution is smaller than the raw count suggests. Lumen8 flags villages the grid is likely to reach soon so off-grid money goes where the grid will not; treat that as the additionality screen, and say how you treated flagged villages.\n\nSet the reporting frame before you compute anything:\n\n| Element | What to write down |\n| --- | --- |\n| Indicator | access to electricity, renewable share, or energy intensity |\n| Unit | people, households, connections, kWh, or percentage point |\n| Numerator | what the project contributed |\n| Denominator | population or energy total of the reporting unit |\n| Reporting frame | village, district, province, country |\n| Period | calendar year, and the year of the baseline |\n| Baseline | the counterfactual for the same unit and year |\n\nState the frame in the first line of the write-up. Most disputes about an SDG 7 number are really disputes about the frame."
+  },
+  {
+   "h2": "Baselines and additionality for an energy access project",
+   "answer": "A baseline is the expected supply without the project: grid arrival, extension of the existing programme, or continued use of kerosene and diesel. Additionality is the gap between that baseline and the project case, tested against the project's own counterfactual. Report the gross contribution and the additional contribution, and keep the modelled or assumed part of the baseline visible.",
+   "body_md": "**Baseline construction.** For an energy access project, build the baseline from what is documented:\n\n- The existing grid network and the extension programme, where the village appears in a published electrification plan.\n- The current off-grid supply: kerosene lighting, a private diesel generator, or a shared genset.\n- The prevailing cost and availability of that supply.\n\nWhere a plan names no villages, as is the case with the national rural electrification plan the platform reads, the platform's per-village arrival figures are modelled by a seeded rule and labelled as modelled on screen. Use them as a screening signal, not as a documented programme commitment, and say which one you used.\n\n**Additionality.** The additional contribution is the project case minus the baseline case:\n\n| Case | Connections | Annual energy supplied |\n| --- | --- | --- |\n| Baseline: no project | as expected from grid or existing off-grid supply | from that supply |\n| Project case | connections the project delivers | energy the project supplies |\n| Additional contribution | difference | difference |\n\nReport both rows. A reader who disagrees with your baseline can then see the size of the effect their disagreement has.\n\n**What is measured and what is modelled.** Lumen8 separates the two. Village household counts and electrification come from the utility's own list of unelectrified villages. Income, poverty status and development indices are modelled from province, topography and priority tier, so many villages share one value. Night-light readings are a single annual snapshot, not a trend. Keep that same labelling in anything you publish: measured, modelled or assumed."
+  },
+  {
+   "h2": "Worked method for a mini-grid or village solar project",
+   "answer": "Run the method in six steps: fix the indicator and frame, establish the baseline supply, count the served population, compute annual energy delivered, subtract the baseline case, and report the result with its source, its year and its uncertainty. Every step produces a line you can show a reviewer.",
+   "body_md": "**Step 1 — Fix indicator and frame.** Write the indicator, the unit, the reporting unit and the period on the first line.\n\n**Step 2 — Baseline supply.** Document what serves the area now and its availability and cost.\n\n**Step 3 — Served population.** Take the unelectrified households in the service area from the village register or an equivalent count, and state its date.\n\n**Step 4 — Output.** From commissioning or the verified run: new connections, households connected, annual kWh delivered, and diesel or kerosene use displaced.\n\n**Step 5 — Net the baseline.** Subtract what the baseline would have delivered over the same period. State the counterfactual arm used, and where the platform runs a simulated before-and-after comparison of household behaviour, say that it is a simulation with a placebo test, not a measurement.\n\n**Step 6 — Report.** Write the result as a share with a numerator, denominator, year and source. State what you did not claim.\n\nA written output might read:\n\n> Estimated contribution to SDG 7 access to electricity for the [district] reporting frame, [year]: [number] of the [number] people without electricity in the reporting unit gain access through [number] new connections from this project, against a baseline of [number] additional connections expected from grid extension over the same period. Baseline is modelled. Population denominator is [source, year]. This is an estimate for planning and reporting, not a validated or audited result.\n\nLumen8's platform applies the same discipline to carbon: avoided tonnes are reported against the diesel or grid baseline the asset replaces, gross and attributed figures are kept separate, and every annual verification is signed. For the wider measurement offer, see [the carbon impact page](/carbon-impact.html)."
+  },
+  {
+   "h2": "Limitations you should state rather than hide",
+   "answer": "The main limits are attribution, double counting, data vintage and uncertainty. One project cannot be shown to have caused a national change, another project may have funded the same households, and several inputs carry modelled or single-year values. Say which of these apply to your number, and keep the result framed as an estimate.",
+   "body_md": "State these limits in the write-up, each one that applies:\n\n- **No formal validation or attribution.** This is a contribution estimate prepared from project data and published statistics. It is not a validated claim, an audited result, or evidence that a project caused a change in an indicator.\n- **Double counting.** If two programmes serve the same households, each counts them. Publish the site list so overlaps can be found.\n- **Modelled inputs.** Household income, poverty status, development tier, arrival year and per-village electrification targets are modelled in the platform, not measured per village. A result that leans on them leans on the model.\n- **Single-year snapshots.** Where a light or night-time reading is used, it is one reading for one year. There is no monthly history or trend behind it.\n- **Denominator drift.** A population denominator changes between the baseline year and the reporting year. Hold the denominator constant or show both.\n- **Uncertainty.** Yield, cost and financing figures carry ranges. A contribution figure derived from them should carry a range too, not a single decimal.\n\nThe honest framing is: this is an estimate of contribution, with stated sources, stated assumptions and stated gaps. For the measurement framework behind these steps, see [the electrification impact evaluation framework](/guides/electrification-impact-evaluation-framework/) and [the mini-grid tariff affordability guide](/guides/mini-grid-tariff-affordability/)."
+  },
+  {
+   "h2": "Frequent questions",
+   "answer": "These are the questions that decide whether an SDG 7 contribution figure survives a review.",
+   "body_md": "- **Do I need an SDG 7 indicator to claim impact?** No. You can report project outputs without them. What you cannot do is report an output as an indicator contribution without a denominator, a baseline and a year.\n- **Who checks the numbers?** Lumen8 studies name their data sources, assumptions and uncertainty, and deliverables are built so an independent engineer can check every number. Lenders usually still appoint their own engineer for financial close.\n- **What about household income and poverty?** Those are modelled from provincial inputs, not measured per village. Use them for context and flag them as modelled.\n- **Can the platform do this for us?** Rural electrification planning already produces a ranked national build order with a least-cost option per settlement, and each village dossier carries grid arrival, climate, hazard and tariff layers. Ask for a programme plan study.\n- **Is the result lending-ready?** A study is a planning and feasibility study. It is not an underwriting opinion, and this estimate is not a compliance certificate.\n- **Who owns the results?** You do. Once paid, you may use the deliverables for any purpose of your organisation and share them with lenders, partners, contractors and authorities."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "Can I claim my project contributed to SDG 7 without third-party validation?",
+   "a": "You can report an estimate of contribution, provided you state the indicator, the unit, the denominator, the baseline, the period and the source of every input. You cannot describe that estimate as validated, audited or attributed. Validation means an independent check of the method and the data, which this method does not provide."
+  },
+  {
+   "q": "Which SDG 7 indicator does a village mini-grid affect?",
+   "a": "Access to electricity, directly, through new connections and households served. A share of renewable energy, when the system displaces diesel generation or grid electricity. Energy intensity only indirectly, through the energy the served households then consume. State which one you are reporting."
+  },
+  {
+   "q": "What denominator should I use for a small village project?",
+   "a": "Use two: the share of the service area served, and the share of the reporting unit served. A village mini-grid may reach every household in its own service area while moving the district indicator by a fraction of a percentage point. Publishing both prevents the larger number from being read as the smaller one."
+  },
+  {
+   "q": "How do I handle the case where the grid would have connected the village anyway?",
+   "a": "Treat it as additionality. Build a baseline case from the documented extension programme or, where no village-level plan exists, from a modelled arrival estimate, and subtract it from the project case. Publish the baseline row so a reader can see how much the conclusion depends on it."
+  },
+  {
+   "q": "How much of an SDG 7 result is measured and how much is modelled?",
+   "a": "Village household counts and electrification status come from the utility's own register of unelectrified villages, so those are measured. Income, poverty status, development tier, per-village grid arrival year and light-based readings are modelled or single-year snapshots. Label each input as measured, modelled or assumed in the write-up."
+  },
+  {
+   "q": "Does Lumen8 verify SDG 7 results against satellite imagery?",
+   "a": "For carbon, yes: built assets are re-observed by satellite, the avoided tonnes are measured against what exists, and each annual verification is signed and reproducible. For SDG 7 access indicators, the platform provides the registry counts, the ranking, the grid arrival signal and the household simulation inputs. The indicator contribution itself is your estimate, produced from those inputs."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "rural electrification planning and village ranking",
+   "url": "/rural-electrification.html",
+   "where": "Data requirements before you can calculate anything"
+  },
+  {
+   "anchor": "the carbon impact page",
+   "url": "/carbon-impact.html",
+   "where": "Worked method for a mini-grid or village solar project"
+  },
+  {
+   "anchor": "electrification impact evaluation framework",
+   "url": "/guides/electrification-impact-evaluation-framework/",
+   "where": "Limitations you should state rather than hide"
+  },
+  {
+   "anchor": "feasibility study tiers and deliverables",
+   "url": "/studies.html",
+   "where": "Frequent questions"
+  },
+  {
+   "anchor": "mini-grid tariff affordability guide",
+   "url": "/guides/mini-grid-tariff-affordability/",
+   "where": "Related"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "SDG 7 covers access to electricity, renewable energy share and energy intensity as its three targets.",
+   "source": "[CHECK: official SDG 7 target and indicator wording, units, custodian agency]"
+  },
+  {
+   "claim": "Lumen8's village register carries household counts and unelectrified households per village; the priority ranking uses unelectrified households with signals for solar resource, grid distance, accessibility, hazard and demand.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8's programme plan deliverable screens every unelectrified settlement, ranks it, gives the least-cost option per settlement, a phased build order, an investment plan, map files and dashboard access.",
+   "source": "pack"
+  },
+  {
+   "claim": "Village household counts and electrification come from the utility's register; income, poverty status and development status are modelled from province, topography and priority tier.",
+   "source": "pack"
+  },
+  {
+   "claim": "The per-village grid arrival year and planned electrification target are modelled by a seeded rule and labelled modelled; the national electrification plan read by the platform names no villages.",
+   "source": "pack"
+  },
+  {
+   "claim": "Night-light readings in the platform are a single annual reading per village, with no monthly history or trend.",
+   "source": "pack"
+  },
+  {
+   "claim": "Built assets are re-observed by satellite; avoided emissions are measured against the baseline the asset replaces, gross and attributed figures are reported separately, and each annual verification is signed.",
+   "source": "pack"
+  },
+  {
+   "claim": "Household behaviour before and after electrification is simulated with paired counterfactual arms and a placebo test; results are labelled live, replayed or synthetic.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 studies name their data sources and assumptions, and deliverables are built so an independent engineer can check every number; lenders usually appoint their own engineer for financial close.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study customers own the deliverables and may share them with lenders, partners, contractors and authorities.",
+   "source": "pack"
+  },
+  {
+   "claim": "Feasibility study tiers: pre-feasibility screen (one site or one district), feasibility study, programme plan; priced as a fixed price per study set in the statement of work after a scoping call, billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "Population denominator figures and their year for SDG 7 reporting.",
+   "source": "[CHECK: population denominator source and year]"
+  },
+  {
+   "claim": "The titles of SDG targets 7.1, 7.2 and 7.3 and of indicators 7.1.1, 7.2.1 and 7.3.1 (UN SDG indicator metadata).",
+   "source": "https://unstats.un.org/sdgs/metadata/?Text=&Goal=7&Target="
+  }
+ ],
+ "id": "lum2-025",
+ "url": "/guides/sdg7-project-contribution-method/",
+ "lang": "en",
+ "type": "guide"
+}

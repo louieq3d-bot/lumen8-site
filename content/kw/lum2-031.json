@@ -1,0 +1,135 @@
+{
+ "title": "How Much Diesel Backup Does a Mini-Grid Need? | Lumen8",
+ "meta_description": "Size diesel backup for a mini-grid using reliability targets, critical load, run-hours, fuel logistics and a comparison with more battery capacity.",
+ "h1": "How much diesel backup does a mini-grid need?",
+ "answer_first": "A mini-grid needs enough diesel backup to carry its critical loads during the outages the reliability target requires. Size the genset from peak demand, motor starts, expected run-hours and fuel-delivery limits, then compare the result with more battery capacity. There is no universal backup percentage.",
+ "sections": [
+  {
+   "h2": "What determines the required diesel capacity?",
+   "answer": "Required diesel capacity starts with the reliability target and the load that must stay on. Next, estimate credible outage durations and expected run-hours. Then confirm that fuel can arrive before reserves run out. A genset that meets the load but cannot receive fuel is not an adequate backup.",
+   "body_md": "Diesel backup is a resilience component in a solar-battery-diesel hybrid. It should serve a defined service obligation during outages, not provide routine power.\n\nSet the sizing basis from:\n\n- **Critical load:** Which household, productive-use, communications or essential services must operate during an outage?\n- **Reliability target:** What service level must the mini-grid hold, and for how long?\n- **Peak demand:** Can the genset handle the largest simultaneous load, including motor starting?\n- **Outage duration:** Model credible battery, resource and maintenance outages separately.\n- **Run-hours:** Estimate operating hours from the outage model.\n- **Fuel logistics:** Check storage, delivery frequency, travel time and minimum reserve.\n\nThe result should be a genset rating, a fuel reserve and a written operating rule. The wider solar, battery, load and dispatch calculation sits in our [guide to mini-grid sizing](/guides/mini-grid-sizing/).\n\nAgree the reliability target, the critical-load definition and the outage assumptions for the project before sizing starts."
+  },
+  {
+   "h2": "A practical diesel-backup sizing workflow",
+   "answer": "Start with critical-load demand, not total mini-grid demand. Add a justified margin, then test the genset against peak load, motor starts and acceptable voltage and frequency limits. Next, model fuel depletion over the required outage period and check delivery or storage. Finally, compare the reliability gained with added battery capacity.",
+   "body_md": "Use the same critical-load profile and outage cases for every option. This prevents a design from looking reliable only because it serves more loads than the service target requires.\n\nA workable sequence is:\n\n1. Define the loads that must operate during each outage type.\n2. Calculate peak demand, including starting demand for motors and other equipment.\n3. Select a genset rating that meets the load and the operating conditions at the site.\n4. Check voltage and frequency limits for sensitive equipment.\n5. Estimate fuel use at the relevant operating points and expected run-hours.\n6. Check storage, delivery lead time and the minimum usable reserve.\n7. Compare the diesel option with added battery storage.\n\nCompare the options on the same reliability target:\n\n| Question | Diesel backup | More battery |\n|---|---|---|\n| What improves? | Another source of generation for extended outages | Service duration without diesel and fewer starts |\n| What is exposed to? | Delivery delays, fuel price and servicing | Degradation, recharge time and replacement |\n| What must be checked? | Storage, delivery route and fuel reserve | Charge limits, cycle life and replacement timing |\n\nUse the diesel price, battery replacement cost, genset cost and logistics inputs of the case being assessed, each with its source and date."
+  },
+  {
+   "h2": "How should battery over-sizing be compared with diesel?",
+   "answer": "Treat extra battery as outage-energy capacity, not a generic reserve margin. Estimate the additional energy needed to extend critical service without diesel, then price its recharge demand, degradation and replacement. Compare this with the genset, fuel inventory, logistics and maintenance needed for the same reliability gain.",
+   "body_md": "A common mistake is to add a large battery margin and a full-backup genset for the same duty without checking whether both are needed.\n\nAsk two separate questions:\n\n1. **How much energy is needed to hold critical-load service through the expected outage?**\n2. **How much additional capacity is needed if diesel is unavailable or delayed?**\n\nThe second question may justify more battery. It may also justify a larger fuel reserve, mutual assistance or a second supply route.\n\nCompare specific configurations rather than one abstract number:\n\n- A genset sized for critical load only\n- A genset sized for the full evening peak, with load shedding\n- A smaller genset with a larger battery bridge\n- Two smaller gensets operated in sequence\n\nFor each option, record genset rating, battery energy and power, expected run-hours, fuel demand, outage service level, replacement timing and cost. Apply the same reliability target to all options.\n\nTake battery degradation, replacement, recharge and warranty assumptions from the supplier documents for the project."
+  },
+  {
+   "h2": "How many run-hours should the diesel backup have?",
+   "answer": "Run-hours should come from the outage model, not a fixed annual percentage. Separate maintenance runs, short battery outages, extended resource shortages and emergency operation. Calculate fuel use for each period, then test whether storage and replenishment cover the required reserve.",
+   "body_md": "Use a run-hour table:\n\n| Operating state | Likely event | Loads served | Genset use | Fuel action |\n|---|---|---|---|---|\n| Normal solar-battery operation | Solar available; battery charging | All permitted loads | Off | Monitor battery and reserve |\n| Short battery outage | Battery unavailable or below its floor | Critical loads | Short run | Start genset; monitor fuel |\n| Extended resource outage | Low generation for an extended period | Critical loads | Continuous or scheduled run | Deliver fuel and manage reserve |\n| Maintenance | Battery or balance-of-system work | Critical loads | Scheduled run | Test before the outage and refuel afterwards |\n\nAnnual fuel demand is the sum of fuel used in each state. Add a transport or operating reserve only when it reflects the selected logistics plan. Review the plan after a dry season, major repair or delivery disruption.\n\nBase outage frequency, outage duration, maintenance frequency and fuel-consumption rate on site records or the genset datasheet.\n\nShow a low, central and high case when the evidence does not support one estimate."
+  },
+  {
+   "h2": "What fuel reserve should a mini-grid hold?",
+   "answer": "Fuel reserve should cover the credible period before replenishment, including access delays and a stated emergency margin. Calculate it from expected genset consumption and expected run-hours, then check physical storage and delivery times. Do not treat nominal tank volume as usable reserve without allowing for minimum operating levels.",
+   "body_md": "Set the reserve from the reliability case. It must cover:\n\n- Fuel needed for the design outage\n- The extra operating period allowed for a delivery disruption\n- The selected emergency margin\n\nThe emergency margin should follow the delivery setting. A remote site with long travel times needs a different plan from a site with regular nearby supply. If storage expansion creates safety, environmental or permitting constraints, compare those limits with the reliability benefit.\n\nRecord:\n\n- Tank capacity and minimum usable volume\n- Fuel consumption at each operating point\n- Expected delivery interval\n- Delivery lead time\n- Access interruptions\n- Shelf-life and storage-quality controls\n- Responsibility for testing, rotation and replenishment\n\nConfirm the fuel-storage, fire-safety and environmental requirements that apply at the project location."
+  },
+  {
+   "h2": "How do you validate the final diesel-backup design?",
+   "answer": "Validate the design with stress cases, not only the normal outage. Raise peak demand, extend the outage, delay fuel delivery and test starting conditions. Confirm that critical loads remain within the genset’s operating limits and that the fuel reserve stays above its floor throughout the event.",
+   "body_md": "Use a validation checklist:\n\n- **Load:** Peak and motor-start demand remain within the genset’s operating limits.\n- **Voltage and frequency:** Critical equipment remains within acceptable limits.\n- **Fuel:** On-site stock remains above the required operating floor until the next delivery.\n- **Duration:** The outage case ends with service restored or fuel replaced.\n- **Controls:** Battery state, load shedding and start logic work as designed.\n- **Maintenance:** Test cycles, servicing and operator duties are defined.\n- **Safety:** Fuel storage, ventilation, grounding and emergency procedures are reviewed.\n\nDocument unresolved assumptions and show them in the final feasibility study."
+  },
+  {
+   "h2": "What should a diesel-backup feasibility study deliver?",
+   "answer": "A diesel-backup feasibility study should show the reliability target, critical-load profile, genset rating, battery comparison, run-hours, fuel demand, storage and delivery plan. It should also list assumptions, warnings, test cases and decisions that still need field confirmation.",
+   "body_md": "Ask for the following:\n\n- The reliability target and critical-load definition\n- Hourly outage and dispatch cases\n- Genset rating and derating checks\n- Run-hour and fuel-consumption calculations\n- Fuel reserve, storage and delivery schedule\n- A battery comparison against the same reliability target\n- Cost and replacement sensitivities\n- Operational and maintenance requirements\n- Unresolved field checks and data gaps\n\nLumen8 feasibility studies for mini-grids include an 8,760-hour energy model with losses, storage sizing, a mini-grid concept, CAPEX and OPEX, LCOE, a financial model with funding stack, a risk register, a report and data files.\n\nList the project's diesel price, genset cost, fuel-consumption curve, transport cost and storage specification with their sources.\n\nStudy customers receive access to the Lumen8 platform for their study area during the study. Use the [feasibility studies page](/studies.html) for scope, process and pricing."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "How big should the diesel genset be for a mini-grid?",
+   "a": "Size it around the critical load that must operate during an outage, then check peak demand, motor starting, site derating and continuous-duty limits. Do not automatically cover the full connected load if load shedding is allowed. The final rating must also satisfy the fuel plan and chosen reliability target."
+  },
+  {
+   "q": "Should a mini-grid have a diesel genset if it has batteries?",
+   "a": "A genset can add resilience when battery autonomy, recharge time, fuel logistics or the required service level make batteries alone insufficient. If the service target does not need it, a smaller backup or no genset may cost less. Compare both options against the same reliability target and lifecycle cost."
+  },
+  {
+   "q": "How much diesel should a mini-grid store?",
+   "a": "Store enough fuel for the design outage, the allowed delivery disruption and the emergency margin in the site plan. Calculate it from expected run-hours and fuel consumption at the relevant load. Confirm that the tank has usable capacity after minimum operating levels and that access arrangements support the stated reserve."
+  },
+  {
+   "q": "Is it better to oversize the battery or add diesel backup?",
+   "a": "More battery can extend service and reduce diesel run-hours, but it adds recharge demand, degradation and replacement cost. Diesel provides another generation source but depends on delivery and maintenance. Compare specific configurations against the same reliability target, outage profile and lifecycle assumptions."
+  },
+  {
+   "q": "How many hours should the genset run per year?",
+   "a": "Estimate them from separate short-outage, long-outage and maintenance cases. Do not choose a fixed annual figure in advance. Calculate fuel consumption for each case and test whether storage and replenishment can support it throughout the year."
+  },
+  {
+   "q": "What data does diesel-backup sizing need?",
+   "a": "The core inputs are critical and peak demand, hourly load profiles, outage assumptions, battery dispatch limits, genset technical data, fuel consumption, delivery lead times, storage limits and cost assumptions. Label measured, modelled and assumed inputs. Site-specific fuel and operating conditions still need field confirmation."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "guide to mini-grid sizing",
+   "url": "/guides/mini-grid-sizing/",
+   "where": "What determines the required diesel capacity?"
+  },
+  {
+   "anchor": "mini-grid demand assessment",
+   "url": "/guides/mini-grid-demand-assessment/",
+   "where": "A practical diesel-backup sizing workflow"
+  },
+  {
+   "anchor": "feasibility studies page",
+   "url": "/studies.html",
+   "where": "What should a diesel-backup feasibility study deliver?"
+  },
+  {
+   "anchor": "Request a study",
+   "url": "/studies.html#request",
+   "where": "What should a diesel-backup feasibility study deliver?"
+  },
+  {
+   "anchor": "mini-grid battery dispatch strategy",
+   "url": "/guides/mini-grid-battery-dispatch-strategy/",
+   "where": "Related"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 provides pre-feasibility screens, feasibility studies and programme plans for mini-grids and rural electrification programmes.",
+   "source": "pack"
+  },
+  {
+   "claim": "The feasibility study includes an 8,760-hour energy model with losses, storage sizing, a mini-grid concept, CAPEX and OPEX, LCOE, a financial model with funding stack, a risk register, a report and data files.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study customers receive access to the Lumen8 platform for their study area during the study.",
+   "source": "pack"
+  },
+  {
+   "claim": "Diesel backup capacity should be tested against critical loads, the reliability duty, peak demand, expected run-hours and fuel logistics.",
+   "source": "[CHECK]"
+  },
+  {
+   "claim": "Required fuel can be calculated from expected run-hours and fuel consumption, then tested against storage and replenishment capacity.",
+   "source": "[CHECK]"
+  },
+  {
+   "claim": "Diesel and battery options should be compared against the same reliability target and outage assumptions.",
+   "source": "[CHECK]"
+  },
+  {
+   "claim": "The related URL /guides/mini-grid-sizing-hybrid-solar-battery-diesel/ is not in the allowed URL list and was not used.",
+   "source": "[CHECK]"
+  }
+ ],
+ "id": "lum2-031",
+ "url": "/guides/mini-grid-diesel-backup-sizing/",
+ "lang": "en",
+ "type": "guide"
+}

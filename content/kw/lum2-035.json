@@ -1,0 +1,128 @@
+{
+ "title": "Telecom Tower Diesel Cost Model: A Practical Guide | Lumen8",
+ "meta_description": "Build a telecom tower diesel cost model covering fuel volume, delivered price, maintenance, battery replacements, logistics and residual diesel after hybridisation.",
+ "h1": "Telecom tower diesel cost model",
+ "answer_first": "A telecom tower diesel cost model estimates what a diesel-dependent site costs to run each year, and gives you the baseline against which any solar and battery saving is measured. Build it from diesel volume, delivered price assumptions, generator maintenance, battery replacements, fuel logistics, and the residual diesel use that stays after hybridisation. Label every estimate.",
+ "sections": [
+  {
+   "h2": "What the telecom tower diesel cost model includes",
+   "answer": "A telecom tower diesel cost model separates recurring diesel operating costs from one-time service costs and from the costs that remain after hybridisation. It tracks six blocks: fuel volume, diesel price, generator maintenance, battery replacement reserves, fuel logistics, and residual diesel use. Keeping them apart makes the diesel baseline auditable line by line.",
+   "body_md": "A working telecom tower diesel cost model has six cost blocks:\n\n1. **Diesel fuel volume**\n2. **Diesel price assumptions**\n3. **Generator maintenance**\n4. **Battery replacement reserves**\n5. **Logistics and fuel delivery**\n6. **Residual diesel use after hybridisation**\n\nKeep fuel and maintenance on separate lines. A change in diesel price should not move the maintenance line. Keep logistics separate from the fuel price, because delivery distance, minimum order size and road access change the delivered cost independently of the pump price.\n\nRecord the basis and date of every input. Fuel use, tariffs, service contracts and battery prices move at different rates, so a model with no time stamp per input cannot be re-run later.\n\nEach block needs the tower's own values: diesel price, generator service contract, battery replacement interval, logistics rate and the reporting period.\n\nFor the asset context behind the numbers, see the [telecom tower module](/telecom.html)."
+  },
+  {
+   "h2": "How to model diesel fuel volume",
+   "answer": "Model diesel fuel volume from the strongest tower-specific evidence you hold: metered fuel use, generator runtime logs, or a documented load and fuel-efficiency method. Separate running consumption from start-up losses and other variable losses, and use one energy period for both fuel and electricity demand. Then validate the result against operating records.",
+   "body_md": "Rank the evidence before you choose a method:\n\n| Evidence | How to use it | Limitation |\n|---|---|---|\n| Metered fuel use | Actual litres over the stated period | Confirm the meter covers the generators in scope |\n| Generator runtime | Runtime hours multiplied by litres per operating hour | Runtime needs a defensible fuel-rate assumption |\n| Electrical load | Energy demand converted to generator fuel use | Needs generator efficiency and an operating profile |\n| Fuel invoices | Invoice volume and invoice period | Deliveries may fall outside the billing period |\n\nA simple structure is:\n\n\\[\n\\text{Fuel volume} = \\text{Generator runtime} \\times \\text{Fuel rate per operating hour}\n\\]\n\nThen add the rest:\n\n\\[\n\\text{Total diesel use} = \\text{Running consumption} + \\text{Start-up losses} + \\text{Other variable consumption}\n\\]\n\nDo not bury start-up losses inside the hourly fuel rate when they are known separately. Keeping them visible makes the model testable after hybridisation, because the same losses recur in the residual case.\n\nUse one consistent hourly or daily profile for the energy calculation. The [telecom tower solar hybrid guide](/guides/telecom-tower-solar-hybrid/) covers how a change in power supply alters generator operation and fuel use."
+  },
+  {
+   "h2": "Diesel price assumptions and fuel logistics",
+   "answer": "Enter diesel as a delivered operating price, not only as the posted pump price. Include taxes, transport, delivery charges, minimum-order effects, and any storage or security costs that apply. Hold one base price and a sensitivity range, so the model shows how fuel-price uncertainty moves the annual tower cost.",
+   "body_md": "Keep three fuel-price layers:\n\n- **Base fuel price:** the price used for the main case.\n- **Delivered-price adjustment:** transport, delivery, taxes, handling and site-specific charges.\n- **Sensitivity range:** alternative prices used to test the result.\n\nThe annual fuel cost is:\n\n\\[\n\\text{Annual fuel cost} = \\text{Annual diesel volume} \\times \\text{Delivered diesel price}\n\\]\n\nIf the tower buys fuel in batches, derive the cost per litre from the total order value divided by litres delivered. Keep any minimum-order cost that cannot be allocated directly to each litre as a visible line, rather than folding it into the unit price.\n\nRecord the current delivered diesel price, applicable taxes, delivery distance, delivery fee, minimum order quantity and site access constraints, each with its date.\n\nFuel delivery is not the only logistics line. Generator servicing carries its own travel, handling, storage and staffing cost, which can be material at a remote tower. Use tower-specific records where they exist, rather than a generic logistics percentage."
+  },
+  {
+   "h2": "Tower diesel operating cost breakdown",
+   "answer": "A complete tower diesel operating-cost breakdown includes diesel fuel, generator maintenance, service visits, fuel logistics, battery or auxiliary-equipment replacements, and any operator overhead allocated to the site. Report recurring annual costs separately from periodic reserves and capital, so hybrid savings are not overstated by mixing cost categories.",
+   "body_md": "Use this annual structure:\n\n| Cost block | Calculation | Treatment |\n|---|---|---|\n| Diesel fuel | Litres used × delivered price per litre | Recurring |\n| Generator maintenance | Service hours or visits × rate, plus parts | Recurring |\n| Preventive maintenance | Scheduled service cost per period | Recurring |\n| Fuel logistics | Delivery, handling, storage and site access | Recurring or site-dependent |\n| Battery replacement reserve | Replacement cost spread over the replacement interval | Periodic |\n| Generator overhaul or replacement | Cost assigned to the agreed analysis period | Periodic |\n| Operator overhead | Site-specific allocation, if included | Disclosed on its own line |\n\nThe annual total is:\n\n\\[\n\\text{Annual diesel operating cost} = \\text{Fuel} + \\text{Recurring maintenance} + \\text{Logistics} + \\text{Annualised replacement reserves}\n\\]\n\nAnnualised replacement reserve:\n\n\\[\n\\text{Annual reserve} = \\frac{\\text{Replacement cost}}{\\text{Replacement interval in years}}\n\\]\n\nThis is an accounting estimate, not a payment schedule. If the model needs annual cash movements, place the replacement in the year it is expected and discount it there. Do not present an annualised reserve as an invoice that will arrive.\n\nTake the maintenance contract, service interval, parts allowance, overhaul assumption, battery replacement cost and replacement interval from the operator's contracts and records."
+  },
+  {
+   "h2": "How to model battery replacements in the baseline",
+   "answer": "Battery replacement belongs in the diesel operating-cost baseline only where the tower already runs batteries that support the generator, controls, backup or other site loads. Model their cost and interval separately from the batteries a hybrid would add. Charging the same asset to both cases inflates the saving.",
+   "body_md": "Identify what each battery does first:\n\n- **Generator starting or control battery:** include a replacement if the generator requires it.\n- **Tower backup battery:** include the reserve if it already exists.\n- **Hybrid solar-and-storage battery:** include it in the hybrid case, not in the diesel baseline.\n- **Unrelated site equipment:** exclude it unless it belongs to the power system under study.\n\nTreat both cases the same way:\n\n\\[\n\\text{Replacement reserve} = \\frac{\\text{Battery replacement cost}}{\\text{Expected service life in years}}\n\\]\n\nWhere replacement timing is uncertain, run a sensitivity case. Record whether the battery is replaced at the end of its warranty, at a stated service life, or on observed failure history. The model should not imply that every battery on the site fails at the same age.\n\nStart from the existing battery inventory: purpose, replacement cost, warranty, observed replacement history and expected service life."
+  },
+  {
+   "h2": "Model residual diesel use after hybridisation",
+   "answer": "Residual diesel is the generator runtime and fuel use left after solar generation and battery dispatch meet part of the tower load. Derive it from the hourly load profile, available solar generation, battery limits, generator operating constraints and reserve requirements. Do not subtract solar output directly from annual fuel use.",
+   "body_md": "Build the residual calculation in this order:\n\n1. Start with the tower's hourly load.\n2. Apply solar generation for each hour.\n3. Apply usable battery capacity, charging limits and state-of-charge constraints.\n4. Identify the load that must be met by the generator or the grid.\n5. Apply generator minimum operating time, minimum loading, the fuel-efficiency curve and reserve requirements.\n6. Convert generator operation into litres of diesel.\n\n\\[\n\\text{Residual diesel} = \\text{Post-solar-and-battery generator runtime} \\times \\text{Generator fuel rate}\n\\]\n\nThen:\n\n\\[\n\\text{Fuel saving} = \\text{Baseline diesel use} - \\text{Residual diesel use}\n\\]\n\nNot all residual diesel is waste. Some may cover reliability requirements, charging constraints, scheduled maintenance testing or operating rules. Show those uses on separate lines where they are documented.\n\nThe result should reconcile with the original tower energy balance. If the hybrid removes more energy than the load shows, check unit conversion, battery losses and generator operating assumptions.\n\nThis needs hourly or interval load data, a solar profile, battery dispatch rules, generator minimum loading, the reserve requirement and operating tests for the site."
+  },
+  {
+   "h2": "How to compare the diesel baseline with a solar hybrid",
+   "answer": "Compare the diesel baseline and the hybrid case over the same period, load, reserve requirement and financial assumptions. Report gross fuel savings, residual diesel cost, operating-cost savings, replacement effects and any added logistics or maintenance. That gives a defensible baseline for a site investment decision.",
+   "body_md": "Use a consistent comparison structure:\n\n| Measure | Diesel baseline | Hybrid case |\n|---|---|---|\n| Annual electricity demand | Same | Same |\n| Generator runtime | Baseline | Residual |\n| Diesel volume | Baseline | Residual |\n| Fuel cost | Baseline | Residual |\n| Generator maintenance | Baseline | Hybrid-specific servicing |\n| Battery replacement reserve | Existing batteries | Hybrid batteries plus any existing batteries |\n| Logistics | Delivery and servicing | Residual fuel delivery plus hybrid servicing |\n| Annual operating cost | Calculated | Calculated |\n\nCalculate the saving without double counting:\n\n\\[\n\\text{Operating-cost saving} = \\text{Baseline operating cost} - \\text{Hybrid operating cost}\n\\]\n\nThe hybrid case may add battery replacement reserves or new servicing costs. Those should reduce the gross fuel saving, not disappear from the comparison.\n\nFor the engineering design and decision sequence, continue with the [telecom tower solar hybrid guide](/guides/telecom-tower-solar-hybrid/). To commission a site-specific analysis, [request a study](/studies.html#request)."
+  },
+  {
+   "h2": "Checks before using the cost model",
+   "answer": "Validate the model against fuel records, generator service logs, electricity load, battery records and invoice totals before it informs an investment decision. Reconcile annual litres with consumption evidence and confirm both cases use the same period and demand. Label every modelled value and its owner.",
+   "body_md": "Run these checks:\n\n- Does annual diesel use reconcile with meter or invoice history?\n- Does calculated generator runtime match operating logs?\n- Do fuel prices include every delivered cost?\n- Are maintenance and logistics counted once?\n- Are existing batteries separated from hybrid batteries?\n- Does residual diesel reconcile with the hourly load balance?\n- Are replacement reserves treated the same way in both cases?\n- Are capital costs excluded from annual operating cost?\n- Are taxes, subsidies or tariffs shown separately where relevant?\n- Is every value dated and assigned to a named owner for review?\n\nA model that passes these checks gives a clean baseline. It also makes every later improvement traceable to a specific change in fuel use, maintenance, logistics or battery use."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is the simplest telecom tower diesel cost formula?",
+   "a": "Start with annual fuel cost: diesel litres consumed multiplied by the delivered diesel price per litre. Add recurring generator maintenance, fuel delivery and handling, and annualised battery replacement reserves. Keep periodic overhaul or replacement costs on a separate line, or discount them to the year you expect them in cash flow."
+  },
+  {
+   "q": "How do I estimate diesel use for a telecom tower?",
+   "a": "Use metered fuel records or generator runtime logs when they exist. Otherwise model the tower's hourly or daily electricity demand, apply generator efficiency and operating constraints, and convert the resulting runtime into fuel use. Validate the estimate against invoices, service logs or other operating records before relying on it."
+  },
+  {
+   "q": "Should diesel delivery cost be included in the fuel price?",
+   "a": "Yes, where the tower pays for transport, handling, storage or a minimum delivery quantity. Show the base diesel price and the delivered-cost adjustment on separate lines. That makes it easy to test how a change in road access, delivery distance or order size affects the tower's operating cost."
+  },
+  {
+   "q": "How do I calculate residual diesel use after adding solar and batteries?",
+   "a": "Start with the hourly load profile. Model solar generation, battery charging and discharge, losses, reserve requirements and generator operating limits. Convert the remaining generator runtime into litres, then compare that residual use with the diesel baseline to get the gross fuel saving without a simple annual subtraction."
+  },
+  {
+   "q": "What costs belong in a tower diesel operating-cost breakdown?",
+   "a": "Include diesel fuel, preventive and corrective generator maintenance, fuel delivery and handling, existing battery replacement reserves, periodic overhaul reserves, and any site-specific operator overhead. Keep recurring operating costs, periodic reserves and capital expenditure on separate lines so the hybrid comparison stays clear."
+  },
+  {
+   "q": "How accurate does a tower diesel cost model need to be?",
+   "a": "It should be accurate enough to support the decision being made and to show where the uncertainty sits. Replace generic assumptions with tower-specific fuel, runtime, tariff, maintenance and replacement data where possible. Label the remaining estimates and run sensitivity cases for fuel price, runtime, maintenance and battery life."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "telecom tower module",
+   "url": "/telecom.html",
+   "where": "What the telecom tower diesel cost model includes"
+  },
+  {
+   "anchor": "telecom tower solar hybrid guide",
+   "url": "/guides/telecom-tower-solar-hybrid/",
+   "where": "How to model diesel fuel volume"
+  },
+  {
+   "anchor": "telecom tower solar hybrid guide",
+   "url": "/guides/telecom-tower-solar-hybrid/",
+   "where": "How to compare the diesel baseline with a solar hybrid"
+  },
+  {
+   "anchor": "request a study",
+   "url": "/studies.html#request",
+   "where": "How to compare the diesel baseline with a solar hybrid"
+  },
+  {
+   "anchor": "telecom tower resilience business case",
+   "url": "/guides/telecom-tower-resilience-business-case/",
+   "where": "Related"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 has a Telco module covering tower power, with a per-site load model, tariff class and fit scoring.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Telco module shows a modelled site power load curve and a modelled monthly power bill; load and tariff values come from a bake, not from metering.",
+   "source": "pack"
+  },
+  {
+   "claim": "The tower load profile is the input needed to compute residual diesel after hybridisation.",
+   "source": "pack"
+  },
+  {
+   "claim": "Diesel price, generator service contract, battery replacement interval, logistics rate, reporting period, battery inventory and load data are not supplied and require verification.",
+   "source": "[CHECK]"
+  }
+ ],
+ "id": "lum2-035",
+ "url": "/guides/telecom-tower-diesel-cost-model/",
+ "lang": "en",
+ "type": "guide"
+}

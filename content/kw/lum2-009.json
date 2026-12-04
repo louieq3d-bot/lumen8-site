@@ -1,0 +1,117 @@
+{
+ "title": "Mini-Grid Metering and Billing System | Lumen8",
+ "meta_description": "Plan a mini-grid metering and billing system covering prepaid or postpaid billing, customer records, tamper checks, support, and service integration.",
+ "h1": "Mini-Grid Metering and Billing Systems",
+ "answer_first": "A mini-grid metering and billing system records electricity use, links each meter to a customer account, applies the agreed charge, and tracks payment and service status. Design it around your payment model, communication coverage, tamper procedures, customer support, and project-specific technical and regulatory requirements.",
+ "sections": [
+  {
+   "h2": "What Is a Mini-Grid Metering and Billing System?",
+   "answer": "A mini-grid metering and billing system connects meters to customer accounts, payment records, and service operations. It identifies each customer, records consumption, applies the agreed charging method, and creates evidence for billing, disconnection, restoration, and support. Its architecture and regulatory requirements should be defined for each project.",
+   "body_md": "The system has six operational layers:\n\n- **Metering layer:** records consumption and, where required, imports, exports, or demand.\n- **Communication layer:** carries readings and commands between meters and the billing platform.\n- **Billing layer:** applies charges, produces bills or prepaid balances, and manages payment status.\n- **Customer layer:** stores accounts, service points, contact details, and payment history.\n- **Service layer:** links balances and faults to meter status, notices, disconnection, and restoration.\n- **Audit layer:** records changes, exceptions, commands, and transaction history.\n\nA sound design gives each customer one traceable account from the service point to the meter serial number. It also makes clear which system holds the reading, which system calculates the charge, and which system authorises changes. Customer support, finance, and field teams then work from the same record.\n\nInclude metering and billing in the [mini-grid feasibility study](/guides/mini-grid-feasibility-study/) rather than treating them as installation details."
+  },
+  {
+   "h2": "How to Design the Metering Architecture",
+   "answer": "A mini-grid metering architecture should match local metering rules, customer density, network coverage, and the field team's ability to inspect equipment. A central platform can collect readings and manage accounts, while local or offline controls may be needed where communications are unreliable. The design must preserve complete customer-to-meter records and service histories.",
+   "body_md": "Start with the operating conditions:\n\n1. **Customer density.** Individual meters make customer-to-meter assignment and billing easier. They also increase equipment, installation, inspection, and field-service work.\n2. **Communications.** Decide whether readings and commands use radio, cellular, wired, or another approved network. Record the chosen network technology and the local technical requirements it must meet.\n3. **Coverage.** Identify weak-signal locations and define how staff retrieve readings when the network is unavailable.\n4. **Control location.** Determine whether the billing platform, a local controller, or both control prepaid status and remote disconnection.\n5. **Data ownership.** Define retention, access roles, export rights, and protection of customer information.\n\nPrepaid meters often need two-way communication when the central platform sends balances or control commands. One-way prepaid meters can be managed through local key cards, printed vouchers, or another approved process. That changes how staff reconcile payment against the customer account.\n\nThe architecture must state what happens when a meter fails, a reading is missing, a customer tampers, or a prepaid balance runs out. Do not design around perfect communications or perfect field access.\n\nReview notice, payment and disconnection processes against the customer-protection rules that apply to the project."
+  },
+  {
+   "h2": "Prepaid or Postpaid Mini-Grid Billing",
+   "answer": "Prepaid billing suits customers who pay before use and operators that need rapid collection. Postpaid billing suits customers or programmes that need statements, credit arrangements, or delayed payment. Both models need accurate meter records, fair dispute handling, and clear rules for low balances, arrears, disconnection, and restoration.",
+   "body_md": "### Prepaid mini-grid billing\n\nA prepaid account links a customer service point to a payment balance. When the balance falls below the configured threshold, the meter or local controller changes service status. The billing platform should record:\n\n- payment amount and time;\n- balance before and after payment;\n- meter or token identifier;\n- recharge channel and receipt;\n- service status after the transaction; and\n- reversals, corrections, and refunds.\n\nDefine how disconnection for non-payment works, how long any grace period lasts, and how a customer obtains a receipt. Disconnection and reconnection should follow the project's customer-protection rules. Write down the required prepaid balance, notice period, grace period and permitted payment channels for the project.\n\n### Postpaid mini-grid billing\n\nPostpaid billing needs a meter-reading cycle, an account statement, a due date, and a process for missing or disputed readings. Distinguish billed usage from actual metered usage when a reading arrives late. Record adjustments, waivers, and credit notes instead of overwriting the original transaction.\n\n### A hybrid model\n\nSome service models combine prepaid settlement with postpaid reporting or limited emergency credit. This can support institutions or businesses that cannot pay upfront while retaining automated collection from other customers. The study should define permitted exceptions and who can approve them.\n\nTariff amounts and affordability belong in [mini-grid tariff design](/guides/mini-grid-tariffs/). Metering and billing determine how the agreed charge is measured, collected, and reconciled."
+  },
+  {
+   "h2": "Mini-Grid Billing Data and Customer Records",
+   "answer": "Mini-grid billing data must link the meter reading to a customer account, service point, charging arrangement, payment, and service event. A useful record shows the raw reading, meter status, billing period, adjustment, amount due, payment, and remaining balance. This supports revenue reconciliation, customer disputes, and service management.",
+   "body_md": "Keep the meter register separate from the customer register, but link both with stable identifiers. For each billing period, retain:\n\n| Record | Required content |\n|---|---|\n| Meter reading | Meter identifier, reading time, source, quality, and whether it was estimated |\n| Customer account | Customer, service point, account status, charging arrangement, and contact record |\n| Bill or recharge | Period, usage, adjustment, amount, payment reference, and balance |\n| Service event | Notice, restriction, disconnection, reconnection, or technical outage |\n| Audit event | User, timestamp, original value, new value, and reason for change |\n\nMark missing, late, rolled-over, estimated, and manually entered readings clearly. Do not present an estimate as a meter reading. When a reading is corrected, retain both values and the reason.\n\nReconciliation should compare:\n\n- customer payments with bank or payment-provider records;\n- meter totals with billed usage;\n- account balances with prepaid balances;\n- disconnected accounts with service-status records; and\n- billing totals with the general ledger.\n\nSet the data-retention period, permitted data fields, privacy notice, export format and audit requirements before the platform is configured.\n\nField teams should see the same customer history as finance and customer support. Otherwise, missed payments and service actions become harder to resolve."
+  },
+  {
+   "h2": "Mini-Grid Meter Tamper Detection and Evidence",
+   "answer": "Tamper handling should distinguish a suspected meter or service-line fault from confirmed interference. The system should preserve meter events, seal status, changes, and the inspection record. Staff need a documented escalation path, and service should be restored only after the required checks.",
+   "body_md": "Possible controls include physical seals, tamper-evident meter housings, event logs, tamper alarms where supported, and recorded checks on meters and service points. The billing platform should not treat every abnormal reading as confirmed tampering. A spike may also result from a meter fault, incorrect multiplier, configuration error, or irregular service restoration.\n\nA documented workflow should cover:\n\n1. The platform flags an exception, such as an abnormal consumption pattern or device event.\n2. Support checks the customer account, meter status, and recent service history.\n3. A field technician inspects the meter, seals, wiring, and service point.\n4. The inspector records findings, meter identity, photographs or other required evidence, and the action taken.\n5. A responsible manager approves billing adjustments, restrictions, disconnection, or escalation where required.\n6. The customer receives the applicable notice and can contest the outcome through the dispute process.\n\nDo not silently correct historical consumption after suspected tampering. Preserve the original reading and create a separate adjustment linked to the evidence. Define the tamper thresholds, evidence requirements, restricted staff access, customer notice and legal escalation route in the operating procedures."
+  },
+  {
+   "h2": "Customer Support and Service Management Integration",
+   "answer": "Customer support needs one view of meter readings, payments, balances, faults, and service actions. A service-management system should turn a support request into tracked work and route it to the right team. Billing status and field activity should stay linked, so customers do not have to repeat the same information.",
+   "body_md": "Design support around common events:\n\n- a meter produces no reading;\n- a bill or prepaid balance is wrong;\n- a payment is not reflected;\n- a customer disputes a charge or reports a meter-access problem;\n- interference is suspected;\n- disconnection or reconnection is requested; and\n- an outage leaves the meter status unclear.\n\nEach request should include the customer, service point, meter identifier, affected billing period, issue category, priority, owner, status, due date, and resolution notes. Support staff should see current balances and recent account events before making a commitment.\n\nService-management integration should define which events trigger field work. Examples include a missed reading that needs inspection, a prepaid meter held in an unavailable state, a confirmed tamper event, or a payment recorded without the expected service update.\n\nSet access by role. Customer service may need billing and contact details. A technician may need the service point, meter identity, and work order. Finance may need transaction and reconciliation records. A manager may need audit and approval functions. Document the authorised roles, approval thresholds, customer-access controls and incident escalation times.\n\nFor how tariffs are set before billing starts, see [mini-grid tariff design](/guides/mini-grid-tariffs/)."
+  },
+  {
+   "h2": "How to Prepare Metering and Billing Requirements",
+   "answer": "Prepare metering and billing requirements by documenting customers, service points, meters, charging models, communications, payment channels, exceptions, and service integrations. Then test the design against network loss, meter failure, disputed readings, tampering, low balances, and restoration. The result is a project-specific technical and commercial specification.",
+   "body_md": "A requirements document should include:\n\n- customer classes and account types;\n- meter type, location, accuracy, and testing requirements;\n- meter identifiers and customer-to-meter relationships;\n- reading cycle and permitted estimation rules;\n- prepaid, postpaid, or hybrid settlement rules;\n- payment channels, receipts, refunds, and reconciliation;\n- communication topology and outage procedures;\n- tamper, fault, and inspection workflows;\n- customer notices, complaints, and disconnection safeguards;\n- service-management events and responsible teams;\n- data fields, access controls, retention, exports, and audit logs;\n- acceptance tests before handover; and\n- training and support arrangements for field, finance, and service teams.\n\nConfirm the metering standards, electricity regulations, prepaid rules, consumer-protection requirements, privacy duties, tax treatment and licence conditions that apply at the project location.\n\nTest common failures before launch: a missed reading, duplicate payment, failed recharge, offline meter, seal mismatch, account transfer, low balance, and disputed charge. The billing platform, meter, payment channel, and customer record should agree after each test.\n\nA feasibility study should define the commercial operating model and its system requirements. Lumen8 can assess the site, system concept, cost, finance, and delivery plan through a [fixed-price feasibility study](/studies.html#request)."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "Should a rural mini-grid use prepaid or postpaid billing?",
+   "a": "Prepaid billing is useful when rapid collection and controlled service status are priorities. Postpaid billing is useful when customers need statements, credit arrangements, or delayed payment. Some programmes use a hybrid model. The choice should reflect customer expectations, field access, payment channels, service-protection rules, and the local regulatory framework."
+  },
+  {
+   "q": "Can a mini-grid billing system work without a reliable internet connection?",
+   "a": "Yes, if the architecture defines an offline process. Local controllers may hold balances, support approved prepaid media, or queue meter readings for later synchronisation. The project must specify how staff reconcile offline transactions, resolve conflicts, and prevent customers from receiving inconsistent balances or service status."
+  },
+  {
+   "q": "How should a mini-grid handle a disputed meter reading?",
+   "a": "Keep the original reading visible, record the customer's concern, and identify whether the issue relates to meter condition, multiplier, configuration, billing, or service history. Review the evidence with customer support and the field team. Apply any correction as a traceable adjustment, with approval and customer communication."
+  },
+  {
+   "q": "Should the billing platform integrate with service management?",
+   "a": "It should. Billing events such as missed readings, low prepaid balances, confirmed meter faults, and disconnection status can require a field response. Integration gives support and technicians one customer history, reduces duplicate data entry, and creates a clear record from customer request to resolution."
+  },
+  {
+   "q": "What should a mini-grid meter tamper process contain?",
+   "a": "It should contain exception triggers, inspection steps, evidence requirements, approvals, customer notices, dispute routes, and restoration controls. An abnormal reading is an exception requiring investigation, not automatic proof of interference. Applicable legal and technical requirements must be checked for the project location."
+  },
+  {
+   "q": "What data should be retained for mini-grid billing?",
+   "a": "Retain the meter identifier, customer and service-point link, reading, quality, billing period, charging arrangement, charge, payment, balance, adjustment, service event, and audit history. Keep the original reading when a later correction is made. The retention period, permitted data, privacy notice, and audit rules are project-specific and need verification."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "mini-grid feasibility study",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "What Is a Mini-Grid Metering and Billing System?"
+  },
+  {
+   "anchor": "mini-grid tariff design",
+   "url": "/guides/mini-grid-tariffs/",
+   "where": "Prepaid or Postpaid Mini-Grid Billing"
+  },
+  {
+   "anchor": "fixed-price feasibility study",
+   "url": "/studies.html#request",
+   "where": "How to Prepare Metering and Billing Requirements"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 sells fixed-price feasibility studies for utility-scale solar and storage, mini-grids, and rural electrification programmes.",
+   "source": "pack"
+  },
+  {
+   "claim": "The price for each study is set in the statement of work after a scoping call and is billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The feasibility study process comprises a 30-minute scoping call, a statement of work, the study, and delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "A study customer can use the deliverables for any purpose of their organisation and share them with lenders, partners, contractors, and authorities.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study customers receive access to the Lumen8 platform for their study area during the study.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-009",
+ "url": "/guides/mini-grid-metering-and-billing/",
+ "lang": "en",
+ "type": "guide"
+}
