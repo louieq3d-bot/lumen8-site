@@ -1,0 +1,175 @@
+{
+ "title": "Rural Electrification Options Analysis | Lumen8",
+ "meta_description": "Compare grid extension, mini-grids and stand-alone solar using service level, demand, distance, delivery risk and whole-life costs.",
+ "h1": "Rural electrification options analysis",
+ "answer_first": "Rural electrification options analysis compares grid extension, mini-grids and stand-alone solar for a settlement. Each option is tested against the same service level, demand, distance, delivery constraints and whole-life costs. No technology is cheapest everywhere. The choice depends on the place, the loads, the grid timetable and who will operate the system.",
+ "sections": [
+  {
+   "h2": "What rural electrification options analysis compares",
+   "answer": "Options analysis compares supply choices for one settlement against a fixed service target. It defines the required loads, location and planning horizon, then evaluates grid extension, mini-grids and stand-alone solar. The result is a reasoned recommendation with costs, risks and delivery conditions, rather than a technology chosen before the site is assessed.",
+   "body_md": "A rural electrification options analysis asks which way of supplying electricity meets a defined service target under realistic conditions.\n\nKeep five tests consistent across every option:\n\n- **Service level.** Specify the loads and hours of supply. Household lighting is a different requirement from refrigeration, a clinic, a pump or a milling machine.\n- **Demand.** Estimate household use, peak demand, productive use and expected growth.\n- **Distance and grid context.** Measure distance to distribution infrastructure and assess likely network timing.\n- **Delivery constraints.** Test terrain, road access, logistics, construction conditions and local maintenance capacity.\n- **Whole-life requirements.** Include capital cost, operation, maintenance, replacement, tariff affordability and responsibility for performance.\n\nThe [Lumen8 rural electrification workflow](/rural-electrification.html) places this comparison within national settlement screening, village design and programme funding.\n\nThe analysis should not assume that one option is always cheapest. Grid extension may suit a dense settlement near a network. A mini-grid may suit clustered demand beyond the planned network. Stand-alone solar may suit dispersed households that cannot support shared infrastructure. Site conditions decide."
+  },
+  {
+   "h2": "How grid extension, mini-grids and stand-alone solar compare",
+   "answer": "Grid extension, mini-grids and stand-alone solar meet different constraints. Grid extension depends on network distance and timing. Mini-grids depend on clustered demand and sustainable operation. Stand-alone systems suit dispersed demand but place more cost and maintenance responsibility on each household. Compare all three against the same service target and planning period.",
+   "body_md": "### Grid extension\n\nGrid extension connects a settlement to a distribution network.\n\n**Potentially favourable when:**\n\n- Demand is concentrated enough to support the network.\n- The distribution line is nearby or extension conditions are workable.\n- The connection will occur within the planning horizon.\n- The utility can operate and maintain the service.\n\n**Main constraints:**\n\n- Distance from the nearest suitable network.\n- Capacity, reliability and connection timing.\n- Civil works and access in difficult terrain.\n- The risk of investing in an off-grid system that the network makes obsolete.\n\n### Mini-grid\n\nA mini-grid combines local generation, storage and distribution for a cluster of customers.\n\n**Potentially favourable when:**\n\n- Households and productive users are close enough to share a network.\n- Grid extension is expensive, delayed or unlikely within the planning horizon.\n- Demand is sufficient to support shared infrastructure and recurring costs.\n- A named entity can operate, maintain and finance the system.\n\n**Main constraints:**\n\n- Customer density and tariff affordability.\n- The operating model and maintenance capability.\n- Battery replacement, spare parts and technical support.\n- Exposure to demand and performance risk.\n\n### Stand-alone solar\n\nStand-alone solar gives each customer an individual system, commonly with solar generation, storage and controls.\n\n**Potentially favourable when:**\n\n- Households are dispersed.\n- Extending a shared network or mini-grid would serve too few customers.\n- The required service fits the capacity of individual systems.\n\n**Main constraints:**\n\n- Higher equipment cost per customer than shared infrastructure.\n- Battery replacement and household maintenance responsibility.\n- Limited capacity for larger productive loads or firm service.\n- Affordability when the full system cost is passed to one household.\n\nFor a narrower comparison of grid extension and mini-grids, use the [grid extension versus mini-grid guide](/guides/grid-extension-vs-mini-grid/)."
+  },
+  {
+   "h2": "Define the service level before comparing technology",
+   "answer": "Fix the required service before pricing any option. A lighting-only target and a productive-use target have different capacity, reliability and operating requirements. List the loads, operating hours, expected growth and minimum service conditions. This prevents a cheaper system from being selected even though it does not meet the settlement's actual needs.",
+   "body_md": "Start with the loads rather than the available technologies. For each customer group, record:\n\n- The energy required.\n- The hours of operation.\n- The power needed at one time.\n- Whether the load can be scheduled or must operate continuously.\n- The expected change in customer numbers and usage.\n\nTypical categories include household lighting, phone charging, appliances, refrigeration, water pumping, milling, cooling and productive-use equipment. Their suitability differs across grid extension, mini-grids and stand-alone solar.\n\nThen set minimum service conditions. State the required hours of supply, whether outages are tolerable and what must remain available during maintenance or poor weather. Include the expected growth period in the comparison so that one option is not favoured because it fits only today's demand."
+  },
+  {
+   "h2": "Compare demand density, distance and delivery risk",
+   "answer": "Demand density, network distance and delivery conditions determine whether an option is practical. Shared networks carry fixed distribution and operating costs that require enough customers. Distance affects grid-extension requirements, while terrain, access and local skills affect construction and maintenance. These tests can exclude an option before the financial model is compared.",
+   "body_md": "### Demand density\n\nAsk how many customers are inside the proposed service area and how many are likely to join. Distribution, storage, switchgear, commissioning and maintenance contain fixed costs. Those costs must be spread across enough demand or tariff revenue.\n\n### Distance and grid timing\n\nMeasure distance to the nearest distribution infrastructure and establish whether it has enough capacity. Then determine whether connection is likely within the planning horizon. A grid-arrival estimate should be treated as a planning input, not a fixed date.\n\n### Delivery conditions\n\nAssess:\n\n- Road access and construction windows.\n- Terrain and excavation conditions.\n- Equipment transport and logistics.\n- Weather and hazard exposure.\n- Availability of local skills for inspection and maintenance.\n- Spare-parts access and response times.\n\nA system that cannot be maintained locally carries a long-term cost that will not appear in the initial capital estimate."
+  },
+  {
+   "h2": "Make the whole-life comparison",
+   "answer": "Compare every option over the same period, discount rate and service target. Include capital cost, operation, maintenance, replacements, tariff affordability, delivery risk and the entity responsible for performance. A low initial cost does not establish the lowest whole-life cost when replacement, support and unmet demand are included.",
+   "body_md": "### Use one planning basis\n\nApply the same analysis period, discount rate and demand assumptions to each option. Include replacement of batteries, inverters and other major equipment when they fall within the period.\n\n### Compare several measures\n\nUse different measures for different decisions:\n\n- **Capital cost** shows the investment needed.\n- **Cost per connection** helps compare programme options.\n- **Levelised cost** compares lifetime cost with lifetime energy.\n- **Tariff per kilowatt-hour** shows the customer charge.\n- **Affordability** tests whether households can pay that charge.\n\nDo not use cost per connection as a substitute for service quality. A low-cost connection that cannot support the required load does not meet the objective.\n\n### Assign ownership and risk\n\nName the party responsible for each option before ranking it:\n\n- Grid extension usually places network operation with the utility, subject to the programme structure.\n- A mini-grid requires an operating entity, tariff policy, maintenance budget and replacement plan.\n- Stand-alone systems may leave the household responsible for operation, battery replacement and fault resolution.\n\nThe [Lumen8 least-cost electrification planning method](/guides/least-cost-electrification-planning/) places service, cost and delivery constraints within one planning framework."
+  },
+  {
+   "h2": "Turn the comparison into a national build order",
+   "answer": "National options analysis applies the same settlement-level method across a programme, then records the selected option and the reason for each choice. The output is a ranked build order with design, finance, funding and delivery files. It is a decision sequence, not proof that one technology is best for every location.",
+   "body_md": "For a national programme:\n\n1. **Screen settlements.** Rank them using households without electricity, solar resource, distance from the grid, accessibility, hazard exposure and demand. Set the weights before reviewing the results.\n2. **Design the shortlist.** Build the settlement model, size generation and storage, and compare feasible options on the same basis.\n3. **Test finance and affordability.** Compare capital cost, tariffs, funding gaps and operating responsibility.\n4. **Phase delivery.** Set the build order, identify delivery constraints and prepare the required engineering and field files.\n\nLumen8 can rank settlements, design the village network, model energy dispatch, compare tariff scenarios and prepare a funding stack. The programme-plan study deliverable includes a phased build order, an investment plan, map files and dashboard access.\n\nThe platform indexes 8,493 villages across 36 provinces (Lumen8 platform, November 2026). Published national counts for unelectrified villages differ from this index, and the reason for the difference is still being reconciled."
+  },
+  {
+   "h2": "What inputs and outputs should the analysis use",
+   "answer": "A sound options analysis needs the area, service target, demand and grid assumptions, delivery constraints and required tariff or financing conditions. It should return comparable assumptions, resource and constraint results, costs, risks and a recommendation for each option. Lumen8 study deliverables also name their data sources, assumptions and uncertainty.",
+   "body_md": "The minimum inputs are:\n\n- The site boundary or area of interest.\n- Existing knowledge about demand and the grid.\n- The service level and expected growth.\n- Tariff and financing assumptions that must be respected.\n- Access, terrain and delivery constraints.\n- A contact who can answer questions about the settlement.\n\nLumen8 fills missing inputs using satellite imagery, long-term weather data, grid information and census data, and states where each input came from.\n\nLumen8 offers three study tiers:\n\n- **Pre-feasibility screen:** one site or district, normally 2 to 3 weeks.\n- **Feasibility study:** one site or cluster, normally 4 to 8 weeks.\n- **Programme plan:** a country, province or funding programme, normally 6 to 12 weeks.\n\nPricing is fixed per study after a scoping call. The statement of work sets the scope, deliverables, dates, milestones and price. Payment is made by milestone.\n\nThese are planning and feasibility results, not a detailed engineering design or an independent engineer's report. See [feasibility studies](/studies.html) for the full service."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "Which rural electrification option is cheapest?",
+   "a": "There is no universally cheapest option. Grid extension may suit dense demand close to a network. A mini-grid may suit clustered customers beyond the planned grid. Stand-alone solar may suit dispersed households that cannot support shared infrastructure. Compare each option against the same service target, demand, delivery conditions and whole-life assumptions."
+  },
+  {
+   "q": "How do you choose between grid extension and a mini-grid?",
+   "a": "Compare network distance and connection timing with the mini-grid's capital, operating and replacement requirements. Then test whether demand can support shared infrastructure, whether the tariff is affordable and who will operate and maintain the asset. Grid-arrival timing matters because an off-grid investment can become obsolete during construction."
+  },
+  {
+   "q": "What data is needed for a rural electrification options analysis?",
+   "a": "Provide the area, known demand and grid information, the required service level, delivery constraints and any tariff or financing assumptions. Lumen8 uses satellite imagery, long-term weather data, grid information and census data to fill remaining gaps. A named contact who can answer questions about the settlement is also needed."
+  },
+  {
+   "q": "What should a rural electrification options analysis deliver?",
+   "a": "It should define the service target, compare feasible supply options, show the assumptions behind each cost, test affordability and delivery risks, and recommend an option with clear conditions. For a national programme, it should add a ranked build order, phased investment plan and delivery files for each selected site."
+  },
+  {
+   "q": "Can a Lumen8 feasibility study be used by a lender?",
+   "a": "A Lumen8 study is a planning and feasibility study. It names its data sources, assumptions and uncertainty, and its deliverables are built so that an independent engineer can check the numbers. Lenders usually appoint their own independent engineer for financial close. Study customers own the paid results and may share them with lenders, partners, contractors and authorities."
+  },
+  {
+   "q": "How does a Lumen8 study get priced?",
+   "a": "Each study has a fixed price set in the statement of work after a scoping call, and it is billed by milestone. A pre-feasibility screen normally takes 2 to 3 weeks, a feasibility study 4 to 8 weeks, and a programme plan 6 to 12 weeks. The final dates and deliverables are fixed in the statement of work."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "Lumen8 rural electrification workflow",
+   "url": "/rural-electrification.html",
+   "where": "What rural electrification options analysis compares"
+  },
+  {
+   "anchor": "grid extension versus mini-grid guide",
+   "url": "/guides/grid-extension-vs-mini-grid/",
+   "where": "How grid extension, mini-grids and stand-alone solar compare"
+  },
+  {
+   "anchor": "Lumen8 least-cost electrification planning method",
+   "url": "/guides/least-cost-electrification-planning/",
+   "where": "Make the whole-life comparison"
+  },
+  {
+   "anchor": "feasibility studies",
+   "url": "/studies.html",
+   "where": "What inputs and outputs should the analysis use"
+  },
+  {
+   "anchor": "Request a study",
+   "url": "/studies.html#request",
+   "where": "What inputs and outputs should the analysis use"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Rural electrification options analysis compares grid extension, mini-grids and stand-alone solar against service level, demand, distance, delivery constraints and whole-life requirements.",
+   "source": "pack"
+  },
+  {
+   "claim": "No option is universally cheapest; the appropriate option depends on settlement and service conditions.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Lumen8 rural electrification workflow screens settlements, ranks them, designs village systems, models tariffs and prepares funding and delivery information.",
+   "source": "pack"
+  },
+  {
+   "claim": "Village ranking uses six signals: households without power, solar resource, distance from the grid, accessibility, hazard exposure and demand.",
+   "source": "pack"
+  },
+  {
+   "claim": "The village model rebuilds buildings, roads and terrain from satellite imagery and draws the low-voltage network house by house.",
+   "source": "pack"
+  },
+  {
+   "claim": "Solar and storage are dispatched across 8,760 hours for 25 years, with yield reported at P50 through P99.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 models ability to pay, willingness to pay and three tariff scenarios and sizes a funding stack against the gap between a cost-reflective and affordable tariff.",
+   "source": "pack"
+  },
+  {
+   "claim": "The programme-plan deliverable includes every unelectrified settlement screened and ranked, a least-cost option per settlement, a phased build order, an investment plan, map files and dashboard access.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Lumen8 platform indexes 8,493 villages across 36 provinces.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study inputs include the site boundary or area of interest, existing demand and grid knowledge, required tariff and financing assumptions, and a contact who can answer questions.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 fills remaining inputs from satellite imagery, weather, grid and census data and states where each input came from.",
+   "source": "pack"
+  },
+  {
+   "claim": "The pre-feasibility screen normally takes 2 to 3 weeks, the feasibility study 4 to 8 weeks, and the programme plan 6 to 12 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "The price is fixed per study after a scoping call, set in the statement of work and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every study names its data sources, assumptions and uncertainty.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 studies are planning and feasibility results rather than a detailed engineering design or an independent engineer's report.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lenders usually appoint their own independent engineer for financial close, and the study deliverables are built so that engineer can check the numbers.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study customers own the paid results and may share them with lenders, partners, contractors and authorities.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-003",
+ "url": "/guides/rural-electrification-options-analysis/",
+ "lang": "en",
+ "type": "guide"
+}

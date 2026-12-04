@@ -1,0 +1,206 @@
+{
+ "title": "Micro Hydro Pre-Feasibility Method | Lumen8",
+ "meta_description": "A six-step method for screening a micro hydro site: flow record, head, seasonality, access, environmental checks and indicative output.",
+ "h1": "Micro hydro pre-feasibility method: how a site is screened",
+ "answer_first": "A micro hydro pre-feasibility screen runs six steps: build the flow record, establish head, describe seasonality, test access, run environmental checks, then size an indicative output. It stops early when flow, head, access or a site exclusion is unresolved. Lumen8 delivers the screen as a fixed-price study.",
+ "sections": [
+  {
+   "h2": "What a micro hydro pre-feasibility screen does",
+   "answer": "A pre-feasibility screen decides whether one site warrants a full study. It assembles the flow record and head, describes seasonal flow, checks access, runs environmental checks and produces an indicative output with a cost and tariff range. It is a screening deliverable, not a detailed design.",
+   "body_md": "The screen answers one question: is this site worth further work?\n\nThe deliverable covers the resource and constraint screen, an indicative layout and size, a yield range, a cost and tariff range, red flags and a short report. This matches Lumen8's **Pre-feasibility screen**, which covers one site or one district. See the [feasibility studies overview](/studies.html) for scope, timing and pricing.\n\nThe method has two rules:\n\n- **Fixed order.** Each step depends on the one before it. A site with no head estimate cannot be sized.\n- **Stated assumptions.** Every figure carries its basis. A modelled value is labelled as modelled.\n\nLumen8's hydro module covers pico to run-of-river schemes from 5 kW to 30 MW. It refuses a weir above 15 m and a reservoir above 500,000 cubic metres. The hydro module is early access, so it is framed as a screening and planning tool.\n\nFor the wider set of site inputs, read the [micro hydro site assessment guide](/guides/micro-hydro-site-assessment/)."
+  },
+  {
+   "h2": "Step 1: build the flow record",
+   "answer": "The flow record comes first because every later calculation depends on it. The screen needs a discharge estimate, a flow-duration curve, a monthly regime and a stated confidence grade. It must also record whether each figure is measured, modelled or transferred from another basin.",
+   "body_md": "The flow record should contain:\n\n- a mean flow estimate and a flow-duration curve reported as P10, P50 and P90\n- a hydrograph and the monthly flow regime\n- the basis of each figure: measured, modelled or transferred from a neighbouring basin\n- an A to E confidence grade\n\nLumen8's hydro module states the agreement matrix behind the flow grade. In the current release, the default is grade E from a regional river model. The module then names a 12-month staff gauge at the intake as the cheapest next step. That separates a screening estimate from a design basis.\n\nAn inherited, uncalibrated flow record does not always stop the screen. It downgrades the result, and the report names the missing measurement. The mechanics of flow records are covered in the [micro hydro flow data guide](/guides/micro-hydro-flow-data/)."
+  },
+  {
+   "h2": "Step 2: establish head",
+   "answer": "Head is the second gate. The screen needs net head between the proposed intake and powerhouse, after penstock losses, and must state whether it comes from a field survey or elevation data. If net head cannot be established, the site cannot proceed to an indicative output.",
+   "body_md": "Net head drives installed capacity. The screen should record:\n\n- the net head used, in metres\n- how it was obtained: a field survey or elevation data\n- the design flow and how it was selected from the flow-duration curve, monthly regime or dry-season constraint\n\nElevation data can place an intake and powerhouse and help size a pipeline. It does not replace a head survey. Lumen8 notes that canopy can bias modelled head low and includes a field head survey in the field kit.\n\nIf no usable head estimate can be stated, the site stops at this step. A screen cannot report an output from an unknown head."
+  },
+  {
+   "h2": "Step 3: describe seasonality",
+   "answer": "Seasonality shows how much energy the site can produce each month. The screen reports the monthly flow regime, the driest-month flow, the environmental flow left in the river and the resulting generation profile. For a run-of-river scheme, dry-season flow sets the design limit.",
+   "body_md": "A run-of-river scheme has no storage. Its output is constrained by the months with the least water, not by the annual average.\n\nThe screen reports:\n\n- the monthly flow regime for a typical year\n- flow in the driest month, which constrains off-grid sizing\n- the environmental flow floor and the generation it removes\n- the monthly generation profile\n\nLumen8 uses a default environmental flow floor of 10 percent of mean annual flow and labels it as assumed. The applicable requirement for a target river must be checked before the result is used.\n\nWhere seasonality is strong and storage is not part of the scheme, the screen shows the seasonal output gap beside the annual figure. That gap can change the offtake model and determine whether the site merits a full study."
+  },
+  {
+   "h2": "Step 4: test access and constructability",
+   "answer": "Access is a gate, not a footnote. The screen asks whether equipment can reach the intake and powerhouse, what crossings and temporary works are needed, whether construction and maintenance are practical, and whether land and tenure are clear enough to proceed.",
+   "body_md": "The screen checks:\n\n- vehicle access to the intake and powerhouse, including the distance from the nearest usable road\n- river crossings and whether a temporary bridge or diversion is needed\n- whether construction and maintenance are practical in the wet season\n- land tenure at the intake, powerhouse and pipeline route\n- distance to the grid connection point\n\nThese items can move the cost range more than the initial resource estimate. The screen states access roads, crossings and other site-specific items rather than hiding them inside a blended figure.\n\nLumen8's hydro cost estimate combines published benchmark methods as a geometric mean. A site-specific cost belongs in the full feasibility study after access and constructability have been checked."
+  },
+  {
+   "h2": "Step 5: run the environmental screen",
+   "answer": "The environmental screen checks whether the site can proceed. It records protected status, water allocation, sediment and debris conditions, flood exposure, seismic and landslide risk, and the permitting and social position. An unresolved exclusion stops the site before design work begins.",
+   "body_md": "The screen records:\n\n- protected and conservation status of the catchment and river reach\n- existing water allocation and abstraction rights\n- sediment, debris and scour conditions at the intake\n- flood conditions at the structure\n- seismic and landslide exposure\n- the permitting path and the social licence position\n\nHazards are screened, not designed. In Lumen8, earthquake and flood scores can apply at point level, while provincial flood, drought and extreme-weather indices are regional. The screen states that distinction so a regional score is not read as a site-specific design value.\n\nThis is also where exclusions bite. A catchment that fails on protected status, water allocation or another unresolved constraint should be dropped before detailed design. The cheapest failure is the one that happens before the design is paid for."
+  },
+  {
+   "h2": "Step 6: size the indicative output",
+   "answer": "The final step converts the flow record, head and design flow into an indicative installed capacity and annual energy, with an early cost range and tariff range. The result is a planning estimate with a stated basis. The report also lists every red flag that survived the screen.",
+   "body_md": "The indicative output brings the six steps together. The screen reports:\n\n- installed capacity after unit sequencing\n- annual energy at P50 and P90 from the dispatch, with the environmental flow floor applied and the time step stated\n- an early CAPEX band, levelised cost of energy and tariff range\n- the red flags the screen could not resolve\n\nEnergy is reported at P50 and P90 because the flow record carries its own confidence grade. When the record comes from a regional model rather than a gauged series, the energy band stays wide.\n\nLumen8's pre-feasibility screen covers one site or one district and typically takes two to three weeks after the inputs arrive. A full feasibility study takes four to eight weeks. A programme plan for a country, province or funding programme takes six to twelve weeks. The statement of work fixes the price and dates, and the study is billed by milestone.\n\nThe hydro module applies national hydro tariff rules with a location factor. Its current finance stage is a screening case. The detailed lender case belongs in the full feasibility study."
+  },
+  {
+   "h2": "The data gaps that stop a site early",
+   "answer": "Four gaps stop a site early: no usable flow record, no establishable head, no workable access route, or an exclusion that cannot be cleared. A weaker flow record or an elevation-based head does not always stop the screen, but both must be labelled and carried into the next study.",
+   "body_md": "The point of screening is to stop a weak site cheaply. Lumen8's hydro module stops a site when:\n\n- **No flow record.** Discharge cannot be estimated from any stated basis.\n- **No head.** The site cannot produce an indicative output.\n- **No access.** The scheme cannot be built or maintained at an acceptable cost and programme.\n- **An uncleared exclusion.** Protected status, water allocation or another constraint rules the site out.\n\nA modelled flow record with a stated grade and a named next step can still be screened. What is not acceptable is an unlabelled estimate presented as measured.\n\nTwo gaps carry forward. A 12-month staff gauge remains the next cheapest step for the flow record, and a field head survey remains in the field kit. The full assessment covers site inputs in more detail in the [micro hydro site assessment guide](/guides/micro-hydro-site-assessment/)."
+  },
+  {
+   "h2": "What the screen is, and what it is not",
+   "answer": "A pre-feasibility screen is a planning and feasibility estimate that names its data sources, assumptions and uncertainty. It is not a detailed engineering design or an independent engineer's report. It is built so that a lender's own engineer can check the numbers and sources.",
+   "body_md": "Three statements keep expectations right:\n\n- **The screen is a planning estimate.** It ranks sites and decides what moves forward.\n- **The screen is not a detailed design.** The full study adds layout, an electrical concept, an 8,760-hour energy model with losses, storage sizing, a CAPEX and OPEX build-up, a financial model and a risk register.\n- **The screen does not replace independent review.** Lenders usually appoint their own independent engineer for financial close.\n\nThe hydro module is early access. It works on its stated scope, but the early-access label remains until it has run on your own sites. Bring a river reach and a clear decision to Lumen8. [Request a study](/studies.html#request) to start the scoping call."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "How long does a micro hydro pre-feasibility screen take?",
+   "a": "A pre-feasibility screen of one site or one district typically takes two to three weeks from receipt of the inputs. A full feasibility study takes four to eight weeks. A programme plan for a country, province or funding programme takes six to twelve weeks. The statement of work fixes the dates before the study starts."
+  },
+  {
+   "q": "What do you need to start a micro hydro screen?",
+   "a": "Send the site location or area of interest and any information you already hold on flow, head, access, land or grid connection. It also helps to name the decision the analysis must support and a contact who can answer questions. Lumen8 states where every input came from and what remains modelled or unverified."
+  },
+  {
+   "q": "Can a site be screened without a flow gauge?",
+   "a": "Yes. A screen can use a modelled or transferred flow record if the report labels its basis and states its confidence grade. Lumen8's current hydro release defaults to the lowest grade and names a 12-month staff gauge as the cheapest next step. A gauged record narrows the uncertainty in the full feasibility study."
+  },
+  {
+   "q": "What stops a micro hydro site during screening?",
+   "a": "The main stopping points are no usable flow record, no establishable head, no workable access route, and an unresolved exclusion such as protected status or an existing water allocation. A weak flow record can still be screened when it is labelled and the next measurement is named. It cannot support a design without further work."
+  },
+  {
+   "q": "Is a pre-feasibility screen enough for a lender?",
+   "a": "No. It is a planning and feasibility estimate with its sources, assumptions and uncertainty stated. Lenders usually appoint their own independent engineer for financial close. The full feasibility study adds the layout, energy model, cost build-up, financial model and risk register that such a review needs."
+  },
+  {
+   "q": "How much does a micro hydro pre-feasibility screen cost?",
+   "a": "Lumen8 sets a fixed price per study in the statement of work after a scoping call. The statement of work covers scope, deliverables, dates, milestones and the price, and the study is billed by milestone. The scoping call lasts 30 minutes. See the [feasibility studies page](/studies.html) for the three study tiers."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "feasibility studies overview",
+   "url": "/studies.html",
+   "where": "What a micro hydro pre-feasibility screen does"
+  },
+  {
+   "anchor": "micro hydro site assessment guide",
+   "url": "/guides/micro-hydro-site-assessment/",
+   "where": "What a micro hydro pre-feasibility screen does"
+  },
+  {
+   "anchor": "micro hydro flow data guide",
+   "url": "/guides/micro-hydro-flow-data/",
+   "where": "Step 1: build the flow record"
+  },
+  {
+   "anchor": "micro hydro site assessment guide",
+   "url": "/guides/micro-hydro-site-assessment/",
+   "where": "The data gaps that stop a site early"
+  },
+  {
+   "anchor": "feasibility studies page",
+   "url": "/studies.html",
+   "where": "How much does a micro hydro pre-feasibility screen cost?"
+  },
+  {
+   "anchor": "request a study",
+   "url": "/studies.html#request",
+   "where": "What the screen is, and what it is not"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "A pre-feasibility screen covers one site or one district and typically takes 2 to 3 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "A feasibility study takes 4 to 8 weeks, and a programme plan takes 6 to 12 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 sets a fixed price per study in the statement of work after a scoping call, and the study is billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The scoping call lasts 30 minutes.",
+   "source": "pack"
+  },
+  {
+   "claim": "Pre-feasibility deliverables include a resource and constraint screen, indicative layout and size, yield range, cost and tariff range, red flags and a short report.",
+   "source": "pack"
+  },
+  {
+   "claim": "A feasibility study includes an 8,760-hour energy model with losses, storage sizing, CAPEX and OPEX build-up, LCOE, a financial model with funding stack, a risk register, a report and data files.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every study names its data sources and assumptions and is governed by the terms of service and statement of work.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 studies are planning and feasibility estimates, not a detailed engineering design or an independent engineer's report.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lenders usually still appoint their own independent engineer for financial close.",
+   "source": "pack"
+  },
+  {
+   "claim": "The hydro module covers schemes from 5 kW to 30 MW.",
+   "source": "pack"
+  },
+  {
+   "claim": "The hydro module caps weir height at 15 m and refuses reservoirs above 500,000 cubic metres.",
+   "source": "pack"
+  },
+  {
+   "claim": "The hydro flow estimate carries an A to E confidence grade, with grade E as the current default from a regional river model.",
+   "source": "pack"
+  },
+  {
+   "claim": "A 12-month staff gauge is named as the cheapest next step to raise the flow grade.",
+   "source": "pack"
+  },
+  {
+   "claim": "Hydro flow results include P10, P50 and P90, a hydrograph and a monthly regime.",
+   "source": "pack"
+  },
+  {
+   "claim": "The environmental flow floor defaults to 10 percent of mean annual flow and is labelled assumed.",
+   "source": "pack"
+  },
+  {
+   "claim": "Canopy can bias modelled head low, and a field head survey is in the field kit.",
+   "source": "pack"
+  },
+  {
+   "claim": "Hydro CAPEX mid is the geometric mean of published benchmark methods.",
+   "source": "pack"
+  },
+  {
+   "claim": "The hydro finance stage applies national hydro tariff rules with a location factor.",
+   "source": "pack"
+  },
+  {
+   "claim": "The hydro module is early access.",
+   "source": "pack"
+  },
+  {
+   "claim": "The environmental screen records protected status, water allocation, sediment and debris, flood, seismic and landslide exposure, permitting and the social licence position.",
+   "source": "pack"
+  },
+  {
+   "claim": "Earthquake and flood scores can apply at point level, while provincial flood, drought and extreme-weather indices are regional rather than site-specific.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-039",
+ "url": "/guides/micro-hydro-pre-feasibility-method/",
+ "lang": "en",
+ "type": "guide"
+}

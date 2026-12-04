@@ -1,0 +1,152 @@
+{
+ "title": "Solar Site Climate Screening Guide | Lumen8",
+ "meta_description": "Screen a solar site for temperature, extreme wind and hail, flooding, dust and soiling with long-term weather data before detailed design.",
+ "h1": "Solar site climate and meteorological screening",
+ "answer_first": "Solar site climate and meteorological screening checks temperature range, extreme wind and hail, rainfall, flood exposure, dust and soiling before a candidate site is shortlisted. The screen uses long-term weather data to identify design constraints, yield risks and missing evidence. Its output is a clear finding for each risk, with the consequence carried into layout, cost and the risk register.",
+ "sections": [
+  {
+   "h2": "What solar site climate screening tests",
+   "answer": "Solar site climate screening tests five conditions before detailed design: temperature range, extreme wind and hail, rainfall and flood exposure, dust and soiling, and weather-data quality. Each condition can change the equipment, layout, operating plan or project cost. Some findings support a shortlist. Others require site-specific checks or design changes before the site can proceed.",
+   "body_md": "A site can look suitable on a map and still have a material climate constraint. The screening step checks whether the site's weather could reduce output, damage equipment, interrupt access or make construction impractical.\n\nThe climate screen covers five areas:\n\n1. **Temperature range.** Record the minimum and maximum temperatures, seasonal pattern and rate of temperature change. The result informs module performance, inverter and battery operating conditions, and thermal design assumptions.\n2. **Extreme wind and hail.** Review the strongest wind events, prevailing directions and hail exposure. The result informs structural design, module selection, layout and insurance questions.\n3. **Rainfall and flood exposure.** Assess long-term rainfall, rainfall intensity, drainage conditions and flood exposure. The result affects equipment elevations, roads, drainage, construction timing and access.\n4. **Dust and soiling.** Examine particulate exposure, the rate at which dirt accumulates and the availability of rainfall for cleaning. The result informs yield assumptions and the operations plan.\n5. **Long-term weather data quality.** Check the record's length, continuity, resolution and basis. Any gap, interpolation or unresolved warning must remain visible.\n\nThe detailed screening framework belongs beside the wider [solar farm site selection criteria](/guides/solar-farm-site-selection/)."
+  },
+  {
+   "h2": "Temperature range, yield and equipment selection",
+   "answer": "Temperature affects solar output and operating limits. A climate screen checks long-term minimum and maximum temperatures, seasonal variation and rapid temperature changes. These findings inform expected temperature-related yield losses and the operating requirements for modules, inverters and batteries. A temperature warning should also state whether it changes the design or requires field confirmation.",
+   "body_md": "Higher module temperature reduces electrical output. The annual temperature pattern therefore belongs in the yield assessment rather than being hidden inside a general loss allowance.\n\nEquipment specifications must also reflect the temperature range:\n\n- Inverters require an appropriate operating and derating basis.\n- Batteries require a suitable temperature envelope and any thermal-management response.\n- Mounting design must account for both structural and thermal conditions.\n- Cable, transformer and substation equipment may require separate temperature checks.\n\nThe screen records the temperature range, its period, the data basis and the resulting design action. It does not treat one extreme measurement as proof of normal operating conditions.\n\nWhere the climate record is short, interpolated or spatially distant from the proposed boundary, the result remains provisional."
+  },
+  {
+   "h2": "Extreme wind and hail design checks",
+   "answer": "Extreme wind and hail screening compares the long-term climate record with the site's structural and equipment requirements. Wind findings can affect mounting, foundations, layout and access. Hail findings can affect module selection, damage assumptions and insurance review. The output must identify the recorded event, the design basis, the resulting action and any gap in the evidence.",
+   "body_md": "Wind screening considers more than average speed. It should identify the strongest events, prevailing directions and the basis used to select design cases. The review must also show whether extreme wind affects turbine-free plant features such as module rows, buildings, substations and access routes.\n\nHail screening considers event frequency, severity and seasonal pattern. A hail warning does not automatically remove a site. It may lead to a module specification review, a conservative damage assumption, an insurance question or a request for site-specific evidence.\n\nA sound finding follows this sequence:\n\n| Item | Required record |\n|---|---|\n| Wind event | Recorded value, period, direction and basis |\n| Design comparison | Design case and whether the record supports it |\n| Site effect | Affected equipment, layout or access |\n| Response | Design change, field check, warning or rejection |\n| Evidence gap | Missing data, uncertainty and required next step |\n\nThe [wind resource data requirements guide](/guides/wind-resource-data-requirements/) explains what a usable long-term wind record needs. It does not replace the climate screen because hail, soiling and flooding also affect the decision."
+  },
+  {
+   "h2": "Rainfall, flooding and site access",
+   "answer": "Rainfall and flood screening determines whether water can leave the site safely and whether key equipment can remain operational. The screen examines long-term rainfall, rainfall intensity, flood exposure, drainage and erosion risk. A flood finding may support conditional approval if design changes are feasible, but it must not remain an untested assumption in the layout or budget.",
+   "body_md": "The rainfall screen examines:\n\n- **Long-term rainfall totals**, which describe the normal water balance.\n- **Rainfall intensity**, which matters for drainage, erosion and access design.\n- **Flood exposure**, including the site's relationship to flood-prone land and watercourses.\n- **Drainage and erosion**, including slope-driven runoff that may affect roads, foundations and equipment pads.\n- **Seasonal access**, which affects construction windows and maintenance visits.\n\nFlood exposure may lead to several responses. Equipment may need higher plinths. Access roads or drainage may need redesign. The substation may need relocation. Module-row height and cable routing may also change. Each response belongs in the layout, bill of materials, risk register and programme schedule.\n\nA regional or coarse flood assessment cannot be presented as a site-specific measurement. It should be labelled at that resolution and linked to a field check or detailed hydrological assessment."
+  },
+  {
+   "h2": "Dust, soiling and the yield loss",
+   "answer": "Dust and soiling screening estimates whether dirt will reduce output and whether rain can remove it. The review considers airborne dust, seasonal exposure, accumulation, cleaning through rainfall and the operational cleaning burden. The expected loss and its evidence must remain separate from other yield assumptions so they can be tested and updated.",
+   "body_md": "Soiling assessment combines three questions:\n\n1. **How much particulate reaches the site?** This includes seasonal variation and nearby sources such as roads, bare land or unpaved access routes.\n2. **How quickly does dirt build up?** The assessment must distinguish short-lived deposition from persistent layer formation.\n3. **How is the layer removed?** Rainfall may provide natural cleaning, but a dry site may require scheduled cleaning.\n\nThe result should state the expected soiling loss, its period, the method and the confidence. It may also identify when losses are likely to peak and whether the operating plan needs a cleaning method and cost line.\n\nDust can interact with other site conditions. High dust, strong wind and low rainfall can increase both deposition and abrasion while limiting natural wash-off. These conditions should be presented together rather than as unrelated scores."
+  },
+  {
+   "h2": "How long-term weather data is used",
+   "answer": "Long-term weather data supplies the seasonal pattern and historical extremes needed for screening. It supports yield modelling, temperature checks, extreme-wind review, flood assessment and soiling analysis. It does not replace a forecast or a field survey. The record's period, resolution, continuity, interpolation and missing values must appear beside every material finding.",
+   "body_md": "Long-term weather data is used for three related purposes:\n\n- **Typical and seasonal conditions.** These support energy yield, temperature and soiling analysis.\n- **Historical extremes.** These inform wind and flood review, including the selected design case.\n- **Data-quality assessment.** This identifies gaps, discontinuities and the difference between measured and modelled evidence.\n\nLumen8's utility-scale design uses hourly weather series for yield modelling and reports probabilistic yield from P50 through P99 with the loss chain itemised. Its curated reference sites also carry a ten-year weather record for offline runs. These are product capabilities. The climate-screening method for temperature, hail, flooding and soiling still requires confirmation against the current workflow.\n\nThe screen should never treat a forecast as a long-term record. It should also distinguish a direct site or station observation from a modelled or interpolated value. A weak record should trigger a field check, a conservative assumption or a qualified finding.\n\nThe [utility-scale solar and storage design workflow](/utility-scale.html) shows where weather, yield, layout, storage, cost and finance connect after screening."
+  },
+  {
+   "h2": "What the screening output should contain",
+   "answer": "A useful climate screening output is a traceable set of findings, not a single score. Each area should show the evidence, its quality, the consequence for the site and the next action. Unresolved warnings must travel into the risk register, budget and later design work so they are not lost between screening and delivery.",
+   "body_md": "The screening output can follow this structure:\n\n| Screening area | Evidence to show | Design or decision effect |\n|---|---|---|\n| Temperature range | Record period, extremes, seasonality and data basis | Yield loss, equipment operating limits and thermal design |\n| Extreme wind and hail | Historical events, design comparison and evidence gaps | Structural design, module selection, layout and insurance review |\n| Rainfall and flood | Rainfall record, flood evidence and site resolution | Drainage, elevations, access, construction window and schedule |\n| Dust and soiling | Exposure, accumulation, cleaning mechanism and confidence | Yield loss, cleaning plan and operating cost |\n| Weather-data quality | Record length, continuity, resolution and interpolation | Confidence, field checks and treatment of gaps |\n\nEach finding should state:\n\n- the observed or modelled value and unit;\n- the period covered;\n- the measurement, model or interpolation basis;\n- the effect on yield, design, cost or programme risk;\n- any unresolved warning and next action.\n\nA site can proceed with conditions when the risks have an identified response and owner. A site should be deferred when a material risk cannot be bounded, resolved or priced. This guide does not claim that Lumen8 currently applies one fixed pass, watch or reject label;"
+  },
+  {
+   "h2": "How Lumen8 includes climate screening in a feasibility study",
+   "answer": "Lumen8 includes resource and constraint screening within its feasibility-study service. A pre-feasibility screen covers one site or district and normally takes 2 to 3 weeks. The deliverable includes an indicative layout and size, yield range, cost and tariff range, red flags and a short report. A wider feasibility study normally takes 4 to 8 weeks.",
+   "body_md": "Lumen8 offers three study tiers:\n\n- **Pre-feasibility screen:** One site or one district, used to decide whether to proceed. Typical time: 2 to 3 weeks.\n- **Feasibility study:** One site or a cluster intended for development. The deliverables include the layout and electrical concept, an 8,760-hour energy model, storage sizing, grid-connection or mini-grid concept, CAPEX and OPEX build-up, LCOE, a financial model, a risk register, a report and data files. Typical time: 4 to 8 weeks.\n- **Programme plan:** A country, province or funding programme, including settlement screening and ranking, least-cost options, a phased build order, an investment plan, map files and dashboard access. Typical time: 6 to 12 weeks.\n\nThe process begins with a 30-minute scoping call. Lumen8 then issues a statement of work covering scope, deliverables, dates, milestones and a fixed price. The study team runs the analysis, an analyst checks and explains the results, and the client receives interim results through the platform. Delivery and review include the report, data files, a walk-through and corrections within the acceptance window.\n\nThe price is fixed per study, set in the statement of work after the scoping call, and billed by milestone. Every study names its data sources and assumptions. The client owns the paid deliverables and may share them with lenders, partners, contractors and authorities.\n\nReview the [feasibility study service](/studies.html/) before defining the site scope. The [solar farm site selection guide](/guides/solar-farm-site-selection/) places climate findings within the full site shortlisting process."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is solar site climate and meteorological screening?",
+   "a": "It is the review that checks a candidate site's temperature range, extreme wind and hail, rainfall, flood exposure, dust and soiling before detailed design. It uses long-term weather data and records the evidence, uncertainty and design consequences. The output should identify whether the site can proceed, proceed with conditions, or needs more evidence."
+  },
+  {
+   "q": "Why does climate screening matter for solar yield?",
+   "a": "Temperature affects module output, while dust and soiling can reduce energy production over time. Extreme heat, hail and equipment operating limits can also change the system specification. Climate screening links each weather condition to a specific yield, design, cost or operating consequence instead of hiding it inside a general allowance."
+  },
+  {
+   "q": "Can long-term weather data decide whether a solar site is suitable?",
+   "a": "No. It supports the assessment but does not replace field work or detailed engineering. Its usefulness depends on record length, continuity, resolution and whether the values are measured, modelled or interpolated. The screen must expose those limitations and define any site check, conservative assumption or design action required."
+  },
+  {
+   "q": "How should flood risk be handled during solar site screening?",
+   "a": "Review long-term rainfall, rainfall intensity, flood exposure, drainage and erosion. A finding may be conditional if feasible responses exist, such as raising equipment, changing drainage, relocating the substation or improving access. Each response must appear in the design, cost and schedule. A regional flood layer should not be presented as a site-specific result."
+  },
+  {
+   "q": "What does dust and soiling change in a solar project business case?",
+   "a": "Soiling can reduce annual energy output and therefore affect the financial model. It also creates an operating requirement where rainfall does not provide enough cleaning. A sound screen records the expected loss and method, the evidence behind it and the cleaning plan. It should not use an unexplained generic loss percentage."
+  },
+  {
+   "q": "What does a Lumen8 pre-feasibility screen include for a solar site?",
+   "a": "It includes a resource and constraint screen, an indicative layout and size, a yield range, a cost and tariff range, red flags and a short report. It covers one site or one district and normally takes 2 to 3 weeks. The fixed study price and milestone schedule are set in the statement of work after the scoping call."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "solar farm site selection criteria",
+   "url": "/guides/solar-farm-site-selection/",
+   "where": "What solar site climate screening tests"
+  },
+  {
+   "anchor": "wind resource data requirements guide",
+   "url": "/guides/wind-resource-data-requirements/",
+   "where": "Extreme wind and hail design checks"
+  },
+  {
+   "anchor": "utility-scale solar and storage design workflow",
+   "url": "/utility-scale.html",
+   "where": "How long-term weather data is used"
+  },
+  {
+   "anchor": "feasibility study service",
+   "url": "/studies.html",
+   "where": "How Lumen8 includes climate screening in a feasibility study"
+  },
+  {
+   "anchor": "solar farm site selection guide",
+   "url": "/guides/solar-farm-site-selection/",
+   "where": "How Lumen8 includes climate screening in a feasibility study"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8's pre-feasibility screen includes a resource and constraint screen, indicative layout and size, yield range, cost and tariff range, red flags and a short report.",
+   "source": "pack"
+  },
+  {
+   "claim": "A pre-feasibility screen covers one site or one district and normally takes 2 to 3 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "A feasibility study includes a layout and electrical concept, an 8,760-hour energy model, storage sizing, grid-connection or mini-grid concept, CAPEX and OPEX build-up, LCOE, a financial model, a risk register, a report and data files, and normally takes 4 to 8 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "A programme plan covers a country, province or funding programme and normally takes 6 to 12 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "The study process includes a 30-minute scoping call, statement of work, study, analyst review and delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "The study price is fixed per study, set in the statement of work after a scoping call, and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 reports probabilistic yield from P50 through P99 with the loss chain itemised.",
+   "source": "pack"
+  },
+  {
+   "claim": "Eight curated reference sites carry a baked ten-year weather record so the full utility-scale pipeline can run offline.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every study names its data sources and assumptions.",
+   "source": "pack"
+  },
+  {
+   "claim": "The client owns the paid study results and may share them with lenders, partners, contractors and authorities.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-034",
+ "url": "/guides/solar-site-climate-screening/",
+ "lang": "en",
+ "type": "guide"
+}

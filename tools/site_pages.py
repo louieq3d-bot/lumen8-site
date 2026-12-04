@@ -398,9 +398,27 @@ def sources_html(p: dict) -> str:
     return ("<h2 id=\"sources\">Sources</h2>\n<ul class=\"doc-list\">" + "".join(items) + "</ul>\n") if items else ""
 
 
+# inbound links for the 2026-12-04 keyword pages: existing guides list them under Related (no copy rewritten)
+EXTRA_RELATED = {
+    "l8-001": [("/guides/rural-electrification-options-analysis/", "Rural electrification options analysis"),
+               ("/guides/mini-grid-feasibility-study-for-cold-chain/", "Mini-grid feasibility study for cold chain facilities")],
+    "lum2-001": [("/guides/mini-grid-operations-and-maintenance/", "Mini-grid operations and maintenance planning")],
+    "l8-010": [("/guides/rural-electrification-options-analysis/", "Rural electrification options analysis")],
+    "l8-025": [("/guides/micro-hydro-flow-data/", "Micro hydro flow data requirements"),
+               ("/guides/micro-hydro-pre-feasibility-method/", "Micro hydro pre-feasibility method")],
+    "lum2-053": [("/guides/micro-hydro-flow-data/", "Micro hydro flow data requirements"),
+                 ("/guides/micro-hydro-pre-feasibility-method/", "Micro hydro pre-feasibility method")],
+    "lum2-005": [("/guides/solar-corporate-ppa-feasibility/", "Solar corporate PPA feasibility study")],
+    "l8-015": [("/guides/solar-site-climate-screening/", "Solar site climate screening"),
+               ("/guides/solar-corporate-ppa-feasibility/", "Solar corporate PPA feasibility study")],
+    "l8-016": [("/guides/solar-site-climate-screening/", "Solar site climate screening")],
+}
+
+
 def related_html(p: dict, exclude: str) -> str:
     items, seen = [], {exclude}
-    for l in p.get("internal_links") or []:
+    links = list(p.get("internal_links") or []) + [{"url": u, "anchor": a} for u, a in EXTRA_RELATED.get(p.get("id", ""), [])]
+    for l in links:
         u = REMAP.get(l.get("url", "").split("#")[0], l.get("url", "").split("#")[0])
         if u in seen or not (u in PUBLISHED or u + "index.html" in PUBLISHED) or u == "/":
             continue

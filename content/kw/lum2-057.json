@@ -1,0 +1,157 @@
+{
+ "title": "Mini-Grid Feasibility Study for Cold Chain | Lumen8",
+ "meta_description": "Plan a cold-chain mini-grid with refrigeration demand, temperature controls, backup autonomy, costs and financing in a fixed-price Lumen8 study.",
+ "h1": "Mini-grid feasibility study for cold chain facilities",
+ "answer_first": "A mini-grid feasibility study for a cold chain facility models refrigeration and temperature-control demand, tests supply continuity and backup autonomy, and prices the energy system around critical loads. Lumen8 delivers a fixed-price study with an 8,760-hour energy model, financial model, risk register, report and data files.",
+ "sections": [
+  {
+   "h2": "What a cold-chain mini-grid feasibility study must answer",
+   "answer": "A cold-chain feasibility study must establish the refrigeration duty cycle, required temperature limits, allowable outage duration, backup arrangement and consequences of product loss. These inputs determine the hourly load profile. They also determine how much generation and storage the mini-grid needs, where critical circuits sit, and which risks require a standby source.",
+   "body_md": "A cold storage facility adds four questions to the standard mini-grid feasibility process.\n\n1. **What is the refrigeration duty cycle?** Compressors cycle against their operating setpoints. The study converts equipment ratings and operating schedules into hourly demand instead of using a flat annual average.\n2. **What must remain within its temperature limits?** Different products and facilities require different operating limits and outage windows. The client must define these limits. The study must not infer them.\n3. **How long must the facility operate without its normal supply?** Required autonomy depends on the temperature-sensitive assets and the facility's operating response. It is a client input, not a generic design rule.\n4. **What does an outage cost?** Product loss, interrupted operations and standby running costs belong in the financial case when the client supplies defensible values. Lumen8 cannot invent them.\n\nThe standard study method is covered in [the mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/). This page focuses on the extra questions raised by refrigeration and temperature control."
+  },
+  {
+   "h2": "How refrigeration load enters the feasibility model",
+   "answer": "Refrigeration demand is built from installed equipment, operating schedules, ambient conditions and the required temperature range. The study converts those inputs into an hourly load profile, then checks compressor starts, coincident demand and peak load against generation, storage and backup capacity. Missing operational data is labelled as an assumption rather than treated as a measurement.",
+   "body_md": "The study begins with the facility's equipment and operating records. Useful inputs include:\n\n- compressor ratings, quantities, operating schedules and control settings;\n- temperature requirements for each stored product or facility area;\n- the hours and conditions during which refrigeration must remain available;\n- existing generation, grid supply, controls, alarms and communications;\n- meter data and operating logs, when available; and\n- planned changes to equipment, occupancy or stored products.\n\nThe refrigeration load is placed on an hourly basis with other facility demand. The study then checks:\n\n- the highest cooling and coincident demand;\n- compressor starting and operating demand;\n- auxiliary loads needed for controls and monitoring;\n- restart and recovery demand after an outage; and\n- the energy and storage needed for the stated autonomy.\n\nThe outputs feed the standard [mini-grid sizing method](/guides/mini-grid-sizing/) and [demand assessment](/guides/mini-grid-demand-assessment/). Where a meter, plant record or operating schedule is unavailable, the study records the gap and the assumption used."
+  },
+  {
+   "h2": "Temperature control and power-quality checks",
+   "answer": "Refrigeration systems need electrical checks beyond energy demand. The feasibility study should review voltage regulation, frequency, protection coordination, earthing and inverter response at the facility bus. It should also separate controls and monitoring from loads that may be shed. This defines the electrical concept and exposes issues that need resolution before detailed design.",
+   "body_md": "A cold-chain facility combines motor loads, sensitive electronics and critical control circuits. The study addresses the following at the concept stage:\n\n- **Protection coordination** for the inverter, battery, standby source and grid connection.\n- **Voltage and frequency limits** selected for the applicable jurisdiction and site requirements.\n- **Inverter behaviour** during starts, short interruptions and transfer between normal and backup supply.\n- **Earthing and auxiliary supply** for controls, alarms, monitoring and communications.\n- **Load-shed priorities** that identify which circuits can stop first while preserving agreed critical functions.\n\nThese checks form part of the mini-grid concept. They do not replace detailed protection settings, manufacturer requirements or site-specific electrical design.\n\nThe broader framework appears in [mini-grid power quality](/guides/mini-grid-power-quality/)."
+  },
+  {
+   "h2": "Backup autonomy and resilience for refrigeration",
+   "answer": "Cold-chain resilience is defined by the facility's required operating window, not by a standard battery duration. The study models ride-through, generation loss, controlled load reduction and restoration. It can also assess a standby source when the required window exceeds normal generation and storage autonomy. Each resilience assumption remains visible for lender, engineer and operator review.",
+   "body_md": "Resilience is assessed as an operating sequence:\n\n1. **Ride-through.** The system carries critical demand through short disturbances without an unacceptable restart delay.\n2. **Defined autonomy.** The client defines how long critical assets must remain within their temperature limits. The study tests the design against that requirement.\n3. **Load management.** The study identifies demand that can be reduced before critical refrigeration if the supply becomes constrained.\n4. **Standby source.** When required autonomy extends beyond normal generation and storage, the feasibility scope can include a genset or another supply arrangement.\n5. **Recovery.** The study checks restart and re-cooling demand after service returns, together with other coincident loads.\n\nDiesel backup sizing is covered in [mini-grid diesel backup sizing](/guides/mini-grid-diesel-backup-sizing/)."
+  },
+  {
+   "h2": "Cost, tariff and business case for cold-chain energy",
+   "answer": "The business case must separate electricity value from the financial effect of refrigeration outages. The study builds CAPEX and OPEX, LCOE and a funding stack. If the client provides defensible product-loss and avoided-outage values, the financial model can test their effect without treating them as Lumen8 estimates. Tariff design then reflects the loads and payer arrangement at the site.",
+   "body_md": "Cold-chain economics need three distinct inputs:\n\n- **System cost:** capital cost, operating cost, battery replacement and backup-source costs.\n- **Reference energy cost:** the tariff or fuel cost of the current supply, stated by the client.\n- **Business impact:** avoided product loss, avoided spoilage and other outage consequences, supported by client evidence.\n\nThe study should also identify who pays for each load. A refrigeration system, an industrial tenant and a shared community network may have different tariff arrangements. Affordability and tariff design must reflect that structure rather than applying one generic tariff.\n\nThe standard deliverables include CAPEX and OPEX build-ups, LCOE, a financial model with a funding stack, and a risk register. Further guidance is available in [mini-grid tariffs](/guides/mini-grid-tariffs/) and [mini-grid tariff affordability](/guides/mini-grid-tariff-affordability/)."
+  },
+  {
+   "h2": "What the study includes and how it runs",
+   "answer": "Lumen8 provides three study tiers: a pre-feasibility screen, a full feasibility study and a programme plan. A full study includes an 8,760-hour energy model, losses, storage sizing, an electrical or mini-grid concept, CAPEX and OPEX, LCOE, a financial model, funding stack, risk register, report and data files. Pricing and delivery are fixed in the statement of work.",
+   "body_md": "**Study tiers**\n\n- **Pre-feasibility screen:** one site or one district. Typical time: 2 to 3 weeks.\n- **Feasibility study:** one site or a cluster you intend to build. Typical time: 4 to 8 weeks.\n- **Programme plan:** a country, province or funding programme, including settlement priorities, a phased build order, an investment plan, map files and dashboard access. Typical time: 6 to 12 weeks.\n\n**Price.** Fixed price per study, set in the statement of work after a scoping call. Billed by milestone.\n\n**Process.**\n\n1. **Scoping call (30 minutes):** your sites, decision and available inputs.\n2. **Statement of work:** scope, deliverables, dates, milestones and fixed price.\n3. **Study:** the engine runs, an analyst checks the results and you see interim results on the platform.\n4. **Delivery and review:** report, data files and a walk-through, with corrections within the acceptance window.\n\nThe deliverable remains a planning and feasibility study, not a detailed engineering design or an independent engineer's report. Every study names its data sources and assumptions. Once paid, the client may use the results within its organisation and share them with lenders, partners, contractors and authorities.\n\nSee [Lumen8 feasibility studies](/studies.html) for the complete service and [the platform modules](/modules.html) for related functions."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What does a cold-chain mini-grid feasibility study include beyond a standard study?",
+   "a": "It adds refrigeration duty cycles, temperature limits, critical auxiliary loads, required backup autonomy and the restart load after an outage. These inputs shape the hourly demand profile and electrical concept. The study then uses the standard mini-grid process for sizing, cost, finance and risk."
+  },
+  {
+   "q": "What operating data must a cold-chain facility provide?",
+   "a": "Provide equipment ratings, operating schedules, temperature requirements, known demand, grid or generator arrangements, controls, meter data and outage constraints. The client must also state any product-loss values used in the business case. Where records are missing, the study records an assumption rather than presenting the result as measured data."
+  },
+  {
+   "q": "How long must the mini-grid support refrigeration during an outage?",
+   "a": "The required period depends on the temperature limits and operating response for each critical asset. The client defines that window during scoping. The study tests generation and storage against it and can assess a standby source when normal autonomy does not meet the requirement."
+  },
+  {
+   "q": "Can the study assess power quality for compressors and refrigeration controls?",
+   "a": "Yes, at the concept stage. The feasibility work can review voltage regulation, frequency, protection coordination, earthing, inverter response and load-shed priorities. Detailed relay settings, manufacturer checks and site-specific electrical design remain separate engineering work."
+  },
+  {
+   "q": "How much does a cold-chain mini-grid feasibility study cost?",
+   "a": "The price is fixed per study after a scoping call. It is set in the statement of work and billed by milestone. A pre-feasibility screen takes 2 to 3 weeks, a full feasibility study takes 4 to 8 weeks, and a programme plan takes 6 to 12 weeks."
+  },
+  {
+   "q": "Can a lender review the study results?",
+   "a": "The client owns the results once paid and can share them with lenders and other advisers. A Lumen8 study names its sources, assumptions and uncertainty. It is a planning and feasibility study, so lenders usually appoint their own independent engineer for financial close."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "mini-grid feasibility study",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "What a cold-chain mini-grid feasibility study must answer"
+  },
+  {
+   "anchor": "mini-grid sizing",
+   "url": "/guides/mini-grid-sizing/",
+   "where": "How refrigeration load enters the feasibility model"
+  },
+  {
+   "anchor": "demand assessment",
+   "url": "/guides/mini-grid-demand-assessment/",
+   "where": "How refrigeration load enters the feasibility model"
+  },
+  {
+   "anchor": "mini-grid power quality",
+   "url": "/guides/mini-grid-power-quality/",
+   "where": "Temperature control and power-quality checks"
+  },
+  {
+   "anchor": "mini-grid diesel backup sizing",
+   "url": "/guides/mini-grid-diesel-backup-sizing/",
+   "where": "Backup autonomy and resilience for refrigeration"
+  },
+  {
+   "anchor": "mini-grid tariffs",
+   "url": "/guides/mini-grid-tariffs/",
+   "where": "Cost, tariff and business case for cold-chain energy"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "What the study includes and how it runs"
+  },
+  {
+   "anchor": "platform modules",
+   "url": "/modules.html",
+   "where": "What the study includes and how it runs"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 offers fixed-price feasibility studies in three tiers: a pre-feasibility screen for one site or district, a feasibility study for one site or cluster, and a programme plan for a country, province or funding programme.",
+   "source": "pack"
+  },
+  {
+   "claim": "Typical study times are 2 to 3 weeks for a pre-feasibility screen, 4 to 8 weeks for a feasibility study and 6 to 12 weeks for a programme plan.",
+   "source": "pack"
+  },
+  {
+   "claim": "The price is a fixed price per study, set in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The study process comprises a 30-minute scoping call, a statement of work, the study, and delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "A feasibility study includes an 8,760-hour energy model with losses, storage sizing, a grid-connection or mini-grid concept, CAPEX and OPEX build-ups, LCOE, a financial model with funding stack, a risk register, a report and data files.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study inputs may include the site boundary or area of interest, existing demand and grid knowledge, tariff and financing assumptions, and a contact who can answer questions; Lumen8 fills the rest from satellite, weather, grid and census data and states the source of each input.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every study names its data sources and assumptions and is governed by the terms of service and statement of work.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 studies are planning and feasibility studies, not detailed engineering designs or independent engineers' reports; lenders usually appoint their own independent engineer for financial close.",
+   "source": "pack"
+  },
+  {
+   "claim": "The client owns the results once paid and may use the deliverables within its organisation and share them with lenders, partners, contractors and authorities.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study customers receive platform access for their study area during the study, and an agent API is available to teams that want to run the engine from their own tools.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-057",
+ "url": "/guides/mini-grid-feasibility-study-for-cold-chain/",
+ "lang": "en",
+ "type": "guide"
+}
