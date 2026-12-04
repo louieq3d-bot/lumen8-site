@@ -14,7 +14,7 @@
 - Scripts already sit at the end of `<body>`, so `defer` would add little and risks load-order breakage; not changed.
 
 ## Open items (not fixed)
-- Copy inconsistency: home ticker says "16 modules", copy elsewhere says "Fourteen" (also in og/meta). Needs an owner decision.
+- ~~Module count~~ fixed 2026-12-04 (L8-KW-07): modules.html numbers fourteen modules (01 Utility to 14 Jarvis) and every total on the site says fourteen; the "16 modules" figure is gone. The home page SDG cards now state the number of modules each card actually lists (SDG 2: 3, SDG 7: 7, SDG 9: 5, SDG 13: 8, SDG 15: 1).
 - Heading levels skip (h2 to h4/h5 in footer and cards; rural-electrification has h3s directly after the h1). Cosmetic-class styled, left to avoid design change.
 - Nothing is crawlable behind the single-page JS "module" views: modules are anchors (#wind, #hydro...) on modules.html, not separate URLs.
 - Google Fonts CSS is render-blocking; self-hosting fonts would help LCP.
@@ -35,3 +35,14 @@
 
 ## Content gaps to write later
 Dedicated pages for: mini-grids, wind, hydro, geothermal, agriculture/aquaculture/hydroponics, telecom towers, ports/shore power, carbon & impact verification, project finance; plus an About/contact page, a blog or case studies, and FAQ content (the FAQ on the pages could also get FAQPage markup if kept visible).
+
+## Entity facts (L8-KW-07, 2026-12-04)
+- Organization JSON-LD (home page, `#organization`) now has `sameAs`: the Lumen8 LinkedIn company page (linkedin.com/company/lumen8-ai) and Facebook page (id 61596621797686). Add other profiles only once they exist.
+- Author: no named person has been decided, so articles and guides keep `author` = the Organization. Add a Person (name, role, sameAs) only when the owner names one.
+
+## AI search: llms.txt and Markdown copies (L8-SEO-06, 2026-12-04)
+- `/llms.txt` lists the pages; its `## Markdown copies` section (end of file, outside the site_pages markers) points to the copies.
+- `python tools/md_copies.py` writes a Markdown copy of the main content of every public page next to it (`/modules.html` -> `/modules.html.md`, `/guides/x/` -> `/guides/x/index.html.md`) and `/llms-full.txt` (home, studies, utility-scale, rural electrification, modules, mini-grids, guides hub in one file). Stdlib only, deterministic, re-runnable: it rewrites only changed files and deletes `*.html.md` files whose page is gone or became noindex.
+- Skipped: 404, investors, marketing/, help-src/, .claude/, every noindex page (the redirect stubs and the old brand folders), and pages with no `<main>`/`<article>`.
+- Re-run it and commit after changing or adding pages (it is not yet part of tools/check.py).
+- Jekyll: GitHub Pages enables jekyll-optional-front-matter, which renders front-matter-less `.md` files into extra HTML pages (live check 2026-12-04: /marketing/listing-kit.md served raw as text/markdown AND rendered as /marketing/listing-kit.html). `_config.yml` sets `require_front_matter: true`, so the copies are served raw only and no `page.html.html` duplicates appear. Side effect: the internal docs that were rendered by accident (marketing/*.html, help-src/*.html, assets/brand/lumen8/MESSAGING.html) stop being published as HTML; their raw .md stays reachable as before.

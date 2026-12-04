@@ -149,7 +149,7 @@ Use these exactly as worded. The figures are the site's own; don't round them up
 - A price or price range. No list price is set (launch plan D-L1); studies are "priced per site or per programme".
 - Customer names, testimonials, partner logos, case-study results or endorsements. None are published yet. The
   Sustainable Development Goals are the United Nations'; say "mapped to the goals", never "UN-endorsed".
-- A module count. The site says "Fourteen modules" in most places and "16 modules" in one hero figure (launch plan
-  L8-KW-07 is open). Until that is fixed, write "every module" or "one engine", not a number.
+- A module count other than fourteen. modules.html numbers fourteen modules (01 Utility to 14 Jarvis) and the site says
+  "fourteen modules" everywhere (L8-KW-07, fixed 2026-12-04). If a module is added or retired, change every mention at once.
 
 The name has not been trademark-checked (launch plan L8-L-18). Check it before registering marks or filing.
