@@ -1,0 +1,113 @@
+{
+ "title": "Shore Power Demand Assessment Guide | Lumen8",
+ "meta_description": "Assess port-side shore power demand using vessel profiles, berth schedules, operating limits and traffic scenarios before testing project economics.",
+ "h1": "How to assess port-side shore power demand",
+ "answer_first": "A shore power demand assessment estimates how much electricity vessels need while berthed and when that load occurs. Combine vessel profiles, berth schedules, vessel standards, operating limits and future traffic to build a time-based load profile. Then test operational feasibility separately from project economics, including compatibility, peak demand, supply capacity and expected served demand.",
+ "sections": [
+  {
+   "h2": "What a shore power demand assessment should answer",
+   "answer": "The assessment should establish how much electricity each vessel class needs, when demand occurs and where vessels can connect. It should also show whether each berth, vessel and supply arrangement can serve the load. The final step is economic: compare required capacity and operating costs with tariff, energy and connection assumptions.",
+   "body_md": "Start with the decision the assessment must support. For a port operator, this may be whether to install shore power at one berth or across a terminal. For a developer, it may be whether the investment can support a credible business case. For an energy planner, it may be how much electricity must be available at the port.\n\nBuild the assessment in four layers:\n\n1. **Demand:** vessel hotel-load profiles, time alongside and auxiliary-power requirements.\n2. **Operations:** berth allocation, vessel compatibility, connection limits and service interruptions.\n3. **Supply:** available electricity, connection capacity, voltage, transformation and backup arrangements.\n4. **Economics:** capital cost, operating cost, energy price, tariff, connection charges and expected utilisation.\n\nDo not treat demand and economics as one calculation. A port can have strong demand but poor economics, or favourable economics but unresolved technical constraints."
+  },
+  {
+   "h2": "Build the demand calculation from vessel profiles",
+   "answer": "Vessel demand starts with hotel-load profiles for each relevant class or vessel. Record the power demand while berthed, the operating profile, required connection method and any restrictions on when power can be supplied. Apply the profile to each scheduled call rather than using one peak demand for the entire port.",
+   "body_md": "Use the most appropriate vessel profile for the traffic under review. Separate container ships, bulk carriers, tankers, passenger vessels and other calls where their electricity needs or operating windows differ.\n\nFor each vessel profile, record:\n\n- Average electricity demand while berthed.\n- Maximum connected demand and any short-duration peaks.\n- Start-up and shutdown conditions.\n- Whether the profile applies continuously or only for part of the call.\n- The energy source required and connection standard needed.\n- The minimum time alongside for a connection to be practical.\n\nConvert the vessel-level profile into energy and peak demand. Energy is the integral of power over the berth period. Peak demand is the highest coincident connected load after applying berth and operational constraints. A port-wide peak cannot be calculated by adding every vessel peak because vessels normally do not all connect at the same time.\n\nKeep measured, assumed and modelled inputs separate. Record the evidence behind each profile, its date and the conditions under which it applies. If a profile is missing, use a documented proxy and label the result accordingly."
+  },
+  {
+   "h2": "Apply berth schedules and operating limits",
+   "answer": "Berth schedules turn vessel profiles into a port-side load profile. Overlay calls, berth allocations and connection durations, then apply operating limits such as departure deadlines, limited connection windows and restrictions on simultaneous supply. The result should show demand by berth and time, daily peaks and annual energy.",
+   "body_md": "Create a vessel-call schedule that records arrival, departure, assigned berth, vessel class and connected load for each call. The schedule should also show which calls are candidates for shore power.\n\nThen apply the operating constraints that determine whether shore power can actually be used:\n\n- The vessel must be able to connect within the time available.\n- The berth must have compatible power and connection equipment.\n- The grid or local supply must meet the connected load.\n- Operations must permit the vessel to shut down engines or generators.\n- Some calls may require partial connection, auxiliary backup or no connection.\n\nDo not count energy for every hour alongside by default. The operational assessment must distinguish:\n\n- **Potential demand:** full connected load over the scheduled call.\n- **Feasible demand:** load that can be served under operating limits.\n- **Served demand:** load expected to be served after compatibility and reliability constraints.\n\nThis distinction prevents a technical demand total from becoming an unrealistic revenue assumption."
+  },
+  {
+   "h2": "Test vessel standards and berth compatibility",
+   "answer": "Demand is only deliverable when vessel and berth requirements match. Check the vessel's required connection standard, electrical characteristics, available shore-side equipment and operational compatibility. Where standards differ or remain unresolved, classify the call as constrained rather than assuming universal compatibility.",
+   "body_md": "Vessel standards determine what the port must provide. Review vessel connection requirements, available shore-side equipment and operating restrictions. Assess compatibility by berth, vessel class and call, not only by port average.\n\nCreate a compatibility matrix showing which vessel classes can use each berth, what equipment is required and which constraints remain unresolved. Keep these questions separate:\n\n- Can the vessel physically connect at the berth?\n- Does the electrical interface meet the vessel's requirements?\n- Can the port supply the required voltage and power?\n- Can the operation continue if the connection is unavailable?\n- Does the vessel need shore power throughout the call or only during a defined period?\n\nUse the [onshore power supply glossary entry](/glossary/onshore-power-supply/) for the concept of onshore power supply. For the platform's port workspace and berth design process, see [Lumen8's ports page](/ports.html)."
+  },
+  {
+   "h2": "Add future traffic without overstating certainty",
+   "answer": "Future traffic should be modelled as scenarios, not a single forecast. Separate committed calls, scheduled traffic, market-driven growth and speculative growth. Apply vessel profiles and berth rules to each scenario, then show how peak demand, annual energy and compatibility change.",
+   "body_md": "Use at least three demand cases when future traffic is material:\n\n| Scenario | Traffic basis | Use in the assessment |\n|---|---|---|\n| Existing traffic | Calls and vessel mix observed or documented for the current operating period | Establishes the current demand profile |\n| Committed or scheduled traffic | Contracted calls and disclosed service changes | Supports near-term capacity planning |\n| Growth scenario | Documented market or fleet assumptions | Tests future capacity and investment options |\n\nKeep the vessel mix explicit. A rise in calls may produce limited energy growth if larger vessels replace smaller calls and the active berths change. Apply the same berth constraints in every scenario. A growth case should not assume that every future vessel can use every berth.\n\nWhere a traffic input is not documented, mark it as an open assumption and record the source and date still needed."
+  },
+  {
+   "h2": "Separate operational feasibility from project economics",
+   "answer": "Operational feasibility asks whether shore power can be delivered safely and reliably at the required times. Project economics asks whether the resulting investment earns an acceptable return. A feasible system can have weak economics, while attractive energy and tariff assumptions cannot remove operating constraints.",
+   "body_md": "### Operational feasibility\n\nAssess:\n\n- Berth and vessel compatibility.\n- Available electricity supply and connection capacity.\n- Peak load and coincident demand.\n- Connection reliability and backup arrangements.\n- Operational windows and vessel readiness.\n- Safety, maintenance and local operating restrictions.\n\n### Project economics\n\nThen assess:\n\n- Shore-power capital cost by berth or installation.\n- Grid connection, transformation and other enabling costs.\n- Electricity and operating costs.\n- Tariff or surcharge assumptions.\n- Expected served demand and utilisation.\n- Timing, escalation and financing assumptions.\n\nA common error is to use potential vessel demand as billable energy. Use served demand for conservative revenue tests, then show the incremental value of improving compatibility or reliability. Keep the energy profile and financial model linked so changes in schedules or vessel mix flow through both views.\n\nFor connection choices, read the [port shore power technical options guide](/guides/port-shore-power-technical-options/)."
+  },
+  {
+   "h2": "Turn the assessment into a decision-ready load profile",
+   "answer": "A decision-ready assessment delivers an hourly or sub-hourly load profile, peak demand, annual energy, compatibility constraints and a clear view of served demand. It should identify the berths, vessels and operating changes that drive the result. The output must remain traceable to vessel profiles, schedules, standards and traffic assumptions.",
+   "body_md": "Use this sequence for the final deliverable:\n\n1. List the assessment boundary: port, terminal and berths under review.\n2. Normalise the vessel-call schedule.\n3. Assign a demand profile to each call.\n4. Apply berth, vessel and operating constraints.\n5. Produce port-wide and berth-level demand profiles.\n6. Identify the peak and the hours that drive installed capacity.\n7. Present existing traffic and future scenarios.\n8. Compare technical feasibility with the financial case.\n9. List assumptions, evidence gaps and sensitivity tests.\n\nThe final profile should distinguish connected demand from served demand and annual energy from peak capacity. This lets an engineer size the technical solution while a finance team tests the investment against realistic use."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What data is needed for a shore power demand assessment?",
+   "a": "The core inputs are vessel electricity profiles, vessel-call and berth schedules, vessel connection standards, berth operating limits, electricity supply constraints and traffic scenarios. Record the source, date and status of each input. Separate measured calls from contracted schedules and modelled future traffic."
+  },
+  {
+   "q": "How do you calculate shore power demand at a port?",
+   "a": "Apply each vessel's berthed electricity profile to its scheduled call. Overlay the calls by berth and hour, then remove demand that cannot be served because of vessel or berth incompatibility, connection windows or supply limits. The result is an hourly load profile with peak demand, annual energy and served-demand assumptions."
+  },
+  {
+   "q": "Should every vessel call be counted as shore power demand?",
+   "a": "No. Count potential demand for the full connected load, but classify how much is feasible and likely to be served. Some calls may not support connection, may need partial supply or may arrive when the berth lacks compatible equipment. Operating constraints belong in the demand assessment."
+  },
+  {
+   "q": "What is the difference between shore power demand and a shore power business case?",
+   "a": "A demand assessment estimates the electricity load, its timing and the technical conditions needed to serve it. A business case then asks whether the required installation, supply, tariff and operating costs produce an acceptable return. Operational feasibility comes first; economics does not override it."
+  },
+  {
+   "q": "How should future vessel traffic be included?",
+   "a": "Use separate scenarios for existing, committed or scheduled, and growth traffic. Keep vessel mix and berth allocation explicit. Apply the same operating and compatibility rules in every scenario so the forecast reflects actual port operations rather than unconstrained vessel peaks."
+  },
+  {
+   "q": "What should a port review first after the demand model is complete?",
+   "a": "Review peak coincidence, served-demand ratio, berth compatibility and unresolved operating constraints. These determine the capacity and equipment needed. Then test the resulting case against electricity supply, tariff and capital assumptions rather than validating the financial return first."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "onshore power supply glossary entry",
+   "url": "/glossary/onshore-power-supply/",
+   "where": "Test vessel standards and berth compatibility"
+  },
+  {
+   "anchor": "Lumen8's ports page",
+   "url": "/ports.html",
+   "where": "Test vessel standards and berth compatibility"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "Related"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "A shore power demand assessment can be built from vessel profiles, berth schedules, vessel standards, operating limits and future traffic.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8's Maritime module includes a port registry, berth attributes, vessel traffic replay and a 3D berth twin for shore-power design.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Maritime module uses modelled traffic for most port facilities, while only 95 of 5,018 facilities have observed traffic.",
+   "source": "pack"
+  },
+  {
+   "claim": "The requested URL /data/indonesia-port-power-demand/ is not in the allowed URL list and is not used as an internal link.",
+   "source": "[CHECK]"
+  }
+ ],
+ "id": "lum2-027",
+ "url": "/guides/shore-power-demand-assessment/",
+ "lang": "en",
+ "type": "guide"
+}

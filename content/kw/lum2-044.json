@@ -1,0 +1,133 @@
+{
+ "title": "Community Engagement for Mini-Grid Planning | Lumen8",
+ "meta_description": "Structure mini-grid community engagement around demand interviews, tariff and payment preferences, land issues and grievances, then link findings to the demand model.",
+ "h1": "Community engagement for mini-grid project planning",
+ "answer_first": "Community engagement in mini-grid planning captures household demand, tariff and payment preferences, land concerns and grievances before the system is designed. Interviews and group sessions produce structured inputs for the demand, affordability and risk models. Findings are also logged as assumptions, unresolved issues and design changes, so engineers can trace why the plan reflects what residents said.",
+ "sections": [
+  {
+   "h2": "What community engagement contributes to a mini-grid plan",
+   "answer": "Community engagement gives the project team practical inputs that maps and models cannot provide alone. It identifies expected loads, service priorities, acceptable payment arrangements, land constraints and local grievances, and shows whether people support the proposed service model. These findings inform demand forecasts, tariff scenarios, system boundaries and risk registers. Engagement records must distinguish household statements from modelled assumptions so that later design choices stay traceable.",
+   "body_md": "A mini-grid plan needs more than an estimate of electricity use. The project team must understand what residents expect the system to do, what they can pay, and which local issues could delay or constrain delivery.\n\nFor each engagement session, capture four types of evidence:\n\n- **Demand:** appliances, operating hours, existing energy sources, seasonal changes and service priorities.\n- **Affordability and payment:** preferred tariff structures, payment frequency, metering concerns and affordability limits.\n- **Site and access:** land availability, routes for distribution lines, local access constraints and sensitive locations.\n- **Social and grievance issues:** opposition, unresolved land disputes, community priorities and named channels for raising concerns.\n\nRecord each finding as an evidence item. State who provided it, when it was collected, how it was interpreted and which part of the model it affects. A useful engagement log separates:\n\n1. confirmed household inputs;\n2. conflicting inputs from different groups;\n3. items that require field verification;\n4. preferences that are not yet design assumptions; and\n5. grievances that need a response before the project advances.\n\nLumen8's rural electrification workflow includes social licence, stakeholder mapping and consent processes alongside village design. Read more in [Lumen8 rural electrification planning](/rural-electrification.html)."
+  },
+  {
+   "h2": "How to structure demand interviews for a mini-grid",
+   "answer": "Demand interviews work best when trained enumerators use a consistent questionnaire and visual aids where needed. Interview a defined mix of current users, potential customers and non-customers rather than relying only on village leaders. Ask about specific appliances and operating times, then test each answer for seasonal variation, affordability and service reliability. Store household-level evidence separately from calculated demand so reviewers can reproduce the model assumptions.",
+   "body_md": "The interview method should answer three separate questions: **what people need, when they need it, and how reliably they expect the service to work**.\n\nA practical sequence is:\n\n1. **Introduce the purpose and limits.** Explain that the session tests project assumptions and does not promise immediate connection.\n2. **Map current energy use.** Record appliances, ownership, typical hours, seasonal use, existing supply arrangements and the cost of current energy sources.\n3. **Test future demand.** Ask which additional loads would be used after connection and how quickly they might appear.\n4. **Check timing and coincidence.** Identify morning, daytime and evening peaks. Do not add every household's maximum demand without accounting for diversity.\n5. **Probe affordability.** Ask what energy spending is acceptable, without turning an unverified answer into a promised tariff level.\n6. **Record confidence.** Mark answers as observed, stated, estimated or unresolved.\n\nUse village maps and simple load cards to reduce language barriers. The interviewer should note the language used, the people present and any disagreement between respondents.\n\nDo not infer demand from interviews alone. Combine them with appliance counts, service targets, occupancy assumptions and seasonal scenarios. The [mini-grid demand assessment guide](/guides/mini-grid-demand-assessment/) explains how to structure the wider demand model. Community interviews supply evidence for that model. They do not replace the calculation."
+  },
+  {
+   "h2": "How to run village consultation on tariffs and payment preferences",
+   "answer": "Tariff consultation should test affordability, payment rhythm and service expectations without presenting one price as the community's agreed tariff. Ask how households buy fuel and other utilities, what payment timing they can manage, whether they prefer prepaid or post-paid arrangements and what disclosure they expect. Present a small set of costed tariff scenarios, record objections, and feed the acceptable range into affordability and revenue scenarios.",
+   "body_md": "Tariff discussion is often treated as a request for the \"right price.\" A better consultation asks how people pay, what they can afford and how they expect the service to work.\n\nUse several structured questions:\n\n- How is electricity or other essential energy paid for today?\n- Would payment be weekly, monthly or aligned with another income cycle?\n- Which costs may rise because of the new system?\n- How should customers see usage, charges and balances?\n- What happens if payment is late or a household temporarily cannot pay?\n- Which tariff features would make the service unacceptable?\n\nBring tariff options that have already been calculated. Ask participants to compare them, identify difficult cases and suggest changes. Record the reasons behind each preference. \"The monthly option is easier because electricity income arrives monthly\" is useful evidence. A general statement that a tariff is too high is not.\n\nThe output should be a set of documented tariff scenarios, not one preferred option. Include:\n\n- the assumed service and connection terms;\n- affordability limits by customer segment;\n- payment preferences and concerns;\n- objections or conditions for acceptance;\n- areas where further consultation is needed; and\n- the resulting ranges used in the financial model.\n\nDo not describe a preferred community option as cost-reflective, affordable or approved. Those conclusions depend on the full cost, tariff and finance model. Community feedback tests acceptability. It does not remove the need for financial validation.\n\nFor broader tariff design, see [mini-grid tariff planning](/guides/mini-grid-tariffs/) and [mini-grid tariff affordability](/guides/mini-grid-tariff-affordability/)."
+  },
+  {
+   "h2": "How to handle land, access and grievance channels",
+   "answer": "Land and grievance discussions should sit apart from general support sessions so concerns receive a clear owner and response route. Map the proposed footprint, distribution route and construction access against locally identified assets and restrictions. Offer several channels for concerns, record each case, assign it to a responsible party and set review dates. Unresolved land or grievance issues belong in the project risk register and may need to be settled before design assumptions are finalised.",
+   "body_md": "Land engagement needs specific questions. Ask where proposed assets, lines and access routes would run, which places are used for farming, gathering, worship or other community purposes, and who holds relevant rights or authority.\n\nDo not rely on a single public meeting. Use separate methods where needed:\n\n- household interviews for private concerns;\n- separate group sessions where language, gender or social position affects participation;\n- site walks with relevant land users;\n- mapping of rights, constraints and access needs; and\n- a clear route for confidential or sensitive grievances.\n\nEvery grievance should receive a unique reference, date, description, supporting evidence, owner, status and next review date. Distinguish concerns that require project design changes from issues that need legal, administrative or community mediation.\n\nInclude unresolved issues in the risk register. A low number of objections at a public meeting does not prove broad consent. Consent must also reflect informed access to the proposed design, costs and service model.\n\nLumen8 describes stakeholder mapping, consent workflows and engagement playbooks as part of rural electrification planning. Extend that work through [mini-grid environmental and social due diligence](/guides/mini-grid-environmental-social-due-diligence/). Do not close a grievance register simply because a consultation session has ended."
+  },
+  {
+   "h2": "How engagement findings enter the mini-grid demand model",
+   "answer": "Engagement findings enter the demand model through a controlled assumptions chain. Raw interview and consultation records become documented inputs, ranges and flags. Household demand estimates feed load and coincidence assumptions; tariff preferences feed affordability and payment scenarios; land concerns affect route and cost options; grievances become risks or design conditions. Every headline demand figure should trace back to evidence, assumptions and the model version behind it.",
+   "body_md": "Use a four-layer structure so community input does not disappear into an analyst's spreadsheet.\n\n| Engagement finding | Model treatment | Required record |\n|---|---|---|\n| Appliances and operating hours | Demand, seasonality and peak-load inputs | Household evidence, service level and confidence |\n| Stated future load | Scenario rather than automatic base-case demand | Basis, adoption assumption and review date |\n| Tariff and payment preferences | Affordability and revenue scenarios | Costed option, customer segment and objection |\n| Service expectations | Reliability and operating assumptions | Source, conflict and agreed interpretation |\n| Land or route concerns | Layout alternatives, cost allowances or risk | Map reference, rights issue and owner |\n| Grievance | Risk register, consent condition or design change | Case reference, status and response date |\n\nBuild at least three demand cases where evidence supports it: conservative, expected and higher-growth. A higher-growth case should rely on stated appliance intentions and an explicit adoption assumption. A conservative case should show which loads are essential and how quickly demand could materialise.\n\nKeep uncertain values visible. If only a range is supported, model the range. If two stakeholder groups conflict, retain both interpretations and explain which scenario each supports. Do not replace disagreement with a midpoint unless there is a documented reason to do so.\n\nBefore finalising the design:\n\n1. reconcile the demand assumptions with the engagement log;\n2. test peak load and energy against seasonal scenarios;\n3. compare modelled tariffs with stated payment preferences;\n4. check that layout and routing reflect land constraints;\n5. update the risk and grievance registers; and\n6. record what remained unresolved.\n\nA Lumen8 study names its data sources, assumptions and uncertainty and supports analyst review. See [Lumen8 feasibility studies](/studies.html) for the study scope and deliverables."
+  },
+  {
+   "h2": "How to prepare and close an engagement cycle",
+   "answer": "A complete engagement cycle has five stages: preparation, fieldwork, consolidation, response and re-engagement. Prepare a decision-focused plan, recruit a balanced participant group, record evidence consistently and return the findings to participants. Close only the actions that have owners and dates. Remaining disagreements and unresolved risks stay visible in the project record and influence the next design or consent milestone.",
+   "body_md": "Start with the decision that engagement must inform. The team may need to confirm the demand profile, choose between tariff structures, select a safe distribution route or resolve opposition to a proposed footprint.\n\nBefore fieldwork:\n\n- define the decisions and feedback questions;\n- recruit participants with attention to gender, age, occupation, tenure and current energy use;\n- train interviewers to distinguish statements from assumptions;\n- prepare visual explanations of the concept without presenting it as final;\n- establish consent, confidentiality and grievance procedures; and\n- create the evidence log and question set.\n\nDuring fieldwork, log attendance and non-response where relevant. Do not describe attendance figures as representativeness without explaining the sampling method.\n\nAfter fieldwork, return a clear summary to the community. State what was heard, what changed, what remains under review and who owns each action. Where the team cannot accept a request, explain why.\n\nClose the cycle through governance, not through a final meeting. Confirm that actions have been transferred to the design, tariff, social or environmental workstream. Update the risk register and decision log. Revisit unresolved issues if the project changes materially.\n\nAssess whether participation reflected the intended audience. Compare recruitment with the available household and customer groups. Review whether women, tenants, landless households or other relevant groups had safe ways to respond. The [energy access and gender impact guide](/guides/energy-access-gender-impact/) provides a focused companion for participation and impact analysis."
+  },
+  {
+   "h2": "What to deliver from community engagement",
+   "answer": "The engagement deliverable should include a participation record, demand interview dataset, tariff and payment preference summary, land and grievance log, issue register, design-change log and a clear map of how findings affect the demand model. It should also identify unresolved matters, limitations and the next consultation milestone. This gives decision-makers, engineers, funders and community representatives one shared record of what was heard and what changed.",
+   "body_md": "A practical engagement pack contains:\n\n- the engagement plan and participant profile;\n- interview and consultation instruments;\n- anonymised demand evidence;\n- tariff and payment scenarios with supporting reasons;\n- land, access and grievance records;\n- an issue register with owners and review dates;\n- a design-change log;\n- an assumptions-to-evidence map for the demand model;\n- unresolved questions and limitations; and\n- a record of feedback returned to the community.\n\nKeep personal information limited. Protect sensitive land, grievance and household data. Give each unresolved case a reference rather than placing names in general planning files.\n\nThe final planning decision should show how community evidence affected the design. If an input did not change the model or layout, explain why. Clear traceability is more useful than a long list of consultation claims."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "How many community consultation meetings are needed for a mini-grid?",
+   "a": "The fact pack does not set a meeting count. Set the method around the decision, site sensitivity and participant diversity. Use interviews where detailed household information is needed, separate groups where participation barriers require it, and broader meetings for shared concepts and feedback. Track coverage and unresolved concerns rather than relying on meeting attendance alone."
+  },
+  {
+   "q": "Should mini-grid community engagement set the tariff?",
+   "a": "No single consultation answer should set the tariff. Community input establishes preferences, affordability limits, payment rhythms and objections. The project team tests those findings against the cost and financial model, then presents costed tariff scenarios. Present any unresolved or conditional acceptance as part of the planning record."
+  },
+  {
+   "q": "How are demand interview answers converted into load estimates?",
+   "a": "Translate reported appliances, use hours, household counts and service assumptions into energy and peak-demand inputs. Separate observed usage, stated intentions and analyst estimates. Apply documented diversity and seasonality rules, then test conservative, expected and higher-growth cases. Preserve a link between each headline input and its source evidence."
+  },
+  {
+   "q": "What should happen when land consultation identifies a conflict?",
+   "a": "Record the conflict in the land and grievance logs, assign an owner and set a review date. Check whether it changes the route, footprint, cost or schedule. If the issue remains unresolved, keep it visible in the risk register and set a consent or decision condition before affected assumptions are treated as final."
+  },
+  {
+   "q": "Does community engagement prove that residents support the project?",
+   "a": "No. It provides evidence about support, concerns and preferences. Strong engagement requires clear information, meaningful participation, documented responses and follow-up. Community feedback should shape the plan, but unresolved objections and differences between groups must remain visible for decision-makers, funders and authorities."
+  },
+  {
+   "q": "Can Lumen8 include community engagement in a mini-grid study?",
+   "a": "Lumen8's rural electrification workflow includes stakeholder mapping, consent processes and an engagement playbook. The feasibility-study service covers mini-grids and rural electrification programmes and records sources, assumptions and uncertainty. [Request a study](/studies.html#request) to confirm the exact engagement scope and deliverables."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "Lumen8 rural electrification planning",
+   "url": "/rural-electrification.html",
+   "where": "What community engagement contributes to a mini-grid plan"
+  },
+  {
+   "anchor": "mini-grid demand assessment guide",
+   "url": "/guides/mini-grid-demand-assessment/",
+   "where": "How to structure demand interviews for a mini-grid"
+  },
+  {
+   "anchor": "mini-grid tariff planning",
+   "url": "/guides/mini-grid-tariffs/",
+   "where": "How to run village consultation on tariffs and payment preferences"
+  },
+  {
+   "anchor": "mini-grid tariff affordability",
+   "url": "/guides/mini-grid-tariff-affordability/",
+   "where": "How to run village consultation on tariffs and payment preferences"
+  },
+  {
+   "anchor": "mini-grid environmental and social due diligence",
+   "url": "/guides/mini-grid-environmental-social-due-diligence/",
+   "where": "How to handle land, access and grievance channels"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "How engagement findings enter the mini-grid demand model"
+  },
+  {
+   "anchor": "energy access and gender impact guide",
+   "url": "/guides/energy-access-gender-impact/",
+   "where": "How to prepare and close an engagement cycle"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 rural electrification planning includes stakeholder maps, consent workflows, an engagement playbook, household ability-to-pay and willingness-to-pay modelling, three tariff scenarios, a funding stack and construction packs.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 feasibility studies cover mini-grids and rural electrification programmes and state that every study names its data sources and assumptions.",
+   "source": "pack"
+  },
+  {
+   "claim": "The engagement structure, interview method, participant selection, consent handling, engagement records and model treatment described on this page are planning guidance, not stated Lumen8 product specifications.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 gives study customers platform access for their study area, and the agent API is available to teams that want to run the engine from their own tools.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-044",
+ "url": "/guides/mini-grid-community-engagement/",
+ "lang": "en",
+ "type": "guide"
+}

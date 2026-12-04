@@ -1,0 +1,144 @@
+{
+ "title": "Solar Power Purchase Agreement Feasibility | Lumen8",
+ "meta_description": "Test solar PPA feasibility against expected output, contract terms, pricing, curtailment exposure, credit terms and dispatch assumptions.",
+ "h1": "Solar Power Purchase Agreement Feasibility",
+ "answer_first": "Solar power purchase agreement feasibility tests whether proposed offtake terms fit a project’s expected generation, operating profile and financial case. The review covers structure, volume, term, pricing, curtailment exposure, counterparty credit and dispatch assumptions. The result is a planning estimate with stated assumptions, not legal advice, a detailed engineering design or an independent engineer’s report.",
+ "sections": [
+  {
+   "h2": "What solar PPA feasibility should test",
+   "answer": "Solar PPA feasibility should test whether proposed offtake terms match the plant’s operating profile and financial case. Review the contracting structure, expected volume, contract term, price mechanism, curtailment allocation, counterparty credit and dispatch assumptions. Record each item with its source, sensitivity and unresolved issue so reviewers can trace the commercial case.",
+   "body_md": "A solar power purchase agreement feasibility review connects commercial terms to the plant model. It should answer three questions:\n\n1. **Can the project deliver the contracted output?** Compare the agreement with expected generation, operating assumptions and any export limit.\n2. **Do the payment terms support the project economics?** Test the pricing mechanism against modelled output, operating costs and financing assumptions.\n3. **Which issues remain unresolved?** Record missing inputs, inconsistent terms and matters requiring legal, tax or engineering review.\n\nThe study should separate measured inputs, modelled estimates, user-supplied assumptions and contract terms. Each conclusion should identify its main driver. If two inputs conflict, the conflict should remain visible in the risk register.\n\nThis guide covers commercial offtake diligence. For the wider site and investment review, see [Lumen8 solar feasibility studies](/guides/solar-feasibility-study/)."
+  },
+  {
+   "h2": "Offtake structure and contract volume",
+   "answer": "The offtake structure determines how electricity is sold and how the parties share operating exposure. The review should establish whether the agreement covers a fixed quantity, actual output or another defined product. It should test annual and periodic volume, measurement, settlement and deemed-delivery terms against the plant model.",
+   "body_md": "Start with the legal and commercial shape of the agreement. Confirm:\n\n- The contracting parties and project entity;\n- Whether the offtaker buys a fixed quantity, a share of actual output or another defined product;\n- The measurement point and settlement method;\n- The treatment of negative pricing, curtailment and dispatch constraints;\n- Any minimum-delivery, replacement-energy or make-whole provisions;\n- How performance, availability and metering disputes are resolved.\n\nThen compare contract volume with modelled generation. A fixed annual quantity may expose the project to a surplus or shortfall when hourly output differs from the financial model. A share-of-output structure may reduce the volume commitment while shifting more performance exposure to the project.\n\nAttach the contract wording or a documented summary for each tested term. If the draft PPA is unavailable, label the commercial case as assumption-based rather than presenting it as a contract assessment."
+  },
+  {
+   "h2": "Contract term, pricing and escalation",
+   "answer": "Term and pricing determine how project cash flow responds to operating performance and market conditions. Test the start date, operating life, extension rights, price basis, escalation formula, settlement currency, tax treatment and payment timing. Show which commercial input drives the financial result and how it changes under alternative assumptions.",
+   "body_md": "Review the commercial timetable and price mechanics together. The study should state:\n\n- Commencement and end dates, including construction or commissioning periods;\n- Contract life and available extension periods;\n- Fixed, indexed, variable or hybrid pricing;\n- Escalation formula, reset dates and any negotiation or approval step;\n- Currency, tax and tariff treatment;\n- Payment timing and dispute mechanics;\n- Conditions that allow the price, volume or term to change.\n\nSeparate the price input from plant output in the financial model. This shows whether returns depend mainly on the tariff assumption, generation, capital cost, operating cost, debt terms or a combination.\n\nWhere a benchmark from a publisher is needed, use the publisher’s current figure and record the figure, publisher and year. Keep any benchmark out of the model until its figure, publisher and year are recorded.\n\nDo not treat a reference tariff as the project PPA. Use the proposed commercial terms for the investment case and label any proxy clearly."
+  },
+  {
+   "h2": "Curtailment and export-limit exposure",
+   "answer": "Curtailment exposure is the share of available generation that cannot be delivered or settled under the plant and offtake assumptions. The feasibility study should distinguish forecast curtailment, contractual curtailment, grid or export constraints and availability reductions. Show how each affects energy, revenue, debt service and contracted volume.",
+   "body_md": "The financial model needs a clear treatment of energy that is generated but not sold. Separate:\n\n- **Site-design constraints**, such as export limits or battery dispatch;\n- **Grid or network curtailment**, including the conditions under which it may occur;\n- **Commercial curtailment**, where the offtaker or dispatch rules reduce dispatch;\n- **Performance constraints**, such as inverter, transformer or availability outages;\n- **Contractual deductions**, where output falls below a committed quantity.\n\nTest sensitivity to curtailment and storage assumptions rather than applying one fixed deduction. Compare the results with and without the storage option, then compare them with the offtake volume and dispatch profile. See [battery sizing against an export limit](/guides/solar-battery-sizing-export-cap/) for the separate technical analysis.\n\nThe report should not conclude that curtailment will be low, high or acceptable without stating the generation profile, network assumptions and offtake rules that support that conclusion."
+  },
+  {
+   "h2": "Counterparty credit and payment risk",
+   "answer": "Credit review tests whether the party expected to pay can meet its obligations during the contract term. The study should identify the contracting entity, payment obligations, security, step-in rights, termination events and replacement arrangements. It can model payment scenarios without claiming a credit conclusion that the available evidence cannot support.",
+   "body_md": "Separate counterparty identity from group or sponsor support. The review should document:\n\n- The legal entity that owes payment;\n- Payment frequency and required payment dates;\n- Late-payment remedies and security;\n- Termination and suspension rights;\n- Step-in or replacement-supplier provisions;\n- Change-of-control and assignment rules;\n- Minimum credit information supplied by the counterparty;\n- The effect of missed or delayed payments on operating cash flow and debt service.\n\nThe study can show a sensitivity case for delayed payment, reduced payment or early termination. It should not state that a counterparty has sufficient credit without current supporting evidence. A legal or credit review may be required to assess enforceability, security and recovery.\n\nWhen a lender or independent engineer reviews the model later, each assumption should be easy to trace. Identify which inputs remain estimates rather than contractual commitments."
+  },
+  {
+   "h2": "Dispatch assumptions and evidence quality",
+   "answer": "Dispatch assumptions connect the plant model to the offtake agreement. State whether output is sold under a fixed schedule, economic dispatch rule or offtaker-controlled profile. Test how generation, storage, export limits, outages and curtailment affect settlement. Keep unresolved dispatch rights visible in the assumptions register.",
+   "body_md": "A dispatch assumption determines which energy may receive payment. Test:\n\n- Whether the project or offtaker controls dispatch;\n- How must-run, deemed-generation and availability rules work;\n- Whether storage is dedicated to the PPA or available for other services;\n- How the export cap limits production and revenue;\n- How outages and commissioning delays affect supply;\n- Whether settlement uses measured, scheduled or modelled output;\n- Which assumptions require confirmation from the network operator, equipment supplier, offtaker or contract draft.\n\nWhere the agreement is not yet available, run clearly labelled base and sensitivity cases. Do not present a merchant-style dispatch assumption as if the project has a fixed offtake.\n\nFor the full commercial and technical sequence, Lumen8 delivers [solar feasibility studies](/guides/solar-feasibility-study/) with a yield range, cost build-up, financial model, risk register, report and data files."
+  },
+  {
+   "h2": "How Lumen8 tests offtake feasibility",
+   "answer": "Lumen8 tests solar offtake feasibility within a broader feasibility study, not as a separate legal opinion. The study can model annual energy, costs, financial returns and sensitivities under stated assumptions. It names data sources and assumptions, flags uncertainty and produces files that a lender, engineer or legal adviser can review.",
+   "body_md": "The feasibility-study service supports three levels of work:\n\n| Study level | Scope | Typical time |\n|---|---|---|\n| Pre-feasibility screen | One site or district, with a resource and constraint screen, indicative layout and size, yield range, cost and tariff range, red flags and a short report | 2 to 3 weeks |\n| Feasibility study | One site or cluster, with layout and electrical concept, an 8,760-hour energy model, storage sizing, grid or mini-grid concept, CAPEX and OPEX build-up, LCOE, financial model, funding stack, risk register, report and data files | 4 to 8 weeks |\n| Programme plan | A country, province or funding programme, with settlements screened and ranked, a least-cost option for each settlement, phased build order, investment plan, map files and dashboard access | 6 to 12 weeks |\n\nPrice is set per study in the statement of work after a scoping call. It is billed by milestone.\n\nThe commercial review should go to the relevant professional adviser where contract interpretation is material. Lumen8’s output supports planning and feasibility decisions. It is not a detailed engineering design, legal opinion or independent engineer’s report.\n\nFor wider energy-access planning, see [rural electrification and mini-grid design](/rural-electrification.html)."
+  },
+  {
+   "h2": "Checks before the PPA model is approved",
+   "answer": "Before approving a solar PPA feasibility case, confirm that contract terms and model inputs agree, every unsupported figure is labelled and unresolved issues have an owner. Check volume, term, pricing, dispatch, curtailment, credit, settlement currency, tax treatment and extension rights. Reconcile the final model with the executed agreement.",
+   "body_md": "Use a short approval checklist:\n\n- The PPA draft and version are attached or referenced.\n- Contract volume matches the energy model and settlement method.\n- Contract term matches the financial model life.\n- Price, escalation, currency and tax inputs match the agreement.\n- Curtailment and export-limit assumptions are explicit.\n- Dispatch rights match the modelled operating rule.\n- Counterparty and payment terms are documented.\n- Debt assumptions and covenant tests are consistent with the financial model.\n- Sensitivity cases cover the material commercial risks.\n- Missing evidence is listed with an owner and review date.\n- A legal, tax or engineering review is identified where required.\n\nThis prevents a planning case from being mistaken for a committed project case. It also gives each reviewer a clear path from the headline result to its source input."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is a solar PPA feasibility study?",
+   "a": "A solar PPA feasibility study tests whether proposed offtake terms fit a project’s expected generation, operating profile and investment case. It reviews structure, volume, term, pricing, curtailment, counterparty credit and dispatch assumptions. The result is a planning estimate with stated sources and assumptions, not legal advice or a detailed engineering design."
+  },
+  {
+   "q": "What should I check before signing a solar PPA?",
+   "a": "Check the legal parties, measurement and settlement method, annual and periodic volume, contract term, price and escalation, payment timing, dispatch rights, curtailment allocation, security, termination and replacement-supply terms. Then confirm that each obligation matches the project model and that unsupported assumptions are clearly labelled."
+  },
+  {
+   "q": "How does an export limit affect PPA feasibility?",
+   "a": "An export limit can reduce the energy available for sale and change the timing of revenue. The feasibility model should show constrained output, storage response, resulting cash flow and effect on contracted volume. This is separate from choosing battery size, which requires a dedicated export-cap and dispatch analysis."
+  },
+  {
+   "q": "Does a feasibility study assess counterparty creditworthiness?",
+   "a": "The financial model can test payment delay, reduced payment and termination scenarios using the information supplied. It can document the contracting entity, security and remedies. A definitive credit or enforceability assessment requires appropriate current evidence and, where necessary, a legal or credit professional."
+  },
+  {
+   "q": "Can Lumen8 review a draft solar PPA?",
+   "a": "Lumen8 can test the commercial inputs described in the draft against the project model and document the assumptions used. It does not provide legal advice or certify a contract. Include the draft and version in the scoping call so the study scope and any required legal review are clear."
+  },
+  {
+   "q": "What does a Lumen8 solar feasibility study cost?",
+   "a": "Fixed price per study, set in the statement of work after a scoping call. Billed by milestone. The scope depends on whether you need a pre-feasibility screen, full feasibility study or programme plan, and the statement of work records deliverables, dates, milestones and the fixed price."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "Lumen8 solar feasibility studies",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "What solar PPA feasibility should test"
+  },
+  {
+   "anchor": "battery sizing against an export limit",
+   "url": "/guides/solar-battery-sizing-export-cap/",
+   "where": "Curtailment and export-limit exposure"
+  },
+  {
+   "anchor": "solar feasibility studies",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "Dispatch assumptions and evidence quality"
+  },
+  {
+   "anchor": "rural electrification and mini-grid design",
+   "url": "/rural-electrification.html",
+   "where": "How Lumen8 tests offtake feasibility"
+  },
+  {
+   "anchor": "Lumen8 feasibility-study service",
+   "url": "/studies.html",
+   "where": "How Lumen8 tests offtake feasibility"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 offers fixed-price feasibility studies priced after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The pre-feasibility screen covers one site or district and typically takes 2 to 3 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "The full feasibility study includes an 8,760-hour energy model, storage sizing, CAPEX and OPEX build-up, LCOE, financial model, funding stack, risk register, report and data files, and typically takes 4 to 8 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "The programme plan screens and ranks settlements, assigns a least-cost option, sets a phased build order and includes an investment plan, map files and dashboard access, and typically takes 6 to 12 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every Lumen8 study names its data sources and assumptions.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 results are planning and feasibility estimates, not a detailed engineering design or an independent engineer’s report.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study customers receive platform access for their study area during the study, and the agent API is available to teams that want to run the engine from their own tools.",
+   "source": "pack"
+  },
+  {
+   "claim": "The related cost URL supplied in the page specification is not in the allowed URL list and cannot be linked.",
+   "source": "[CHECK]"
+  }
+ ],
+ "id": "lum2-005",
+ "url": "/guides/solar-offtake-agreement/",
+ "lang": "en",
+ "type": "guide"
+}

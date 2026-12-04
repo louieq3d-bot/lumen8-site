@@ -1,0 +1,176 @@
+{
+ "title": "Solar Feasibility Study for Data Centres | Lumen8",
+ "meta_description": "A solar feasibility study for a data-centre campus: load profile, resilience, export limits, land, grid connection, cost and finance in one reviewable study.",
+ "h1": "Solar Feasibility Study for Data Centres",
+ "answer_first": "A solar feasibility study for a data centre sizes generation and storage around a load that runs around the clock, not an office's daytime demand. It models 8,760 hours of campus load against solar yield, sets the export limit and priority rules, tests the grid connection, prices land and equipment, and states plainly which parts of the campus solar can serve and which stay on grid and standby generation.",
+ "sections": [
+  {
+   "h2": "What a data-centre solar feasibility study has to settle",
+   "answer": "Six questions decide whether solar on a data-centre campus works: the real load profile at every hour, the reliability level the campus must hold when the sun is down, the timing of load against generation, the land and set-back requirements, the grid connection and export limit, and the commercial case for the capital. The study answers all six in one run so the decision rests on the same numbers.",
+   "body_md": "A data centre is a different kind of load from almost anything else on a campus. It runs through the night, it ramps when it ramps, and its power quality and reliability requirements are written into the design.\n\nThe feasibility study has to settle six questions:\n\n1. **Load.** What does the campus actually draw, hour by hour, including the non-IT overhead and the cooling that follows the IT load?\n2. **Reliability.** Which parts of the campus have to stay up when solar generation is zero, and which can ride through on battery or standby generation?\n3. **Timing.** How much of the load overlaps with solar output, and how much falls into the night window that storage and grid supply have to cover?\n4. **Land.** Is there room for a generation area, the set-backs, the access and the cabling route back to the campus?\n5. **Grid.** What does the connection look like, and what export limit applies at the point of connection?\n6. **Commercial.** What do the capital cost, the operating cost and the tariff or offtake arrangement do to the business case?\n\nThe platform runs these in order, from site to documents, and the outputs are designed for review by an engineer who has not seen the tool. See the [general solar feasibility study guide](/guides/solar-feasibility-study/) for the full study method, and the [utility-scale solar and storage design](/utility-scale.html) for the pipeline behind it."
+  },
+  {
+   "h2": "Load: the profile that drives everything",
+   "answer": "The load profile is the input that decides the rest of the study. Data-centre demand is close to flat through the day and night, so a system sized on daytime solar output alone will miss most of the campus's consumption. The study models load across 8,760 hours, so the night window is visible in the numbers rather than assumed away.",
+   "body_md": "Data-centre electricity demand does not follow the sun. The campus draws power around the clock, with the IT load near constant and the cooling load tracking it. A solar array sized against a daytime demand curve will credit the campus with production it cannot use.\n\nThe study therefore models the load over 8,760 hours and asks:\n\n- What is the base load, and how much of it is IT equipment against cooling, lighting and auxiliary systems?\n- How does the campus load change with utilisation, and what is the planned growth over the study horizon?\n- How much of the annual consumption lands inside the hours when the array can generate?\n- What does the load do during the periods of lowest solar resource, which is where storage sizing is decided?\n\nThe same hourly structure drives the yield simulation, the storage sizing and the financial model, so the energy balance and the money agree with each other. If you already have a measured load profile, bring it; if you have a design utilisation figure and a power density, the study states the assumption it used."
+  },
+  {
+   "h2": "Reliability: what has to keep running when the sun is down",
+   "answer": "Solar does not supply a data centre continuously and this study does not claim it does. The report separates the campus load into three parts: what the array serves directly, what the battery carries through the night, and what stays on grid or standby generation. The reliability conclusion states which loads are covered and which are not.",
+   "body_md": "The honest framing is this: a solar array on a data-centre campus is a source of energy and a hedge against grid price and grid outage, not an uninterruptible supply. The study is explicit about that, and it puts the split in writing.\n\nThe feasibility work separates the campus load into three tiers:\n\n| Load tier | What it is | What covers it |\n| --- | --- | --- |\n| Solar-direct | Load running in parallel with generation | The array, sized against the overlap |\n| Bridged | Load that must run past sunset | Storage, sized on the night window |\n| Uninterrupted | Load with no tolerance for interruption | Grid supply and standby generation, with solar as an offset to the cost |\n\nThe battery sizing follows from the bridged tier and the hours of autonomy the campus needs, not from a standard duration. The output states the assumption: how many hours the battery carries, what happens when the battery reaches its floor of charge, and which equipment the campus keeps on grid or on its existing standby arrangement.\n\nSolar generation alone is never presented as a continuous supply, and the report does not claim a level of availability the resource cannot deliver. If the campus has a defined availability target, that target is written into the study as an input and checked against the design. Any site availability class or uptime figure quoted by the client stays the client's figure, and the study checks the design against it rather than asserting it."
+  },
+  {
+   "h2": "Timing: the overlap between load and sun",
+   "answer": "Timing decides whether storage needs to be large or modest. The study reports the daily and seasonal overlap between the campus load curve and the generation curve, so the direct-use share is a result from the run rather than an assumption. That share then sets how much of the night window the battery has to cover.",
+   "body_md": "Two numbers carry this part of the study:\n\n- **Direct-use share.** The proportion of the campus load that runs while the array is producing. It comes out of the hourly comparison of load and generation, and it is the main driver of how much energy has to pass through storage.\n- **Overlap period.** The hours in the year when the campus load exceeds generation, which is the window the battery has to bridge and the window the grid covers.\n\nSeasonality matters too. A campus load that does not move through the year means the solar resource does more of the work: a low-resource month is a month of high grid draw. The study reports the worst months rather than the annual average, so a reviewer sees the tightest period in the year."
+  },
+  {
+   "h2": "Land, layout and the campus boundary",
+   "answer": "The land question for a data centre is not only area. The study packs the array, inverter stations, internal roads and perimeter fence inside the boundary you provide, and it applies exclusion zones, setbacks and access. Where the campus already holds tight security and clear-zone rules, that constraint belongs in the boundary file rather than in a later revision.",
+   "body_md": "Data-centre sites are usually constrained in ways an open-field project is not. Secure perimeters, clear zones around generators, existing buildings and their setbacks, and cabling routes into the plant room all compete for the same ground.\n\nThe layout stage handles this directly:\n\n- You provide the boundary as a file, a coordinate set or a sketch, and the study solves exclusion zones, setbacks and access from it.\n- The array, inverter stations, internal roads and perimeter fence are packed into the boundary, and the packing is visible in the result rather than reported as a headline capacity figure.\n- Terrain drives earthworks and row spacing, with a flat-ground fallback reported where it is used.\n\nThe outputs include the three-dimensional site model, so the array can be walked through before it exists and the routing back to the campus can be checked against the buildings already on site."
+  },
+  {
+   "h2": "Grid connection and the export limit",
+   "answer": "The grid question is where most data-centre solar projects meet their first hard constraint. The connection study states the grid code and jurisdiction explicitly, the export limit at the point of connection, and how much of the campus load the campus can consume behind the meter. Where the campus load is larger than the array, the export constraint largely falls away and that changes the case.",
+   "body_md": "Data-centre campuses are large loads sitting on the same network as the solar plant that serves them, so the export limit is often less binding than in a merchant project. The study still has to state it, because the interconnection position drives the electrical design and the compliance checks.\n\nThe connection work covers:\n\n- The applicable grid code and jurisdiction, chosen explicitly rather than inferred.\n- The export limit and the priority rules that decide whether the campus consumes the output behind the meter or the array exports to the network.\n- The single-line diagram, cable schedule, protection coordination and earthing study, with standards-based checks and reported failures.\n- The storage dispatch against the export cap, so the battery behaviour is simulated rather than assumed.\n\nThe general method for working through the export cap is set out in the [export cap and battery sizing guide](/guides/solar-battery-sizing-export-cap/). Where a grid-code profile is still in active development, the pack flags it as such rather than presenting it as verified, and the study notes where the primary text has been checked and where it has not."
+  },
+  {
+   "h2": "Cost, finance and the commercial structure",
+   "answer": "The commercial case is assembled in the same run as the design. The bill of materials is itemised from a catalogue of sourced components with regional cost multipliers, so a lender's own quote can replace a catalogue line and the finance stage re-runs. The output covers levelised cost, net present value and returns against an explicit tariff assumption.",
+   "body_md": "The cost stage builds the bill of materials line by line rather than as a single blended figure, which matters when a lender or an EPC is going to price the project independently. The catalogue carries sourced component SKUs, with regional multipliers applied, and every line can be replaced with a quoted price.\n\nThe finance stage then produces:\n\n- Levelised cost of energy, net present value and internal rates of return in the currency chosen for the study.\n- The capital and operating cost split, the funding assumptions the run used, and the debt-service figures a lender will ask for.\n- Variant comparisons, so a change in tilt, the ratio of direct to alternating current, storage size or boundary can be compared on one page.\n\nTwo points of discipline apply. The revenue assumption is explicit and can be replaced with a real offtake price, because every cost-of-energy and return figure moves with it. And the documents are planning and feasibility estimates that name their data sources and assumptions; they are not a detailed engineering design, and a lender's independent engineer can check every number."
+  },
+  {
+   "h2": "How the study runs, and what you receive",
+   "answer": "The study follows four steps: a 30-minute scoping call, a statement of work with scope, deliverables, dates, milestones and a fixed price, the study itself, then delivery and review with the report, data files and a walk-through. A pre-feasibility screen of one site or one district takes about two to three weeks; a full feasibility study about four to eight weeks.",
+   "body_md": "**Pre-feasibility screen** (one site or one district, about two to three weeks): a resource and constraint screen, an indicative layout and size, a yield range, a cost and tariff range, the red flags, and a short report. It answers the question of whether to go further.\n\n**Feasibility study** (about four to eight weeks): layout and electrical concept, an 8,760-hour energy model with losses, storage sizing, the grid-connection or mini-grid concept, capital and operating cost build-up, levelised cost, a financial model with a funding stack, a risk register, the report and the data files.\n\n**Programme plan** (about six to twelve weeks): every unelectrified settlement screened and ranked, the least-cost option per settlement, a phased build order, an investment plan, map files and dashboard access.\n\nThe price is a fixed price per study, set in the statement of work after the scoping call and billed by milestone. Every study names its data sources and assumptions, and it is governed by the terms of service and the statement of work.\n\nWhat you need to provide: the site boundary or area of interest as a file, coordinates or a sketch, what you already know about the load and the grid, any tariff and financing assumptions you must use, and a contact who can answer questions. The rest is filled from satellite imagery, weather data, grid data and census data, with the source of each input stated. The tiered study offers are set out on the [feasibility studies page](/studies.html)."
+  },
+  {
+   "h2": "Questions people ask before commissioning the study",
+   "answer": "Six questions come up most often before a data-centre solar study starts. They cover what the platform can and cannot answer, how a campus load is modelled, whether solar can carry the site, how long the work takes, what it costs, and who owns the results. Each is answered on the page.",
+   "body_md": "The detailed answers are below. The short version: the platform produces planning and feasibility estimates with named sources and assumptions, it models a continuous load properly, it does not treat solar as an uninterruptible supply, the study takes weeks rather than months, the price is fixed per study, and you own the deliverables."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "Can solar power a data centre around the clock?",
+   "a": "No. Solar generation is not continuous and this study does not model it as a continuous supply. The report divides the campus load into what the array serves directly, what storage bridges through the night, and what stays on grid and standby generation. The battery sizing follows the night window and the autonomy the campus needs, and the output states which loads the design covers and which it does not."
+  },
+  {
+   "q": "What do you need from us to start a data-centre solar feasibility study?",
+   "a": "The site boundary or area of interest as a file, coordinates or a sketch, and what you already know about the campus load and the grid connection. Any tariff or financing assumptions you must use, plus a contact who can answer questions. The study fills the rest from satellite imagery, weather data, grid data and census data, and states where each input came from."
+  },
+  {
+   "q": "How long does the study take?",
+   "a": "A pre-feasibility screen of one site or one district takes about two to three weeks from receiving the inputs. A full feasibility study, with layout, hourly energy model, storage, cost, finance and a risk register, takes about four to eight weeks. The statement of work fixes the dates and the milestone schedule before the work starts."
+  },
+  {
+   "q": "What does a Lumen8 feasibility study cost?",
+   "a": "Each study is priced per site or per programme after a short scoping call, because one data-centre campus and a multi-site programme are different jobs. You get a fixed price and a milestone schedule in the statement of work before anything starts. The price itself is not published."
+  },
+  {
+   "q": "Is a Lumen8 study ready for a lender?",
+   "a": "A Lumen8 study is a planning and feasibility study that names its data sources, assumptions and uncertainty. It is not an independent engineer's report. Lenders usually still appoint their own independent engineer for financial close, and the deliverables are built so that engineer can check every number behind the headlines."
+  },
+  {
+   "q": "Who owns the results, and can our own team use the platform?",
+   "a": "You do. Once paid, you may use the deliverables for any purpose of your organisation and share them with lenders, partners, contractors and authorities. Study customers also get access to the platform for their study area during the study, and the agent API is available to teams that want to run the engine from their own tools."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "general solar feasibility study guide",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "What a data-centre solar feasibility study has to settle"
+  },
+  {
+   "anchor": "utility-scale solar and storage design",
+   "url": "/utility-scale.html",
+   "where": "What a data-centre solar feasibility study has to settle"
+  },
+  {
+   "anchor": "export cap and battery sizing guide",
+   "url": "/guides/solar-battery-sizing-export-cap/",
+   "where": "Grid connection and the export limit"
+  },
+  {
+   "anchor": "feasibility studies page",
+   "url": "/studies.html",
+   "where": "How the study runs, and what you receive"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The feasibility study covers 8,760-hour energy models, storage sizing, CAPEX and OPEX build-up, LCOE, a financial model with funding stack, a risk register, report and data files.",
+   "source": "pack"
+  },
+  {
+   "claim": "Pre-feasibility screen takes about two to three weeks; feasibility study about four to eight weeks; programme plan about six to twelve weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Price is a fixed price per study, set in the statement of work after a scoping call, billed by milestone; no figure published.",
+   "source": "pack"
+  },
+  {
+   "claim": "Process: scoping call of 30 minutes, statement of work, study with analyst check, delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "The engineering pack has fourteen tabs, exports include DXF, LandXML and PVsyst/SAM, and there is a 3D site model.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every component is priced from a catalogue of 170 sourced component SKUs with 11 regional cost multipliers; the bill of materials is itemised.",
+   "source": "pack"
+  },
+  {
+   "claim": "Yield is reported at P50 through P99 with the loss chain itemised.",
+   "source": "pack"
+  },
+  {
+   "claim": "Terrain earthworks, storage dispatch and grid-code profiles are in active development and are flagged rather than presented as complete.",
+   "source": "pack"
+  },
+  {
+   "claim": "Grid-code limits are verified against primary text only for Indonesia; the other profiles are approximations.",
+   "source": "pack"
+  },
+  {
+   "claim": "Revenue uses an indicative reference price per currency until the user types a PPA; every LCOE, NPV and DSCR moves with it.",
+   "source": "pack"
+  },
+  {
+   "claim": "Costs are public benchmarks, not tendered prices; documents are stamped NOT FOR CONSTRUCTION.",
+   "source": "pack"
+  },
+  {
+   "claim": "Results are planning and feasibility estimates that name their data sources and assumptions; not a detailed engineering design or an independent engineer's report.",
+   "source": "https://lumen8.ai/llms.txt"
+  },
+  {
+   "claim": "Study customers get platform access for their study area during the study; the agent API is available to teams.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lenders usually still appoint their own independent engineer for financial close; deliverables are built so that engineer can check every number.",
+   "source": "pack"
+  },
+  {
+   "claim": "Once paid, the customer may use the deliverables for any purpose and share them with lenders, partners, contractors and authorities.",
+   "source": "pack"
+  },
+  {
+   "claim": "The platform is a geospatial planning engine and feasibility-study service for utility-scale solar and storage, mini-grids and rural electrification programmes.",
+   "source": "https://lumen8.ai/llms.txt"
+  }
+ ],
+ "id": "lum2-060",
+ "url": "/guides/solar-feasibility-study-for-data-centres/",
+ "lang": "en",
+ "type": "guide"
+}

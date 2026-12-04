@@ -1,0 +1,140 @@
+{
+ "title": "Equity Analysis for Village Electrification | Lumen8",
+ "meta_description": "Learn how poverty, remoteness, gender and service-level indicators can guide equitable village electrification priorities and funding decisions.",
+ "h1": "Equity analysis for village electrification planning",
+ "answer_first": "Equity analysis helps electrification planners decide which villages receive attention first and why. Poverty, remoteness, gender and service-level indicators can each carry a defined weight in a prioritisation scheme. The resulting weights are policy choices, not automatic technical conclusions. The client must own and document them, then test how changing them changes the build order and funding decisions.",
+ "sections": [
+  {
+   "h2": "What equity analysis changes in an electrification plan",
+   "answer": "Equity analysis makes distribution explicit before the build order is fixed. Instead of ranking villages only by engineering variables, a planner can test how many unelectrified households they contain, their distance from the grid, barriers faced by women, and gaps in basic energy services. These indicators can shape a transparent shortlist, but their relative weights remain the client’s policy choice and must be approved before the final programme sequence is set.",
+   "body_md": "An electrification plan can produce a technically coherent ranking and still leave the equity question unanswered. Two villages may have similar solar resources and system costs while facing very different levels of exclusion. One may have a high number of unelectrified households. Another may be remote, expensive to connect, and underserved because existing services do not reach women or other groups.\n\nEquity analysis adds an explicit distribution test to that planning process:\n\n- define the population and outcomes that matter;\n- select measurable indicators for exclusion and access;\n- decide how each indicator should affect the ranking;\n- test the sensitivity of the build order; and\n- document the policy rationale, trade-offs and data limits.\n\nLumen8’s rural electrification planning can incorporate poverty, remoteness, gender and service-level indicators into a village priority score. Its stated ranking method also uses households without power, solar resource, distance from the grid, accessibility, hazard exposure and demand. The equity method should therefore be treated as a transparent policy layer applied to a technical screening process, not as a replacement for engineering feasibility.\n\nFor the wider workflow, see [how Lumen8 approaches village electrification](/rural-electrification.html)."
+  },
+  {
+   "h2": "Indicators for an equity-based village ranking",
+   "answer": "Four indicator groups can bring equity into an electrification priority scheme. Poverty measures the scale of deprivation. Remoteness captures connection difficulty and isolation. Gender indicators identify unequal access or participation barriers. Service-level indicators show whether a village has only basic lighting or access to a broader electricity supply. Each indicator should have a defined source, missing-data rule and stated effect on the score.",
+   "body_md": "### Poverty\n\nPoverty can enter the analysis through an official poverty measure, household expenditure data, or another agreed proxy. The planner should decide whether poverty changes the score directly, affects a broader deprivation index, or determines eligibility for a targeted funding programme. The measure should not be treated as a substitute for household-level consultation.\n\n### Remoteness\n\nRemoteness can include distance from the grid, transport difficulty, terrain, settlement dispersion and delivery logistics. It should be considered in two ways:\n\n1. as evidence of exclusion from electricity networks; and\n2. as a driver of cost, which can otherwise make remote villages less competitive even when their need is greater.\n\nUsing remoteness only as a cost adjustment may preserve an inequitable outcome. A planner may therefore test a separate equity adjustment for isolation and access difficulty.\n\n### Gender\n\nGender analysis can test whether women have meaningful access to electricity, whether household decision-making is inclusive, and whether lighting, productive-use equipment or enterprise benefits reach women. These indicators may come from surveys, consultations or approved secondary data. Where evidence is weak, the score should show that uncertainty rather than imply precision.\n\n### Service level\n\nService-level indicators can record whether a settlement has no electricity, basic lighting, or access to higher tiers of service. This prevents a programme from treating “electrified” and “reliably served” as the same outcome. The target service level should be stated for each planning stage so that ranking and programme design use the same definition.\n\nSee the definitions of [mini-grids](/glossary/mini-grid/), [productive use of energy](/glossary/productive-use-of-energy/) and the [multi-tier framework](/glossary/multi-tier-framework/)."
+  },
+  {
+   "h2": "How to include equity in a prioritisation scheme",
+   "answer": "Start with the decision the ranking must support. Define the eligible villages and intended service level. Select indicators, normalise them, assign weights and apply explicit decision rules. Publish the score logic, run sensitivity checks and review the resulting shortlist with affected communities and delivery teams. The client approves the policy choices; analysts document and apply them.",
+   "body_md": "A practical equity workflow has six steps.\n\n### 1. Frame the decision\n\nState whether the score supports:\n\n- first-stage screening;\n- selection for detailed feasibility work;\n- allocation of a funding programme; or\n- a phased construction sequence.\n\nOne scheme should not quietly serve several purposes. A screening score may tolerate wider uncertainty than a funding-allocation rule.\n\n### 2. Define eligible villages and outcomes\n\nAgree which settlements qualify, which households are counted and what service outcome is being pursued. This prevents a large but lightly populated settlement from dominating the score without regard to household need, or a small settlement from disappearing because of its population size.\n\n### 3. Select indicators\n\nChoose indicators for four dimensions:\n\n| Dimension | Example indicator | Planning question |\n|---|---|---|\n| Poverty | Household poverty rate or agreed deprivation proxy | Which settlements face the greatest economic exclusion? |\n| Remoteness | Distance from grid, terrain and logistics | Which settlements face greater isolation and delivery difficulty? |\n| Gender | Access, participation or benefit-gap indicator | Does the proposed service benefit all groups? |\n| Service level | Current service tier and service gap | Which settlements remain furthest from the intended service? |\n\nEvery indicator needs a source, unit, year, geography and treatment for missing values.\n\n### 4. Normalise and weight\n\nConvert each indicator to a common scale, such as 0–100. Apply the agreed weights. Confirm that the weighting method does not conceal extreme values or allow a strong score in one dimension to erase a severe deficit in another.\n\nFor example, a planner might use the following structure:\n\n| Component | Weight | Treatment |\n|---|---:|---|\n| Poverty and service gap | 40% | Higher values increase priority |\n| Remoteness and isolation | 25% | Higher values increase priority, with a separate cost review |\n| Gender access gap | 20% | Higher values increase priority |\n| Other agreed adjustment | 15% | Defined before scoring |\n\nThis table is an analytical example, not a Lumen8 default. Every weight is a policy choice the client must own and approve.\n\n### 5. Apply decision rules\n\nSome programmes need thresholds as well as a weighted score. A village might need to meet a minimum poverty or isolation criterion before it can enter a funded tranche. Others may require a minimum service gap. Such gates should be documented because they can override a high combined score.\n\n### 6. Test and review\n\nChange one weight at a time and rerun the ranking. Record:\n\n- which villages enter or leave the shortlist;\n- whether priority changes materially;\n- which groups gain or lose from the change;\n- whether a technical constraint excludes a high-need village; and\n- where missing data may distort the result.\n\nLumen8 supports programme-wide village screening and ranked build order. See [Lumen8 rural electrification planning](/rural-electrification.html) for the wider workflow."
+  },
+  {
+   "h2": "Prioritising the poorest villages without losing feasibility",
+   "answer": "The poorest villages should not be prioritised through a score alone. Equity identifies where exclusion is greatest, while technical screening establishes whether grid extension, a mini-grid or a standalone system can provide a workable service. Keep these decisions visible in parallel. A high-equity village that is infeasible needs a documented route for further data, design or investment, not silent removal from the programme.",
+   "body_md": "A fair prioritisation scheme separates three questions:\n\n1. **Who needs service most?** Poverty, isolation, gender gaps and service levels inform this judgement.\n2. **What options are technically viable?** Grid extension, mini-grid and standalone systems are compared for the location.\n3. **What can the programme deliver now?** Funding, implementation capacity and local readiness determine the first phase.\n\nKeeping these questions separate makes trade-offs easier to defend. It also shows when a poor ranking or missing input caused a village to fall, rather than presenting the result as a purely technical outcome.\n\nFor each shortlisted village, record:\n\n- equity score and component values;\n- technical option and key constraints;\n- confidence and missing inputs;\n- service target;\n- expected distribution of benefits;\n- decision owner and approval date; and\n- next action if the option remains uncertain.\n\nA service-level decision should also be explicit. A basic electricity service and a productive-use service have different costs, benefits and equity implications. The programme should not describe one as the other. For tariff and affordability questions, use the [mini-grid tariff affordability guide](/guides/mini-grid-tariff-affordability/). For the distributional review, use [energy access gender impact](/guides/energy-access-gender-impact/)."
+  },
+  {
+   "h2": "Equity indicators and the limits of the evidence",
+   "answer": "Equity indicators can improve the defensibility of a ranking, but they do not remove uncertainty. Lumen8 records village household counts and electrification from the national village list, while income, poverty and development status in the village model are derived from broader regional, terrain and priority inputs. These estimates should be labelled as modelled and checked through local consultation before they determine material funding allocations.",
+   "body_md": "The distinction between measured and modelled information is central to an equity analysis.\n\n### Household and electrification data\n\nLumen8’s village energy map contains household counts and electrification information for 8,493 villages across 36 provinces. Those fields can support the scale of the electricity gap and the service-level screen.\n\n### Modelled socioeconomic information\n\nVillage-level income, poverty and human-development indicators in the current model are derived from province, topography and priority tier. Many villages therefore share values. They are useful for screening and comparison, but they are not substitutes for village-level household surveys or local evidence.\n\n### Grid-arrival information\n\nVillage-level grid-arrival targets are modelled rather than taken from a named village schedule. They should be identified as modelled in any equity decision record.\n\n### Field validation\n\nBefore funds or build priorities are committed, check:\n\n- the current service status;\n- the households and institutions affected;\n- who controls connection decisions within the household;\n- whether women and other affected groups can participate in planning;\n- planned grid or project timing;\n- local affordability and delivery constraints; and\n- any current outage or reliability problem.\n\nEquity analysis should show the strength of each input. A precise-looking score can still rest on broad socioeconomic estimates."
+  },
+  {
+   "h2": "The outputs your equity analysis should contain",
+   "answer": "A complete equity analysis should contain the decision, indicators, data status, weighting method, threshold rules, ranking, sensitivity tests and approvals. It should also show which communities are affected by each choice. The ranking is evidence for a decision, not the decision itself. Keep the policy owner, technical reviewer and programme manager named in the final record.",
+   "body_md": "A practical decision pack can contain:\n\n1. **Purpose and scope** — the decision, geography, household unit and service target.\n2. **Indicator register** — definition, source, year, coverage and missing-data treatment for every measure.\n3. **Weighting policy** — the chosen weights, rationale, approval and date.\n4. **Scoring method** — normalisation, formula, thresholds and tie rules.\n5. **Equity sensitivity tests** — changes in weight, indicator removal and alternative service targets.\n6. **Equity impact summary** — expected beneficiaries, groups at risk of exclusion and mitigation actions.\n7. **Technical exceptions** — high-priority sites that require further feasibility work or alternative delivery.\n8. **Approval record** — policy owner, technical reviewer and programme decision.\n9. **Review triggers** — new household data, grid plans, tariff changes, consultation findings or evidence of unequal outcomes.\n\nFor a programme-scale engagement, Lumen8 can screen unelectrified settlements, compare the least-cost option for each settlement, rank them and produce a phased build order. The pricing is fixed per study in the statement of work after a scoping call and is billed by milestone."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "How can equity be included in an electrification prioritisation scheme?",
+   "a": "Define a clear policy outcome, select indicators for poverty, remoteness, gender and service level, normalise them and apply documented weights or thresholds. Publish the method, test whether small weight changes alter the shortlist, and review the result with affected communities. The weights are policy choices the client must own, not automatic outputs of the software."
+  },
+  {
+   "q": "Should equity scores determine whether a village is technically feasible?",
+   "a": "No. Equity analysis should identify where exclusion is greatest, while technical assessment determines which supply option can deliver an appropriate service. Keep both views visible. If a high-priority village has unresolved feasibility, document the evidence gap and the next study or investment step instead of removing it without explanation."
+  },
+  {
+   "q": "How should poverty enter a village electrification ranking?",
+   "a": "Choose a transparent poverty or deprivation measure, record its source and year, normalise it with the other indicators and state whether it affects the score directly or determines eligibility for targeted funding. Lumen8 village poverty values are modelled from broader inputs, so material allocations should be checked against local evidence."
+  },
+  {
+   "q": "Why should remoteness be considered separately from project cost?",
+   "a": "Remoteness can increase delivery cost while also showing that a village has been excluded from electricity networks. If remoteness enters only through cost, difficult locations may lose priority even when their service gap is severe. Test remoteness as both an equity signal and a cost driver, then show the effect of each treatment."
+  },
+  {
+   "q": "Can gender indicators be used without a household survey?",
+   "a": "They can support initial screening, but they should be labelled according to their source and uncertainty. A secondary indicator can identify a question for fieldwork or consultation. It should not be presented as direct evidence of women’s experience without adequate supporting data."
+  },
+  {
+   "q": "What should an equity analysis deliver to a funder or approving authority?",
+   "a": "Provide the ranking method, indicator register, weighting policy, data limitations, sensitivity tests, affected-community analysis and named approvals. Include the resulting shortlist and explain exceptions. If the analysis will support a funded programme, the statement of work should define the final study deliverables and review process."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "how Lumen8 approaches village electrification",
+   "url": "/rural-electrification.html",
+   "where": "What equity analysis changes in an electrification plan"
+  },
+  {
+   "anchor": "Lumen8 rural electrification planning",
+   "url": "/rural-electrification.html",
+   "where": "How to include equity in a prioritisation scheme"
+  },
+  {
+   "anchor": "energy access gender impact",
+   "url": "/guides/energy-access-gender-impact/",
+   "where": "Prioritising the poorest villages without losing feasibility"
+  },
+  {
+   "anchor": "multi-tier framework",
+   "url": "/glossary/multi-tier-framework/",
+   "where": "Indicators for an equity-based village ranking"
+  },
+  {
+   "anchor": "mini-grids",
+   "url": "/glossary/mini-grid/",
+   "where": "Indicators for an equity-based village ranking"
+  },
+  {
+   "anchor": "productive use of energy",
+   "url": "/glossary/productive-use-of-energy/",
+   "where": "Indicators for an equity-based village ranking"
+  },
+  {
+   "anchor": "mini-grid tariff affordability guide",
+   "url": "/guides/mini-grid-tariff-affordability/",
+   "where": "Related"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 can screen every unelectrified settlement, compare the least-cost option, rank settlements and produce a phased build order.",
+   "source": "pack"
+  },
+  {
+   "claim": "The rural electrification ranking uses households without power, solar resource, distance from the grid, accessibility, hazard exposure and demand.",
+   "source": "pack"
+  },
+  {
+   "claim": "The village map contains 8,493 villages across 36 provinces.",
+   "source": "pack"
+  },
+  {
+   "claim": "Village household counts and electrification information come from the national village list.",
+   "source": "pack"
+  },
+  {
+   "claim": "Village-level income, poverty and human-development indicators are modelled from province, topography and priority tier, so many villages share values.",
+   "source": "pack"
+  },
+  {
+   "claim": "Village-level grid-arrival targets are modelled rather than taken from a named village schedule.",
+   "source": "pack"
+  },
+  {
+   "claim": "Feasibility studies are priced as a fixed price per study in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-048",
+ "url": "/guides/energy-access-equity-analysis/",
+ "lang": "en",
+ "type": "guide"
+}

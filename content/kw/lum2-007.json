@@ -1,0 +1,147 @@
+{
+ "title": "Solar Land and Permitting Due Diligence | Lumen8",
+ "meta_description": "Organise land, title, access, environmental, permitting and stakeholder due diligence for utility-scale solar feasibility work.",
+ "h1": "Solar project land and permitting due diligence",
+ "answer_first": "Solar project land and permitting due diligence checks whether a proposed site can be secured, accessed and approved for development. Organise the review across land ownership, title, rights, access, environmental constraints, permits and stakeholder acceptance. Legal and regulatory conclusions require review by qualified local experts.",
+ "sections": [
+  {
+   "h2": "What should solar land and permitting due diligence cover?",
+   "answer": "Solar land and permitting due diligence should establish site control, development rights, physical access, environmental constraints, required approvals and stakeholder support. It must identify missing evidence before the project advances. The output should be a structured diligence register with owners, supporting records, risks and recommended next actions for each issue.",
+   "body_md": "Use one workstream for each decision that can stop or change the project. Keep physical resource screening separate from legal and permitting review.\n\n- **Land:** boundary, ownership, occupation and encumbrances.\n- **Title and rights:** title status, leases, easements, wayleaves and transferability.\n- **Access:** roads, crossings, construction routes and connection interfaces.\n- **Environment:** habitat, water, heritage and other site constraints.\n- **Permitting:** authorities, approvals, conditions and sequencing.\n- **Stakeholders:** landowners, neighbours, communities and agencies.\n\nRecord what is confirmed, what remains open and who must resolve each item. A missing document is not a low risk. It is an unresolved issue until the right evidence is obtained.\n\nFor the wider project workflow, see our [utility-scale solar feasibility guide](/guides/solar-feasibility-study/). For the physical criteria used to shortlist land before diligence begins, see [solar farm site selection](/guides/solar-farm-site-selection/)."
+  },
+  {
+   "h2": "Land and title due diligence",
+   "answer": "Land due diligence must confirm that the proposed boundary is identified consistently and that the project has a credible legal basis to control and use it. Review title records, ownership, leases, easements, restrictions and third-party claims. The objective is a documented land-rights position, not a visual estimate based only on map boundaries.",
+   "body_md": "Start with a single, documented site boundary. Compare it with the land records and the proposed development footprint. Record discrepancies rather than resolving them by assumption.\n\nFor each parcel, document:\n\n- registered owner and any co-owners;\n- occupation by households, tenants, farms or businesses;\n- existing leases, licences and land-use rights;\n- easements, wayleaves, rights of way and utility corridors;\n- mortgages, charges, disputes or other encumbrances;\n- restrictions that affect roads, substations, cable routes or construction;\n- whether consent and rights can be transferred or assigned.\n\nBuild a land-rights matrix showing the right required, the parcel affected, the supporting evidence, the responsible adviser and the open action.\n\nWhere several parcels are needed, record the acquisition logic for each. State whether a separate agreement, easement or access right is required. Do not treat a boundary file as evidence of ownership or control. The terms used for each right are explained in our [glossary](/glossary/)."
+  },
+  {
+   "h2": "Access and site-entry due diligence",
+   "answer": "Access due diligence checks whether people, vehicles, equipment and construction materials can reach and move through the site safely and lawfully. Verify the route, land rights, road capacity, bottlenecks and emergency access. A viable generation design does not remain viable if heavy equipment cannot reach the proposed plant or connection point.",
+   "body_md": "Map the full route from the nearest suitable road or logistics point to the proposed site entrance. Then trace the route from the entrance to the inverter stations, substation and construction laydown areas.\n\nFor each route segment, check:\n\n- ownership and crossing rights;\n- permitted vehicle weights and dimensions;\n- road condition, gradients, turning space and weak points;\n- bridges, culverts, drainage works and seasonal access constraints;\n- overhead line clearance and lifting requirements;\n- pedestrian, livestock and community crossings;\n- emergency access and evacuation routes;\n- delivery windows or restrictions imposed by local authorities;\n- temporary and permanent access agreements required for construction and operation.\n\nRecord the base-case route and the alternative route. Assign each route an evidence status. Flag where a field visit, traffic study or structural check is still required. Equipment procurement and freight planning are covered in our [utility-scale solar and storage studio](/utility-scale.html)."
+  },
+  {
+   "h2": "Environmental and social screening",
+   "answer": "Environmental and social screening identifies constraints that can alter the footprint, trigger studies, change the approval process or affect stakeholder acceptance. Review the physical footprint against habitat, water, heritage, flood, erosion and community-use information. Screening identifies issues for assessment; it does not replace a formal environmental or social study.",
+   "body_md": "Overlay the proposed layout and access routes with available environmental and community information. Review:\n\n- protected areas and sensitive habitat;\n- rivers, wetlands, groundwater and drainage;\n- flood, erosion, landslide and wildfire exposure;\n- cultural, archaeological and heritage features;\n- land used for grazing, farming, fishing or collection;\n- settlements, homes, schools and community facilities;\n- community facilities or assets that may be displaced or affected;\n- cumulative effects from nearby projects or infrastructure.\n\nList each issue with its location, distance or affected area, evidence, possible effect on layout and next review step. Give unresolved issues to the relevant environmental and social specialists.\n\nLumen8's platform supports site screening and feasibility analysis. It does not replace the legal, environmental or social specialists appointed for the project. Carbon and impact framing for a screened site is set out in our [carbon impact page](/carbon-impact.html)."
+  },
+  {
+   "h2": "Utility-scale solar permitting checklist",
+   "answer": "A utility-scale solar permitting checklist should connect each consent to its legal basis, approving authority, application inputs, sequencing and evidence required. It should also identify permits for planning, land use, construction, environmental works, grid connection, roads, water, heritage and site operations. Local counsel should confirm the applicable framework.",
+   "body_md": "Create a permit register with these fields:\n\n| Field | What it records |\n|---|---|\n| Consent | Approval, licence, permit, consent or consultation |\n| Authority | Body responsible for the decision |\n| Trigger | Activity, threshold or project stage requiring it |\n| Timing | Application, decision and construction sequence |\n| Evidence | Drawings, studies, ownership evidence and supporting records |\n| Dependency | Land, design, consultation or another approval |\n| Risk | Delay, condition, redesign or refusal risk |\n| Owner | Applicant or adviser responsible for the next action |\n\nCommon workstreams may include planning and land use, environmental approval, construction controls, grid connection, road and crossing permissions, water abstraction or discharge, heritage clearances, electrical approval and operating permits. The exact list depends on the project and jurisdiction.\n\nAdd a conditions log after approval. Record every condition, deadline, evidence requirement and responsible person. A consent should not be treated as complete until its conditions are closed or accepted into the delivery programme. Grid connection work is treated separately in our [solar grid connection study guide](/guides/solar-grid-connection-study/)."
+  },
+  {
+   "h2": "Stakeholder and consultation due diligence",
+   "answer": "Stakeholder diligence identifies who may affect or be affected by the project, what evidence of support exists and which engagement actions remain open. It should cover landowners, occupiers, neighbours, local authorities, community groups and service providers. Engagement should begin early enough to influence site layout and access decisions.",
+   "body_md": "Build a stakeholder register before consultation starts. Include:\n\n- landowners, tenants and informal users;\n- nearby residents and settlements;\n- local government and planning authorities;\n- utility, road, water and emergency-service bodies;\n- community organisations and representatives;\n- environmental, heritage and land-interest groups;\n- contractors, aggregators and service providers with relevant rights.\n\nFor each stakeholder, record interest, influence, rights or duties, engagement status, key concerns, commitments made and unresolved issues. Link concerns to the project design where possible.\n\nUse evidence to distinguish consultation completed from support demonstrated. Meeting attendance, verbal comments and a petition are not interchangeable. The project file should show who was consulted, what was explained and how the response changed the proposal. Household response modelling for community-level change is described in our [productive use of energy guide](/guides/productive-use-of-energy/)."
+  },
+  {
+   "h2": "How to run the diligence review",
+   "answer": "Run land and permitting diligence as a controlled close-out process. Assign each issue, define the evidence required and track it through site visits, document reviews, authority confirmation and specialist review. No issue should close because a general risk statement has been added to the report.",
+   "body_md": "Use four stages:\n\n1. **Define.** Confirm the boundary, project scope, alternatives and decision gates.\n2. **Gather.** Collect land records, access evidence, environmental layers, permit requirements and stakeholder information.\n3. **Verify.** Review documents, confirm site conditions and assign specialist checks.\n4. **Close.** Record the finding, residual risk, owner, deadline and effect on the project decision.\n\nUse a standard issue log:\n\n| Field | Required entry |\n|---|---|\n| Issue | Clear statement of the gap or risk |\n| Evidence | Documents, observations and specialist advice reviewed |\n| Impact | Effect on layout, cost, timing, consent or viability |\n| Action | Specific next step and named owner |\n| Status | Open, in review, verified, closed or transferred |\n| Residual risk | Risk that remains after action |\n\nRun a formal close-out review before taking the site to the next investment decision. The [Lumen8 feasibility study service](/studies.html#request) can add land, permitting and risk findings to the broader study process."
+  },
+  {
+   "h2": "What should be resolved before the project advances?",
+   "answer": "Before a solar project advances, the sponsor should have a verified site-control path, documented access rights, an environmental and social issue list, an authority-specific permit map and an active stakeholder record. High-risk legal, technical and approval questions should have named owners and deadlines. Clear evidence, not assumptions, should support the decision.",
+   "body_md": "The sponsor should confirm that:\n\n- the proposed land rights match the full development footprint;\n- title, lease, easement and crossing documents have been reviewed;\n- heavy-delivery and permanent access routes are verified;\n- environmental and social constraints have been tested against the layout;\n- each required approval has an authority, trigger, sequence and evidence plan;\n- stakeholder concerns are recorded and reflected in design or engagement actions;\n- unresolved issues have an owner, due date and commercial consequence;\n- local legal and regulatory advice supports the conclusions relied upon.\n\nLegal and regulatory conclusions require local expert review. Confirm the relevant law, approval process and document requirements with qualified counsel and permitting specialists in the project jurisdiction."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "How is solar land due diligence different from site selection?",
+   "a": "Site selection compares physical and commercial criteria to identify suitable locations. Land due diligence then tests whether a selected site can be controlled and used as intended. It reviews ownership, title, leases, easements, occupancy, access rights and encumbrances. The two activities are related, but a strong site does not prove land rights."
+  },
+  {
+   "q": "What documents are needed for solar project land due diligence?",
+   "a": "The starting document set usually includes title or official land records, owner details, leases, licences, easements, wayleaves, surveys, occupancy records and access agreements. Exact requirements depend on the jurisdiction and project structure. Local legal counsel should confirm which documents establish the rights needed for acquisition, development, construction and grid connection."
+  },
+  {
+   "q": "What is the first step in utility-scale solar permitting?",
+   "a": "Start by confirming the proposed footprint, development concept and project jurisdiction. Then identify the authorities, approvals and consent triggers that apply to that concept and location. The first permit register should be reviewed by local permitting counsel or specialists before applications are prepared."
+  },
+  {
+   "q": "Can satellite imagery prove land ownership or permit eligibility?",
+   "a": "No. Satellite imagery can help define visible features, buildings, roads, land cover and the physical footprint. It cannot establish legal ownership, lease rights, title status, permit eligibility or community consent. Those conclusions require documentary evidence and review by the appropriate local experts."
+  },
+  {
+   "q": "How should land and permitting risks affect the solar project decision?",
+   "a": "Each unresolved risk should have a defined consequence for the site, design, capital cost, programme or approval pathway. High-impact gaps should remain open investment gates until evidence or specialist advice resolves them. Lumen8 can present these findings within a feasibility study, but the sponsor remains responsible for verification and approval."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "utility-scale solar feasibility guide",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "What should solar land and permitting due diligence cover?"
+  },
+  {
+   "anchor": "solar farm site selection",
+   "url": "/guides/solar-farm-site-selection/",
+   "where": "What should solar land and permitting due diligence cover?"
+  },
+  {
+   "anchor": "glossary",
+   "url": "/glossary/",
+   "where": "Land and title due diligence"
+  },
+  {
+   "anchor": "utility-scale solar and storage studio",
+   "url": "/utility-scale.html",
+   "where": "Access and site-entry due diligence"
+  },
+  {
+   "anchor": "carbon impact page",
+   "url": "/carbon-impact.html",
+   "where": "Environmental and social screening"
+  },
+  {
+   "anchor": "solar grid connection study guide",
+   "url": "/guides/solar-grid-connection-study/",
+   "where": "Utility-scale solar permitting checklist"
+  },
+  {
+   "anchor": "productive use of energy guide",
+   "url": "/guides/productive-use-of-energy/",
+   "where": "Stakeholder and consultation due diligence"
+  },
+  {
+   "anchor": "Lumen8 feasibility study service",
+   "url": "/studies.html#request",
+   "where": "How to run the diligence review"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 offers pre-feasibility screens, feasibility studies and programme plans for utility-scale solar and storage, mini-grids and rural electrification programmes.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Lumen8 feasibility study includes an electrical concept, energy model with losses, storage sizing, CAPEX and OPEX build-up, LCOE, financial model, funding stack, risk register, report and data files for a site or cluster.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 feasibility-study prices are fixed per study in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The study process comprises a 30-minute scoping call, statement of work, study, and delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 results are planning and feasibility estimates that identify data sources and assumptions and are not a detailed engineering design or an independent engineer's report.",
+   "source": "pack"
+  },
+  {
+   "claim": "The Lumen8 platform screens sites, designs and prices systems, and carries a carbon ledger with satellite verification of built assets.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-007",
+ "url": "/guides/solar-land-and-permits-due-diligence/",
+ "lang": "en",
+ "type": "guide"
+}

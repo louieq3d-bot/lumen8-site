@@ -1,0 +1,134 @@
+{
+ "title": "Solar Project Commissioning Checklist | Lumen8",
+ "meta_description": "A practical solar project commissioning checklist covering documentation, tests, metering, protection, settings, training, spares and acceptance evidence.",
+ "h1": "Solar Project Commissioning Checklist for Utility-Scale Solar",
+ "answer_first": "A solar project commissioning checklist is the pre-energization gate between construction and operation. It covers documentation, mechanical and electrical tests, metering, protection settings, plant configuration, operator training, spares and the evidence needed for acceptance. Each requirement is project-specific and should be verified against the contract, approved design and applicable grid code.",
+ "sections": [
+  {
+   "h2": "What commissioning means on a utility-scale solar project",
+   "answer": "Commissioning proves that a completed solar plant can operate safely and meet its contractual and grid requirements. It covers document review, isolated-system testing, controlled energization, initial operation, performance testing, training and final acceptance. Each stage should have defined entry and exit conditions, responsible parties, records and dates. Project-specific thresholds must be verified against the approved design, contract and applicable requirements.",
+   "body_md": "Commissioning is a staged handover, not a single inspection. It closes the gap between construction completion and an operating asset that can be dispatched, monitored and maintained.\n\nA practical sequence is:\n\n1. **Pre-energization document review.** Confirm that the controlled document set is complete, current and approved.\n2. **Isolated-system testing.** Complete mechanical, electrical, metering and protection checks while the plant remains de-energized.\n3. **Controlled energization.** Follow an approved sequence with documented hold points.\n4. **Initial operation.** Test plant controls, communications, fault handling and operating procedures.\n5. **Performance testing.** Compare measured performance with the contractual criteria and agreed test method.\n6. **Acceptance and handover.** Close the punch list, transfer spares, complete training and assemble the acceptance evidence.\n\nMark every item that depends on the project for verification. Examples include the commissioning duration, performance thresholds, protection values, export limits, test methods and the parties that must approve each hold point.\n\nDesign decisions also shape the commissioning tests. The [solar feasibility study](/guides/solar-feasibility-study/) records assumptions about yield, storage and export limits. The construction milestone plan covers delivery and should schedule document, approval, testing and training dates before commissioning begins."
+  },
+  {
+   "h2": "Pre-energization documentation checklist",
+   "answer": "Before energization, the controlled document set must be complete, current and approved. This includes as-built drawings, single-line diagrams, protection settings, test certificates, equipment manuals, warranties and commissioning procedures. Missing or superseded documents should become hold points. The dossier must match the equipment installed on site before any plant is energized.",
+   "body_md": "Treat the document register as a commissioning gate. Every required document should have an owner, current revision, approval status and location in the controlled document system.\n\n**Documents to verify before energization**\n\n- Approved as-built electrical, civil and equipment layout drawings\n- Single-line diagrams and protection schematic sheets\n- Cable schedules, earthing plans and relevant test reports\n- Equipment manuals and factory and site test certificates\n- Approved protection settings and coordination records\n- Metering configuration, current and voltage transformer ratios, and the measurement plan\n- Commissioning and energization procedures for each subsystem\n- Operating, emergency and switching procedures\n- Manufacturer warranties, spare-parts lists and supplier contacts\n- Permits, connection approval and attached conditions\n- Training plans, competency records and operator sign-offs\n\n**Verification points**\n\n- Each document applies to the correct site and carries the current revision.\n- Drawings reflect the as-built condition rather than design intent.\n- Test certificates are signed, dated and linked to the relevant equipment.\n- Settings sheets match the physical relay and controller settings.\n- Procedures define the responsible person and acceptance criterion for each step.\n- Connection approval and its conditions are included in the commissioning dossier.\n\nVerify all project-specific requirements against the contract, approved design and relevant grid or authority requirements. The [solar grid code checklist](/guides/solar-grid-code-checklist/) covers the connection requirements that must be checked against the commissioning plan."
+  },
+  {
+   "h2": "Mechanical, electrical and testing hold points",
+   "answer": "Testing should follow a controlled sequence, beginning with the plant de-energized. Mechanical checks cover mounting, torque, corrosion protection and structural condition. Electrical checks cover insulation, continuity, earth continuity, polarity and phase sequence. Protection and functional tests follow, then controlled energization, initial operation and performance testing against agreed criteria.",
+   "body_md": "The test sequence should reduce the risk of discovering basic construction or configuration faults after energization.\n\n**Mechanical and civil checks**\n\n- Module mounting structures, fixings, torque and clamping positions\n- Tracker or fixed-mount alignment tolerances, if applicable\n- Cable management, walkways, access routes, drainage and erosion controls\n- Foundations, transformer plinths and settlement checks\n- Grounding and bonding of structures, racking and equipment\n\n**Electrical checks with the plant de-energized**\n\n- Insulation resistance for applicable circuits and equipment\n- Continuity and earth continuity of protective and equipotential conductors\n- Polarity and phase sequence at inverters and transformers\n- Transformer ratio, vector group and capacitance checks where applicable\n- Operation, interlocks and locking of breakers, isolators and switches\n- Protection coordination against the approved settings\n\n**Energization and initial operation**\n\n- First energization under an approved step-by-step sequence\n- Protection settings loaded and checked against the approved sheet\n- Trip and close tests for relevant protective devices\n- Inverter and tracker fault handling, outage and restart behaviour\n- Remote communications, SCADA points and operator-interface signals\n- Operation of the active power, reactive power and export-limit controls\n\n**Verification points**\n\n- Test instruments have current calibration records.\n- Acceptance criteria are agreed before testing.\n- Failures are recorded, corrected and retested.\n- Connection approval and operating conditions are verified before grid export.\n- Storage limits, dispatch logic and export-cap behaviour are tested separately where storage is included.\n\nLumen8 includes storage dispatch in its utility-scale design workflow. Its [battery sizing and export-cap guide](/guides/solar-battery-sizing-export-cap/) explains the design assumptions that must match the commissioning test cases."
+  },
+  {
+   "h2": "Metering, protection, settings and plant configuration",
+   "answer": "Metering, protection and plant settings connect the physical solar facility to operations, settlement and compliance. Verify meters, instrument ratios, data paths and loss measurement against the settlement arrangement. Test protection devices rather than accepting settings on paper. Record every final configuration value as an as-left setting, and prove that each contractual or connection limit is active as intended.",
+   "body_md": "These items should be checked as one connected system. A correct meter does not resolve an incorrect transformer ratio, and an approved protection sheet does not prove that the installed relay is set correctly.\n\n**Metering**\n\n- Identify the generation, inverter, site and settlement meters and record their roles.\n- Verify accuracy class, current and voltage transformer ratios and pulse settings.\n- Trace the measurement path from each instrument to the operator interface and settlement system.\n- Confirm time synchronisation, data logging and loss measurement between metering points.\n- Record meter serial numbers, seals and physical locations.\n\n**Protection**\n\n- Review the protection coordination study and confirm approved settings.\n- Verify relevant overcurrent, earth-fault, differential and other installed protection functions.\n- Operate and trip-test the relevant devices and record the results.\n- Record as-left relay settings in the handover file.\n- Verify grid-fault ride-through behaviour when required by the connection agreement.\n\n**Settings and plant configuration**\n\n- Inverter operating modes, voltage and frequency limits, power-factor or reactive mode, and ramp rates.\n- Export limit, curtailment priority and other connection limits.\n- Active power control modes and control-centre communications.\n- Tracker or plant-controller configuration, including stow and storm protection.\n- Battery limits, dispatch rules and warranty constraints where storage is installed.\n- Remote access, network configuration and alarm routing, if applicable.\n\n**Verification points**\n\n- Record each final value rather than merely confirming the default.\n- Witness settings with the party that will operate the plant.\n- Verify limits against the approved connection agreement.\n- Test dispatch instructions with the relevant operator and document the result."
+  },
+  {
+   "h2": "Training, spares and the handover pack",
+   "answer": "Handover is operational, not administrative. Train operators and maintenance staff on the plant as built, then record competency and responsibility transfer. Critical spares, special tools and consumables must be physically delivered and reconciled against the agreed list. The handover pack should contain the final drawings, test records, as-left settings, procedures, training evidence and spares records needed for operation and maintenance.",
+   "body_md": "The final stage should test whether the owner's team can operate and maintain the plant without depending on the construction contractor.\n\n**Training and competency**\n\n- Operator training on normal operation, start-up and shutdown\n- Fault finding and first response using the plant's actual configuration\n- Isolation, lock-out and tag-out, electrical safety, working at height and other required site training\n- Familiarisation with the handover documents and control-system records\n- Transfer of responsibility to the owner's operating and maintenance team\n- Competency matrix identifying who may perform each task\n\n**Spares, tools and consumables**\n\n- Critical spares physically delivered and counted against the agreed list\n- Equipment-specific spares for power conversion, string protection, communications, monitoring and sensors\n- Special tools and test equipment required for routine maintenance\n- Consumables and preservation materials required at handover\n- Storage, preservation and shelf-life arrangements\n- Supplier support contacts and agreed support arrangements\n\n**Handover pack**\n\n- As-built drawings, single-line diagrams and asset register\n- Test, commissioning and protection records\n- Final settings and configuration files\n- Operating and maintenance manuals, warranties and supplier contacts\n- Training records and competency sign-offs\n- Spares list, delivery notes and physical inventory\n- Closed punch list and any deferred-items list with named owners and dates\n\n**Verification points**\n\n- Reconcile physical spares counts against the agreed list.\n- Deliver training on the plant as built and with the handover documents available.\n- Record written commitments for every deferred item.\n- Confirm that the owner's team can perform normal operation and maintenance without the contractor."
+  },
+  {
+   "h2": "Acceptance evidence and what gets signed",
+   "answer": "Solar project acceptance should rest on an evidence set, not a general statement of completion. Link each checklist item to the relevant test record, approved document, witnessed result, as-left setting, training sign-off or physical handover. State the measurement method and test period for performance results. Verify acceptance criteria, signatories, warranties and retained items against the project contract before signatures are accepted.",
+   "body_md": "An acceptance certificate summarizes the evidence. Build and review that evidence before final handover.\n\n**Acceptance evidence**\n\n- Completed pre-energization document register\n- Mechanical, electrical, metering and protection test records\n- Energization and initial-operation logs with cleared hold points\n- Performance results against the contract's criteria and agreed method\n- Metering verification and loss-measurement records\n- As-left protection and configuration settings\n- Training records, competency sign-offs and acceptance of deliverables\n- Spares and tooling handover record with physical counts\n- Closed punch list and deferred-items list\n- Warranties, supplier contacts and support arrangements\n\n**Verification points**\n\n- Verify every performance criterion against the contract rather than a generic threshold.\n- State the measurement method, data period and instrumentation with each result.\n- Do not present a short test period as a full-year result.\n- Confirm that warranties and performance securities begin on the contractual date.\n- Identify the accepting parties and the scope each one accepts.\n- Keep the evidence file legible to lenders, contractors and the operating team.\n\nLumen8 feasibility studies name their data sources and assumptions so that a reviewer can check the basis of each result. The same discipline applies to the commissioning file. See the [feasibility study service](/studies.html) and its fixed-price study tiers."
+  },
+  {
+   "h2": "Common commissioning delays and how to prevent them",
+   "answer": "Common commissioning delays arise from incomplete documents, late connection approval, unapproved protection settings, missing spares, compressed training and punch-list items closed on paper rather than in the field. Each cause has a preventive action. Schedule document reviews, approvals, test readiness, spares delivery and training before the commissioning window, then track every hold point through closure.",
+   "body_md": "Address commissioning risks while the construction programme still has time to respond.\n\n**Documents arrive late or remain in draft.** Create a document register with an owner, due date and current revision for each commissioning input. Schedule draft reviews before installation.\n\n**Connection approval arrives late.** Confirm the approval process and operating conditions with the relevant utility or authority. Carry each condition into the commissioning checklist for verification.\n\n**Protection settings lack approval.** Submit the settings and coordination records for review before the first energization date.\n\n**Critical spares are incomplete.** Add delivery of critical spares to the construction programme. Require physical reconciliation before final acceptance.\n\n**Training is compressed.** Reserve training dates before commissioning starts. Use the plant's actual configuration and current handover documents.\n\n**Punch-list items are closed administratively.** Walk down outstanding items with the owner's operating and maintenance team. Confirm physical closure or record a deferred item with an owner and date.\n\nThe construction milestone plan should place these prevention steps before commissioning begins."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is a solar project commissioning checklist?",
+   "a": "It is the controlled process used to hand a solar plant from construction to operation. It covers documentation, mechanical and electrical tests, metering, protection, plant settings, controlled energization, initial operation, training, spares and acceptance evidence. Each item should link to a record and an agreed acceptance criterion."
+  },
+  {
+   "q": "What must be completed before a solar plant is energized?",
+   "a": "Before energization, confirm that the controlled document set is complete and current, applicable isolated-system tests have passed, protection settings match approved records, metering configuration has been checked, and the energization sequence has been reviewed. Project-specific connection conditions, test criteria and hold-point approvals must be verified against the contract and applicable requirements."
+  },
+  {
+   "q": "How long does solar project commissioning take?",
+   "a": "The duration depends on plant scale, system configuration, construction status, approvals, defects and the acceptance method. It must be verified for each project rather than taken from a generic period. Include separate time allowances for document review, testing, energization, performance assessment, training, punch-list closure and formal acceptance in the project schedule."
+  },
+  {
+   "q": "What is the difference between a commissioning checklist and a grid code checklist?",
+   "a": "A grid code checklist defines the technical and operating requirements for grid connection. A commissioning checklist records whether the plant has been tested and configured to meet its approved requirements. They meet at energization and export: the connection checklist identifies what must be demonstrated, while the commissioning checklist records the evidence and acceptance decision."
+  },
+  {
+   "q": "Who signs off on acceptance of a solar plant?",
+   "a": "The accepting parties must be verified against the project contract. They may include the owner or developer, contractor and independent engineer, but the exact signatories and scope are project-specific. Final acceptance should cite the approved drawings, test records, witnessed results, final settings, performance assessment, training sign-offs, spares handover and punch-list status."
+  },
+  {
+   "q": "What spares should be on site at commissioning handover?",
+   "a": "The required spares depend on the installed equipment, contract and maintenance plan, so they must be verified for each project. Confirm critical equipment spares, protection and monitoring components, communication parts, sensors, consumables and special tools. Reconcile the delivered items against the approved list through a physical handover record before final acceptance."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "solar feasibility study",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "What commissioning means on a utility-scale solar project"
+  },
+  {
+   "anchor": "solar grid code checklist",
+   "url": "/guides/solar-grid-code-checklist/",
+   "where": "Pre-energization documentation checklist"
+  },
+  {
+   "anchor": "battery sizing and export-cap guide",
+   "url": "/guides/solar-battery-sizing-export-cap/",
+   "where": "Mechanical, electrical and testing hold points"
+  },
+  {
+   "anchor": "feasibility study service",
+   "url": "/studies.html",
+   "where": "Acceptance evidence and what gets signed"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8's utility-scale workflow runs through site, resource, terrain, layout, electrical, yield, storage, cost, finance and document stages.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8's utility-scale engineering pack is a fourteen-tab workbook with a drawing set and DXF and LandXML exports.",
+   "source": "pack"
+  },
+  {
+   "claim": "Terrain earthworks, storage dispatch and grid-code profiles are maturing and are flagged by the product.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every Lumen8 study names its data sources and assumptions and is governed by the terms of service and statement of work.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 sells fixed-price feasibility studies in three tiers: Pre-feasibility screen (2 to 3 weeks), Feasibility study (4 to 8 weeks), and Programme plan (6 to 12 weeks).",
+   "source": "pack"
+  },
+  {
+   "claim": "The study price is fixed per study in the statement of work after a scoping call and is billed by milestone; no price figure is stated.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 studies are planning and feasibility estimates, not a detailed engineering design or an independent engineer's report.",
+   "source": "pack"
+  },
+  {
+   "claim": "Project-specific commissioning durations, acceptance thresholds, spare-parts quantities, grid conditions and test values are not stated because they require project-specific verification.",
+   "source": "[CHECK]"
+  }
+ ],
+ "id": "lum2-064",
+ "url": "/guides/solar-commissioning-checklist/",
+ "lang": "en",
+ "type": "standard"
+}

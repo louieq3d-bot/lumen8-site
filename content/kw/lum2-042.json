@@ -1,0 +1,154 @@
+{
+ "title": "Carbon Reporting Standards for Renewables | Lumen8",
+ "meta_description": "Compare carbon reporting frameworks for renewable energy projects and map Lumen8 study outputs to the required fields, sources and evidence.",
+ "h1": "Carbon reporting standards for renewable energy projects",
+ "answer_first": "A renewable energy project may need a project greenhouse gas protocol, a corporate disclosure rule, a voluntary programme method, or a sector taxonomy. Each sets different boundaries, baselines, data and review requirements. Lumen8 study outputs can be mapped to those fields, but Lumen8 does not claim conformity with any reporting standard.",
+ "sections": [
+  {
+   "h2": "Which carbon reporting standard applies to a project?",
+   "answer": "The applicable standard depends on who requires the report and how the result will be used. A lender may request a project greenhouse gas account. A company may need a corporate or value-chain disclosure. A carbon buyer may require a programme method. Lumen8 records the requested framework, boundary and evidence needs during scoping so unsupported fields remain visible.",
+   "body_md": "Start with the reporting requirement, not the name of a framework. Ask four questions.\n\n1. **Who requires the report?** This may be a development bank, investor, grid buyer, corporate buyer, carbon programme or registry.\n2. **What must be reported?** The requirement may cover project emissions, avoided emissions, portfolio emissions or the contribution of a climate intervention.\n3. **Which boundary applies?** It may include only the operating project, construction and supply-chain emissions, or a wider portfolio.\n4. **Which evidence is required?** The recipient may require modelled figures, measured data, third-party review or a signed verification record.\n\nThe same project may be subject to more than one requirement. A lender may request a project greenhouse gas account while a corporate buyer applies its own disclosure rules.\n\nLumen8 treats this as a mapping exercise. The study scope records the recipient, selected framework, boundary, reporting period and required fields. Where Lumen8 cannot support a field, the output identifies the gap rather than carrying forward an unsupported value.\n\nBefore selecting a framework, define the boundary in [the avoided-emissions boundary guide](/guides/avoided-emissions-boundaries/)."
+  },
+  {
+   "h2": "The main reporting frameworks a project may face",
+   "answer": "Reporting frameworks fall into four broad groups: project greenhouse gas protocols, corporate and value-chain disclosure rules, voluntary programme and carbon market methods, and sector standards or disclosure taxonomies. They impose different data, boundary and review requirements. Lumen8 maps study outputs into the requested field structure without certifying the project against any framework.",
+   "body_md": "### 1. Project-level greenhouse gas protocols\n\nA project greenhouse gas protocol defines the accounting boundary and calculation method for a facility or activity. Depending on the protocol, this can cover a baseline, additionality, leakage, project inputs and outputs, monitoring and uncertainty.\n\n**A project report commonly needs:**\n- Project description and physical boundary\n- Baseline definition\n- Emission sources and applicable calculation factors\n- Monitoring plan and data collection rules\n- Treatment of uncertainty and leakage\n- Documentation for review\n\nLumen8's carbon layer records diesel displaced, embodied emissions by component, the carbon payback year and a 25-year net balance. It also records the source of each figure. These outputs can inform a project protocol once the protocol's rules have been applied.\n\n### 2. Corporate and value-chain disclosure rules\n\nCorporate disclosure rules require a company to report emissions across its operations and, where the rule applies, its value chain. A renewable project may enter that report as part of the company's footprint or as an avoided-emissions claim linked to its transition plan.\n\n**A project report commonly needs:**\n- Organisational and operational boundaries\n- Consolidation approach\n- Base-year treatment\n- Emission factors and attribution rules\n- Consistency with the company's wider inventory\n\nLumen8 provides project-level results and provenance. The reporting organisation applies its own boundary, consolidation and attribution rules.\n\n### 3. Voluntary programme and carbon market methods\n\nVoluntary standards and carbon market methods govern how a claim is made, credited and tracked. They may set requirements for eligibility, additionality, baselines, leakage, monitoring, verification, uncertainty and registry data.\n\n**A project report commonly needs:**\n- Method eligibility and project-type rules\n- Baseline and additionality assessment\n- Monitoring and sampling plan\n- Verification statement\n- Registry and serial-number requirements\n\nLumen8 produces a carbon ledger and a signed annual verification report for a built asset. These outputs support the evidence trail. They do not by themselves establish programme eligibility, additionality or registry compliance.\n\n### 4. Sector standards and disclosure taxonomies\n\nSector standards and taxonomies organise reporting for a specific activity or investment. Their required metrics may include energy generated, installed capacity, avoided emissions or capital aligned with a taxonomy. Their field structures are usually narrower than a complete greenhouse gas inventory.\n\n**A project report commonly needs:**\n- Activity and asset classification\n- Key performance indicators\n- Calculation references\n- Reporting boundary and period\n\nReview [Lumen8's carbon impact outputs](/carbon-impact.html) before agreeing the fields with a buyer or financier."
+  },
+  {
+   "h2": "How Lumen8 study outputs map to reporting fields",
+   "answer": "Lumen8's carbon layer provides a project carbon ledger for each site. It records the diesel or grid baseline replaced, embodied emissions by component, carbon payback, the net balance and the source of each figure. For built assets, annual verification reports are signed and reproducible. These are reporting inputs, not proof that a project meets a selected framework.",
+   "body_md": "Map the outputs field by field.\n\n| Reporting field | Lumen8 study output | Work still required by the report owner |\n| --- | --- | --- |\n| Project description | Site boundary, layout, capacity and operating concept | Confirm that the description meets the reporting rule |\n| Baseline | Diesel displaced or grid baseline applied to the asset | Apply the selected framework's baseline rules |\n| Scope or category | Diesel displaced, grid displacement and embodied emissions by component | Assign categories under the selected framework |\n| Calculation period | 25-year net balance and carbon payback year | Confirm the period required by the rule |\n| Data and factors | Assumptions and provenance shown with each result | Replace or adjust factors where the rule requires it |\n| Monitoring | Load, generation and fuel-burn observations for a built asset | Define the monitoring plan and data controls |\n| Verification | Signed annual verification report | Apply the recipient's review or audit process |\n| Documentation | Report, data files and a walkthrough | Package the evidence for the recipient |\n\nTwo checks matter. First, confirm that every output falls within the boundary set by the reporting rule. Second, apply the rule's treatment of missing data and uncertainty. Lumen8 shows sources and confidence so the review team can identify where additional evidence is required.\n\nFor the boundary and attribution rules behind a project figure, use [the avoided emissions boundaries guide](/guides/avoided-emissions-boundaries/)."
+  },
+  {
+   "h2": "What each framework requires from the project team",
+   "answer": "Every reporting framework needs a defined boundary, method, reporting period and evidence trail. The differences are in baseline selection, additionality, uncertainty, review and registration. The project team must retain its source records and satisfy the recipient's assurance process because platform outputs do not replace source data or a reviewer's conclusion.",
+   "body_md": "Use this checklist before the reporting deadline.\n\n- **Boundary:** Name the assets, sites and period covered. Confirm whether construction and supply-chain emissions belong in scope.\n- **Method:** Record the protocol, programme method, corporate rule or taxonomy, including its version and effective date.\n- **Baseline:** State the counterfactual. Lumen8 records the diesel or grid baseline used for each site, but the selected rule determines whether it is acceptable.\n- **Data:** Attach the source of each material input. Label measured and modelled figures separately.\n- **Uncertainty:** Record the treatment required by the rule. Do not present a range as one point value.\n- **Review:** Confirm who must check the figures and which evidence they require.\n- **Ownership:** Keep the study deliverables and acceptance record. Study customers own the results once paid and may share them with lenders, partners, contractors and authorities.\n\n[The avoided-emissions calculation guide](/guides/avoided-emissions-calculation/) explains the accounting logic Lumen8 applies before outputs are mapped into a reporting framework."
+  },
+  {
+   "h2": "How to choose and set up the reporting workflow",
+   "answer": "Choose the framework from the recipient's requirement, not from the software used to produce the numbers. Record the framework and version in the statement of work. Run the study against the required boundary, map the carbon ledger to the recipient's template, assign every unsupported field and package the report, data files and verification records together.",
+   "body_md": "A practical sequence:\n\n1. **Obtain the requirement.** Ask for the framework name, version, boundary rules, reporting period and submission format.\n2. **Write it into the study scope.** The process starts with a 30-minute scoping call, followed by a statement of work covering scope, deliverables, dates, milestones and a fixed price.\n3. **Confirm the boundary.** Check that the sites, assets and reporting period match the request.\n4. **Review the carbon ledger.** Examine the baseline, embodied emissions, payback, net balance, sources and assumptions.\n5. **Map the gaps.** List every required field that the study cannot support and assign an owner.\n6. **Package the evidence.** Deliver the report, data files and walkthrough. For a built asset, include the annual verification report.\n\nLumen8 offers three study levels:\n\n| Study level | Scope | Typical time |\n| --- | --- | --- |\n| Pre-feasibility screen | One site or one district, to decide whether to proceed | 2 to 3 weeks |\n| Feasibility study | One site or a cluster intended for development | 4 to 8 weeks |\n| Programme plan | A country, province or funding programme | 6 to 12 weeks |\n\nThe price is fixed per study, set in the statement of work after a scoping call, and billed by milestone."
+  },
+  {
+   "h2": "What Lumen8 does not certify",
+   "answer": "Lumen8 does not claim that a study, carbon ledger or verification report conforms to a reporting standard. It also does not claim that a project qualifies for a carbon programme. Its planning and feasibility outputs identify data sources, assumptions and uncertainty so a qualified reviewer can assess the figures against the selected framework.",
+   "body_md": "Lenders usually appoint their own independent engineer for financial close. A carbon programme, registry or corporate auditor may require its own review, sampling or additional factors.\n\nLumen8's role is to make the underlying numbers inspectable. The selected framework, the reviewer and the recipient decide what the final report may claim."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "Which carbon reporting standard should a renewable energy project use?",
+   "a": "Start with the recipient of the report. A lender may request a project greenhouse gas protocol. A corporate buyer may apply a company disclosure rule. A carbon programme has its own method and registry rules. Use the required framework, then map the study outputs into its fields. Lumen8 does not select the legal or contractual requirement for you or certify the project against it."
+  },
+  {
+   "q": "How does the GHG Protocol relate to a renewable energy project?",
+   "a": "Confirm which GHG Protocol project guidance, and which version, applies to the project. A project protocol can set calculation, boundary, baseline and reporting requirements. Lumen8 provides project results, assumptions and provenance that can support the reporting work. It does not claim that its output conforms to the protocol."
+  },
+  {
+   "q": "Can Lumen8 produce a report that complies with a carbon standard?",
+   "a": "Lumen8 produces carbon ledgers, study reports, data files and signed annual verification reports for built assets. It does not claim conformity with a reporting standard or programme. Its outputs are designed to help a reviewer trace each number, apply the selected framework and identify missing evidence."
+  },
+  {
+   "q": "What evidence do carbon programmes usually require?",
+   "a": "Confirm the evidence requirements of the selected programme. Programme methods commonly address eligibility, baselines, additionality, monitoring, uncertainty, independent review and registry data. Lumen8 supplies project results and provenance. The project developer and the programme's reviewer remain responsible for eligibility, additionality and registration."
+  },
+  {
+   "q": "Should avoided emissions and embodied emissions be reported together?",
+   "a": "They are often shown in separate sections because they answer different questions. Embodied emissions describe the footprint of building the asset. Avoided emissions describe displacement against a baseline. Whether they may be netted depends on the selected reporting rule. Lumen8 records both, the year they cross and the net balance over the assessment period."
+  },
+  {
+   "q": "Can a mini-grid or rural programme use one carbon ledger?",
+   "a": "Lumen8's carbon ledger is built per site, so a programme can present site-level results or aggregate them where the selected framework permits. A programme plan screens and ranks settlements, identifies the least-cost option for each and produces an investment plan. Portfolio aggregation, netting and reporting limits still come from the selected framework."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "Lumen8's carbon impact outputs",
+   "url": "/carbon-impact.html",
+   "where": "The main reporting frameworks a project may face"
+  },
+  {
+   "anchor": "the avoided-emissions boundary guide",
+   "url": "/guides/avoided-emissions-boundaries/",
+   "where": "Which carbon reporting standard applies to a project?"
+  },
+  {
+   "anchor": "the avoided-emissions calculation guide",
+   "url": "/guides/avoided-emissions-calculation/",
+   "where": "What each framework requires from the project team"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "How to choose and set up the reporting workflow"
+  },
+  {
+   "anchor": "Request a study",
+   "url": "/studies.html#request",
+   "where": "How to choose and set up the reporting workflow"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8's carbon layer records diesel displaced, embodied emissions by component, the carbon payback year and a 25-year net balance on every dossier.",
+   "source": "pack"
+  },
+  {
+   "claim": "After construction, the asset is re-observed by satellite so avoided tonnes are measured, signed and reported.",
+   "source": "pack"
+  },
+  {
+   "claim": "The carbon layer produces an annual verification report that is signed and reproducible.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every study names its data sources and assumptions.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 study customers may use the deliverables for any purpose and share them with lenders, partners, contractors and authorities.",
+   "source": "pack"
+  },
+  {
+   "claim": "The study process begins with a 30-minute scoping call, followed by a statement of work, study, delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "A pre-feasibility screen covers one site or one district and takes 2 to 3 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "A feasibility study covers one site or a cluster and takes 4 to 8 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "A programme plan covers a country, province or funding programme and takes 6 to 12 weeks.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 studies are priced per study after a scoping call, with a fixed price set in the statement of work and billing by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lenders usually appoint their own independent engineer for financial close.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 results are planning and feasibility estimates rather than an independent engineer's report.",
+   "source": "pack"
+  },
+  {
+   "claim": "The reporting framework category descriptions and common field requirements are presented as practical background rather than product claims.",
+   "source": "[CHECK: verify framework descriptions against the specific standards intended for publication]"
+  }
+ ],
+ "id": "lum2-042",
+ "url": "/guides/carbon-reporting-standards/",
+ "lang": "en",
+ "type": "guide"
+}

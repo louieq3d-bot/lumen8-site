@@ -1,0 +1,133 @@
+{
+ "title": "Solar Grid Connection Feasibility Study | Lumen8",
+ "meta_description": "Assess solar grid connection feasibility, export limits, network constraints, timing, and evidence before an investment decision.",
+ "h1": "Solar Grid Connection Feasibility Study",
+ "answer_first": "A solar grid connection feasibility study determines whether a proposed plant can export power at the required capacity and time. It examines connection timing, network capacity, voltage and technical constraints, export limits, curtailment risk, and the evidence needed to support an investment decision.",
+ "sections": [
+  {
+   "h2": "What a solar grid connection feasibility study resolves",
+   "answer": "The study tests whether the proposed solar plant can connect to the relevant network and deliver the planned output. It addresses connection timing, available export capacity, voltage levels, network reinforcement, operating restrictions, curtailment exposure, and the evidence behind each conclusion. It is a planning and feasibility assessment, not a detailed engineering design.",
+   "body_md": "A grid connection assessment should answer a set of investment-critical questions:\n\n- Is a connection offer technically and commercially available?\n- When can the project connect?\n- How much power can it export?\n- Can it export that amount at the required times?\n- What network upgrades or operating restrictions may apply?\n- What evidence remains outstanding before the next decision gate?\n\nThe assessment should sit within the wider [solar feasibility study](/guides/solar-feasibility-study/). That study covers the site, resource, yield, design, cost, finance, and supporting documents. The connection review adds the question of how the plant interacts with the network.\n\nLumen8 feasibility studies are planning deliverables that name their data sources, assumptions, and uncertainty. They are not a detailed engineering design or an independent engineer’s report."
+  },
+  {
+   "h2": "Connection timing and the required commercial offer",
+   "answer": "Connection timing must be tied to the project’s construction and operating plan. The study should establish when network capacity could become available, whether the date is fixed or indicative, and what conditions may delay it. Commercial terms such as cost, security, deposits, and upgrade contributions should be identified separately from technical findings.",
+   "body_md": "A credible timing assessment separates technical and commercial milestones. It should establish:\n\n1. **Target connection date.** Compare the planned commercial operation date with the earliest plausible network connection date.\n2. **Application stage.** A site with a submitted application is at a different decision stage from one awaiting a queue position or works approval.\n3. **Network works.** List new lines, substation equipment, protection upgrades, metering changes, and other reinforcement as project dependencies.\n4. **Conditions precedent.** Land, permits, studies, design approval, construction milestones, and security requirements may affect the connection date.\n5. **Delay exposure.** Show the commercial effect of a delayed connection, including possible storage, curtailment, or delayed revenue.\n\nWhere the available information does not support a firm date, label it as indicative. Do not turn an expected date into a committed date.\n\nSeparate the commercial offer from the technical assessment. Relevant items can include connection charges, capital contributions, security, contractual curtailment rights, and information required by the network operator. Any value not confirmed in the offer should remain an open item."
+  },
+  {
+   "h2": "Export capacity and the power delivered at the connection point",
+   "answer": "Export capacity is the maximum power the network can accept under the proposed connection terms. The study must distinguish installed plant capacity from the power available at the point of connection. Nameplate capacity alone does not demonstrate that the network can accept expected generation, especially during constrained periods.",
+   "body_md": "The assessment should identify:\n\n- The plant’s installed DC and AC capacity\n- The inverter or export limit\n- The voltage level at the point of connection\n- The maximum export capacity allowed by the network\n- Any operating limit linked to voltage, frequency, system security, or generation ramp rate\n- Whether the connection is constrained during specified hours or seasons\n\nAnnual energy is not the same as export capacity. A plant may have strong annual yield but limited export during its highest-output hours. Examine the connection limit against the plant’s modelled generation profile and identify periods when output may need to be reduced or stored.\n\nIf battery storage is part of the proposal, define its role at the grid interface. The dedicated [export-cap battery sizing guide](/guides/solar-battery-sizing-export-cap/) explains how to size storage around an export cap. The grid assessment establishes the cap. The storage analysis tests whether the proposed battery helps meet it without creating a different energy or financial case."
+  },
+  {
+   "h2": "Network constraints and curtailment exposure",
+   "answer": "A connection may be available but constrained by the surrounding network. The study should examine upstream thermal capacity, voltage limits, fault levels, protection requirements, power quality, and local network security. It should estimate when constraints could bind and explain whether they create additional energy loss, operating restrictions, or reinforcement needs.",
+   "body_md": "The network review should test the proposed export against the conditions that can limit it:\n\n| Constraint | What the assessment should establish |\n|---|---|\n| Upstream capacity | Whether the wider network can absorb the proposed export under relevant conditions |\n| Voltage | Whether operating at the proposed export level remains within applicable limits |\n| Fault level | Whether protection settings can be coordinated with the network |\n| Power quality | Whether harmonic, flicker, and other requirements need to be addressed |\n| System security | Whether operating restrictions may apply during constrained periods |\n| Reinforcement | Whether new equipment or network work is required |\n\nTreat curtailment as a project risk. The study can distinguish:\n\n- **Energy constrained:** output is reduced during a defined period.\n- **Capacity constrained:** the plant can produce its modelled output but cannot export all of it.\n- **Conditional connection:** available capacity depends on network works or another project.\n- **No material constraint identified:** none was found in the evidence reviewed, subject to the stated assumptions.\n\nState the evidence and evidence grade behind each conclusion. Show where sources disagree. Do not present a modelled grid signal as a connection offer."
+  },
+  {
+   "h2": "Evidence required for a decision-ready connection assessment",
+   "answer": "The study should preserve the evidence behind its findings: connection correspondence, network studies, site boundaries, single-line diagrams, generation assumptions, metering arrangements, and relevant assumptions. Claims should identify whether each item is a committed term, a supplied document, a model output, or an estimate requiring confirmation.",
+   "body_md": "A decision-ready evidence file should include, where available:\n\n- Network operator correspondence and the current application status\n- Connection offer, offer validity, and commercial conditions\n- Maximum export or non-firm export limits\n- Voltage level and point of connection\n- Network study results and identified reinforcement\n- Protection, metering, and power-quality requirements\n- Approved site boundary and electrical concept\n- Generation profile used in the connection assessment\n- Contested assumptions and named open items\n- Dates and versions for all supporting documents\n\nThe output should distinguish four evidence states:\n\n1. **Confirmed:** stated in a current network operator document or signed commercial term.\n2. **Studied:** supported by an analysis supplied or reviewed for the study.\n3. **Modelled:** generated from Lumen8 or another engineering model using stated assumptions.\n4. **Unverified:** still requires confirmation from the network operator, an engineer, or another party.\n\nThis matters most for connection dates and export capacity. A planning estimate can support an investment screen. It does not replace the network operator’s offer or independent engineering review."
+  },
+  {
+   "h2": "How Lumen8 assesses grid connection feasibility",
+   "answer": "Lumen8 produces fixed-price solar and storage feasibility studies with an electrical concept, hourly energy model, storage sizing, cost and finance model, risk register, report, and data files. Its utility design workspace also produces an electrical design, single-line diagram, protection coordination, earthing study, and CAD exports, with unresolved standards-based failures reported.",
+   "body_md": "For a grid connection assessment, the relevant Lumen8 work runs from the site boundary through resource, layout, electrical design, yield, storage, cost, finance, and documents. The electrical stage includes a single-line diagram, cable schedule, protection coordination, and earthing study.\n\nThe engineering pack contains site, resource, layout, electrical, yield, storage, cost, finance, and drawing material in a reviewable workbook. Layouts, single-line diagrams, and schedules can be exported as DXF. Civil surfaces can be exported as LandXML.\n\nThis gives a programme team a consistent record for the connection decision. It also lets engineers check the assumptions behind the proposed export limit and system configuration. Before relying on the result, confirm the relevant network offer, local technical requirements, and outstanding warnings with the project engineer and network operator.\n\nLumen8 also provides a [solar farm site selection guide](/guides/solar-farm-site-selection/). Review the site before treating a connection as settled. Access, terrain, exclusion areas, and grid proximity can materially change the feasible layout."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is a solar grid connection feasibility study?",
+   "a": "It is a planning assessment of whether a proposed solar plant can connect to the network, when the connection can become available, and how much power it can export. It examines network constraints, operating restrictions, reinforcement, evidence quality, and commercial conditions before investment or detailed design proceeds."
+  },
+  {
+   "q": "Is export capacity the same as installed solar capacity?",
+   "a": "No. Installed capacity describes the generating plant. Export capacity is the amount the network can accept at the point of connection. It may be lower than the plant’s AC capacity and may vary under operating conditions, so show both values and the gap between them."
+  },
+  {
+   "q": "What does the study need to assess about connection timing?",
+   "a": "It should compare the target commercial operation date with the expected connection date and identify application, design, approval, construction, and network-work dependencies. Indicative dates should remain labelled as indicative. Commercial terms should be kept separate from technical findings."
+  },
+  {
+   "q": "Does an available grid connection mean there is no curtailment risk?",
+   "a": "No. A connection can remain limited by upstream capacity, voltage, system security, or operating conditions. The assessment should identify when constraints may bind, whether they reduce delivered energy, and whether storage, reinforcement, or revised operating limits are needed."
+  },
+  {
+   "q": "How should a connection study account for a proposed battery?",
+   "a": "First establish the export cap and network constraints. Then use the dedicated [export-cap battery sizing guide](/guides/solar-battery-sizing-export-cap/) to test storage duration, power, dispatch, and economics against that cap. The connection study records the interface. The battery study tests the operating response."
+  },
+  {
+   "q": "What evidence is needed before relying on the study?",
+   "a": "Retain connection correspondence, the current offer, network studies, maximum export terms, voltage and metering requirements, the site boundary, electrical drawings, generation assumptions, and unresolved warnings. Label each input as confirmed, studied, modelled, or unverified, with dates and document versions."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "solar feasibility study",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "What a solar grid connection feasibility study resolves"
+  },
+  {
+   "anchor": "export-cap battery sizing guide",
+   "url": "/guides/solar-battery-sizing-export-cap/",
+   "where": "Export capacity and the power delivered at the connection point"
+  },
+  {
+   "anchor": "solar farm site selection guide",
+   "url": "/guides/solar-farm-site-selection/",
+   "where": "How Lumen8 assesses grid connection feasibility"
+  },
+  {
+   "anchor": "Lumen8 feasibility studies",
+   "url": "/studies.html",
+   "where": "How Lumen8 assesses grid connection feasibility"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 offers fixed-price solar and storage feasibility studies with three tiers: Pre-feasibility screen, Feasibility study, and Programme plan.",
+   "source": "pack"
+  },
+  {
+   "claim": "The fixed price is set in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The scoping call lasts 30 minutes, followed by a statement of work, study, and delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Feasibility study includes an electrical concept, an 8,760-hour energy model, storage sizing, a grid-connection or mini-grid concept, CAPEX and OPEX build-up, LCOE, a financial model, risk register, report, and data files.",
+   "source": "pack"
+  },
+  {
+   "claim": "The utility-scale design runs through Site, Resource, Terrain, Layout, Electrical, Yield, Storage, Cost, Finance, and Docs.",
+   "source": "pack"
+  },
+  {
+   "claim": "The electrical stage includes a single-line diagram, cable schedule, protection coordination, and earthing study, with standards-based failures reported.",
+   "source": "pack"
+  },
+  {
+   "claim": "The engineering pack contains 14 tabs, and layouts, single-line diagrams, and schedules export as DXF while civil surfaces export as LandXML.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 study results are planning and feasibility estimates that name their data sources and assumptions and are not a detailed engineering design or an independent engineer’s report.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study customers can share paid deliverables with lenders, partners, contractors, and authorities.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-006",
+ "url": "/guides/solar-grid-connection-study/",
+ "lang": "en",
+ "type": "guide"
+}
