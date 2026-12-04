@@ -66,7 +66,7 @@ Avoided emissions (tCO2/year)
 
 This result is a planning estimate for avoided grid emissions. It is not the project's total footprint. Embodied emissions from modules, steel, batteries and civil works require separate treatment.
 
-Use the same method in the avoided emissions calculation guide and the [solar feasibility study guide](https://lumen8.ai/guides/solar-feasibility-study/).
+Use the same method in the [avoided emissions calculation guide](https://lumen8.ai/guides/avoided-emissions-calculation/) and the [solar feasibility study guide](https://lumen8.ai/guides/solar-feasibility-study/).
 
 ## Where to find a grid emission factor
 
@@ -130,6 +130,7 @@ A grid emission factor assigns carbon dioxide to each kWh supplied by a grid, no
 ## Related
 - [Lumen8 glossary](https://lumen8.ai/glossary/)
 - [grid extension versus mini-grid](https://lumen8.ai/guides/grid-extension-vs-mini-grid/)
+- [avoided emissions calculation guide](https://lumen8.ai/guides/avoided-emissions-calculation/)
 - [solar feasibility study guide](https://lumen8.ai/guides/solar-feasibility-study/)
 - [grid emission factor data section](https://lumen8.ai/data/grid-emission-factors/)
 - [LCOE defined](https://lumen8.ai/glossary/lcoe/)

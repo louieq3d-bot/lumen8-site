@@ -22,7 +22,7 @@ For SDG 7, the platform maps each module to the goals it serves and reports agai
 
 After construction, the platform re-observes built assets from satellite. Generation, fuel burn and land-use change are monitored and compared with the design. The annual verification report is signed and reproducible.
 
-Read how avoided emissions are calculated in the avoided-emissions calculation guide. For the factor behind a grid comparison, see [grid emission factors](https://lumen8.ai/data/grid-emission-factors/).
+Read how avoided emissions are calculated in the [avoided-emissions calculation guide](https://lumen8.ai/guides/avoided-emissions-calculation/). For the factor behind a grid comparison, see [grid emission factors](https://lumen8.ai/data/grid-emission-factors/).
 
 ## How avoided emissions are computed
 
@@ -34,7 +34,7 @@ The calculation has four steps:
 3. **Apply the emissions factor.** Annual avoided emissions are the energy delivered multiplied by the baseline factor. Gross and attributed figures are reported separately, so a reader can see the total reduction and the share assigned to the project.
 4. **Add embodied carbon.** Modules, steel, batteries and civil works carry their embodied emissions into the ledger. The year in which avoided emissions exceed embodied emissions is the carbon payback year.
 
-The method follows the avoided-emissions calculation guide. Where a baseline factor needs verification, use [grid emission factors](https://lumen8.ai/data/grid-emission-factors/) to check the source and year.
+The method follows the [avoided-emissions calculation guide](https://lumen8.ai/guides/avoided-emissions-calculation/). Where a baseline factor needs verification, use [grid emission factors](https://lumen8.ai/data/grid-emission-factors/) to check the source and year.
 
 Avoided emissions for a planned asset are estimates. They are not an issued credit, and Lumen8 does not promise that any registry will accept them.
 
@@ -112,7 +112,7 @@ Use this checklist when you review an impact dossier:
 7. **Verification.** What is checked from satellite after construction, and how is the report signed?
 8. **Uncertainty.** Which inputs are measured, modelled, replayed or synthetic?
 
-No benchmark emissions factor is printed on this page. Check the named publisher for each figure and record the figure, publisher and year in your review file. For grid comparisons, start with [grid emission factors](https://lumen8.ai/data/grid-emission-factors/). For the calculation method, use the avoided-emissions calculation guide.
+No benchmark emissions factor is printed on this page. Check the named publisher for each figure and record the figure, publisher and year in your review file. For grid comparisons, start with [grid emission factors](https://lumen8.ai/data/grid-emission-factors/). For the calculation method, use the [avoided-emissions calculation guide](https://lumen8.ai/guides/avoided-emissions-calculation/).
 
 Request a study
 
@@ -145,6 +145,7 @@ How does the Behavioural Twin change impact measurement?
 It simulates how households and businesses behave before and after electrification. The run uses synthesised personas, a paired counterfactual arm and a placebo test, with hold-out back-testing. Every result is labelled live, replayed or synthetic so a demonstration is not read as evidence.
 
 ## Related
+- [avoided-emissions calculation guide](https://lumen8.ai/guides/avoided-emissions-calculation/)
 - [grid emission factors](https://lumen8.ai/data/grid-emission-factors/)
 - [rural electrification planning and mini-grid design](https://lumen8.ai/rural-electrification.html)
 - [mini-grid feasibility study](https://lumen8.ai/guides/mini-grid-feasibility-study/)

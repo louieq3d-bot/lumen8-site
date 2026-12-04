@@ -23,7 +23,7 @@ A grid emission factor converts electricity consumption into an emissions estima
 
 These checks make the result reproducible. They also prevent a factor for one grid or period from being applied without explanation to another.
 
-For the wider method, see how to calculate avoided emissions. To connect the carbon result with project economics, see [the carbon impact page](https://lumen8.ai/carbon-impact.html).
+For the wider method, see [how to calculate avoided emissions](https://lumen8.ai/guides/avoided-emissions-calculation/). To connect the carbon result with project economics, see [the carbon impact page](https://lumen8.ai/carbon-impact.html).
 
 ## The method behind the table
 
@@ -93,7 +93,7 @@ Use the factor once at the stated boundary and keep the audit trail. Multiply av
 
 **Lumen8 approach.** The platform’s carbon layer produces avoided emissions per site against the diesel or grid baseline that the asset replaces. It also tracks embodied emissions by component and the year when the two cross. Every figure stays linked to its stated source.
 
-The full calculation sequence is in how to calculate avoided emissions.
+The full calculation sequence is in [how to calculate avoided emissions](https://lumen8.ai/guides/avoided-emissions-calculation/).
 
 ## Where to check for newer or local factors
 
@@ -142,6 +142,7 @@ No. It is an input to an emissions calculation. It does not certify a project, a
 - [ember-energy.org](https://ember-energy.org/countries-and-regions/indonesia/): In 2024 Indonesia relied on fossil fuels for 82% of its electricity.
 
 ## Related
+- [how to calculate avoided emissions](https://lumen8.ai/guides/avoided-emissions-calculation/)
 - [the carbon impact page](https://lumen8.ai/carbon-impact.html)
 - [the solar feasibility study guide](https://lumen8.ai/guides/solar-feasibility-study/)
 - [rural electrification planning](https://lumen8.ai/rural-electrification.html)

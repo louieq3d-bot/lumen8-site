@@ -184,7 +184,7 @@ A complete handover should include:
 
 Lumen8’s studies page states that the client owns the results after payment and may use the deliverables for any organisational purpose (Lumen8 studies page, updated November 2026). Review the applicable [Lumen8 terms of service](https://lumen8.ai/terms.html) and [privacy notice](https://lumen8.ai/privacy.html) before sharing information.
 
-If the next step is to produce a more detailed plant design, compare the [utility-scale solar and storage design workflow](https://lumen8.ai/utility-scale.html). If the next step is to quantify project impact, use the avoided emissions calculation guide and keep the baseline and boundary assumptions beside the result.
+If the next step is to produce a more detailed plant design, compare the [utility-scale solar and storage design workflow](https://lumen8.ai/utility-scale.html). If the next step is to quantify project impact, use the [avoided emissions calculation guide](https://lumen8.ai/guides/avoided-emissions-calculation/) and keep the baseline and boundary assumptions beside the result.
 
 Request a study
 
@@ -227,3 +227,4 @@ The full feasibility model can report hourly energy, losses, storage dispatch, a
 - [P50 and P90 glossary entry](https://lumen8.ai/glossary/p50-p90/)
 - [solar battery sizing for export caps](https://lumen8.ai/guides/solar-battery-sizing-export-cap/)
 - [Lumen8 terms of service](https://lumen8.ai/terms.html)
+- [avoided emissions calculation guide](https://lumen8.ai/guides/avoided-emissions-calculation/)

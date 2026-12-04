@@ -274,7 +274,7 @@ A planning estimate should cover at least:
 | Owner costs | Development, approvals, insurance, and contingency |
 | Operations | O&M, fuel, batteries, spares, monitoring, and technical support |
 
-The mini-grid cost guide covers the structure of an estimate. Every figure should show:
+The [mini-grid cost guide](https://lumen8.ai/guides/mini-grid-cost/) covers the structure of an estimate. Every figure should show:
 - Currency
 - Base year or price date
 - Quantity and unit
@@ -566,6 +566,7 @@ It should separate measured, modelled, and supplied values, state the method and
 - [mini-grid demand assessment](https://lumen8.ai/guides/mini-grid-demand-assessment/)
 - [mini-grid site selection guide](https://lumen8.ai/guides/mini-grid-site-selection/)
 - [mini-grid sizing guide](https://lumen8.ai/guides/mini-grid-sizing/)
+- [mini-grid cost guide](https://lumen8.ai/guides/mini-grid-cost/)
 - [mini-grid tariff guide](https://lumen8.ai/guides/mini-grid-tariffs/)
 - [mini-grid financing guide](https://lumen8.ai/guides/mini-grid-financing/)
 - [terms of reference for a mini-grid feasibility study](https://lumen8.ai/guides/mini-grid-feasibility-study/terms-of-reference/)

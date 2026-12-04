@@ -73,7 +73,7 @@ The intended users are:
 - solar developers looking for a screened pipeline of sites;
 - infrastructure funds and lenders reviewing commercial context before commissioning detailed work.
 
-For the decision sequence behind grid extension, standalone supply and hybrid design, read the telecom tower solar hybrid guide.
+For the decision sequence behind grid extension, standalone supply and hybrid design, read the [telecom tower solar hybrid guide](https://lumen8.ai/guides/telecom-tower-solar-hybrid/).
 
 ## What the telecom tower module produces
 

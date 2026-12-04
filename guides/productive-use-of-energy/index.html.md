@@ -51,7 +51,7 @@ A useful screening table is:
 
 Do not combine incompatible demand into one average. A village household profile and a mill duty cycle produce different load shapes. Model them separately, then combine them on an hourly or sub-hourly basis where the available data supports it.
 
-The telecom tower planning guide can help with a predictable baseline load. The [mini-grid demand assessment guide](https://lumen8.ai/guides/mini-grid-demand-assessment/) covers demand collection.
+The [telecom tower planning guide](https://lumen8.ai/guides/telecom-tower-solar-hybrid/) can help with a predictable baseline load. The [mini-grid demand assessment guide](https://lumen8.ai/guides/mini-grid-demand-assessment/) covers demand collection.
 
 ## How does productive use of energy change mini-grid economics?
 
@@ -229,5 +229,6 @@ No. Lumen8 feasibility studies are planning and feasibility estimates that name 
 - [productive use of energy glossary](https://lumen8.ai/glossary/productive-use-of-energy/)
 - [mini-grid feasibility study guide](https://lumen8.ai/guides/mini-grid-feasibility-study/)
 - [mini-grid demand assessment guide](https://lumen8.ai/guides/mini-grid-demand-assessment/)
+- [telecom tower planning guide](https://lumen8.ai/guides/telecom-tower-solar-hybrid/)
 - [Lumen8 mini-grid offer](https://lumen8.ai/mini-grids.html)
 - [mini-grid feasibility study terms of reference](https://lumen8.ai/guides/mini-grid-feasibility-study/terms-of-reference/)

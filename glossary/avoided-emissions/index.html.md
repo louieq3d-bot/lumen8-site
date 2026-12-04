@@ -42,7 +42,7 @@ A carbon ledger keeps these figures separate:
 
 Lumen8’s carbon ledger includes avoided emissions from the diesel or grid baseline, embodied emissions by component, a carbon payback year and a 25-year net balance. It also separates gross and attributed figures.
 
-The avoided emissions calculation guide sets out the calculation method in more detail.
+The [avoided emissions calculation guide](https://lumen8.ai/guides/avoided-emissions-calculation/) sets out the calculation method in more detail.
 
 ## Worked avoided emissions example
 
@@ -124,6 +124,7 @@ The carbon payback year is the first year when cumulative avoided emissions exce
 
 ## Related
 - [grid emission factor glossary entry](https://lumen8.ai/glossary/grid-emission-factor/)
+- [avoided emissions calculation guide](https://lumen8.ai/guides/avoided-emissions-calculation/)
 - [solar feasibility study guide](https://lumen8.ai/guides/solar-feasibility-study/)
 - [rural electrification page](https://lumen8.ai/rural-electrification.html)
 - [glossary index](https://lumen8.ai/glossary/)

@@ -144,7 +144,7 @@ Three levels serve three different decisions:
 - **Feasibility estimate:** tied to a defined scope, dates, milestones and assumptions.
 - **Detailed budget:** based on tendered or quoted work packages.
 
-These levels should not share the same claim of precision. The mini-grid cost guide explains the same distinction for off-grid projects.
+These levels should not share the same claim of precision. The [mini-grid cost guide](https://lumen8.ai/guides/mini-grid-cost/) explains the same distinction for off-grid projects.
 
 ## What does a micro hydro feasibility study add to a site assessment?
 
@@ -231,4 +231,5 @@ The price is fixed per study and set in the statement of work after a scoping ca
 - [Lumen8 Hydro module](https://lumen8.ai/modules/hydro.html)
 - [Lumen8 feasibility studies](https://lumen8.ai/studies.html)
 - [mini-grid feasibility study terms of reference](https://lumen8.ai/guides/mini-grid-feasibility-study/terms-of-reference/)
+- [mini-grid cost guide](https://lumen8.ai/guides/mini-grid-cost/)
 - [Lumen8 rural electrification planning](https://lumen8.ai/rural-electrification.html)
