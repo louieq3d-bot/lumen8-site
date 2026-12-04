@@ -9,6 +9,7 @@ no unsourced number, banned word or bad link) and it is not on HOLD. Editor note
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -45,6 +46,39 @@ for v in sorted(f for pre, _ in WAVES for f in (CLEARED / "verdicts").glob(pre +
         skipped.append((pid, "lint failed: " + lint.stdout.strip().replace("\n", " ")[:200]))
         continue
     page = json.loads((CLEARED / f"{pid}.json").read_text(encoding="utf-8"))
+    for k in ("notes_for_editor", "editor"):
+        page.pop(k, None)
+    spec = index[pid]
+    page.update({"id": pid, "url": spec["url"], "lang": spec["lang"], "type": spec["type"]})
+    (OUT / f"{pid}.json").write_text(json.dumps(page, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+    done.append(pid)
+# 2026-12-04 clearing round: READY pages in clear-2026-12-04/<w1|w2>/lumen8/<id>.json (REPORT-2026-12-04.md), each with
+# 0 markers and a clean lint (clear-2026-12-04/lint_page.py). Held: pages the 2026-12-02 review dropped whose flaw the
+# clearing did not fix, and Bahasa pages (no /id/ section yet; machine-translation debris in four of them).
+CLEAR = STAGE / "clear-2026-12-04"
+HOLD_1204 = {
+    "l8-049": "definition still describes a subsidy floor (bid minus benchmark), the flaw the 12-02 review dropped it for",
+    "l8-052": "Bahasa glossary still garbled ('adalahirmation facilities')",
+    "lum2-014": "Bahasa: native review (no /id/ section on the site yet)",
+    "lum2-015": "Bahasa: stray Chinese text", "lum2-016": "Bahasa: stray Chinese text",
+    "lum2-017": "Bahasa: stray Chinese text", "lum2-019": "Bahasa: stray Chinese text",
+}
+report = (STAGE / "REPORT-2026-12-04.md").read_text(encoding="utf-8") if (STAGE / "REPORT-2026-12-04.md").exists() else ""
+sec = report.split("## Lumen8\n", 1)[1].split("\n## ", 1)[0] if "## Lumen8\n" in report else ""
+ready = sec.split("### READY", 1)[1].split("\n### ", 1)[0] if "### READY" in sec else ""
+for wave, pid in re.findall(r"^- (w[12]) `([^`]+)`", ready, re.M):
+    if pid in done:
+        continue
+    if pid in HOLD_1204:
+        skipped.append((pid, "held: " + HOLD_1204[pid]))
+        continue
+    src = CLEAR / wave / "lumen8" / f"{pid}.json"
+    lint = subprocess.run([sys.executable, "-X", "utf8", "-I", str(CLEAR / "lint_page.py"), wave, "lumen8", pid, str(src)],
+                          capture_output=True, text=True, encoding="utf-8")
+    if lint.returncode:
+        skipped.append((pid, "lint failed: " + lint.stdout.strip().replace("\n", " ")[:200]))
+        continue
+    page = json.loads(src.read_text(encoding="utf-8"))
     for k in ("notes_for_editor", "editor"):
         page.pop(k, None)
     spec = index[pid]

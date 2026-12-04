@@ -1,0 +1,180 @@
+{
+ "title": "Solar Corporate PPA Feasibility Study | Lumen8",
+ "meta_description": "Assess a corporate solar PPA against counterparty, load, tenor, pricing, delivery and credit risk before signing or funding the project.",
+ "h1": "Solar Corporate PPA Feasibility Study",
+ "answer_first": "A solar corporate PPA feasibility study tests whether a company can buy enough on-site solar to meet part of its electricity demand under a credible long-term contract. It reviews the counterparty, load, tenor, pricing, delivery profile and credit position, then compares those requirements with the proposed generation and grid-connection plan.",
+ "sections": [
+  {
+   "h2": "What a corporate solar PPA feasibility review covers",
+   "answer": "The review tests whether the proposed solar project can supply a defined share of the buyer’s electricity demand under credible contract terms. It checks the buyer’s load, credit, delivery point, contract tenor, pricing structure, generation profile and the conditions that could prevent commercial operation. The output is a decision document for the project sponsor, investor and corporate buyer.",
+   "body_md": "A corporate power purchase agreement connects a solar generator with a commercial electricity user. The feasibility study should test both sides of that relationship before either side commits capital.\n\nThe generator must show that the site can produce and deliver the contracted energy. The buyer must show that it has enough suitable load to buy the output at the expected time. Both parties need a clear view of price, term, delivery profile and remedies.\n\nThe review should cover:\n\n- **Counterparty:** legal identity, ownership, authority to sign and the entity that receives project finance.\n- **Load:** annual consumption, hourly shape, expected growth and the share the buyer can take under the PPA.\n- **Tenor:** contract life, start date, renewal terms and alignment with debt and asset life.\n- **Pricing:** tariff structure, indexation, escalation, floor, ceiling and treatment of grid or policy charges.\n- **Delivery:** metering point, energy profile, loss allocation, guarantees and conditions for commercial operation.\n- **Credit:** the buyer’s ability to pay and the protections available if it fails to perform.\n- **Project readiness:** permits, land rights, grid studies, construction schedule and financing needs.\n\nLumen8 can support the solar and financing analysis through a [solar feasibility study](/guides/solar-feasibility-study/). The utility-scale design workflow covers site, resource, layout, electrical design, yield, storage, cost, finance and engineering documents.",
+   "internal_links": [
+    {
+     "anchor": "solar feasibility study",
+     "url": "/guides/solar-feasibility-study/",
+     "where": "What a corporate solar PPA feasibility review covers"
+    }
+   ]
+  },
+  {
+   "h2": "Counterparty and contract structure",
+   "answer": "Confirm which legal entity will buy the electricity and which entity owns the generation asset. Check signing authority, project ownership, payment obligations and the treatment of assignment or replacement. The agreement should also state when commercial operation begins and how changes to the generator, buyer or project company affect the contract.",
+   "body_md": "Start with legal identity, not just the brand shown on the counterparty’s website. Record the registered entity, jurisdiction, authority to sign and the project company that owns the plant.\n\nA credible review should answer:\n\n1. Is the buyer the operating company that consumes the electricity?\n2. Is the generator the entity that will own and operate the asset?\n3. Who receives project finance proceeds?\n4. Which entity pays under the PPA?\n5. Can either party assign the contract after a merger, sale or restructuring?\n6. What events allow termination, suspension or substitution?\n\nThe contract structure should also define commercial operation. This normally requires more than a completed construction milestone. The parties may need to agree on testing, metering, grid compliance, documentation and a date from which the buyer must pay for delivered energy.\n\nDo not assume that an offtake agreement is a full corporate PPA. The [solar offtake agreement guide](/guides/solar-offtake-agreement/) covers the wider offtake question, while a corporate PPA also needs the buyer’s consumption, credit and payment capacity tested.\n\nUse the [utility-scale solar design workflow](/utility-scale.html) to assess the proposed plant.",
+   "internal_links": [
+    {
+     "anchor": "solar offtake agreement guide",
+     "url": "/guides/solar-offtake-agreement/",
+     "where": "Counterparty and contract structure"
+    },
+    {
+     "anchor": "utility-scale solar design workflow",
+     "url": "/utility-scale.html",
+     "where": "Counterparty and contract structure"
+    }
+   ]
+  },
+  {
+   "h2": "Buyer load and demand quality",
+   "answer": "A buyer must have enough electricity demand to absorb the contracted solar output without creating surplus deliveries or a material mismatch between generation and consumption. Analyse annual consumption, hourly load, seasonality and expected growth. Then test several delivery profiles because the solar production profile may not match the buyer’s operating pattern.",
+   "body_md": "The central load question is simple: can the buyer use the energy when the plant produces it?\n\nA review should establish:\n\n- Annual electricity consumption by site, including current tariff and voltage level.\n- Monthly and hourly demand, especially during daylight working hours.\n- The share of load suitable for a direct or near-direct solar supply.\n- Planned production, electrification, closure or expansion at the site.\n- Existing on-site generation, including diesel, rooftop solar and other contracted supply.\n- The minimum and maximum share of annual consumption that the buyer expects to take under the PPA.\n\nThen compare those requirements with the solar yield. A contract can work on annual energy but fail on an hourly basis. Some buyers may need more renewable supply during working hours. Others may operate continuously and want a broader supply arrangement.\n\nWhere a battery is proposed, test its operating role, duration, degradation assumptions and dispatch logic. Storage economics depend on the tariff, grid charges, operating profile and the value placed on reliability. These should come from project-specific inputs rather than a generic benchmark.\n\nLumen8’s [mini-grid demand assessment](/guides/mini-grid-demand-assessment/) guide explains the principles in more detail.",
+   "internal_links": [
+    {
+     "anchor": "mini-grid demand assessment",
+     "url": "/guides/mini-grid-demand-assessment/",
+     "where": "Buyer load and demand quality"
+    }
+   ]
+  },
+  {
+   "h2": "Tenor and financial alignment",
+   "answer": "Compare the PPA tenor with the solar asset life, debt tenor, construction period and expected operating profile. A contract that ends before project debt is repaid creates a refinancing or handover issue. Check extension options, termination rights, change-in-law treatment and whether prices can adjust when costs, taxes or grid charges change.",
+   "body_md": "Tenor is not a contract term to select in isolation. It must fit the project’s cash flow and financing structure.\n\nThe feasibility review should map the following dates and periods:\n\n- Financial close and expected construction start.\n- Mechanical completion and commissioning.\n- Commercial operation date.\n- PPA start and end dates.\n- Project debt maturity.\n- Major equipment replacement dates.\n- Contract extension or renewal options.\n\nThe main risks are a short PPA relative to debt, delayed commercial operation, and price changes that cannot pass through to the buyer. The study should also address change in law, curtailment, force majeure, grid connection delays and early termination.\n\nPricing needs the same discipline. Record the starting tariff, annual escalation, index source, floor, ceiling, settlement basis, currency, metering adjustments and treatment of network charges. Compare the structure with project costs and revenue over the full term.\n\nFor the full commercial assessment, use the [solar feasibility study](/guides/solar-feasibility-study/).",
+   "internal_links": [
+    {
+     "anchor": "solar feasibility study",
+     "url": "/guides/solar-feasibility-study/",
+     "where": "Tenor and financial alignment"
+    }
+   ]
+  },
+  {
+   "h2": "Delivery, metering and construction readiness",
+   "answer": "Define exactly where the buyer takes ownership of the electricity and how each party measures it. The feasibility review should test plant availability, the delivery profile, grid connection, construction milestones and the consequences of delay. It should also identify missing permits, unresolved land rights and the additional fieldwork needed before commitment.",
+   "body_md": "A PPA should specify the delivery point and the meter boundary. If the buyer takes power behind the meter, the project may depend on the buyer’s private network, operating procedures and metering arrangements. If the project sells to a utility, the relevant agreement and tariff rules become central.\n\nReview these delivery questions:\n\n- Is delivery on-site, at the grid connection point, or through a utility network?\n- Which meter records commercial energy?\n- Who owns and operates the meter?\n- How are losses allocated?\n- What happens when output exceeds the buyer’s contracted demand?\n- What minimum availability or performance guarantee applies?\n- Which party bears curtailment and grid-compliance risk?\n- When does the buyer’s payment obligation begin?\n\nConstruction readiness is part of feasibility. Review land title, access rights, environmental and social requirements, permits, grid studies, equipment lead times and the construction schedule. Mark missing evidence clearly. A modelled result cannot replace a legal opinion, field survey or grid agreement.\n\nUse the [solar grid connection study](/guides/solar-grid-connection-study/) for connection analysis.",
+   "internal_links": [
+    {
+     "anchor": "solar grid connection study",
+     "url": "/guides/solar-grid-connection-study/",
+     "where": "Delivery, metering and construction readiness"
+    }
+   ]
+  },
+  {
+   "h2": "Credit, affordability and payment risk",
+   "answer": "Test the buyer’s ability to pay throughout the PPA term, not only its current credit position. Review audited accounts, liquidity, payment history, covenant headroom and exposure to operating changes. Then determine which protections are practical: advance payment, guarantees, letters of credit, stepped payments or direct payment arrangements. Benchmark figures require dated sources.",
+   "body_md": "A credible corporate PPA review places the buyer’s credit beside the project’s cash flow. A financially strong counterparty may still weaken the project if its operating cost base or cash generation deteriorates.\n\nAssess:\n\n- The buyer’s legal credit quality and any parent support.\n- Payment obligations and permitted set-off rights.\n- Historical payment performance.\n- Sensitivity to energy prices, production changes and currency movements.\n- The effect of closure, sale or restructuring on future payments.\n- Available security for construction and operating periods.\n\nThe project sponsor should also compare the buyer’s available credit with the PPA’s contracted revenue. A contract that depends on a large share of the buyer’s capacity creates concentration risk.\n\nFor affordability, calculate the cost of contracted solar against the buyer’s total electricity cost and relevant tariff benchmark. Do not use a generic figure without identifying the publisher and year.",
+   "internal_links": []
+  },
+  {
+   "h2": "Feasibility decision and evidence pack",
+   "answer": "The study should end with a clear go, revise or stop decision and the evidence behind it. Separate measured inputs, modelled outputs and unresolved assumptions. Record every commercial benchmark with its publisher, year and basis. The final pack should let the sponsor, buyer, lender and advisers identify the remaining conditions before commitment.",
+   "body_md": "A useful feasibility study does more than calculate project yield and cost. It tests whether both sides can meet their obligations and whether the contract supports the financing plan.\n\nThe evidence pack should include:\n\n- Solar resource, hourly yield and loss assumptions.\n- Layout, electrical concept and grid requirements.\n- CAPEX, OPEX and financing assumptions.\n- Buyer load and demand profile.\n- PPA tenor, pricing and delivery terms.\n- Counterparty and credit assessment.\n- Construction and permitting gaps.\n- Sensitivities for yield, cost, delay, tariff and consumption.\n- A decision log listing assumptions, uncertainties and required actions.\n\nLumen8 offers fixed-price feasibility studies built around the project engine and checked by an analyst. A [feasibility study](/studies.html) can cover utility-scale solar and storage, mini-grids and rural electrification programmes. The price is set per study in the statement of work after a scoping call and billed by milestone.",
+   "internal_links": [
+    {
+     "anchor": "feasibility study",
+     "url": "/studies.html",
+     "where": "Feasibility decision and evidence pack"
+    }
+   ]
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is a solar corporate PPA feasibility study?",
+   "a": "It is an assessment of whether a proposed corporate power purchase agreement fits both the solar project and the electricity buyer. The review tests counterparty identity, buyer load, contract tenor, pricing, delivery, metering, credit and construction readiness. It produces a commercial decision based on documented inputs, modelled outputs and clearly stated uncertainties."
+  },
+  {
+   "q": "What evidence is needed to assess a corporate PPA?",
+   "a": "The core evidence is the proposed contract, buyer electricity demand, counterparty financial information, site boundary, solar resource, grid arrangement, generation design, project budget and financing structure. Missing information should be recorded as an open item. Market, tariff and financing benchmarks must identify the publisher and year."
+  },
+  {
+   "q": "How much of a buyer’s electricity demand should the PPA cover?",
+   "a": "There is no universal share. It depends on the buyer’s load shape, operating pattern, growth plans and existing supply. The study should test annual consumption and hourly or interval demand against the solar production profile. It should also identify periods when output may exceed contracted demand and agree how those periods are treated."
+  },
+  {
+   "q": "How does PPA tenor affect project finance?",
+   "a": "The PPA must provide enough contracted revenue to support the project through debt repayment and operating costs. A mismatch between PPA expiry and debt maturity can leave the project exposed near financial close. The review should align construction, commercial operation, debt tenor, asset life and any extension options."
+  },
+  {
+   "q": "What counterparty risks should a corporate PPA review test?",
+   "a": "The review should confirm the contracting entity, signing authority, ownership, project-finance structure and payment responsibility. It should assess financial capacity, payment performance, operating concentration and the consequences of a sale, merger or closure. It should also review assignment, substitution, termination and security provisions."
+  },
+  {
+   "q": "Can Lumen8 assess the solar project and the PPA together?",
+   "a": "Lumen8 provides fixed-price feasibility studies for utility-scale solar and storage, mini-grids and rural electrification programmes. The solar study covers site, yield, design, cost, finance and documents. Contract advice, legal opinions and formal credit decisions should also involve the buyer’s legal and financial advisers."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "solar feasibility study",
+   "url": "/guides/solar-feasibility-study/",
+   "where": "What a corporate solar PPA feasibility review covers"
+  },
+  {
+   "anchor": "solar offtake agreement guide",
+   "url": "/guides/solar-offtake-agreement/",
+   "where": "Counterparty and contract structure"
+  },
+  {
+   "anchor": "utility-scale solar design workflow",
+   "url": "/utility-scale.html",
+   "where": "Counterparty and contract structure"
+  },
+  {
+   "anchor": "mini-grid demand assessment",
+   "url": "/guides/mini-grid-demand-assessment/",
+   "where": "Buyer load and demand quality"
+  },
+  {
+   "anchor": "solar grid connection study",
+   "url": "/guides/solar-grid-connection-study/",
+   "where": "Delivery, metering and construction readiness"
+  },
+  {
+   "anchor": "feasibility study",
+   "url": "/studies.html",
+   "where": "Feasibility decision and evidence pack"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 offers utility-scale solar and storage feasibility studies covering layout, electrical design, yield, storage, cost, finance and engineering documents.",
+   "source": "pack"
+  },
+  {
+   "claim": "The utility-scale design workflow covers site, resource, layout, electrical design, yield, storage, cost, finance and engineering documents.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 feasibility studies are fixed-price per study, with the price set in the statement of work after a scoping call and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The feasibility-study process is a 30-minute scoping call, statement of work, study, and delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "A study names its data sources and assumptions and is governed by the terms of service and statement of work.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-068",
+ "url": "/guides/solar-corporate-ppa-feasibility/",
+ "lang": "en",
+ "type": "guide"
+}

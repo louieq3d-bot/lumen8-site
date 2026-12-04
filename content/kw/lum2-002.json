@@ -1,0 +1,176 @@
+{
+ "title": "Mini-Grid O&M Planning: Ownership and Practice | Lumen8",
+ "meta_description": "A practical mini-grid O&M plan covering ownership, service levels, spare parts, meter management, outages, operator capability and daily practice.",
+ "h1": "Mini-grid operations and maintenance planning",
+ "answer_first": "Mini-grid operations and maintenance planning answers two questions before a system is built: who runs the mini grid and who keeps it running. The plan sets ownership, service levels, spare-parts holdings, meter management, outage response and operator capability. It also separates decisions made before development from the routines that follow commissioning.",
+ "sections": [
+  {
+   "h2": "What mini-grid O&M planning decides",
+   "answer": "O&M planning turns a mini-grid design into something a named operator can run. It fixes who owns the asset, who operates it, who maintains it and who verifies performance. It also sets the service level, the spares held on site, the metering and billing process, the outage response and the operator's capability. Decided at design stage, these become contractual obligations.",
+   "body_md": "A complete O&M plan has six parts:\n\n1. Ownership and operating structure\n2. Service levels and verification\n3. Spare-parts planning\n4. Meter management and billing\n5. Outage response and root-cause recording\n6. Operator capability and training\n\nEach part must name a responsible party, a budget, a record and a review point. That makes the plan usable by the owner, the operator and the funder."
+  },
+  {
+   "h2": "Ownership and operating structure",
+   "answer": "Four functions sit behind a mini-grid: owning the asset, operating it day to day, maintaining it, and verifying what it delivers. In a small scheme one local company often holds all four. In a portfolio, the owner and the operator are usually separate. The operating structure is a development-stage decision because it drives the O&M cost line, the tariff and the service level the owner can sell.",
+   "body_md": "Four roles need a name and a contract before the plant is built:\n\n| Role | Owns | Decides |\n| --- | --- | --- |\n| Owner | The asset, the tariff and the service level | Pricing, contract and funding |\n| Operator | Day-to-day running and customer service | Dispatch, outage response and billing |\n| Maintenance provider | Inspection, repair and spares | Condition checks and corrective work |\n| Verifier | Delivery measurement | Performance reporting |\n\n**Development-stage requirement.** Settle this before the design is frozen. The operating structure sets the cost line in the financial model, and the financial model sets the service level you can afford to sell. Changing who operates the system after commissioning changes the cost base and the tariff in one step.\n\n**Operating practice.** The owner learns about every outage and every billed connection through one route: the operator. Where the operator is a local company and the owner is remote, that route should be a written reporting duty with a named person behind it.\n\nThe wider programme structure is covered in the [rural electrification business model guide](/guides/village-electrification-business-model/)."
+  },
+  {
+   "h2": "Service levels and performance verification",
+   "answer": "A service level is a commitment the owner makes and the operator is measured against: hours of availability, restoration time after a fault, and how quickly a customer is connected or reconnected. Each level needs a measurement method, a data source and a reporting frequency. Without those three, the service level cannot be verified after the first dispute.",
+   "body_md": "A service level needs three things:\n\n1. **The measurement method.** State whether availability is measured at the customer meter, the bus or the inverter terminal. Each point gives a different answer.\n2. **The data source.** Name the metering, monitoring or log system that holds the record.\n3. **The reporting frequency.** Report availability and restoration monthly. Record each fault as it happens.\n\n**Development-stage requirement.** Fix the measurement point and the reporting party in the statement of work before the hardware is ordered. Adding a metering point to a live low-voltage network later costs more than planning it into the design.\n\n**Operating practice.** Keep an outage log with a root cause for each event. It tells you whether the same component keeps failing and supports the next service-level review.\n\nVerification should sit with a party that is not the operator. That gives the owner a record for lenders and funders. The [carbon impact page](/carbon-impact.html) describes the same measurement-after-build pattern for carbon results."
+  },
+  {
+   "h2": "Spare-parts planning and working capital",
+   "answer": "Hold the parts that take longest to source and that restoration time depends on: inverter modules, battery modules sized to the expected failure mode, protection devices, meters and monitoring hardware. Fast-moving consumables need less depth. Treat the stock as working capital because it ties up cash and rarely appears in the capital cost line.",
+   "body_md": "Spare-parts planning needs three inputs: the lead time for each part, the failure rate of the installed equipment and the restoration time promised in the service level.\n\n**Hold in depth:**\n\n- Inverter modules and control boards\n- Battery modules in the quantity implied by the expected failure mode\n- Protection devices and their sensing elements\n- Meters, communications and monitoring hardware\n\n**Do not hold in depth:**\n\n- Bolts, cables and consumables that a local supplier can deliver quickly\n\n**Development-stage requirement.** Put the critical parts list and lead times into the bill of materials before procurement. A promise of same-day restoration is not credible if the part takes twelve weeks to arrive.\n\n**Operating practice.** Set the reorder point at the stock level where the expected lead time would break the restoration commitment. Recalculate it as the failure record changes. Set it per site where sites differ in road access or shipping conditions.\n\nBudget the stock as working capital. It must come from the operator's balance sheet or be funded. The [mini-grid cost guide](/guides/mini-grid-capex-opex/) covers the split between capital and operating costs."
+  },
+  {
+   "h2": "Meter management, billing and customer records",
+   "answer": "Meter management covers the meters, the reading route, the billing cycle and the record behind each customer. A mini-grid with metered connections and unmetered service cannot hold a clear energy balance. Decide metering depth and billing frequency at design stage, then keep the customer record tied to the same meter serial throughout.",
+   "body_md": "Meter management has four parts: the meter type on each connection, the reading route, the billing cycle and the customer record that follows the meter.\n\n**Development-stage requirement.** Decide metering depth before the low-voltage network is drawn. Where a connection is metered, the meter, its position and its communications route belong in the design and bill of materials. Where service is unmetered, say so and set the estimation method.\n\n**Operating practice:**\n\n- Read meters on a fixed cycle so period comparisons are meaningful.\n- Keep one customer record per meter, with the meter serial recorded on it. Note meter replacements and their dates.\n- Reconcile energy billed against energy generated or imported. A gap that grows between cycles needs investigation.\n- Keep payment and disconnection records with the meter record so a disputed bill can be traced to a reading.\n\nThe demand side sits in the [mini-grid demand assessment guide](/guides/mini-grid-demand-assessment/), and tariff assumptions sit in the [mini-grid tariff and affordability guide](/guides/mini-grid-tariff-affordability/)."
+  },
+  {
+   "h2": "Outage response and root-cause records",
+   "answer": "Outage management needs one notification route, one severity classification and one record. The owner should learn of every outage from the operator. Classify events by severity, prioritise critical loads such as clinics and water pumps, and record a root cause for each event. Repeated failures on one component go to design and procurement review.",
+   "body_md": "A workable outage procedure has six steps:\n\n1. Use one notification route. The owner hears about every outage from the operator, which holds the log.\n2. Set severity classes. Split outages by the number of customers affected and the expected duration.\n3. Name critical loads in advance. A clinic, water pump or cold store may need priority restoration.\n4. Record a root cause for every event. State what failed, why and what was done.\n5. Escalate repeated failures. A recurring component failure is a design or procurement question, not only a stock question.\n6. Review the log at a fixed interval. Send the findings back to the spares policy, service levels and design.\n\n**Development-stage requirement.** The logging system and the person responsible for it must appear in the operator's scope of work. If neither is named, the record will usually stop after commissioning.\n\n**Operating practice.** Keep the outage log, root-cause notes and corrective actions together. Review the same components across sites to find faults that belong to a product batch or design choice."
+  },
+  {
+   "h2": "Operator capability and training",
+   "answer": "Operator capability is built by name, not generically. Train technicians against the installed equipment, because competence on one inverter family does not carry to another. Combine supplier training with a local operator, a written procedure for each site, an operating log and a named route to remote engineering support.",
+   "body_md": "Capability has four layers, and a plan usually needs all four:\n\n| Layer | What it covers | Who supplies it |\n| --- | --- | --- |\n| Equipment-specific | The installed inverter, battery, protection and metering | Supplier or commissioning partner |\n| Site-specific | Written procedures for the site and its switching | Local operator |\n| Records | Operating log, outage log and meter readings | Local operator |\n| Escalation | Remote support for faults beyond site scope | Owner or service contract |\n\n**Development-stage requirement.** Name the minimum competency for each role. Put training in the operator's scope of work and price it. Where the operator is a local company, the training line is what makes the capability real.\n\n**Operating practice.** Document each routine task so a replacement technician can become productive quickly. Keep a competency register showing who is trained on which equipment and when. It is evidence that the operating capability exists.\n\nBoundary: the platform sizes and prices the system and produces field documentation. It does not train operators. The [ESCO ownership model guide](/guides/mini-grid-esco-ownership-model/) covers the contract structures between the owner and the operator."
+  },
+  {
+   "h2": "Development-stage requirements against operating practices",
+   "answer": "Keep the two lists apart. Development-stage items are decisions that must be settled before the design is frozen: operating structure, service level, measurement point, parts list, metering depth, outage logging and operator competency. Operating practices then deliver against those decisions: reading cycles, log discipline, reviews and escalation.",
+   "body_md": "Separating the two lists keeps an O&M plan from becoming a wish list.\n\n**Decide before the design is frozen**\n\n- Operating structure, named parties and contracts\n- Service levels with measurement point and data source\n- Critical spare-parts list, lead times and reorder points\n- Metering depth per connection and the billing cycle\n- Outage logging, severity classes and critical loads\n- Operator competency and the training line in the contract\n- The bill of quantities, drawings and logistics route that the field team receives\n\n**Run once the plant is live**\n\n- Reading cycle, reconciliation and customer records\n- Preventive, corrective and condition-based checks for each asset class\n- Outage response, root-cause capture and escalation review\n- Spares consumption and reorder-point recalculation\n- Competency register updates and refresher training\n\nPut development-stage items in the statement of work and contracts. Put operating practices in the operator's scope of work and review meeting. Mixing them leaves the operator responsible for decisions that nobody asked it to make.\n\nFor the wider planning sequence, start with the [mini-grid feasibility study guide](/guides/mini-grid-feasibility-study/). A mini-grid feasibility study includes an 8,760-hour energy model with losses, storage sizing, a mini-grid concept, a CAPEX and OPEX build-up, LCOE, a financial model with a funding stack, a risk register, a report and data files."
+  },
+  {
+   "h2": "How Lumen8 supports mini-grid O&M planning",
+   "answer": "Lumen8 supports mini-grid planning through fixed-price feasibility studies and a platform that screens, ranks and sizes villages before detailed design. The O&M decisions in this guide sit inside that study. The price, scope and dates are fixed in the statement of work after a scoping call, and the study is billed by milestone.",
+   "body_md": "Lumen8 sells feasibility studies in three tiers:\n\n- Pre-feasibility screen for one site or one district: 2 to 3 weeks\n- Feasibility study for one site or a cluster: 4 to 8 weeks\n- Programme plan for a country, province or funding programme: 6 to 12 weeks\n\nThe price is a fixed price per study, set in the statement of work after a scoping call. It is billed by milestone. The process is a 30-minute scoping call, a statement of work, the study, and delivery and review.\n\nFor mini-grids and rural electrification, the workflow screens unelectrified villages, ranks them on six weighted signals, rebuilds the shortlist in 3D from building footprints, roads and terrain, and sizes solar and storage hour by hour across 8,760 hours over 25 years. It models ability and willingness to pay, matches funding instruments, and produces a dossier with a bill of quantities, pole schedule, drawings, logistics route and an offline field briefing.\n\nEvery study names its data sources and assumptions. It is governed by the terms of service and the statement of work. Study customers get platform access for their study area during the study. Once paid, they may use the deliverables for any purpose of their organisation and share them with lenders, partners, contractors and authorities.\n\nA Lumen8 study is a planning and feasibility study. Lenders usually still appoint their own independent engineer for financial close. The deliverables are built so that engineer can check the numbers.\n\nStart with the [feasibility studies page](/studies.html), or read the [feasibility study terms of reference](/guides/mini-grid-feasibility-study/terms-of-reference/) to see what a study covers."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "Who operates and maintains a mini-grid?",
+   "a": "Usually four parties, sometimes fewer. An owner holds the asset and the tariff. An operator runs the plant and serves customers day to day. A maintenance provider does inspection and repair, often within the operator's company. A verifier measures delivery and reports against the service level. In a small scheme one local company can hold all four roles. In a larger portfolio, the owner and operator are usually separate."
+  },
+  {
+   "q": "What should a mini-grid O&M plan contain?",
+   "a": "Six things: the ownership and operating structure, service levels for customers and the plant, the spare-parts list with reorder points, the metering and billing procedure, the outage response and root-cause process, and the operator's competency register with its training plan. It should also set preventive, corrective and condition-based maintenance requirements for each asset class."
+  },
+  {
+   "q": "How many spare parts should a mini-grid hold on site?",
+   "a": "Hold the parts that take longest to source and that restoration time depends on. These include inverter modules, battery modules, protection devices, meters and monitoring hardware. Keep less depth in cheap, fast-moving consumables. Budget the holding as working capital because it ties up cash and may need funding before it is used."
+  },
+  {
+   "q": "How should outages be managed on a small system?",
+   "a": "Use one notification route, so the owner learns of every outage from the operator. Classify events by severity, name the priority loads in advance and record a root cause for each event. Repeated failures from the same component should go to a design and procurement review, not only to the next spare-parts order."
+  },
+  {
+   "q": "How should operator capability be built for a new market?",
+   "a": "Train technicians against the installed equipment by name, not generically. Combine supplier training with a trained local operator, a written procedure for each site, an operating log and a named route to remote engineering support. Document routine tasks and keep a dated competency register so a replacement technician can take over quickly."
+  },
+  {
+   "q": "Should the O&M plan be finished before or after the financial model?",
+   "a": "Both, in parallel. Settle the ownership and operating structure first because it drives the O&M cost line and the design. Then feed the staffing, travel, spares, insurance, communications and replacement assumptions into the financial model. The result sets the service levels and the spares policy the operator can deliver."
+  },
+  {
+   "q": "Where should mini-grid O&M cost benchmarks come from?",
+   "a": "Check the World Bank ESMAP, the International Renewable Energy Agency, and national utility, regulatory and programme publications for comparable O&M, spares, availability and restoration figures. This page does not state benchmark values. Each figure needs its publisher, year and scope before it is used in a study."
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "rural electrification business model guide",
+   "url": "/guides/village-electrification-business-model/",
+   "where": "Ownership and operating structure"
+  },
+  {
+   "anchor": "carbon impact page",
+   "url": "/carbon-impact.html",
+   "where": "Service levels and performance verification"
+  },
+  {
+   "anchor": "mini-grid capex and opex guide",
+   "url": "/guides/mini-grid-capex-opex/",
+   "where": "Spare-parts planning and working capital"
+  },
+  {
+   "anchor": "mini-grid demand assessment guide",
+   "url": "/guides/mini-grid-demand-assessment/",
+   "where": "Meter management, billing and customer records"
+  },
+  {
+   "anchor": "mini-grid tariff and affordability guide",
+   "url": "/guides/mini-grid-tariff-affordability/",
+   "where": "Meter management, billing and customer records"
+  },
+  {
+   "anchor": "ESCO ownership model guide",
+   "url": "/guides/mini-grid-esco-ownership-model/",
+   "where": "Operator capability and training"
+  },
+  {
+   "anchor": "mini-grid feasibility study guide",
+   "url": "/guides/mini-grid-feasibility-study/",
+   "where": "Development-stage requirements against operating practices"
+  },
+  {
+   "anchor": "feasibility study terms of reference",
+   "url": "/guides/mini-grid-feasibility-study/terms-of-reference/",
+   "where": "How Lumen8 supports mini-grid O&M planning"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8 offers fixed-price feasibility studies in three tiers: pre-feasibility screen for one site or one district (2 to 3 weeks), feasibility study for one site or a cluster (4 to 8 weeks), and programme plan for a country, province or funding programme (6 to 12 weeks).",
+   "source": "pack"
+  },
+  {
+   "claim": "The price is a fixed price per study, set in the statement of work after a scoping call, and billed by milestone.",
+   "source": "pack"
+  },
+  {
+   "claim": "The study process is a 30-minute scoping call, statement of work, study, then delivery and review.",
+   "source": "pack"
+  },
+  {
+   "claim": "The rural electrification workflow screens unelectrified villages, ranks them on six weighted signals, rebuilds the shortlist in 3D from building footprints, roads and terrain, sizes solar and storage across 8,760 hours over 25 years, models ability and willingness to pay, matches funding instruments, and produces a dossier with a bill of quantities, pole schedule, drawings, logistics route and an offline field briefing.",
+   "source": "pack"
+  },
+  {
+   "claim": "Mini-grid and rural electrification feasibility deliverables include an 8,760-hour energy model with losses, storage sizing, a grid-connection or mini-grid concept, CAPEX and OPEX build-up, LCOE, a financial model with a funding stack, a risk register, a report and data files.",
+   "source": "pack"
+  },
+  {
+   "claim": "Every study names its data sources and assumptions and is governed by the terms of service and the statement of work.",
+   "source": "pack"
+  },
+  {
+   "claim": "Study customers get platform access for their study area during the study.",
+   "source": "pack"
+  },
+  {
+   "claim": "Once paid, customers may use the deliverables for any purpose of their organisation and share them with lenders, partners, contractors and authorities.",
+   "source": "pack"
+  },
+  {
+   "claim": "A Lumen8 study is a planning and feasibility study, and lenders usually still appoint their own independent engineer for financial close.",
+   "source": "pack"
+  },
+  {
+   "claim": "The platform's village digital twin uses real building footprints, roads and terrain, with the low-voltage network drawn house by house.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-002",
+ "url": "/guides/mini-grid-operations-and-maintenance/",
+ "lang": "en",
+ "type": "guide"
+}
