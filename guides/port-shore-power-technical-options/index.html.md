@@ -166,5 +166,6 @@ It should define the vessel load and service requirements, inspect the berth’s
 
 ## Related
 - [ports and shore-power workspace](https://lumen8.ai/modules/maritime.html)
+- [shore-power demand assessment](https://lumen8.ai/guides/shore-power-demand-assessment/)
 - [feasibility studies](https://lumen8.ai/studies.html)
 - [onshore power supply](https://lumen8.ai/glossary/onshore-power-supply/)

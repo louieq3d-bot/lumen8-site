@@ -78,6 +78,11 @@
    "where": "What shore power options should a port engineer compare?"
   },
   {
+   "anchor": "shore-power demand assessment",
+   "url": "/guides/shore-power-demand-assessment/",
+   "where": "Which shore power voltage and frequency options are available?"
+  },
+  {
    "anchor": "feasibility studies",
    "url": "/studies.html#request",
    "where": "How do you select the best technical option for a berth?"

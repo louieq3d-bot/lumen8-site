@@ -1,0 +1,163 @@
+{
+ "title": "Wind Resource Assessment Data Requirements | Lumen8",
+ "meta_description": "Learn what wind data is needed for site screening, measurement campaigns, feasibility studies and coastal projects, with clear data-quality checks.",
+ "h1": "Wind resource assessment data requirements",
+ "answer_first": "Wind resource assessment data requirements change as the project advances. Early screening needs long-term wind context, terrain and uncertainty. Later stages need site-specific measurements, validated correlations and stated gaps. Coastal and offshore studies also need met-ocean and seabed inputs. This guide explains which data supports each decision without presenting unverified resource figures.",
+ "sections": [
+  {
+   "h2": "What wind resource data do you need for early screening?",
+   "answer": "Early screening needs a long-term wind record, local terrain information, an uncertainty range and basic access context. The reference record helps compare candidate areas. It does not prove the energy yield at the proposed turbine locations. Screening determines whether a site merits further investigation, not whether a project is ready for investment.",
+   "body_md": "Start with the decision the data must support. A screening exercise compares candidate locations. A feasibility study tests a selected design. A measurement campaign checks whether the site behaves as the reference data suggests.\n\n**For early screening, request:**\n\n- A long-term wind record for a relevant reference point, with the period stated\n- Wind speed and direction at the heights needed for the screen\n- Elevation, slope, surface roughness and land-cover context\n- The distance and direction between the reference point and the candidate site\n- An uncertainty range rather than one screening value\n- Basic access, land, grid and environmental constraints\n\nTerrain can change a reference reading. A ridge, coastal shelf or valley floor may not behave like the nearby reference point. Screen the wind regime at the candidate location, not just the value at the reference.\n\nLumen8's [wind atlas and siting workspace](/wind.html) supports screening across Southeast Asia. It can compare mean wind speed, capacity factor and power density at 50, 100, 150 and 200 metres, then test 174 turbine models against a point. It is a screening layer, not a substitute for measurement. The platform's wind module does not provide cost, LCOE or finance figures for the point screen."
+  },
+  {
+   "h2": "What is the difference between reference data and site measurements?",
+   "answer": "Reference data describes the wider wind climate and can help compare candidate areas. Site measurement records conditions at or near the proposed turbine positions. A useful assessment links the two with a documented correlation method, states the measurement period and explains how gaps are handled. Without that link, both datasets remain separate pieces of evidence.",
+   "body_md": "Measurement should follow a screening decision: the candidate area is good enough to justify a campaign.\n\n**A measurement plan should specify:**\n\n- Instrument type, such as a met mast or lidar\n- Instrument location, measurement height and nearby reference height\n- The target measurement period and data-recovery rate\n- Auxiliary measurements for temperature, pressure and humidity\n- Treatment of incomplete records and rejected data\n- The method for correlating the site record with the long-term reference\n- The correction for terrain, roughness and obstructions\n\nThe local record needs enough coverage to represent seasonal behaviour and inter-annual variation. It should also correlate with the long-term reference. A short campaign may support early analysis, but it does not by itself establish a long-term annual yield distribution.\n\nThe study scope should separate measurement requirements from later analysis. This makes it clear which records come from the site, which come from reference datasets and which assumptions connect them. [Request a study](/studies.html#request) to define that boundary before data collection begins."
+  },
+  {
+   "h2": "What terrain and obstruction data does a wind assessment need?",
+   "answer": "Terrain data connects a point measurement to the wider turbine area. It should cover elevation, slope, land cover, surface roughness and nearby obstacles. Mast siting also depends on exposure and the distance to obstructions. The assessment should report how each correction affects the wind estimate and identify any location that needs a field survey.",
+   "body_md": "A wind measurement represents the instruments and their immediate surroundings. The energy model needs conditions across the proposed turbine area. Terrain and obstruction data support that conversion.\n\n**The assessment needs:**\n\n- Elevation and slope across the site\n- Land cover and surface-roughness classes\n- Buildings, trees, ridges and other obstacles near measurement equipment\n- The height and distance of relevant obstacles from each instrument\n- Turbine positions and dimensions for wake assessment\n- A record of the horizon and any unresolved terrain features\n\nSurface roughness can materially change the wind at a given reference speed. A coastal grass surface and a forested plateau should not receive the same correction. Obstructions can also distort a measurement if an instrument is too close to a treeline or building.\n\nDo not hide terrain limitations. The assessment should state whether the terrain model is measured, mapped, estimated or still awaiting a survey. If that distinction is missing, record the terrain source and its quality as an open item."
+  },
+  {
+   "h2": "How should wind resource uncertainty be reported?",
+   "answer": "Wind resource uncertainty should be separated into named components. These include the reference record, the local measurement, terrain corrections and the conversion from wind speed to turbine energy. Each component needs an uncertainty range, and the method should explain how the ranges combine. A single expected yield without uncertainty is not enough for a financial decision.",
+   "body_md": "Keep uncertainty attached to the evidence that creates it. Useful categories include:\n\n1. **Reference uncertainty.** The record length, consistency and distance from the candidate site.\n2. **Measurement uncertainty.** Instrument accuracy, data recovery and rejected periods.\n3. **Spatial uncertainty.** Terrain, roughness and obstruction corrections between the measurement and the proposed turbine positions.\n4. **Energy uncertainty.** The turbine power curve and losses applied to the wind resource.\n\nAnnual wind conditions vary. That means an assessment should describe the distribution of possible outcomes rather than rely on one average year. Use probability-based cases where the study scope supports them and state the assumptions behind them.\n\nLumen8's point-level wind tool is limited to screening. It uses climatology rather than a full time series and does not provide point-level P50 or P90. Its farm-layout function also has stated modelling limits. Do not describe its screening output as a lender-grade yield assessment."
+  },
+  {
+   "h2": "What met-ocean data do coastal and offshore wind projects need?",
+   "answer": "Coastal and offshore wind studies need more than wind speed and direction. The data package should cover waves, currents, water levels, bathymetry and seabed conditions. It may also need ice, marine traffic, cable routes and port access. These inputs affect structural design, foundation choices, installation access and the project schedule, so they should be identified during scoping.",
+   "body_md": "For offshore and near-coastal projects, add the following inputs where they apply:\n\n- Wind speed and direction over water, including gust and turbulence assessment\n- Wave height, period and extreme-value analysis\n- Currents at the site and along the access route\n- Water level, tide and the design still-water level\n- Bathymetry and seabed classification\n- Ice conditions where relevant\n- Marine traffic, cable landing points and installation-port access\n\nThese data affect more than the turbine. Waves and currents influence design conditions. Depth and seabed type affect foundation options. Route and port information affect construction and installation planning.\n\nThe required design periods, statistical methods and survey standards depend on the project and governing requirements, which are not stated in the available product record. Confirm the met-ocean design criteria that apply to the project before relying on a particular threshold or return period."
+  },
+  {
+   "h2": "How do you check that wind data fits the decision?",
+   "answer": "Check the period, measurement height, time resolution, data recovery, correlation method, terrain treatment, uncertainty and provenance. The dataset must match the decision. Screening needs consistent comparison. Feasibility needs site-specific evidence and transparent assumptions. Each input should carry its source, date and status, including modelled, measured, estimated or unresolved.",
+   "body_md": "Use this checklist before accepting a wind-resource input:\n\n- **Purpose.** Does the dataset support screening, feasibility, measurement or investment analysis?\n- **Period.** Is the period stated, and does it represent the required seasonal and inter-annual variation?\n- **Height.** Are reference and measurement heights suitable for the proposed turbine height?\n- **Resolution.** Is the time step suitable for the analysis?\n- **Completeness.** Are gaps, rejected periods and recovery rates reported?\n- **Correlation.** Is the method for connecting the local record to the long-term reference documented?\n- **Terrain.** Are elevation, roughness and obstructions included?\n- **Uncertainty.** Are uncertainty ranges propagated into the result?\n- **Provenance.** Does each input have a source, date and quality status?\n\nLumen8 feasibility studies name their data sources and assumptions. They are planning and feasibility studies, not detailed engineering designs or independent engineer's reports. A lender or independent engineer may still need to check the inputs before financial close."
+  },
+  {
+   "h2": "What should a wind resource assessment deliver?",
+   "answer": "A useful wind resource assessment should deliver a traceable data inventory, site and measurement maps, quality checks, the method used to connect reference and site data, and uncertainty ranges for the resource and energy outputs. It should also list unresolved gaps and the next checks needed before investment. Screenshots of mapped layers are not a substitute for those working files.",
+   "body_md": "The final package should distinguish:\n\n- **Input records.** Source, period, location, height, resolution and status\n- **Processing.** Quality control, gap treatment, correlation and terrain corrections\n- **Outputs.** Screening results or resource estimates with uncertainty\n- **Limitations.** Missing data, modelled assumptions and unresolved checks\n- **Decision use.** What the evidence can support and what it cannot\n\nFor a later-stage study, ask whether the package is suitable for lender review or only for planning. State the required standard before the work begins because the evidence package, validation depth and independent checks change with the intended decision."
+  }
+ ],
+ "comparison_table": null,
+ "faq": [
+  {
+   "q": "What is the minimum wind data set for screening a candidate site?",
+   "answer": "Use a long-term wind record for a relevant reference point, terrain and land-cover information, the reference-to-site relationship, an uncertainty range and basic access context. This supports comparison between candidates. It does not establish site-specific annual yield or replace a measurement campaign.",
+   "a": null
+  },
+  {
+   "q": "How long should a wind measurement campaign run?",
+   "answer": "The available product record does not specify a minimum campaign duration. The scope should set a period that captures the site's seasonal behaviour, states the target data-recovery rate and defines how gaps will be handled. Use [CHECK: required measurement period] until the analyst confirms the duration for the specific resource and decision.",
+   "a": null
+  },
+  {
+   "q": "Does a wind atlas layer replace an on-site measurement campaign?",
+   "answer": "No. An atlas layer provides long-term climatology for comparison. It can support screening and help select candidate locations. It cannot provide a site-specific record, validate local terrain effects or establish a full uncertainty range for an investment case.",
+   "a": null
+  },
+  {
+   "q": "What is the difference between P50 and P90 energy yield?",
+   "answer": "P50 describes the median modelled outcome: half of the modelled years produce more energy and half produce less. P90 is a more conservative case that can be exceeded with 10 percent probability. Both require a documented long-term reference, local evidence, spatial corrections, turbine performance assumptions and an uncertainty method.",
+   "a": null
+  },
+  {
+   "q": "Can a wind assessment use modelled data when no site measurement exists?",
+   "answer": "Yes, for screening and early planning, provided the method is explicit. Label modelled inputs, state their limitations and report an uncertainty range rather than one expected yield. A later measurement campaign remains a separate work item with its own scope, duration and acceptance criteria.",
+   "a": null
+  },
+  {
+   "q": "Which met-ocean data matters most for a coastal wind project?",
+   "answer": "The package normally covers waves, currents, water levels, bathymetry and seabed conditions. It may also need marine traffic, cable routes and port access. The required design basis and statistical return periods depend on project rules and engineering standards, which must be marked [CHECK] until verified.",
+   "a": null
+  }
+ ],
+ "cta": {
+  "text": "Request a study",
+  "url": "/studies.html#request"
+ },
+ "internal_links": [
+  {
+   "anchor": "wind atlas and siting workspace",
+   "url": "/wind.html",
+   "where": "What wind resource data do you need for early screening?"
+  },
+  {
+   "anchor": "Request a study",
+   "url": "/studies.html#request",
+   "where": "What is the difference between reference data and site measurements?"
+  },
+  {
+   "anchor": "feasibility study scope and pricing",
+   "url": "/studies.html",
+   "where": "How should wind resource uncertainty be reported?"
+  },
+  {
+   "anchor": "wind and turbine modelling limits",
+   "url": "/wind.html",
+   "where": "How should wind resource uncertainty be reported?"
+  },
+  {
+   "anchor": "data requirements for electrification planning",
+   "url": "/guides/electrification-cost-benefit-analysis/",
+   "where": "How do you check that wind data fits the decision?"
+  },
+  {
+   "anchor": "capacity factor",
+   "url": "/glossary/capacity-factor/",
+   "where": "Related"
+  },
+  {
+   "anchor": "P50 and P90",
+   "url": "/glossary/p50-p90/",
+   "where": "Related"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lumen8's wind module supports screening across Southeast Asia with mean wind speed, capacity factor and power density at 50, 100, 150 and 200 metres.",
+   "source": "pack"
+  },
+  {
+   "claim": "The wind module contains 174 turbine models and can compare turbine models at permitted hub heights.",
+   "source": "pack"
+  },
+  {
+   "claim": "The point-level wind module is a screening layer that uses climatology rather than a time series and does not provide cost, LCOE or finance figures.",
+   "source": "pack"
+  },
+  {
+   "claim": "The point-level wind module does not provide P50 or P90.",
+   "source": "pack"
+  },
+  {
+   "claim": "The wind farm model assumes one Weibull distribution for every direction, uses one year of wind-rose data and does not assess exclusions.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 feasibility studies name their data sources and assumptions and are governed by the terms of service and the statement of work.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 feasibility studies are planning and feasibility estimates, not detailed engineering designs or independent engineer's reports.",
+   "source": "pack"
+  },
+  {
+   "claim": "Lumen8 modules share resource, finance, provenance and artificial-intelligence cores and place related analyses in one dossier.",
+   "source": "pack"
+  },
+  {
+   "claim": "The utility-scale pipeline reports a flat-ground terrain fallback rather than silently assuming flat ground.",
+   "source": "pack"
+  },
+  {
+   "claim": "Feasibility studies have a fixed price per study, set in the statement of work after a scoping call, and are billed by milestone.",
+   "source": "pack"
+  }
+ ],
+ "id": "lum2-030",
+ "url": "/guides/wind-resource-data-requirements/",
+ "lang": "en",
+ "type": "guide"
+}
