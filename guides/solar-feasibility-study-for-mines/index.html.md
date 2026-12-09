@@ -180,3 +180,13 @@ You do. Once paid, you may use the deliverables for any purpose of your organisa
 - [grid extension versus mini-grid guide](https://lumen8.ai/guides/grid-extension-vs-mini-grid/)
 - [feasibility studies page](https://lumen8.ai/studies.html)
 - [rural electrification planning page](https://lumen8.ai/rural-electrification.html)
+
+## More guides
+- [Solar feasibility study for oil and gas sites](https://lumen8.ai/guides/solar-feasibility-study-for-oil-and-gas-sites/)
+- [Solar Grid Connection Feasibility Study](https://lumen8.ai/guides/solar-grid-connection-study/)
+- [Solar plant grid code checklist](https://lumen8.ai/guides/solar-grid-code-checklist/)
+- [Solar Power Purchase Agreement Feasibility](https://lumen8.ai/guides/solar-offtake-agreement/)
+- [Solar Project Commissioning Checklist for Utility-Scale Solar](https://lumen8.ai/guides/solar-commissioning-checklist/)
+- [Solar project land and permitting due diligence](https://lumen8.ai/guides/solar-land-and-permits-due-diligence/)
+
+[All guides](https://lumen8.ai/guides/)

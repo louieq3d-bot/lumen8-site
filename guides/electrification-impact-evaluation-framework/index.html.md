@@ -207,3 +207,13 @@ Review operational results throughout implementation and run deeper impact asses
 - [Village energy map](https://lumen8.ai/rural-electrification.html)
 - [Lumen8 feasibility studies](https://lumen8.ai/studies.html)
 - [Lumen8 carbon impact page](https://lumen8.ai/carbon-impact.html)
+
+## More guides
+- [Equity analysis for village electrification planning](https://lumen8.ai/guides/energy-access-equity-analysis/)
+- [Gender impact assessment for mini-grids](https://lumen8.ai/guides/energy-access-gender-impact/)
+- [Grid Extension vs Mini-Grid vs Solar Home System](https://lumen8.ai/guides/grid-extension-vs-mini-grid/)
+- [How long does an electrification planning study take?](https://lumen8.ai/guides/electrification-planning-timeline/)
+- [How much diesel backup does a mini-grid need?](https://lumen8.ai/guides/mini-grid-diesel-backup-sizing/)
+- [How results-based financing works for mini-grids](https://lumen8.ai/guides/mini-grid-financing/)
+
+[All guides](https://lumen8.ai/guides/)

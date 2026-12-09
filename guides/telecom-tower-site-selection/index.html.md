@@ -161,3 +161,13 @@ No. It is an indicative screening score based on modelled site information. It h
 - [solar farm site selection](https://lumen8.ai/guides/solar-farm-site-selection/)
 - [telecom tower workspace](https://lumen8.ai/modules/telecoms.html)
 - [request a study](https://lumen8.ai/studies.html)
+
+## More guides
+- [Utility-Scale Solar Feasibility Study](https://lumen8.ai/guides/solar-feasibility-study/)
+- [Wind resource assessment data requirements](https://lumen8.ai/guides/wind-resource-data-requirements/)
+- [Avoided Emissions Calculation for Renewable Energy Projects](https://lumen8.ai/guides/avoided-emissions-calculation/)
+- [Avoided emissions: how to set boundaries and attribution](https://lumen8.ai/guides/avoided-emissions-boundaries/)
+- [Battery sizing for a solar plant with an export limit](https://lumen8.ai/guides/solar-battery-sizing-export-cap/)
+- [Carbon reporting standards for renewable energy projects](https://lumen8.ai/guides/carbon-reporting-standards/)
+
+[All guides](https://lumen8.ai/guides/)

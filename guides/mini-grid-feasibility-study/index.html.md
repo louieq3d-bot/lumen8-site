@@ -571,3 +571,15 @@ It should separate measured, modelled, and supplied values, state the method and
 - [mini-grid financing guide](https://lumen8.ai/guides/mini-grid-financing/)
 - [terms of reference for a mini-grid feasibility study](https://lumen8.ai/guides/mini-grid-feasibility-study/terms-of-reference/)
 - [mini-grid planning overview](https://lumen8.ai/mini-grids.html)
+- [Rural electrification options analysis](https://lumen8.ai/guides/rural-electrification-options-analysis/)
+- [Mini-grid feasibility study for cold chain facilities](https://lumen8.ai/guides/mini-grid-feasibility-study-for-cold-chain/)
+
+## More guides
+- [Mini-Grid Metering and Billing Systems](https://lumen8.ai/guides/mini-grid-metering-and-billing/)
+- [Mini-grid operations and maintenance planning](https://lumen8.ai/guides/mini-grid-operations-and-maintenance/)
+- [Mini-grid power quality requirements for a feasibility study](https://lumen8.ai/guides/mini-grid-power-quality/)
+- [Mini-grid site selection criteria](https://lumen8.ai/guides/mini-grid-site-selection/)
+- [Mini-grid tariff setting: cost recovery and affordability](https://lumen8.ai/guides/mini-grid-tariffs/)
+- [Run-of-River Hydro Design Flow and Head](https://lumen8.ai/guides/hydro-run-of-river-dimensions/)
+
+[All guides](https://lumen8.ai/guides/)

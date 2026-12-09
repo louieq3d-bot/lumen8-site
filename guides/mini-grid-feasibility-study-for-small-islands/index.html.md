@@ -160,3 +160,13 @@ You do. Once paid, you may use the deliverables for any purpose of your organisa
 - [mini-grid feasibility study guide](https://lumen8.ai/guides/mini-grid-feasibility-study/)
 - [mini-grid sizing guidance](https://lumen8.ai/guides/mini-grid-sizing/)
 - [feasibility studies page](https://lumen8.ai/studies.html)
+
+## More guides
+- [Mini-Grid Feasibility Study Guide for Rural Electrification](https://lumen8.ai/guides/mini-grid-feasibility-study/)
+- [Mini-Grid Metering and Billing Systems](https://lumen8.ai/guides/mini-grid-metering-and-billing/)
+- [Mini-grid operations and maintenance planning](https://lumen8.ai/guides/mini-grid-operations-and-maintenance/)
+- [Mini-grid power quality requirements for a feasibility study](https://lumen8.ai/guides/mini-grid-power-quality/)
+- [Mini-grid site selection criteria](https://lumen8.ai/guides/mini-grid-site-selection/)
+- [Mini-grid tariff setting: cost recovery and affordability](https://lumen8.ai/guides/mini-grid-tariffs/)
+
+[All guides](https://lumen8.ai/guides/)

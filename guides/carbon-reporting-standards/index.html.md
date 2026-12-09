@@ -183,3 +183,13 @@ Lumen8's carbon ledger is built per site, so a programme can present site-level 
 - [the avoided-emissions boundary guide](https://lumen8.ai/guides/avoided-emissions-boundaries/)
 - [the avoided-emissions calculation guide](https://lumen8.ai/guides/avoided-emissions-calculation/)
 - [Lumen8 feasibility studies](https://lumen8.ai/studies.html)
+
+## More guides
+- [Community engagement for mini-grid project planning](https://lumen8.ai/guides/mini-grid-community-engagement/)
+- [Electrification Cost-Benefit Analysis](https://lumen8.ai/guides/electrification-cost-benefit-analysis/)
+- [Electrification impact evaluation framework](https://lumen8.ai/guides/electrification-impact-evaluation-framework/)
+- [Equity analysis for village electrification planning](https://lumen8.ai/guides/energy-access-equity-analysis/)
+- [Gender impact assessment for mini-grids](https://lumen8.ai/guides/energy-access-gender-impact/)
+- [Grid Extension vs Mini-Grid vs Solar Home System](https://lumen8.ai/guides/grid-extension-vs-mini-grid/)
+
+[All guides](https://lumen8.ai/guides/)

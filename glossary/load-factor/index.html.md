@@ -84,3 +84,13 @@ Yes. Multiply the decimal result by 100. An average load of 600 kW divided by a 
 - [electricity-access glossary](https://lumen8.ai/glossary/)
 - [capacity factor](https://lumen8.ai/glossary/capacity-factor/)
 - [feasibility studies](https://lumen8.ai/studies.html)
+
+## More glossary terms
+- [Microgrid definition and mini-grid differences](https://lumen8.ai/glossary/microgrid/)
+- [Multi-Tier Framework energy access](https://lumen8.ai/glossary/multi-tier-framework/)
+- [Onshore power supply for ports](https://lumen8.ai/glossary/onshore-power-supply/)
+- [P50 and P90 solar yield: what the percentiles mean](https://lumen8.ai/glossary/p50-p90/)
+- [Performance-Based Grant for Energy Access](https://lumen8.ai/glossary/performance-based-grant/)
+- [PLTS: Pembangkit Listrik Tenaga Surya](https://lumen8.ai/glossary/plts/)
+
+[All glossary](https://lumen8.ai/glossary/)

@@ -204,3 +204,13 @@ Yes. Lumen8 can screen and rank settlements, compare least-cost options, size sy
 - [least-cost electrification planning](https://lumen8.ai/guides/least-cost-electrification-planning/)
 - [feasibility study service](https://lumen8.ai/studies.html)
 - [mini-grid cost guide](https://lumen8.ai/guides/mini-grid-cost/)
+
+## More guides
+- [How to estimate SDG 7 project contribution](https://lumen8.ai/guides/sdg7-project-contribution-method/)
+- [How to model productive use of energy in a mini-grid](https://lumen8.ai/guides/productive-use-of-energy/)
+- [How to Optimize Mini-Grid Battery Dispatch](https://lumen8.ai/guides/mini-grid-battery-dispatch-strategy/)
+- [How to Size a Solar Mini-Grid](https://lumen8.ai/guides/mini-grid-sizing/)
+- [How to test mini-grid tariff affordability](https://lumen8.ai/guides/mini-grid-tariff-affordability/)
+- [Micro hydro flow data requirements for feasibility](https://lumen8.ai/guides/micro-hydro-flow-data/)
+
+[All guides](https://lumen8.ai/guides/)

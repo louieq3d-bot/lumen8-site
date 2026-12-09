@@ -246,3 +246,8 @@ The price is not published as a fixed figure. Lumen8 sets a fixed price per stud
 - [mini-grid financing options](https://lumen8.ai/guides/mini-grid-financing/)
 - [Lumen8 feasibility studies](https://lumen8.ai/studies.html)
 - [rural electrification planning](https://lumen8.ai/rural-electrification.html)
+
+## More insights
+- [Mission 300 electrification in Africa](https://lumen8.ai/insights/mission-300/)
+
+[All insights](https://lumen8.ai/insights/)

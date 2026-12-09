@@ -134,3 +134,13 @@ ESMAP's consumption matrix sets Tier 5 at a minimum of 3,000 kWh per year, or 8,
 - [request a feasibility study](https://lumen8.ai/studies.html)
 - [productive use of energy](https://lumen8.ai/glossary/productive-use-of-energy/)
 - [energy access tier](https://lumen8.ai/glossary/energy-access-tier/)
+
+## More glossary terms
+- [Onshore power supply for ports](https://lumen8.ai/glossary/onshore-power-supply/)
+- [P50 and P90 solar yield: what the percentiles mean](https://lumen8.ai/glossary/p50-p90/)
+- [Performance-Based Grant for Energy Access](https://lumen8.ai/glossary/performance-based-grant/)
+- [PLTS: Pembangkit Listrik Tenaga Surya](https://lumen8.ai/glossary/plts/)
+- [Productive Use of Energy Definition](https://lumen8.ai/glossary/productive-use-of-energy/)
+- [Results-based financing definition for energy access](https://lumen8.ai/glossary/results-based-financing/)
+
+[All glossary](https://lumen8.ai/glossary/)

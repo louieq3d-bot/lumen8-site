@@ -101,3 +101,13 @@ No. Programme eligibility may be one condition, but funding decisions also requi
 - [mini-grid sizing](https://lumen8.ai/guides/mini-grid-sizing/)
 - [Lumen8 glossary](https://lumen8.ai/glossary/)
 - [feasibility studies service](https://lumen8.ai/studies.html)
+
+## More glossary terms
+- [Debt Service Coverage Ratio for Solar Projects](https://lumen8.ai/glossary/dscr/)
+- [Export Cap: Solar Plant Grid Limit](https://lumen8.ai/glossary/export-cap/)
+- [Grid Densification for Electrification](https://lumen8.ai/glossary/grid-densification/)
+- [Grid emission factor definition](https://lumen8.ai/glossary/grid-emission-factor/)
+- [Levelised cost of energy definition](https://lumen8.ai/glossary/lcoe/)
+- [Load Factor Definition in Electricity](https://lumen8.ai/glossary/load-factor/)
+
+[All glossary](https://lumen8.ai/glossary/)

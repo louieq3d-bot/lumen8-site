@@ -168,3 +168,8 @@ A Lumen8 study is a planning and feasibility study that names its data sources, 
 - [mini-grid feasibility study guide](https://lumen8.ai/guides/mini-grid-feasibility-study/)
 - [terms of reference for a mini-grid feasibility study](https://lumen8.ai/guides/mini-grid-feasibility-study/terms-of-reference/)
 - [every module in the Lumen8 platform](https://lumen8.ai/modules.html)
+
+## More comparisons
+- [OnSSET and Global Electrification Platform alternatives](https://lumen8.ai/compare/electrification-planning-tools/)
+
+[All comparisons](https://lumen8.ai/compare/)

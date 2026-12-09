@@ -242,3 +242,14 @@ The comparison considers more than the lowest headline cost. Grid distance and e
 - [Mission 300 insight](https://lumen8.ai/insights/mission-300/)
 - [Lumen8 terms of service](https://lumen8.ai/terms.html)
 - [Lumen8 module list](https://lumen8.ai/modules.html)
+- [Rural electrification options analysis](https://lumen8.ai/guides/rural-electrification-options-analysis/)
+
+## More guides
+- [How to build a rural electrification investment case](https://lumen8.ai/guides/rural-electrification-business-case/)
+- [How to estimate SDG 7 project contribution](https://lumen8.ai/guides/sdg7-project-contribution-method/)
+- [How to model productive use of energy in a mini-grid](https://lumen8.ai/guides/productive-use-of-energy/)
+- [How to Optimize Mini-Grid Battery Dispatch](https://lumen8.ai/guides/mini-grid-battery-dispatch-strategy/)
+- [How to Size a Solar Mini-Grid](https://lumen8.ai/guides/mini-grid-sizing/)
+- [How to test mini-grid tariff affordability](https://lumen8.ai/guides/mini-grid-tariff-affordability/)
+
+[All guides](https://lumen8.ai/guides/)

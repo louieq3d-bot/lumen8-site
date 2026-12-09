@@ -180,3 +180,14 @@ Fixed price per study, set in the statement of work after a scoping call. Billed
 - [battery sizing against an export limit](https://lumen8.ai/guides/solar-battery-sizing-export-cap/)
 - [rural electrification and mini-grid design](https://lumen8.ai/rural-electrification.html)
 - [Lumen8 feasibility-study service](https://lumen8.ai/studies.html)
+- [Solar corporate PPA feasibility study](https://lumen8.ai/guides/solar-corporate-ppa-feasibility/)
+
+## More guides
+- [Solar Project Commissioning Checklist for Utility-Scale Solar](https://lumen8.ai/guides/solar-commissioning-checklist/)
+- [Solar project land and permitting due diligence](https://lumen8.ai/guides/solar-land-and-permits-due-diligence/)
+- [Solar project pre-construction milestones](https://lumen8.ai/guides/solar-construction-milestone-plan/)
+- [Solar site climate and meteorological screening](https://lumen8.ai/guides/solar-site-climate-screening/)
+- [Telecom tower diesel cost model](https://lumen8.ai/guides/telecom-tower-diesel-cost-model/)
+- [Telecom tower power resilience business case](https://lumen8.ai/guides/telecom-tower-resilience-business-case/)
+
+[All guides](https://lumen8.ai/guides/)

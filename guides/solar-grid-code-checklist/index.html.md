@@ -255,3 +255,13 @@ No. Lumen8 supports feasibility and engineering planning, records assumptions, a
 - [solar feasibility study guide](https://lumen8.ai/guides/solar-feasibility-study/)
 - [solar grid connection study guide](https://lumen8.ai/guides/solar-grid-connection-study/)
 - [Request a study](https://lumen8.ai/studies.html)
+
+## More guides
+- [Solar Power Purchase Agreement Feasibility](https://lumen8.ai/guides/solar-offtake-agreement/)
+- [Solar Project Commissioning Checklist for Utility-Scale Solar](https://lumen8.ai/guides/solar-commissioning-checklist/)
+- [Solar project land and permitting due diligence](https://lumen8.ai/guides/solar-land-and-permits-due-diligence/)
+- [Solar project pre-construction milestones](https://lumen8.ai/guides/solar-construction-milestone-plan/)
+- [Solar site climate and meteorological screening](https://lumen8.ai/guides/solar-site-climate-screening/)
+- [Telecom tower diesel cost model](https://lumen8.ai/guides/telecom-tower-diesel-cost-model/)
+
+[All guides](https://lumen8.ai/guides/)

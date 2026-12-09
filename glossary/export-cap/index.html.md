@@ -151,3 +151,13 @@ Yes. Lumen8’s utility-scale workflow includes the export cap when sizing stora
 - [glossary of planning terms](https://lumen8.ai/glossary/)
 - [utility-scale solar and storage design](https://lumen8.ai/utility-scale.html)
 - [Lumen8 feasibility studies](https://lumen8.ai/studies.html)
+
+## More glossary terms
+- [Grid Densification for Electrification](https://lumen8.ai/glossary/grid-densification/)
+- [Grid emission factor definition](https://lumen8.ai/glossary/grid-emission-factor/)
+- [Levelised cost of energy definition](https://lumen8.ai/glossary/lcoe/)
+- [Load Factor Definition in Electricity](https://lumen8.ai/glossary/load-factor/)
+- [Microgrid definition and mini-grid differences](https://lumen8.ai/glossary/microgrid/)
+- [Multi-Tier Framework energy access](https://lumen8.ai/glossary/multi-tier-framework/)
+
+[All glossary](https://lumen8.ai/glossary/)

@@ -175,3 +175,13 @@ The main case combines lower fuel dependence with better service continuity. It 
 - [telecom tower solar-hybrid guide](https://lumen8.ai/guides/telecom-tower-solar-hybrid/)
 - [feasibility studies page](https://lumen8.ai/studies.html)
 - [telecom tower diesel cost model](https://lumen8.ai/guides/telecom-tower-diesel-cost-model/)
+
+## More guides
+- [Telecom Tower Solar Diesel Hybrid Savings](https://lumen8.ai/guides/telecom-tower-solar-hybrid/)
+- [Telecom Tower Solar Site Selection](https://lumen8.ai/guides/telecom-tower-site-selection/)
+- [Utility-Scale Solar Feasibility Study](https://lumen8.ai/guides/solar-feasibility-study/)
+- [Wind resource assessment data requirements](https://lumen8.ai/guides/wind-resource-data-requirements/)
+- [Avoided Emissions Calculation for Renewable Energy Projects](https://lumen8.ai/guides/avoided-emissions-calculation/)
+- [Avoided emissions: how to set boundaries and attribution](https://lumen8.ai/guides/avoided-emissions-boundaries/)
+
+[All guides](https://lumen8.ai/guides/)

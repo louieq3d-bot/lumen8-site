@@ -24,8 +24,8 @@ SCRIPT = '<script src="/js/gap-explorer.js" defer></script>\n'
 
 TITLE = "Electrification Gap Explorer: Indonesia | Lumen8"
 H1 = "Electrification-gap explorer: Indonesia by province"
-DESC = ("Free tool: explore Indonesia's unelectrified villages and households by province from PLN's register, rank "
-        "the provinces and screen the investment to connect them.")
+DESC = ("Free tool: explore Indonesia's unelectrified villages and households by province, rank the provinces and "
+        "screen the cost of connecting them.")
 
 STUDY = "/data/indonesia-unelectrified-villages/"
 REGISTER = "PLN register of villages without electricity, as loaded in the Lumen8 village module (November 2026)"

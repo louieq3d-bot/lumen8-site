@@ -147,3 +147,13 @@ ARPU supports the revenue and affordability analysis. The study should compare i
 - [LCOE in a mini-grid](https://lumen8.ai/glossary/lcoe/)
 - [capital cost per connection](https://lumen8.ai/glossary/capex-per-connection/)
 - [Lumen8 glossary](https://lumen8.ai/glossary/)
+
+## More glossary terms
+- [Avoided emissions: definition and calculation](https://lumen8.ai/glossary/avoided-emissions/)
+- [Capacity factor: the solar definition](https://lumen8.ai/glossary/capacity-factor/)
+- [Capex per connection for mini-grids](https://lumen8.ai/glossary/capex-per-connection/)
+- [Daerah 3T: meaning and electrification planning](https://lumen8.ai/glossary/3t-region/)
+- [Debt Service Coverage Ratio for Solar Projects](https://lumen8.ai/glossary/dscr/)
+- [Export Cap: Solar Plant Grid Limit](https://lumen8.ai/glossary/export-cap/)
+
+[All glossary](https://lumen8.ai/glossary/)

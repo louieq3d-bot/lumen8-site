@@ -176,3 +176,13 @@ No. It is a planning and feasibility study that names its data sources, assumpti
 - [mini-grid feasibility study guide](https://lumen8.ai/guides/mini-grid-feasibility-study/)
 - [rural electrification planning](https://lumen8.ai/rural-electrification.html)
 - [mini-grid feasibility studies](https://lumen8.ai/studies.html)
+
+## More guides
+- [How to assess port-side shore power demand](https://lumen8.ai/guides/shore-power-demand-assessment/)
+- [How to build a least-cost electrification plan](https://lumen8.ai/guides/least-cost-electrification-planning/)
+- [How to build a rural electrification investment case](https://lumen8.ai/guides/rural-electrification-business-case/)
+- [How to estimate SDG 7 project contribution](https://lumen8.ai/guides/sdg7-project-contribution-method/)
+- [How to model productive use of energy in a mini-grid](https://lumen8.ai/guides/productive-use-of-energy/)
+- [How to Optimize Mini-Grid Battery Dispatch](https://lumen8.ai/guides/mini-grid-battery-dispatch-strategy/)
+
+[All guides](https://lumen8.ai/guides/)

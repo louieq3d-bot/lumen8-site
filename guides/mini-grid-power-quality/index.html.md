@@ -169,3 +169,13 @@ The platform's engineering work includes a single-line diagram, a cable schedule
 - [utility-scale solar and storage design](https://lumen8.ai/utility-scale.html)
 - [mini-grid cost](https://lumen8.ai/guides/mini-grid-cost/)
 - [mini-grid demand assessment](https://lumen8.ai/guides/mini-grid-demand-assessment/)
+
+## More guides
+- [Mini-grid site selection criteria](https://lumen8.ai/guides/mini-grid-site-selection/)
+- [Mini-grid tariff setting: cost recovery and affordability](https://lumen8.ai/guides/mini-grid-tariffs/)
+- [Run-of-River Hydro Design Flow and Head](https://lumen8.ai/guides/hydro-run-of-river-dimensions/)
+- [Rural electrification options analysis](https://lumen8.ai/guides/rural-electrification-options-analysis/)
+- [Shore power regulation and compliance for ports](https://lumen8.ai/guides/port-shore-power-regulation/)
+- [Shore power technical options for ports](https://lumen8.ai/guides/port-shore-power-technical-options/)
+
+[All guides](https://lumen8.ai/guides/)

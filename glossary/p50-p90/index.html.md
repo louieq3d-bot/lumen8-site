@@ -115,3 +115,13 @@ Send the site boundary or area of interest and the decision the analysis must su
 - [request a feasibility study](https://lumen8.ai/studies.html)
 - [Lumen8 glossary](https://lumen8.ai/glossary/)
 - [LCOE glossary entry](https://lumen8.ai/glossary/lcoe/)
+
+## More glossary terms
+- [Performance-Based Grant for Energy Access](https://lumen8.ai/glossary/performance-based-grant/)
+- [PLTS: Pembangkit Listrik Tenaga Surya](https://lumen8.ai/glossary/plts/)
+- [Productive Use of Energy Definition](https://lumen8.ai/glossary/productive-use-of-energy/)
+- [Results-based financing definition for energy access](https://lumen8.ai/glossary/results-based-financing/)
+- [RUPTL: Rencana Usaha Penyediaan Tenaga Listrik](https://lumen8.ai/glossary/ruptl/)
+- [Solar home system definition](https://lumen8.ai/glossary/solar-home-system/)
+
+[All glossary](https://lumen8.ai/glossary/)

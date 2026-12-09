@@ -155,3 +155,13 @@ The consequences depend on the grant agreement. It may reduce a milestone paymen
 - [rural electrification platform](https://lumen8.ai/rural-electrification.html)
 - [multi-tier framework](https://lumen8.ai/glossary/multi-tier-framework/)
 - [mini-grid](https://lumen8.ai/glossary/mini-grid/)
+
+## More glossary terms
+- [PLTS: Pembangkit Listrik Tenaga Surya](https://lumen8.ai/glossary/plts/)
+- [Productive Use of Energy Definition](https://lumen8.ai/glossary/productive-use-of-energy/)
+- [Results-based financing definition for energy access](https://lumen8.ai/glossary/results-based-financing/)
+- [RUPTL: Rencana Usaha Penyediaan Tenaga Listrik](https://lumen8.ai/glossary/ruptl/)
+- [Solar home system definition](https://lumen8.ai/glossary/solar-home-system/)
+- [Tier energy access definition](https://lumen8.ai/glossary/energy-access-tier/)
+
+[All glossary](https://lumen8.ai/glossary/)

@@ -136,3 +136,13 @@ Request a study
 - [data requirements for electrification planning](https://lumen8.ai/guides/electrification-cost-benefit-analysis/)
 - [capacity factor](https://lumen8.ai/glossary/capacity-factor/)
 - [P50 and P90](https://lumen8.ai/glossary/p50-p90/)
+
+## More guides
+- [Avoided Emissions Calculation for Renewable Energy Projects](https://lumen8.ai/guides/avoided-emissions-calculation/)
+- [Avoided emissions: how to set boundaries and attribution](https://lumen8.ai/guides/avoided-emissions-boundaries/)
+- [Battery sizing for a solar plant with an export limit](https://lumen8.ai/guides/solar-battery-sizing-export-cap/)
+- [Carbon reporting standards for renewable energy projects](https://lumen8.ai/guides/carbon-reporting-standards/)
+- [Community engagement for mini-grid project planning](https://lumen8.ai/guides/mini-grid-community-engagement/)
+- [Electrification Cost-Benefit Analysis](https://lumen8.ai/guides/electrification-cost-benefit-analysis/)
+
+[All guides](https://lumen8.ai/guides/)

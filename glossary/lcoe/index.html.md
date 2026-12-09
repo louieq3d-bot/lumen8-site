@@ -139,3 +139,13 @@ Not in the usual sense. Dividing undiscounted lifetime costs by undiscounted lif
 - [solar feasibility study guide](https://lumen8.ai/guides/solar-feasibility-study/)
 - [feasibility studies](https://lumen8.ai/studies.html)
 - [utility-scale design workflow](https://lumen8.ai/utility-scale.html)
+
+## More glossary terms
+- [Load Factor Definition in Electricity](https://lumen8.ai/glossary/load-factor/)
+- [Microgrid definition and mini-grid differences](https://lumen8.ai/glossary/microgrid/)
+- [Multi-Tier Framework energy access](https://lumen8.ai/glossary/multi-tier-framework/)
+- [Onshore power supply for ports](https://lumen8.ai/glossary/onshore-power-supply/)
+- [P50 and P90 solar yield: what the percentiles mean](https://lumen8.ai/glossary/p50-p90/)
+- [Performance-Based Grant for Energy Access](https://lumen8.ai/glossary/performance-based-grant/)
+
+[All glossary](https://lumen8.ai/glossary/)

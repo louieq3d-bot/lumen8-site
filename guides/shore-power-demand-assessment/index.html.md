@@ -172,3 +172,13 @@ Review peak coincidence, served-demand ratio, berth compatibility and unresolved
 - [onshore power supply glossary entry](https://lumen8.ai/glossary/onshore-power-supply/)
 - [Lumen8's ports page](https://lumen8.ai/modules/maritime.html)
 - [Lumen8 feasibility studies](https://lumen8.ai/studies.html)
+
+## More guides
+- [How to build a least-cost electrification plan](https://lumen8.ai/guides/least-cost-electrification-planning/)
+- [How to build a rural electrification investment case](https://lumen8.ai/guides/rural-electrification-business-case/)
+- [How to estimate SDG 7 project contribution](https://lumen8.ai/guides/sdg7-project-contribution-method/)
+- [How to model productive use of energy in a mini-grid](https://lumen8.ai/guides/productive-use-of-energy/)
+- [How to Optimize Mini-Grid Battery Dispatch](https://lumen8.ai/guides/mini-grid-battery-dispatch-strategy/)
+- [How to Size a Solar Mini-Grid](https://lumen8.ai/guides/mini-grid-sizing/)
+
+[All guides](https://lumen8.ai/guides/)

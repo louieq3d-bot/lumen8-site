@@ -150,3 +150,13 @@ No. Lumen8's product notes state that shore power on the Indonesian grid can add
 - [legal page](https://lumen8.ai/legal.html)
 - [onshore power supply](https://lumen8.ai/glossary/onshore-power-supply/)
 - [shore power demand assessment](https://lumen8.ai/guides/shore-power-demand-assessment/)
+
+## More guides
+- [Shore power technical options for ports](https://lumen8.ai/guides/port-shore-power-technical-options/)
+- [Solar Corporate PPA Feasibility Study](https://lumen8.ai/guides/solar-corporate-ppa-feasibility/)
+- [Solar Farm Site Selection Criteria](https://lumen8.ai/guides/solar-farm-site-selection/)
+- [Solar Feasibility Study for Data Centres](https://lumen8.ai/guides/solar-feasibility-study-for-data-centres/)
+- [Solar Feasibility Study for Mining Operations](https://lumen8.ai/guides/solar-feasibility-study-for-mines/)
+- [Solar feasibility study for oil and gas sites](https://lumen8.ai/guides/solar-feasibility-study-for-oil-and-gas-sites/)
+
+[All guides](https://lumen8.ai/guides/)

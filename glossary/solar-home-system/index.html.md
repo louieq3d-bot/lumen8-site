@@ -103,3 +103,13 @@ Install an SHS when a small, stable load does not justify a shared network. Cons
 - [grid extension versus mini-grid](https://lumen8.ai/guides/grid-extension-vs-mini-grid/)
 - [feasibility study service](https://lumen8.ai/studies.html)
 - [Lumen8 glossary](https://lumen8.ai/glossary/)
+
+## More glossary terms
+- [Tier energy access definition](https://lumen8.ai/glossary/energy-access-tier/)
+- [What is a mini-grid?](https://lumen8.ai/glossary/mini-grid/)
+- [What is least-cost electrification?](https://lumen8.ai/glossary/least-cost-electrification/)
+- [ARPU in a Mini-Grid](https://lumen8.ai/glossary/arpu-mini-grid/)
+- [Avoided emissions: definition and calculation](https://lumen8.ai/glossary/avoided-emissions/)
+- [Capacity factor: the solar definition](https://lumen8.ai/glossary/capacity-factor/)
+
+[All glossary](https://lumen8.ai/glossary/)

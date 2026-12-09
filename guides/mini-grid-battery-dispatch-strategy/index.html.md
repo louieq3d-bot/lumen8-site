@@ -202,3 +202,13 @@ No. Sizing determines generation and storage capacity. Dispatch determines how t
 - [mini-grid demand assessment](https://lumen8.ai/guides/mini-grid-demand-assessment/)
 - [mini-grid glossary](https://lumen8.ai/glossary/mini-grid/)
 - [Request a study](https://lumen8.ai/studies.html)
+
+## More guides
+- [How to Size a Solar Mini-Grid](https://lumen8.ai/guides/mini-grid-sizing/)
+- [How to test mini-grid tariff affordability](https://lumen8.ai/guides/mini-grid-tariff-affordability/)
+- [Micro hydro flow data requirements for feasibility](https://lumen8.ai/guides/micro-hydro-flow-data/)
+- [Micro hydro pre-feasibility method: how a site is screened](https://lumen8.ai/guides/micro-hydro-pre-feasibility-method/)
+- [Micro Hydro Site Assessment: Head, Flow, Penstock, Power and Cost](https://lumen8.ai/guides/micro-hydro-site-assessment/)
+- [Mini Grid Feasibility Study Terms of Reference](https://lumen8.ai/guides/mini-grid-feasibility-study/terms-of-reference/)
+
+[All guides](https://lumen8.ai/guides/)

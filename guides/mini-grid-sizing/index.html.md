@@ -203,3 +203,13 @@ Lumen8 serves a broader programme-planning workflow. It screens and ranks sites,
 - [mini-grid feasibility studies](https://lumen8.ai/guides/mini-grid-feasibility-study/)
 - [Lumen8 versus HOMER Pro](https://lumen8.ai/compare/homer-pro-alternative/)
 - [Lumen8 mini-grid solutions](https://lumen8.ai/mini-grids.html)
+
+## More guides
+- [How to test mini-grid tariff affordability](https://lumen8.ai/guides/mini-grid-tariff-affordability/)
+- [Micro hydro flow data requirements for feasibility](https://lumen8.ai/guides/micro-hydro-flow-data/)
+- [Micro hydro pre-feasibility method: how a site is screened](https://lumen8.ai/guides/micro-hydro-pre-feasibility-method/)
+- [Micro Hydro Site Assessment: Head, Flow, Penstock, Power and Cost](https://lumen8.ai/guides/micro-hydro-site-assessment/)
+- [Mini Grid Feasibility Study Terms of Reference](https://lumen8.ai/guides/mini-grid-feasibility-study/terms-of-reference/)
+- [Mini-Grid CAPEX and OPEX Planning](https://lumen8.ai/guides/mini-grid-capex-opex/)
+
+[All guides](https://lumen8.ai/guides/)

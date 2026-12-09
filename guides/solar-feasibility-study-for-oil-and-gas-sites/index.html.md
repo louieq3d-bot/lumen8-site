@@ -186,3 +186,13 @@ Yes. The study includes delivery and review, with corrections within the accepta
 - [utility-scale solar and storage design](https://lumen8.ai/utility-scale.html)
 - [solar grid connection study](https://lumen8.ai/guides/solar-grid-connection-study/)
 - [Feasibility studies](https://lumen8.ai/studies.html)
+
+## More guides
+- [Solar Grid Connection Feasibility Study](https://lumen8.ai/guides/solar-grid-connection-study/)
+- [Solar plant grid code checklist](https://lumen8.ai/guides/solar-grid-code-checklist/)
+- [Solar Power Purchase Agreement Feasibility](https://lumen8.ai/guides/solar-offtake-agreement/)
+- [Solar Project Commissioning Checklist for Utility-Scale Solar](https://lumen8.ai/guides/solar-commissioning-checklist/)
+- [Solar project land and permitting due diligence](https://lumen8.ai/guides/solar-land-and-permits-due-diligence/)
+- [Solar project pre-construction milestones](https://lumen8.ai/guides/solar-construction-milestone-plan/)
+
+[All guides](https://lumen8.ai/guides/)

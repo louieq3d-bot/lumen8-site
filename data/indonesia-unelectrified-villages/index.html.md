@@ -131,3 +131,8 @@ It is suitable for screening and programme prioritisation. It is not a detailed 
 - [rural electrification workflow](https://lumen8.ai/rural-electrification.html)
 - [mini-grid site-selection guide](https://lumen8.ai/guides/mini-grid-site-selection/)
 - [feasibility study service](https://lumen8.ai/studies.html)
+
+## More data studies
+- [Grid emission factor Indonesia: sourced factors, method and caveats](https://lumen8.ai/data/grid-emission-factors/)
+
+[All data](https://lumen8.ai/data/)

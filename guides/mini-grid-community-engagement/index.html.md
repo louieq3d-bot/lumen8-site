@@ -205,3 +205,13 @@ Lumen8's rural electrification workflow includes stakeholder mapping, consent pr
 - [mini-grid environmental and social due diligence](https://lumen8.ai/guides/mini-grid-environmental-social-due-diligence/)
 - [Lumen8 feasibility studies](https://lumen8.ai/studies.html)
 - [energy access and gender impact guide](https://lumen8.ai/guides/energy-access-gender-impact/)
+
+## More guides
+- [Electrification Cost-Benefit Analysis](https://lumen8.ai/guides/electrification-cost-benefit-analysis/)
+- [Electrification impact evaluation framework](https://lumen8.ai/guides/electrification-impact-evaluation-framework/)
+- [Equity analysis for village electrification planning](https://lumen8.ai/guides/energy-access-equity-analysis/)
+- [Gender impact assessment for mini-grids](https://lumen8.ai/guides/energy-access-gender-impact/)
+- [Grid Extension vs Mini-Grid vs Solar Home System](https://lumen8.ai/guides/grid-extension-vs-mini-grid/)
+- [How long does an electrification planning study take?](https://lumen8.ai/guides/electrification-planning-timeline/)
+
+[All guides](https://lumen8.ai/guides/)

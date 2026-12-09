@@ -129,3 +129,13 @@ Use it during screening to compare project scopes and plan capital needs. It is 
 - [mini-grid definition](https://lumen8.ai/glossary/mini-grid/)
 - [grid densification definition](https://lumen8.ai/glossary/grid-densification/)
 - [glossary index](https://lumen8.ai/glossary/)
+
+## More glossary terms
+- [Daerah 3T: meaning and electrification planning](https://lumen8.ai/glossary/3t-region/)
+- [Debt Service Coverage Ratio for Solar Projects](https://lumen8.ai/glossary/dscr/)
+- [Export Cap: Solar Plant Grid Limit](https://lumen8.ai/glossary/export-cap/)
+- [Grid Densification for Electrification](https://lumen8.ai/glossary/grid-densification/)
+- [Grid emission factor definition](https://lumen8.ai/glossary/grid-emission-factor/)
+- [Levelised cost of energy definition](https://lumen8.ai/glossary/lcoe/)
+
+[All glossary](https://lumen8.ai/glossary/)

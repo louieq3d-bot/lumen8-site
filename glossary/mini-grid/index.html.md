@@ -139,3 +139,13 @@ Useful inputs include the site boundary, demand and usage profile, nearby grid i
 - [mini-grid glossary index](https://lumen8.ai/glossary/)
 - [how to plan least-cost electrification](https://lumen8.ai/guides/least-cost-electrification-planning/)
 - [how grid extension compares with mini-grids](https://lumen8.ai/guides/grid-extension-vs-mini-grid/)
+
+## More glossary terms
+- [What is least-cost electrification?](https://lumen8.ai/glossary/least-cost-electrification/)
+- [ARPU in a Mini-Grid](https://lumen8.ai/glossary/arpu-mini-grid/)
+- [Avoided emissions: definition and calculation](https://lumen8.ai/glossary/avoided-emissions/)
+- [Capacity factor: the solar definition](https://lumen8.ai/glossary/capacity-factor/)
+- [Capex per connection for mini-grids](https://lumen8.ai/glossary/capex-per-connection/)
+- [Daerah 3T: meaning and electrification planning](https://lumen8.ai/glossary/3t-region/)
+
+[All glossary](https://lumen8.ai/glossary/)

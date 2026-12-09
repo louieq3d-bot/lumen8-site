@@ -232,3 +232,13 @@ No. Lumen8 feasibility studies are planning and feasibility estimates that name 
 - [telecom tower planning guide](https://lumen8.ai/guides/telecom-tower-solar-hybrid/)
 - [Lumen8 mini-grid offer](https://lumen8.ai/mini-grids.html)
 - [mini-grid feasibility study terms of reference](https://lumen8.ai/guides/mini-grid-feasibility-study/terms-of-reference/)
+
+## More guides
+- [How to Optimize Mini-Grid Battery Dispatch](https://lumen8.ai/guides/mini-grid-battery-dispatch-strategy/)
+- [How to Size a Solar Mini-Grid](https://lumen8.ai/guides/mini-grid-sizing/)
+- [How to test mini-grid tariff affordability](https://lumen8.ai/guides/mini-grid-tariff-affordability/)
+- [Micro hydro flow data requirements for feasibility](https://lumen8.ai/guides/micro-hydro-flow-data/)
+- [Micro hydro pre-feasibility method: how a site is screened](https://lumen8.ai/guides/micro-hydro-pre-feasibility-method/)
+- [Micro Hydro Site Assessment: Head, Flow, Penstock, Power and Cost](https://lumen8.ai/guides/micro-hydro-site-assessment/)
+
+[All guides](https://lumen8.ai/guides/)

@@ -231,3 +231,13 @@ Specify the intended design stage. Feasibility studies may require an indicative
 - [mini-grid feasibility study guide](https://lumen8.ai/guides/mini-grid-feasibility-study/)
 - [Lumen8's feasibility studies](https://lumen8.ai/studies.html)
 - [mini-grid sizing guide](https://lumen8.ai/guides/mini-grid-sizing/)
+
+## More guides
+- [Mini-Grid CAPEX and OPEX Planning](https://lumen8.ai/guides/mini-grid-capex-opex/)
+- [Mini-grid cost per connection](https://lumen8.ai/guides/mini-grid-cost/)
+- [Mini-grid demand assessment and load estimation](https://lumen8.ai/guides/mini-grid-demand-assessment/)
+- [Mini-grid environmental and social due diligence](https://lumen8.ai/guides/mini-grid-environmental-social-due-diligence/)
+- [Mini-Grid ESCO Tender and Performance Contract](https://lumen8.ai/guides/mini-grid-esco-tender/)
+- [Mini-grid feasibility study for cold chain facilities](https://lumen8.ai/guides/mini-grid-feasibility-study-for-cold-chain/)
+
+[All guides](https://lumen8.ai/guides/)

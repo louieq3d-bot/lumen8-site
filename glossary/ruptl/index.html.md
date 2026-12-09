@@ -117,3 +117,13 @@ Start with the [least-cost electrification planning guide](https://lumen8.ai/gui
 - [mini-grid feasibility study guide](https://lumen8.ai/guides/mini-grid-feasibility-study/)
 - [grid extension versus mini-grid](https://lumen8.ai/guides/grid-extension-vs-mini-grid/)
 - [Lumen8 feasibility studies page](https://lumen8.ai/studies.html)
+
+## More glossary terms
+- [Solar home system definition](https://lumen8.ai/glossary/solar-home-system/)
+- [Tier energy access definition](https://lumen8.ai/glossary/energy-access-tier/)
+- [What is a mini-grid?](https://lumen8.ai/glossary/mini-grid/)
+- [What is least-cost electrification?](https://lumen8.ai/glossary/least-cost-electrification/)
+- [ARPU in a Mini-Grid](https://lumen8.ai/glossary/arpu-mini-grid/)
+- [Avoided emissions: definition and calculation](https://lumen8.ai/glossary/avoided-emissions/)
+
+[All glossary](https://lumen8.ai/glossary/)

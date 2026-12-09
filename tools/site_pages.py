@@ -257,6 +257,26 @@ def kw_section(p: dict) -> str | None:
 
 
 PUBLISHED: set[str] = set()
+SIBLINGS: dict[str, list[dict]] = {}  # section -> its pages sorted by h1 (filled by build(); feeds the "More" block)
+
+
+def siblings_html(p: dict, n: int = 6) -> str:
+    """The next n pages of the same section (wrapping), so every keyword page gets several internal links
+    from its neighbours, not only from its hub (2026-12-09 audit: 26 pages had a single inlink)."""
+    sec = kw_section(p)
+    peers = SIBLINGS.get(sec or "", [])
+    if sec is None or len(peers) < 2:
+        return ""
+    own = REMAP.get(p["url"], p["url"])
+    urls = [REMAP.get(q["url"], q["url"]) for q in peers]
+    i = urls.index(own) if own in urls else -1
+    picks = [peers[(i + k) % len(peers)] for k in range(1, len(peers)) if (i + k) % len(peers) != i][:n]
+    items = "".join(f'<li><a href="{html.escape(REMAP.get(q["url"], q["url"]))}">{html.escape(q["h1"])}</a></li>' for q in picks)
+    more = {"guides": "More guides", "glossary": "More glossary terms", "compare": "More comparisons", "data": "More data studies",
+            "insights": "More insights", "id": "Halaman lainnya"}[sec]
+    every = "Semua halaman" if sec == "id" else "All " + SECTION_OF[sec].lower()
+    return (f'<h2 id="more">{more}</h2>\n<ul class="doc-list">{items}</ul>\n'
+            f'<p><a href="/{sec}/">{every}</a></p>\n')
 
 
 def fix_links(md: str) -> str:
@@ -502,7 +522,8 @@ def build_kw(pid: str, p: dict) -> tuple[str, str]:
         crumbs.append((SECTION_OF[sec], f"https://lumen8.ai/{sec}/"))
         if sec == "id" and "/data/" in p["url"]:
             pass
-    body = [sections_html(p), cta_html(p, lang), faq_block(p.get("faq"))[0], sources_html(p), related_html(p, p["url"])]
+    body = [sections_html(p), cta_html(p, lang), faq_block(p.get("faq"))[0], sources_html(p), related_html(p, p["url"]),
+            siblings_html(p)]
     scripts = ""
     if pid in C.CALCS:
         copy = " ".join([p.get("answer_first", "")] + [s.get("answer", "") + " " + s.get("body_md", "") for s in p["sections"]])
@@ -584,6 +605,12 @@ def build() -> dict[str, str]:
         files[f"/modules/{slug}.html"] = build_module(slug, guides)
     by_sec: dict[str, list] = {}
     intros = {}
+    SIBLINGS.clear()
+    for pid, p in KW.items():
+        if pid not in MERGE and kw_section(p) and p.get("type") != "hub":
+            SIBLINGS.setdefault(kw_section(p), []).append(p)
+    for v in SIBLINGS.values():
+        v.sort(key=lambda q: q["h1"].lower())
     for pid, p in KW.items():
         if pid in MERGE:
             continue
@@ -618,14 +645,24 @@ def main() -> None:
             [ROOT / "mini-grids.html", ROOT / "carbon-impact.html"]:
         if old.is_file() and MARK in old.read_text(encoding="utf-8") and "/" + old.relative_to(ROOT).as_posix() not in files:
             old.unlink()
+    old_mod = dict(re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>",
+                              (ROOT / "sitemap.xml").read_text(encoding="utf-8")))
+    today = __import__("datetime").date.today().isoformat()
+    lastmod: dict[str, str] = {}
     for path, text in files.items():
         f = ROOT / path.lstrip("/")
         f.parent.mkdir(parents=True, exist_ok=True)
-        f.write_text(email_off(text), encoding="utf-8", newline="\n")
+        new = email_off(text)
+        same = f.is_file() and f.read_bytes().replace(b"\r\n", b"\n") == new.encode("utf-8")
+        u = "https://lumen8.ai" + (path[:-len("index.html")] if path.endswith("/index.html") else path)
+        # lastmod moves only when the page itself changed: Google ignores a lastmod that is always the same or always new
+        lastmod[path] = old_mod.get(u, today) if same else today
+        if not same:
+            f.write_text(new, encoding="utf-8", newline="\n")
     (ROOT / G.JSON_PATH.lstrip("/")).write_text(json.dumps(G.data(), indent=1) + "\n", encoding="utf-8", newline="\n")
     loc = lambda p: "https://lumen8.ai" + (p[:-len("index.html")] if p.endswith("/index.html") else p)
     sm = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
-    block = "".join(f"  <url><loc>{loc(p)}</loc><lastmod>{UPDATED_ISO}</lastmod></url>\n" for p in sorted(files))
+    block = "".join(f"  <url><loc>{loc(p)}</loc><lastmod>{lastmod[p]}</lastmod></url>\n" for p in sorted(files))
     sm = marked(sm, "  <!-- site_pages:begin -->", "  <!-- site_pages:end -->", block, "</urlset>")
     (ROOT / "sitemap.xml").write_text(sm, encoding="utf-8", newline="\n")
     llms = (ROOT / "llms.txt").read_text(encoding="utf-8")

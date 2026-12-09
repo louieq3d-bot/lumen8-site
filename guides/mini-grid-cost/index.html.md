@@ -185,3 +185,13 @@ Yes, if the result will support funding, procurement or construction. The calcul
 - [feasibility study](https://lumen8.ai/studies.html)
 - [mini-grid tariff guide](https://lumen8.ai/guides/mini-grid-tariffs/)
 - [rural electrification planning](https://lumen8.ai/rural-electrification.html)
+
+## More guides
+- [Mini-grid demand assessment and load estimation](https://lumen8.ai/guides/mini-grid-demand-assessment/)
+- [Mini-grid environmental and social due diligence](https://lumen8.ai/guides/mini-grid-environmental-social-due-diligence/)
+- [Mini-Grid ESCO Tender and Performance Contract](https://lumen8.ai/guides/mini-grid-esco-tender/)
+- [Mini-grid feasibility study for cold chain facilities](https://lumen8.ai/guides/mini-grid-feasibility-study-for-cold-chain/)
+- [Mini-grid feasibility study for refugee camp settings](https://lumen8.ai/guides/mini-grid-feasibility-study-for-refugee-camp-settings/)
+- [Mini-grid feasibility study for small island projects](https://lumen8.ai/guides/mini-grid-feasibility-study-for-small-islands/)
+
+[All guides](https://lumen8.ai/guides/)

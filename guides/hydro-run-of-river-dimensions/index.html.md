@@ -186,3 +186,15 @@ Scope depends on the project. It can cover catchment, flow and confidence grade,
 - [how to assess a micro-hydro site](https://lumen8.ai/guides/micro-hydro-site-assessment/)
 - [Hydro module](https://lumen8.ai/modules/hydro.html)
 - [Request a study](https://lumen8.ai/studies.html)
+- [Micro hydro flow data requirements](https://lumen8.ai/guides/micro-hydro-flow-data/)
+- [Micro hydro pre-feasibility method](https://lumen8.ai/guides/micro-hydro-pre-feasibility-method/)
+
+## More guides
+- [Rural electrification options analysis](https://lumen8.ai/guides/rural-electrification-options-analysis/)
+- [Shore power regulation and compliance for ports](https://lumen8.ai/guides/port-shore-power-regulation/)
+- [Shore power technical options for ports](https://lumen8.ai/guides/port-shore-power-technical-options/)
+- [Solar Corporate PPA Feasibility Study](https://lumen8.ai/guides/solar-corporate-ppa-feasibility/)
+- [Solar Farm Site Selection Criteria](https://lumen8.ai/guides/solar-farm-site-selection/)
+- [Solar Feasibility Study for Data Centres](https://lumen8.ai/guides/solar-feasibility-study-for-data-centres/)
+
+[All guides](https://lumen8.ai/guides/)

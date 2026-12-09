@@ -124,3 +124,13 @@ Use the [Lumen8 ports pillar](https://lumen8.ai/modules/maritime.html) to explor
 - [grid densification](https://lumen8.ai/glossary/grid-densification/)
 - [export cap](https://lumen8.ai/glossary/export-cap/)
 - [grid emission factor](https://lumen8.ai/glossary/grid-emission-factor/)
+
+## More glossary terms
+- [P50 and P90 solar yield: what the percentiles mean](https://lumen8.ai/glossary/p50-p90/)
+- [Performance-Based Grant for Energy Access](https://lumen8.ai/glossary/performance-based-grant/)
+- [PLTS: Pembangkit Listrik Tenaga Surya](https://lumen8.ai/glossary/plts/)
+- [Productive Use of Energy Definition](https://lumen8.ai/glossary/productive-use-of-energy/)
+- [Results-based financing definition for energy access](https://lumen8.ai/glossary/results-based-financing/)
+- [RUPTL: Rencana Usaha Penyediaan Tenaga Listrik](https://lumen8.ai/glossary/ruptl/)
+
+[All glossary](https://lumen8.ai/glossary/)

@@ -133,3 +133,13 @@ It is a planning estimate until field demand, costs, financing terms, customer b
 - [ARPU for mini-grids glossary entry](https://lumen8.ai/glossary/arpu-mini-grid/)
 - [mini-grid financing guide](https://lumen8.ai/guides/mini-grid-financing/)
 - [rural electrification planning](https://lumen8.ai/rural-electrification.html)
+
+## More guides
+- [Run-of-River Hydro Design Flow and Head](https://lumen8.ai/guides/hydro-run-of-river-dimensions/)
+- [Rural electrification options analysis](https://lumen8.ai/guides/rural-electrification-options-analysis/)
+- [Shore power regulation and compliance for ports](https://lumen8.ai/guides/port-shore-power-regulation/)
+- [Shore power technical options for ports](https://lumen8.ai/guides/port-shore-power-technical-options/)
+- [Solar Corporate PPA Feasibility Study](https://lumen8.ai/guides/solar-corporate-ppa-feasibility/)
+- [Solar Farm Site Selection Criteria](https://lumen8.ai/guides/solar-farm-site-selection/)
+
+[All guides](https://lumen8.ai/guides/)

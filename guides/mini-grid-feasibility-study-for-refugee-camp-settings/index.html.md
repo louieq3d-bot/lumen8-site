@@ -169,3 +169,13 @@ The price is a fixed price per study, set in the statement of work after a scopi
 - [mini-grid sizing method](https://lumen8.ai/guides/mini-grid-sizing/)
 - [mini-grid cost method](https://lumen8.ai/guides/mini-grid-cost/)
 - [Request a study](https://lumen8.ai/studies.html)
+
+## More guides
+- [Mini-grid feasibility study for small island projects](https://lumen8.ai/guides/mini-grid-feasibility-study-for-small-islands/)
+- [Mini-Grid Feasibility Study Guide for Rural Electrification](https://lumen8.ai/guides/mini-grid-feasibility-study/)
+- [Mini-Grid Metering and Billing Systems](https://lumen8.ai/guides/mini-grid-metering-and-billing/)
+- [Mini-grid operations and maintenance planning](https://lumen8.ai/guides/mini-grid-operations-and-maintenance/)
+- [Mini-grid power quality requirements for a feasibility study](https://lumen8.ai/guides/mini-grid-power-quality/)
+- [Mini-grid site selection criteria](https://lumen8.ai/guides/mini-grid-site-selection/)
+
+[All guides](https://lumen8.ai/guides/)

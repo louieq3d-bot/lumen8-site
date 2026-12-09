@@ -188,3 +188,13 @@ No compliance or approval claim is implied. Lumen8 can incorporate environmental
 - [mini-grid site selection guide](https://lumen8.ai/guides/mini-grid-site-selection/)
 - [mini-grid community engagement guide](https://lumen8.ai/guides/mini-grid-community-engagement/)
 - [request for a feasibility study](https://lumen8.ai/studies.html)
+
+## More guides
+- [Mini-Grid ESCO Tender and Performance Contract](https://lumen8.ai/guides/mini-grid-esco-tender/)
+- [Mini-grid feasibility study for cold chain facilities](https://lumen8.ai/guides/mini-grid-feasibility-study-for-cold-chain/)
+- [Mini-grid feasibility study for refugee camp settings](https://lumen8.ai/guides/mini-grid-feasibility-study-for-refugee-camp-settings/)
+- [Mini-grid feasibility study for small island projects](https://lumen8.ai/guides/mini-grid-feasibility-study-for-small-islands/)
+- [Mini-Grid Feasibility Study Guide for Rural Electrification](https://lumen8.ai/guides/mini-grid-feasibility-study/)
+- [Mini-Grid Metering and Billing Systems](https://lumen8.ai/guides/mini-grid-metering-and-billing/)
+
+[All guides](https://lumen8.ai/guides/)

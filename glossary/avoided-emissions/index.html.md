@@ -129,3 +129,13 @@ The carbon payback year is the first year when cumulative avoided emissions exce
 - [rural electrification page](https://lumen8.ai/rural-electrification.html)
 - [glossary index](https://lumen8.ai/glossary/)
 - [Lumen8 feasibility studies](https://lumen8.ai/studies.html)
+
+## More glossary terms
+- [Capacity factor: the solar definition](https://lumen8.ai/glossary/capacity-factor/)
+- [Capex per connection for mini-grids](https://lumen8.ai/glossary/capex-per-connection/)
+- [Daerah 3T: meaning and electrification planning](https://lumen8.ai/glossary/3t-region/)
+- [Debt Service Coverage Ratio for Solar Projects](https://lumen8.ai/glossary/dscr/)
+- [Export Cap: Solar Plant Grid Limit](https://lumen8.ai/glossary/export-cap/)
+- [Grid Densification for Electrification](https://lumen8.ai/glossary/grid-densification/)
+
+[All glossary](https://lumen8.ai/glossary/)

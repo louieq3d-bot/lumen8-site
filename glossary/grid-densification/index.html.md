@@ -105,3 +105,13 @@ Lumen8 supports least-cost electrification planning that compares grid, mini-gri
 - [grid extension versus mini-grid guide](https://lumen8.ai/guides/grid-extension-vs-mini-grid/)
 - [mini-grid](https://lumen8.ai/glossary/mini-grid/)
 - [glossary](https://lumen8.ai/glossary/)
+
+## More glossary terms
+- [Grid emission factor definition](https://lumen8.ai/glossary/grid-emission-factor/)
+- [Levelised cost of energy definition](https://lumen8.ai/glossary/lcoe/)
+- [Load Factor Definition in Electricity](https://lumen8.ai/glossary/load-factor/)
+- [Microgrid definition and mini-grid differences](https://lumen8.ai/glossary/microgrid/)
+- [Multi-Tier Framework energy access](https://lumen8.ai/glossary/multi-tier-framework/)
+- [Onshore power supply for ports](https://lumen8.ai/glossary/onshore-power-supply/)
+
+[All glossary](https://lumen8.ai/glossary/)

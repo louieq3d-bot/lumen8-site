@@ -178,3 +178,13 @@ Yes. A Lumen8 feasibility study can include the demand, system, cost, tariff, af
 - [Lumen8 rural electrification planning](https://lumen8.ai/rural-electrification.html)
 - [Lumen8 mini-grid feasibility studies](https://lumen8.ai/guides/mini-grid-feasibility-study/)
 - [request a study](https://lumen8.ai/studies.html)
+
+## More guides
+- [Micro hydro flow data requirements for feasibility](https://lumen8.ai/guides/micro-hydro-flow-data/)
+- [Micro hydro pre-feasibility method: how a site is screened](https://lumen8.ai/guides/micro-hydro-pre-feasibility-method/)
+- [Micro Hydro Site Assessment: Head, Flow, Penstock, Power and Cost](https://lumen8.ai/guides/micro-hydro-site-assessment/)
+- [Mini Grid Feasibility Study Terms of Reference](https://lumen8.ai/guides/mini-grid-feasibility-study/terms-of-reference/)
+- [Mini-Grid CAPEX and OPEX Planning](https://lumen8.ai/guides/mini-grid-capex-opex/)
+- [Mini-grid cost per connection](https://lumen8.ai/guides/mini-grid-cost/)
+
+[All guides](https://lumen8.ai/guides/)

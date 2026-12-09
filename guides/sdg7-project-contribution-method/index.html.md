@@ -187,3 +187,13 @@ For carbon, yes: built assets are re-observed by satellite, the avoided tonnes a
 - [electrification impact evaluation framework](https://lumen8.ai/guides/electrification-impact-evaluation-framework/)
 - [feasibility study tiers and deliverables](https://lumen8.ai/studies.html)
 - [mini-grid tariff affordability guide](https://lumen8.ai/guides/mini-grid-tariff-affordability/)
+
+## More guides
+- [How to model productive use of energy in a mini-grid](https://lumen8.ai/guides/productive-use-of-energy/)
+- [How to Optimize Mini-Grid Battery Dispatch](https://lumen8.ai/guides/mini-grid-battery-dispatch-strategy/)
+- [How to Size a Solar Mini-Grid](https://lumen8.ai/guides/mini-grid-sizing/)
+- [How to test mini-grid tariff affordability](https://lumen8.ai/guides/mini-grid-tariff-affordability/)
+- [Micro hydro flow data requirements for feasibility](https://lumen8.ai/guides/micro-hydro-flow-data/)
+- [Micro hydro pre-feasibility method: how a site is screened](https://lumen8.ai/guides/micro-hydro-pre-feasibility-method/)
+
+[All guides](https://lumen8.ai/guides/)

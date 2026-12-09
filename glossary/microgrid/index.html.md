@@ -119,3 +119,13 @@ They compare the same service demand across both options. The assessment covers 
 - [results-based financing glossary entry](https://lumen8.ai/glossary/results-based-financing/)
 - [feasibility study service](https://lumen8.ai/studies.html)
 - [grid extension versus mini-grid guide](https://lumen8.ai/guides/grid-extension-vs-mini-grid/)
+
+## More glossary terms
+- [Multi-Tier Framework energy access](https://lumen8.ai/glossary/multi-tier-framework/)
+- [Onshore power supply for ports](https://lumen8.ai/glossary/onshore-power-supply/)
+- [P50 and P90 solar yield: what the percentiles mean](https://lumen8.ai/glossary/p50-p90/)
+- [Performance-Based Grant for Energy Access](https://lumen8.ai/glossary/performance-based-grant/)
+- [PLTS: Pembangkit Listrik Tenaga Surya](https://lumen8.ai/glossary/plts/)
+- [Productive Use of Energy Definition](https://lumen8.ai/glossary/productive-use-of-energy/)
+
+[All glossary](https://lumen8.ai/glossary/)

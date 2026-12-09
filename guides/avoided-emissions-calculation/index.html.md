@@ -155,3 +155,13 @@ Use it as a screening input and document generation, factor, geography, year, so
 - [avoided emissions glossary entry](https://lumen8.ai/glossary/avoided-emissions/)
 - [solar feasibility study guide](https://lumen8.ai/guides/solar-feasibility-study/)
 - [Lumen8 carbon impact](https://lumen8.ai/carbon-impact.html)
+
+## More guides
+- [Avoided emissions: how to set boundaries and attribution](https://lumen8.ai/guides/avoided-emissions-boundaries/)
+- [Battery sizing for a solar plant with an export limit](https://lumen8.ai/guides/solar-battery-sizing-export-cap/)
+- [Carbon reporting standards for renewable energy projects](https://lumen8.ai/guides/carbon-reporting-standards/)
+- [Community engagement for mini-grid project planning](https://lumen8.ai/guides/mini-grid-community-engagement/)
+- [Electrification Cost-Benefit Analysis](https://lumen8.ai/guides/electrification-cost-benefit-analysis/)
+- [Electrification impact evaluation framework](https://lumen8.ai/guides/electrification-impact-evaluation-framework/)
+
+[All guides](https://lumen8.ai/guides/)

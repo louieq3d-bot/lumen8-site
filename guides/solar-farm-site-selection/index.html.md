@@ -157,3 +157,14 @@ Develop the site through a structured feasibility study. Review the boundary, re
 - [solar feasibility study planning](https://lumen8.ai/guides/solar-feasibility-study/)
 - [least-cost electrification planning guide](https://lumen8.ai/guides/least-cost-electrification-planning/)
 - [feasibility study](https://lumen8.ai/studies.html)
+- [Solar site climate screening](https://lumen8.ai/guides/solar-site-climate-screening/)
+
+## More guides
+- [Solar Feasibility Study for Data Centres](https://lumen8.ai/guides/solar-feasibility-study-for-data-centres/)
+- [Solar Feasibility Study for Mining Operations](https://lumen8.ai/guides/solar-feasibility-study-for-mines/)
+- [Solar feasibility study for oil and gas sites](https://lumen8.ai/guides/solar-feasibility-study-for-oil-and-gas-sites/)
+- [Solar Grid Connection Feasibility Study](https://lumen8.ai/guides/solar-grid-connection-study/)
+- [Solar plant grid code checklist](https://lumen8.ai/guides/solar-grid-code-checklist/)
+- [Solar Power Purchase Agreement Feasibility](https://lumen8.ai/guides/solar-offtake-agreement/)
+
+[All guides](https://lumen8.ai/guides/)

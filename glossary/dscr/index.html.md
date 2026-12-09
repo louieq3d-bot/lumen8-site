@@ -118,3 +118,13 @@ It may still be considered, depending on the lender, reserves, support arrangeme
 - [levelised cost of energy](https://lumen8.ai/glossary/lcoe/)
 - [glossary index](https://lumen8.ai/glossary/)
 - [request a study](https://lumen8.ai/studies.html)
+
+## More glossary terms
+- [Export Cap: Solar Plant Grid Limit](https://lumen8.ai/glossary/export-cap/)
+- [Grid Densification for Electrification](https://lumen8.ai/glossary/grid-densification/)
+- [Grid emission factor definition](https://lumen8.ai/glossary/grid-emission-factor/)
+- [Levelised cost of energy definition](https://lumen8.ai/glossary/lcoe/)
+- [Load Factor Definition in Electricity](https://lumen8.ai/glossary/load-factor/)
+- [Microgrid definition and mini-grid differences](https://lumen8.ai/glossary/microgrid/)
+
+[All glossary](https://lumen8.ai/glossary/)

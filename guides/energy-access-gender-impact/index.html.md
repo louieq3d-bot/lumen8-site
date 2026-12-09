@@ -194,3 +194,13 @@ Start during feasibility and programme prioritisation, before final connection r
 - [mini-grid financing guide](https://lumen8.ai/guides/mini-grid-financing/)
 - [mini-grid community engagement guide](https://lumen8.ai/guides/mini-grid-community-engagement/)
 - [carbon impact page](https://lumen8.ai/carbon-impact.html)
+
+## More guides
+- [Grid Extension vs Mini-Grid vs Solar Home System](https://lumen8.ai/guides/grid-extension-vs-mini-grid/)
+- [How long does an electrification planning study take?](https://lumen8.ai/guides/electrification-planning-timeline/)
+- [How much diesel backup does a mini-grid need?](https://lumen8.ai/guides/mini-grid-diesel-backup-sizing/)
+- [How results-based financing works for mini-grids](https://lumen8.ai/guides/mini-grid-financing/)
+- [How to assess port-side shore power demand](https://lumen8.ai/guides/shore-power-demand-assessment/)
+- [How to build a least-cost electrification plan](https://lumen8.ai/guides/least-cost-electrification-planning/)
+
+[All guides](https://lumen8.ai/guides/)

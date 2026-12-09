@@ -138,3 +138,13 @@ No. Lumen8 provides feasibility studies and planning software. Its rural electri
 - [rural electrification planning page](https://lumen8.ai/rural-electrification.html)
 - [feasibility studies page](https://lumen8.ai/studies.html)
 - [glossary](https://lumen8.ai/glossary/)
+
+## More glossary terms
+- [RUPTL: Rencana Usaha Penyediaan Tenaga Listrik](https://lumen8.ai/glossary/ruptl/)
+- [Solar home system definition](https://lumen8.ai/glossary/solar-home-system/)
+- [Tier energy access definition](https://lumen8.ai/glossary/energy-access-tier/)
+- [What is a mini-grid?](https://lumen8.ai/glossary/mini-grid/)
+- [What is least-cost electrification?](https://lumen8.ai/glossary/least-cost-electrification/)
+- [ARPU in a Mini-Grid](https://lumen8.ai/glossary/arpu-mini-grid/)
+
+[All glossary](https://lumen8.ai/glossary/)

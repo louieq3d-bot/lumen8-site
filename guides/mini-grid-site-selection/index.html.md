@@ -170,3 +170,13 @@ A feasibility study can test the site, design, costs, tariff, funding assumption
 - [mini-grid demand assessment guide](https://lumen8.ai/guides/mini-grid-demand-assessment/)
 - [mini-grid feasibility study](https://lumen8.ai/guides/mini-grid-feasibility-study/)
 - [programme terms of reference](https://lumen8.ai/guides/mini-grid-feasibility-study/terms-of-reference/)
+
+## More guides
+- [Mini-grid tariff setting: cost recovery and affordability](https://lumen8.ai/guides/mini-grid-tariffs/)
+- [Run-of-River Hydro Design Flow and Head](https://lumen8.ai/guides/hydro-run-of-river-dimensions/)
+- [Rural electrification options analysis](https://lumen8.ai/guides/rural-electrification-options-analysis/)
+- [Shore power regulation and compliance for ports](https://lumen8.ai/guides/port-shore-power-regulation/)
+- [Shore power technical options for ports](https://lumen8.ai/guides/port-shore-power-technical-options/)
+- [Solar Corporate PPA Feasibility Study](https://lumen8.ai/guides/solar-corporate-ppa-feasibility/)
+
+[All guides](https://lumen8.ai/guides/)

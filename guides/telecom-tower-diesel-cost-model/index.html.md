@@ -222,3 +222,13 @@ It should be accurate enough to support the decision being made and to show wher
 - [telecom tower solar hybrid guide](https://lumen8.ai/guides/telecom-tower-solar-hybrid/)
 - [request a study](https://lumen8.ai/studies.html)
 - [telecom tower resilience business case](https://lumen8.ai/guides/telecom-tower-resilience-business-case/)
+
+## More guides
+- [Telecom tower power resilience business case](https://lumen8.ai/guides/telecom-tower-resilience-business-case/)
+- [Telecom Tower Solar Diesel Hybrid Savings](https://lumen8.ai/guides/telecom-tower-solar-hybrid/)
+- [Telecom Tower Solar Site Selection](https://lumen8.ai/guides/telecom-tower-site-selection/)
+- [Utility-Scale Solar Feasibility Study](https://lumen8.ai/guides/solar-feasibility-study/)
+- [Wind resource assessment data requirements](https://lumen8.ai/guides/wind-resource-data-requirements/)
+- [Avoided Emissions Calculation for Renewable Energy Projects](https://lumen8.ai/guides/avoided-emissions-calculation/)
+
+[All guides](https://lumen8.ai/guides/)

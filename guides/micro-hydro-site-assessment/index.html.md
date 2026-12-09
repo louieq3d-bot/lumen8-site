@@ -233,3 +233,15 @@ The price is fixed per study and set in the statement of work after a scoping ca
 - [mini-grid feasibility study terms of reference](https://lumen8.ai/guides/mini-grid-feasibility-study/terms-of-reference/)
 - [mini-grid cost guide](https://lumen8.ai/guides/mini-grid-cost/)
 - [Lumen8 rural electrification planning](https://lumen8.ai/rural-electrification.html)
+- [Micro hydro flow data requirements](https://lumen8.ai/guides/micro-hydro-flow-data/)
+- [Micro hydro pre-feasibility method](https://lumen8.ai/guides/micro-hydro-pre-feasibility-method/)
+
+## More guides
+- [Mini Grid Feasibility Study Terms of Reference](https://lumen8.ai/guides/mini-grid-feasibility-study/terms-of-reference/)
+- [Mini-Grid CAPEX and OPEX Planning](https://lumen8.ai/guides/mini-grid-capex-opex/)
+- [Mini-grid cost per connection](https://lumen8.ai/guides/mini-grid-cost/)
+- [Mini-grid demand assessment and load estimation](https://lumen8.ai/guides/mini-grid-demand-assessment/)
+- [Mini-grid environmental and social due diligence](https://lumen8.ai/guides/mini-grid-environmental-social-due-diligence/)
+- [Mini-Grid ESCO Tender and Performance Contract](https://lumen8.ai/guides/mini-grid-esco-tender/)
+
+[All guides](https://lumen8.ai/guides/)

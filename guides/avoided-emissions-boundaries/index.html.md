@@ -170,3 +170,13 @@ Yes, in the sense that built assets are re-observed from orbit and the impact is
 - [glossary entry for avoided emissions](https://lumen8.ai/glossary/avoided-emissions/)
 - [the platform modules](https://lumen8.ai/modules.html)
 - [Lumen8 feasibility studies](https://lumen8.ai/studies.html)
+
+## More guides
+- [Battery sizing for a solar plant with an export limit](https://lumen8.ai/guides/solar-battery-sizing-export-cap/)
+- [Carbon reporting standards for renewable energy projects](https://lumen8.ai/guides/carbon-reporting-standards/)
+- [Community engagement for mini-grid project planning](https://lumen8.ai/guides/mini-grid-community-engagement/)
+- [Electrification Cost-Benefit Analysis](https://lumen8.ai/guides/electrification-cost-benefit-analysis/)
+- [Electrification impact evaluation framework](https://lumen8.ai/guides/electrification-impact-evaluation-framework/)
+- [Equity analysis for village electrification planning](https://lumen8.ai/guides/energy-access-equity-analysis/)
+
+[All guides](https://lumen8.ai/guides/)

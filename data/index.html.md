@@ -11,6 +11,6 @@ Data
 Data studies from public, official sources, with the method and the sources named.
 
 ## All data
-- [**Electrification-gap explorer: Indonesia by province**](https://lumen8.ai/data/electrification-gap-explorer/): Free tool: explore Indonesia's unelectrified villages and households by province from PLN's register, rank the provinces and screen the investment to connect them.
+- [**Electrification-gap explorer: Indonesia by province**](https://lumen8.ai/data/electrification-gap-explorer/): Free tool: explore Indonesia's unelectrified villages and households by province, rank the provinces and screen the cost of connecting them.
 - [**Grid emission factor Indonesia: sourced factors, method and caveats**](https://lumen8.ai/data/grid-emission-factors/): Indonesia's grid emission factor from the IFI default dataset, with Southeast Asian and African comparisons, the method behind it and the caveats.
 - [**Rural Electrification Indonesia: Village Data and Method**](https://lumen8.ai/data/indonesia-unelectrified-villages/): Indonesia's unelectrified villages in data: what PLN's register shows by province, how it differs from ESDM's 5,700 villages, and the study method.

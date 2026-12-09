@@ -187,3 +187,13 @@ The core inputs are critical and peak demand, hourly load profiles, outage assum
 - [mini-grid demand assessment](https://lumen8.ai/guides/mini-grid-demand-assessment/)
 - [feasibility studies page](https://lumen8.ai/studies.html)
 - [mini-grid battery dispatch strategy](https://lumen8.ai/guides/mini-grid-battery-dispatch-strategy/)
+
+## More guides
+- [How results-based financing works for mini-grids](https://lumen8.ai/guides/mini-grid-financing/)
+- [How to assess port-side shore power demand](https://lumen8.ai/guides/shore-power-demand-assessment/)
+- [How to build a least-cost electrification plan](https://lumen8.ai/guides/least-cost-electrification-planning/)
+- [How to build a rural electrification investment case](https://lumen8.ai/guides/rural-electrification-business-case/)
+- [How to estimate SDG 7 project contribution](https://lumen8.ai/guides/sdg7-project-contribution-method/)
+- [How to model productive use of energy in a mini-grid](https://lumen8.ai/guides/productive-use-of-energy/)
+
+[All guides](https://lumen8.ai/guides/)

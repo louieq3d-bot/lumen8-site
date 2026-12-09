@@ -113,3 +113,13 @@ Yes. Lumen8's rural electrification planning compares these three options for ea
 - [feasibility studies](https://lumen8.ai/studies.html)
 - [Grid densification](https://lumen8.ai/glossary/grid-densification/)
 - [Microgrid](https://lumen8.ai/glossary/microgrid/)
+
+## More glossary terms
+- [ARPU in a Mini-Grid](https://lumen8.ai/glossary/arpu-mini-grid/)
+- [Avoided emissions: definition and calculation](https://lumen8.ai/glossary/avoided-emissions/)
+- [Capacity factor: the solar definition](https://lumen8.ai/glossary/capacity-factor/)
+- [Capex per connection for mini-grids](https://lumen8.ai/glossary/capex-per-connection/)
+- [Daerah 3T: meaning and electrification planning](https://lumen8.ai/glossary/3t-region/)
+- [Debt Service Coverage Ratio for Solar Projects](https://lumen8.ai/glossary/dscr/)
+
+[All glossary](https://lumen8.ai/glossary/)

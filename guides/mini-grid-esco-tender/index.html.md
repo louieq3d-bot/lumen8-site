@@ -188,3 +188,13 @@ The exit schedule should define ownership transfer or removal of equipment, sett
 - [performance-based grant definition](https://lumen8.ai/glossary/performance-based-grant/)
 - [Lumen8 feasibility studies](https://lumen8.ai/studies.html)
 - [mini-grid tariff design](https://lumen8.ai/guides/mini-grid-tariffs/)
+
+## More guides
+- [Mini-grid feasibility study for cold chain facilities](https://lumen8.ai/guides/mini-grid-feasibility-study-for-cold-chain/)
+- [Mini-grid feasibility study for refugee camp settings](https://lumen8.ai/guides/mini-grid-feasibility-study-for-refugee-camp-settings/)
+- [Mini-grid feasibility study for small island projects](https://lumen8.ai/guides/mini-grid-feasibility-study-for-small-islands/)
+- [Mini-Grid Feasibility Study Guide for Rural Electrification](https://lumen8.ai/guides/mini-grid-feasibility-study/)
+- [Mini-Grid Metering and Billing Systems](https://lumen8.ai/guides/mini-grid-metering-and-billing/)
+- [Mini-grid operations and maintenance planning](https://lumen8.ai/guides/mini-grid-operations-and-maintenance/)
+
+[All guides](https://lumen8.ai/guides/)

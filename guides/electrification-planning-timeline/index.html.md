@@ -134,3 +134,13 @@ Yes. Study customers receive access to the Lumen8 platform for their study area 
 - [Lumen8 modules](https://lumen8.ai/modules.html)
 - [terms of service](https://lumen8.ai/terms.html)
 - [privacy notice](https://lumen8.ai/privacy.html)
+
+## More guides
+- [How much diesel backup does a mini-grid need?](https://lumen8.ai/guides/mini-grid-diesel-backup-sizing/)
+- [How results-based financing works for mini-grids](https://lumen8.ai/guides/mini-grid-financing/)
+- [How to assess port-side shore power demand](https://lumen8.ai/guides/shore-power-demand-assessment/)
+- [How to build a least-cost electrification plan](https://lumen8.ai/guides/least-cost-electrification-planning/)
+- [How to build a rural electrification investment case](https://lumen8.ai/guides/rural-electrification-business-case/)
+- [How to estimate SDG 7 project contribution](https://lumen8.ai/guides/sdg7-project-contribution-method/)
+
+[All guides](https://lumen8.ai/guides/)

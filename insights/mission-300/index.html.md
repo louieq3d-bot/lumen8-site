@@ -155,3 +155,8 @@ No. A programme plan can provide a credible basis for due diligence, but it is n
 - [least-cost electrification planning guide](https://lumen8.ai/guides/least-cost-electrification-planning/)
 - [mini-grid feasibility study guide](https://lumen8.ai/guides/mini-grid-feasibility-study/)
 - [feasibility studies](https://lumen8.ai/studies.html)
+
+## More insights
+- [DARES Nigeria mini-grid financing, explained](https://lumen8.ai/insights/dares-nigeria/)
+
+[All insights](https://lumen8.ai/insights/)

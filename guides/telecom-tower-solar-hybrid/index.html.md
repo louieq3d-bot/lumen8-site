@@ -146,3 +146,13 @@ Lumen8's telecom screening covers a tower's solar-battery fit, its load profile,
 ## Related
 - [Lumen8 telecom tower screening](https://lumen8.ai/modules/telecoms.html)
 - [Lumen8 feasibility studies](https://lumen8.ai/studies.html)
+
+## More guides
+- [Telecom Tower Solar Site Selection](https://lumen8.ai/guides/telecom-tower-site-selection/)
+- [Utility-Scale Solar Feasibility Study](https://lumen8.ai/guides/solar-feasibility-study/)
+- [Wind resource assessment data requirements](https://lumen8.ai/guides/wind-resource-data-requirements/)
+- [Avoided Emissions Calculation for Renewable Energy Projects](https://lumen8.ai/guides/avoided-emissions-calculation/)
+- [Avoided emissions: how to set boundaries and attribution](https://lumen8.ai/guides/avoided-emissions-boundaries/)
+- [Battery sizing for a solar plant with an export limit](https://lumen8.ai/guides/solar-battery-sizing-export-cap/)
+
+[All guides](https://lumen8.ai/guides/)

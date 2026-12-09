@@ -228,3 +228,15 @@ The full feasibility model can report hourly energy, losses, storage dispatch, a
 - [solar battery sizing for export caps](https://lumen8.ai/guides/solar-battery-sizing-export-cap/)
 - [Lumen8 terms of service](https://lumen8.ai/terms.html)
 - [avoided emissions calculation guide](https://lumen8.ai/guides/avoided-emissions-calculation/)
+- [Solar site climate screening](https://lumen8.ai/guides/solar-site-climate-screening/)
+- [Solar corporate PPA feasibility study](https://lumen8.ai/guides/solar-corporate-ppa-feasibility/)
+
+## More guides
+- [Wind resource assessment data requirements](https://lumen8.ai/guides/wind-resource-data-requirements/)
+- [Avoided Emissions Calculation for Renewable Energy Projects](https://lumen8.ai/guides/avoided-emissions-calculation/)
+- [Avoided emissions: how to set boundaries and attribution](https://lumen8.ai/guides/avoided-emissions-boundaries/)
+- [Battery sizing for a solar plant with an export limit](https://lumen8.ai/guides/solar-battery-sizing-export-cap/)
+- [Carbon reporting standards for renewable energy projects](https://lumen8.ai/guides/carbon-reporting-standards/)
+- [Community engagement for mini-grid project planning](https://lumen8.ai/guides/mini-grid-community-engagement/)
+
+[All guides](https://lumen8.ai/guides/)

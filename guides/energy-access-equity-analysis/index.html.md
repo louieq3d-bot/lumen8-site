@@ -223,3 +223,13 @@ Provide the ranking method, indicator register, weighting policy, data limitatio
 - [mini-grids](https://lumen8.ai/glossary/mini-grid/)
 - [productive use of energy](https://lumen8.ai/glossary/productive-use-of-energy/)
 - [mini-grid tariff affordability guide](https://lumen8.ai/guides/mini-grid-tariff-affordability/)
+
+## More guides
+- [Gender impact assessment for mini-grids](https://lumen8.ai/guides/energy-access-gender-impact/)
+- [Grid Extension vs Mini-Grid vs Solar Home System](https://lumen8.ai/guides/grid-extension-vs-mini-grid/)
+- [How long does an electrification planning study take?](https://lumen8.ai/guides/electrification-planning-timeline/)
+- [How much diesel backup does a mini-grid need?](https://lumen8.ai/guides/mini-grid-diesel-backup-sizing/)
+- [How results-based financing works for mini-grids](https://lumen8.ai/guides/mini-grid-financing/)
+- [How to assess port-side shore power demand](https://lumen8.ai/guides/shore-power-demand-assessment/)
+
+[All guides](https://lumen8.ai/guides/)

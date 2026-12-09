@@ -207,3 +207,14 @@ Lumen8 feasibility studies include a CAPEX and OPEX build-up, an 8,760-hour ener
 - [mini-grid tariffs and affordability](https://lumen8.ai/guides/mini-grid-tariffs/)
 - [mini-grid feasibility study methodology](https://lumen8.ai/guides/mini-grid-feasibility-study/)
 - [Lumen8 feasibility studies](https://lumen8.ai/studies.html)
+- [Mini-grid operations and maintenance planning](https://lumen8.ai/guides/mini-grid-operations-and-maintenance/)
+
+## More guides
+- [Mini-grid cost per connection](https://lumen8.ai/guides/mini-grid-cost/)
+- [Mini-grid demand assessment and load estimation](https://lumen8.ai/guides/mini-grid-demand-assessment/)
+- [Mini-grid environmental and social due diligence](https://lumen8.ai/guides/mini-grid-environmental-social-due-diligence/)
+- [Mini-Grid ESCO Tender and Performance Contract](https://lumen8.ai/guides/mini-grid-esco-tender/)
+- [Mini-grid feasibility study for cold chain facilities](https://lumen8.ai/guides/mini-grid-feasibility-study-for-cold-chain/)
+- [Mini-grid feasibility study for refugee camp settings](https://lumen8.ai/guides/mini-grid-feasibility-study-for-refugee-camp-settings/)
+
+[All guides](https://lumen8.ai/guides/)

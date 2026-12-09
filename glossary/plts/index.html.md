@@ -119,3 +119,13 @@ A pre-feasibility screen for one site or district typically takes 2 to 3 weeks. 
 ## Related
 - [mini-grid demand assessment guide](https://lumen8.ai/guides/mini-grid-demand-assessment/)
 - [Lumen8 feasibility studies](https://lumen8.ai/studies.html)
+
+## More glossary terms
+- [Productive Use of Energy Definition](https://lumen8.ai/glossary/productive-use-of-energy/)
+- [Results-based financing definition for energy access](https://lumen8.ai/glossary/results-based-financing/)
+- [RUPTL: Rencana Usaha Penyediaan Tenaga Listrik](https://lumen8.ai/glossary/ruptl/)
+- [Solar home system definition](https://lumen8.ai/glossary/solar-home-system/)
+- [Tier energy access definition](https://lumen8.ai/glossary/energy-access-tier/)
+- [What is a mini-grid?](https://lumen8.ai/glossary/mini-grid/)
+
+[All glossary](https://lumen8.ai/glossary/)

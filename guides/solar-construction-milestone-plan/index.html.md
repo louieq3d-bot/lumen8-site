@@ -264,3 +264,13 @@ Track the application, study completion, offer, negotiation and executed agreeme
 - [solar land and permits due diligence](https://lumen8.ai/guides/solar-land-and-permits-due-diligence/)
 - [solar grid connection study](https://lumen8.ai/guides/solar-grid-connection-study/)
 - [how to structure a solar offtake agreement](https://lumen8.ai/guides/solar-offtake-agreement/)
+
+## More guides
+- [Solar site climate and meteorological screening](https://lumen8.ai/guides/solar-site-climate-screening/)
+- [Telecom tower diesel cost model](https://lumen8.ai/guides/telecom-tower-diesel-cost-model/)
+- [Telecom tower power resilience business case](https://lumen8.ai/guides/telecom-tower-resilience-business-case/)
+- [Telecom Tower Solar Diesel Hybrid Savings](https://lumen8.ai/guides/telecom-tower-solar-hybrid/)
+- [Telecom Tower Solar Site Selection](https://lumen8.ai/guides/telecom-tower-site-selection/)
+- [Utility-Scale Solar Feasibility Study](https://lumen8.ai/guides/solar-feasibility-study/)
+
+[All guides](https://lumen8.ai/guides/)

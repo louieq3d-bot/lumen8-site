@@ -194,3 +194,13 @@ Each unresolved risk should have a defined consequence for the site, design, cap
 - [solar grid connection study guide](https://lumen8.ai/guides/solar-grid-connection-study/)
 - [productive use of energy guide](https://lumen8.ai/guides/productive-use-of-energy/)
 - [Lumen8 feasibility study service](https://lumen8.ai/studies.html)
+
+## More guides
+- [Solar project pre-construction milestones](https://lumen8.ai/guides/solar-construction-milestone-plan/)
+- [Solar site climate and meteorological screening](https://lumen8.ai/guides/solar-site-climate-screening/)
+- [Telecom tower diesel cost model](https://lumen8.ai/guides/telecom-tower-diesel-cost-model/)
+- [Telecom tower power resilience business case](https://lumen8.ai/guides/telecom-tower-resilience-business-case/)
+- [Telecom Tower Solar Diesel Hybrid Savings](https://lumen8.ai/guides/telecom-tower-solar-hybrid/)
+- [Telecom Tower Solar Site Selection](https://lumen8.ai/guides/telecom-tower-site-selection/)
+
+[All guides](https://lumen8.ai/guides/)

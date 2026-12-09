@@ -249,3 +249,13 @@ The required spares depend on the installed equipment, contract and maintenance 
 - [solar grid code checklist](https://lumen8.ai/guides/solar-grid-code-checklist/)
 - [battery sizing and export-cap guide](https://lumen8.ai/guides/solar-battery-sizing-export-cap/)
 - [feasibility study service](https://lumen8.ai/studies.html)
+
+## More guides
+- [Solar project land and permitting due diligence](https://lumen8.ai/guides/solar-land-and-permits-due-diligence/)
+- [Solar project pre-construction milestones](https://lumen8.ai/guides/solar-construction-milestone-plan/)
+- [Solar site climate and meteorological screening](https://lumen8.ai/guides/solar-site-climate-screening/)
+- [Telecom tower diesel cost model](https://lumen8.ai/guides/telecom-tower-diesel-cost-model/)
+- [Telecom tower power resilience business case](https://lumen8.ai/guides/telecom-tower-resilience-business-case/)
+- [Telecom Tower Solar Diesel Hybrid Savings](https://lumen8.ai/guides/telecom-tower-solar-hybrid/)
+
+[All guides](https://lumen8.ai/guides/)

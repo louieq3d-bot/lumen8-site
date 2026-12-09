@@ -200,3 +200,8 @@ Use OnSSET or Energy Access Explorer for open planning and scenario work. Use Lu
 - [HOMER Pro alternative comparison](https://lumen8.ai/compare/homer-pro-alternative/)
 - [Lumen8 feasibility studies](https://lumen8.ai/studies.html)
 - [rural electrification planning](https://lumen8.ai/rural-electrification.html)
+
+## More comparisons
+- [HOMER Pro alternative for mini-grid sizing and portfolio planning](https://lumen8.ai/compare/homer-pro-alternative/)
+
+[All comparisons](https://lumen8.ai/compare/)

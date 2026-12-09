@@ -231,3 +231,13 @@ No. A simulation supports planning and sizing decisions, but it is not a detaile
 - [utility-scale solar and storage workflow](https://lumen8.ai/utility-scale.html)
 - [solar feasibility study guide](https://lumen8.ai/guides/solar-feasibility-study/)
 - [Request a study](https://lumen8.ai/studies.html)
+
+## More guides
+- [Carbon reporting standards for renewable energy projects](https://lumen8.ai/guides/carbon-reporting-standards/)
+- [Community engagement for mini-grid project planning](https://lumen8.ai/guides/mini-grid-community-engagement/)
+- [Electrification Cost-Benefit Analysis](https://lumen8.ai/guides/electrification-cost-benefit-analysis/)
+- [Electrification impact evaluation framework](https://lumen8.ai/guides/electrification-impact-evaluation-framework/)
+- [Equity analysis for village electrification planning](https://lumen8.ai/guides/energy-access-equity-analysis/)
+- [Gender impact assessment for mini-grids](https://lumen8.ai/guides/energy-access-gender-impact/)
+
+[All guides](https://lumen8.ai/guides/)

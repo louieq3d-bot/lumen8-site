@@ -121,3 +121,13 @@ No. A screening recommendation identifies the likely least-cost option and the a
 - [mini-grid site selection guide](https://lumen8.ai/guides/mini-grid-site-selection/)
 - [solar home system glossary entry](https://lumen8.ai/glossary/solar-home-system/)
 - [Lumen8 modules](https://lumen8.ai/modules.html)
+
+## More guides
+- [How long does an electrification planning study take?](https://lumen8.ai/guides/electrification-planning-timeline/)
+- [How much diesel backup does a mini-grid need?](https://lumen8.ai/guides/mini-grid-diesel-backup-sizing/)
+- [How results-based financing works for mini-grids](https://lumen8.ai/guides/mini-grid-financing/)
+- [How to assess port-side shore power demand](https://lumen8.ai/guides/shore-power-demand-assessment/)
+- [How to build a least-cost electrification plan](https://lumen8.ai/guides/least-cost-electrification-planning/)
+- [How to build a rural electrification investment case](https://lumen8.ai/guides/rural-electrification-business-case/)
+
+[All guides](https://lumen8.ai/guides/)

@@ -103,3 +103,13 @@ Start with the intended equipment and its operating schedule. Record peak power,
 - [ARPU for a mini-grid](https://lumen8.ai/glossary/arpu-mini-grid/)
 - [Lumen8 glossary](https://lumen8.ai/glossary/)
 - [rural electrification module](https://lumen8.ai/rural-electrification.html)
+
+## More glossary terms
+- [Results-based financing definition for energy access](https://lumen8.ai/glossary/results-based-financing/)
+- [RUPTL: Rencana Usaha Penyediaan Tenaga Listrik](https://lumen8.ai/glossary/ruptl/)
+- [Solar home system definition](https://lumen8.ai/glossary/solar-home-system/)
+- [Tier energy access definition](https://lumen8.ai/glossary/energy-access-tier/)
+- [What is a mini-grid?](https://lumen8.ai/glossary/mini-grid/)
+- [What is least-cost electrification?](https://lumen8.ai/glossary/least-cost-electrification/)
+
+[All glossary](https://lumen8.ai/glossary/)

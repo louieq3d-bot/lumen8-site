@@ -174,3 +174,13 @@ No. A CBA supports an economic decision, but it does not certify the project or 
 - [mini-grid financing guide](https://lumen8.ai/guides/mini-grid-financing/)
 - [Village rural electrification module](https://lumen8.ai/rural-electrification.html)
 - [feasibility studies service](https://lumen8.ai/studies.html)
+
+## More guides
+- [Electrification impact evaluation framework](https://lumen8.ai/guides/electrification-impact-evaluation-framework/)
+- [Equity analysis for village electrification planning](https://lumen8.ai/guides/energy-access-equity-analysis/)
+- [Gender impact assessment for mini-grids](https://lumen8.ai/guides/energy-access-gender-impact/)
+- [Grid Extension vs Mini-Grid vs Solar Home System](https://lumen8.ai/guides/grid-extension-vs-mini-grid/)
+- [How long does an electrification planning study take?](https://lumen8.ai/guides/electrification-planning-timeline/)
+- [How much diesel backup does a mini-grid need?](https://lumen8.ai/guides/mini-grid-diesel-backup-sizing/)
+
+[All guides](https://lumen8.ai/guides/)

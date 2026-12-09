@@ -163,3 +163,13 @@ You do. Once paid, you may use the deliverables for any purpose of your organisa
 - [utility-scale solar and storage design](https://lumen8.ai/utility-scale.html)
 - [export cap and battery sizing guide](https://lumen8.ai/guides/solar-battery-sizing-export-cap/)
 - [feasibility studies page](https://lumen8.ai/studies.html)
+
+## More guides
+- [Solar Feasibility Study for Mining Operations](https://lumen8.ai/guides/solar-feasibility-study-for-mines/)
+- [Solar feasibility study for oil and gas sites](https://lumen8.ai/guides/solar-feasibility-study-for-oil-and-gas-sites/)
+- [Solar Grid Connection Feasibility Study](https://lumen8.ai/guides/solar-grid-connection-study/)
+- [Solar plant grid code checklist](https://lumen8.ai/guides/solar-grid-code-checklist/)
+- [Solar Power Purchase Agreement Feasibility](https://lumen8.ai/guides/solar-offtake-agreement/)
+- [Solar Project Commissioning Checklist for Utility-Scale Solar](https://lumen8.ai/guides/solar-commissioning-checklist/)
+
+[All guides](https://lumen8.ai/guides/)

@@ -136,3 +136,13 @@ No. Project viability also depends on capital cost, operating costs, tariff, fin
 - [solar feasibility study guide](https://lumen8.ai/guides/solar-feasibility-study/)
 - [export cap](https://lumen8.ai/glossary/export-cap/)
 - [glossary](https://lumen8.ai/glossary/)
+
+## More glossary terms
+- [Capex per connection for mini-grids](https://lumen8.ai/glossary/capex-per-connection/)
+- [Daerah 3T: meaning and electrification planning](https://lumen8.ai/glossary/3t-region/)
+- [Debt Service Coverage Ratio for Solar Projects](https://lumen8.ai/glossary/dscr/)
+- [Export Cap: Solar Plant Grid Limit](https://lumen8.ai/glossary/export-cap/)
+- [Grid Densification for Electrification](https://lumen8.ai/glossary/grid-densification/)
+- [Grid emission factor definition](https://lumen8.ai/glossary/grid-emission-factor/)
+
+[All glossary](https://lumen8.ai/glossary/)

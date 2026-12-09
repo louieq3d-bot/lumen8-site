@@ -215,3 +215,13 @@ No. It is a planning input that estimates load and exposes uncertainty. A Lumen8
 - [mini-grid feasibility study guide](https://lumen8.ai/guides/mini-grid-feasibility-study/)
 - [mini-grid solution overview](https://lumen8.ai/mini-grids.html)
 - [pre-feasibility screen for one site or district](https://lumen8.ai/studies.html)
+
+## More guides
+- [Mini-grid environmental and social due diligence](https://lumen8.ai/guides/mini-grid-environmental-social-due-diligence/)
+- [Mini-Grid ESCO Tender and Performance Contract](https://lumen8.ai/guides/mini-grid-esco-tender/)
+- [Mini-grid feasibility study for cold chain facilities](https://lumen8.ai/guides/mini-grid-feasibility-study-for-cold-chain/)
+- [Mini-grid feasibility study for refugee camp settings](https://lumen8.ai/guides/mini-grid-feasibility-study-for-refugee-camp-settings/)
+- [Mini-grid feasibility study for small island projects](https://lumen8.ai/guides/mini-grid-feasibility-study-for-small-islands/)
+- [Mini-Grid Feasibility Study Guide for Rural Electrification](https://lumen8.ai/guides/mini-grid-feasibility-study/)
+
+[All guides](https://lumen8.ai/guides/)

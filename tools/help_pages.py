@@ -145,13 +145,22 @@ def main():
     for old in OUT.rglob("*.html") if OUT.exists() else []:
         if MARK in old.read_text(encoding="utf-8") and "/" + old.relative_to(ROOT).as_posix() not in files:
             old.unlink()
+    old_mod = dict(re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>",
+                              (ROOT / "sitemap.xml").read_text(encoding="utf-8")))
+    today = __import__("datetime").date.today().isoformat()
+    lastmod = {}
     for path, text in files.items():
         f = ROOT / path.lstrip("/")
         f.parent.mkdir(parents=True, exist_ok=True)
-        f.write_text(email_off(text), encoding="utf-8", newline="\n")
+        new = email_off(text)
+        same = f.is_file() and f.read_bytes().replace(b"\r\n", b"\n") == new.encode("utf-8")
+        # honest lastmod: it moves only when the page itself changed
+        lastmod[path] = old_mod.get("https://lumen8.ai" + path.replace("/index.html", "/"), today) if same else today
+        if not same:
+            f.write_text(new, encoding="utf-8", newline="\n")
     (SRC / "HIDDEN.md").write_text(hidden_md, encoding="utf-8", newline="\n")
     sm = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
-    block = "".join("  <url><loc>https://lumen8.ai%s</loc><lastmod>%s</lastmod></url>\n" % (p.replace("/index.html", "/"), UPDATED_ISO)
+    block = "".join("  <url><loc>https://lumen8.ai%s</loc><lastmod>%s</lastmod></url>\n" % (p.replace("/index.html", "/"), lastmod[p])
                     for p in sorted(files))
     b, e = "<!-- help:begin -->", "  <!-- help:end -->"
     new = marked(sm, b, e, block) or sm.replace("</urlset>", "  %s\n%s%s\n</urlset>" % (b, block, e))

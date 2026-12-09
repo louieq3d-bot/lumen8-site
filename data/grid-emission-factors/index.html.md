@@ -146,3 +146,8 @@ No. It is an input to an emissions calculation. It does not certify a project, a
 - [the carbon impact page](https://lumen8.ai/carbon-impact.html)
 - [the solar feasibility study guide](https://lumen8.ai/guides/solar-feasibility-study/)
 - [rural electrification planning](https://lumen8.ai/rural-electrification.html)
+
+## More data studies
+- [Rural Electrification Indonesia: Village Data and Method](https://lumen8.ai/data/indonesia-unelectrified-villages/)
+
+[All data](https://lumen8.ai/data/)
