@@ -131,12 +131,14 @@ page</a>.</p>
 <li><b>Organisation-scoped keys.</b> Every key belongs to one organisation. Sites, designs, jobs, exports and usage
 are filtered by that organisation; asking for another organisation's record returns "not found".</li>
 <li><b>Keys stored as hashes.</b> A key is shown once when it is issued; we keep only a SHA-256 hash of it and
-compare in constant time. Keys carry scopes (read, write, grid data), and we can revoke a key at once; a key holder
-cannot revoke their own key yet (see <a href="#not-yet">not in place yet</a>).</li>
+compare in constant time. Keys carry scopes (read, write, grid data). A key holder can revoke their own key at once
+(<code>revoke_this_key</code>, or <code>DELETE /v1/keys/self</code>), and so can we.</li>
 <li><b>Sandbox keys.</b> Anyone can get a sandbox key (<code>l8_test_…</code>) without signing up, through
 <code>POST /v1/keys/sandbox</code>. It works in its own isolated organisation, so it sees only what it created; it is
-valid for 14 days, rate limited (10 calls a minute, 5 design runs a day) and not billed. At most 2 are issued a day
-per address and 50 a day in total. <a href="/developers.html#sandbox">How to get one</a>.</li>
+valid for 14 days, rate limited (10 calls a minute, 5 design runs a day, one job at a time), held to small sites and
+searches, runs on a shared lane of its own, and is not billed. At most 2 are issued a day per address and 50 a day in
+total. A sandbox organisation is deleted 30 days after its key expires. <a href="/developers.html#sandbox">How to get
+one</a>.</li>
 <li><b>Limits.</b> Per-key request and daily run limits, a queue cap per organisation, and invalid keys throttled
 per address after 20 failures a minute.</li>
 <li><b>Strict input.</b> Every tool has a schema that refuses unknown fields; contradictory requests are refused
@@ -144,7 +146,8 @@ before they are queued; request bodies have a size cap.</li>
 <li><b>Signed webhooks.</b> Finished-job callbacks are signed with HMAC-SHA256 under a secret per organisation, with
 a timestamp in the <code>X-Lumen8-Signature</code> header. Callbacks go only to public HTTPS addresses: private,
 loopback and local-network targets are refused, the address is checked again when the connection is made, and
-redirects are not followed.</li>
+redirects are not followed. An organisation can replace its webhook secret at any time
+(<code>rotate_webhook_secret</code>).</li>
 <li><b>Expiring download links.</b> Export links are signed and expire after one hour. Downloaded drawings and
 reports are served inert (no scripts run from them).</li>
 <li><b>Request logs hold metadata, not content.</b> The usage log records organisation, key id, tool, time and result
@@ -186,11 +189,9 @@ November 2026. There is no copy with a separate hosting provider or outside the 
 access password per deployment, not one per customer team: everyone who has it signs in to the same deployment.</li>
 <li>No automated test yet that proves one organisation cannot read another's API data; the separation is enforced in
 the code paths described above.</li>
-<li>Being added: a key holder revoking their own API key, and deleting job records. Today <code>delete_site</code>
-removes a site, its designs and its uploaded weather, but the site's job records (the request and a result summary)
-stay; write to us to have a key revoked or job records removed.</li>
-<li>No published retention period for API sites, designs and jobs: sites and designs stay until you delete them,
-job records until you ask us to remove them.</li>
+<li>No published retention period for production API data: sites, designs and jobs stay until you delete them
+(<code>delete_site</code> removes a site with its designs, job records and uploaded weather) or ask us to. Sandbox
+organisations are deleted 30 days after their key expires.</li>
 <li>No backup copy with a separate hosting provider or outside the Netherlands (see <a href="#backups">backups</a>).</li>
 </ul>
 

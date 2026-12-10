@@ -680,10 +680,11 @@ else:
     open_rows = (f'<a href="{API}/" rel="noopener">service card</a>, <a href="{API}/v1/status" rel="noopener">status</a>, '
                  f'<a href="{API}/v1/changelog" rel="noopener">changelog</a>')
 
-# Sandbox keys (API 1.4.0, api-4154425d): POST /v1/keys/sandbox with {"name", "use_case"?}, no key needed; an l8_test_
-# key in its own organisation, 5 design runs a day, 10 calls a minute, 14 days, not billed, shown once; issued at most
-# 2 a day per address and 50 a day overall (OpenAPI summary and /v1/changelog, checked 2026-12-10). There is no
-# self-revoke route yet (no /v1/keys/self in the OpenAPI paths): security.html lists it as being added.
+# Sandbox keys (API 1.4.0, tightened in 1.5.0): POST /v1/keys/sandbox with {"name", "use_case"?}, no key needed; an
+# l8_test_ key in its own organisation, 5 interactive design runs a day, 10 calls a minute, one job at a time (10-minute
+# limit), run_batch <= 3 variants, optimise_plant <= 12 evaluations, sites <= 100 ha, 10 sites and 5 weather files per
+# org, 14 days, not billed, shown once; issued at most 2 a day per address (IPv6 /64) and 50 a day overall. Any key can
+# revoke itself (revoke_this_key, DELETE /v1/keys/self). Source: OpenAPI + /v1/changelog at 1.5.0, checked 2026-12-10.
 SANDBOX_CURL = f"""<pre><code># 1. get a sandbox key: no sign-up, no key needed for this call
 curl -X POST {API}/v1/keys/sandbox -H "Content-Type: application/json" \\
      -d '{{"name":"Your name or company","use_case":"what you want to try (optional)"}}'
@@ -692,9 +693,13 @@ export LUMEN8_KEY=l8_test_…
 curl -H "Authorization: Bearer $LUMEN8_KEY" {API}/v1/me</code></pre>"""
 SANDBOX_LIMITS = """<ul class="doc-list">
 <li>An <code>l8_test_</code> key in its own organisation: it sees only the sites, designs and jobs it creates.</li>
-<li>5 design runs a day and 10 calls a minute; a dry run (<code>validate_design</code>) does not count as a run.</li>
-<li>Valid for 14 days and not billed. The key is shown once, so store it when you get it.</li>
-<li>At most 2 sandbox keys a day per address and 50 a day in total. Sites must be in Indonesia.</li>
+<li>5 design runs a day at the interactive tier, one job at a time (up to 10 minutes each), and 10 calls a minute;
+a dry run (<code>validate_design</code>) does not count as a run.</li>
+<li>Smaller searches than a production key: <code>run_batch</code> up to 3 variants, <code>optimise_plant</code> up to
+12 evaluations; sites up to 100 ha, 10 sites and 5 weather files per sandbox. Sites must be in Indonesia.</li>
+<li>Valid for 14 days and not billed. The key is shown once, so store it when you get it; it can revoke itself
+(<code>revoke_this_key</code>).</li>
+<li>At most 2 sandbox keys a day per address and 50 a day in total.</li>
 </ul>"""
 
 dev_faq = [
@@ -771,6 +776,8 @@ or debt cover), <code>rerun_design</code>, <code>size_storage</code></td></tr>
 <tr><th>Results</th><td><code>get_design</code>, <code>list_designs</code>, <code>compare_designs</code>,
 <code>shading_report</code>, <code>export_design</code> (signed one-hour links)</td></tr>
 <tr><th>Reference</th><td><code>list_catalog</code>, <code>get_schema</code>, <code>changelog</code>, <code>whoami</code></td></tr>
+<tr><th>Keys and webhooks</th><td><code>revoke_this_key</code>, <code>rotate_webhook_secret</code>,
+<code>test_webhook</code>, <code>replay_webhook</code>, <code>get_usage</code></td></tr>
 </tbody></table></div>
 <p>Runs are asynchronous jobs: pass <code>wait_s</code> to wait inline, or poll. An <code>Idempotency-Key</code> header
 returns the same job for the same request, a <code>callback_url</code> receives the finished job signed with HMAC, and
@@ -909,8 +916,9 @@ engagement is governed by the <a href="/terms.html">terms of service</a>.</p>
 # Only what the code or the live service shows (checked 2026-12-10 against the app and API at origin/master 06e096cc
 # and live headers; the backup line from the 2026-11-13 ops audit, re-verified by the 2026-12-10 re-review: daily,
 # encrypted, to two other servers in NL, no off-site copy). Wave 4 (re-review P1-4): one shared sign-in per
-# deployment, hosting without provider names, sandbox keys, holder self-revoke and job deletion "being added" (no
-# such route in https://api.lumen8.ai/v1/openapi.json at 1.4.0; move them up when it lists one). No certification, audit or test is claimed that
+# deployment, hosting without provider names, sandbox keys; key self-revoke (revoke_this_key, DELETE /v1/keys/self),
+# webhook secret rotation, delete_site removing job records and the sandbox purge are live since API 1.5.0 (OpenAPI
+# and /v1/changelog checked 2026-12-10 23:25 CET). No certification, audit or test is claimed that
 # does not exist; the "not in place yet" list says so.
 PAGES["security.html"] = render(
     "security.html", "Security and Data Handling — Lumen8",
@@ -932,12 +940,14 @@ page</a>.</p>
 <li><b>Organisation-scoped keys.</b> Every key belongs to one organisation. Sites, designs, jobs, exports and usage
 are filtered by that organisation; asking for another organisation's record returns "not found".</li>
 <li><b>Keys stored as hashes.</b> A key is shown once when it is issued; we keep only a SHA-256 hash of it and
-compare in constant time. Keys carry scopes (read, write, grid data), and we can revoke a key at once; a key holder
-cannot revoke their own key yet (see <a href="#not-yet">not in place yet</a>).</li>
+compare in constant time. Keys carry scopes (read, write, grid data). A key holder can revoke their own key at once
+(<code>revoke_this_key</code>, or <code>DELETE /v1/keys/self</code>), and so can we.</li>
 <li><b>Sandbox keys.</b> Anyone can get a sandbox key (<code>l8_test_…</code>) without signing up, through
 <code>POST /v1/keys/sandbox</code>. It works in its own isolated organisation, so it sees only what it created; it is
-valid for 14 days, rate limited (10 calls a minute, 5 design runs a day) and not billed. At most 2 are issued a day
-per address and 50 a day in total. <a href="/developers.html#sandbox">How to get one</a>.</li>
+valid for 14 days, rate limited (10 calls a minute, 5 design runs a day, one job at a time), held to small sites and
+searches, runs on a shared lane of its own, and is not billed. At most 2 are issued a day per address and 50 a day in
+total. A sandbox organisation is deleted 30 days after its key expires. <a href="/developers.html#sandbox">How to get
+one</a>.</li>
 <li><b>Limits.</b> Per-key request and daily run limits, a queue cap per organisation, and invalid keys throttled
 per address after 20 failures a minute.</li>
 <li><b>Strict input.</b> Every tool has a schema that refuses unknown fields; contradictory requests are refused
@@ -945,7 +955,8 @@ before they are queued; request bodies have a size cap.</li>
 <li><b>Signed webhooks.</b> Finished-job callbacks are signed with HMAC-SHA256 under a secret per organisation, with
 a timestamp in the <code>X-Lumen8-Signature</code> header. Callbacks go only to public HTTPS addresses: private,
 loopback and local-network targets are refused, the address is checked again when the connection is made, and
-redirects are not followed.</li>
+redirects are not followed. An organisation can replace its webhook secret at any time
+(<code>rotate_webhook_secret</code>).</li>
 <li><b>Expiring download links.</b> Export links are signed and expire after one hour. Downloaded drawings and
 reports are served inert (no scripts run from them).</li>
 <li><b>Request logs hold metadata, not content.</b> The usage log records organisation, key id, tool, time and result
@@ -987,11 +998,9 @@ November 2026. There is no copy with a separate hosting provider or outside the 
 access password per deployment, not one per customer team: everyone who has it signs in to the same deployment.</li>
 <li>No automated test yet that proves one organisation cannot read another's API data; the separation is enforced in
 the code paths described above.</li>
-<li>Being added: a key holder revoking their own API key, and deleting job records. Today <code>delete_site</code>
-removes a site, its designs and its uploaded weather, but the site's job records (the request and a result summary)
-stay; write to us to have a key revoked or job records removed.</li>
-<li>No published retention period for API sites, designs and jobs: sites and designs stay until you delete them,
-job records until you ask us to remove them.</li>
+<li>No published retention period for production API data: sites, designs and jobs stay until you delete them
+(<code>delete_site</code> removes a site with its designs, job records and uploaded weather) or ask us to. Sandbox
+organisations are deleted 30 days after their key expires.</li>
 <li>No backup copy with a separate hosting provider or outside the Netherlands (see <a href="#backups">backups</a>).</li>
 </ul>
 
@@ -1006,6 +1015,20 @@ and thank the people who report problems. We do not run a paid bug bounty. The s
 # Public-facing releases only, in plain words and without data-provider names. The machine-readable API history is
 # GET https://api.lumen8.ai/v1/changelog.
 CHANGES = [
+    ("2026-12-10", "Agent API 1.5.0", [
+        "Air temperature, wind, humidity and rain for soiling now come from the same satellite record as the "
+        "irradiance; yields move by about one to two per cent at the test sites.",
+        "The province that sets the tariff ceiling comes from an open-licence boundary set, with a note when a site "
+        "is within 3 km of a provincial border.",
+        "Grid connection: small plants near a medium-voltage line get a 20 kV route to it as a second option, chosen "
+        "when it is cheaper and within the voltage-drop and loss limits; the switchgear follows the connection "
+        "voltage, a pricing error on lines of three or more circuits is fixed, and results show the grid "
+        "connection's share of the capital cost.",
+        "Sandbox keys are limited to small, interactive runs, one job at a time, on a lane of their own.",
+        "Any key can revoke itself, an organisation can replace its webhook secret, deleting a site also deletes "
+        "its job records, and expired sandbox organisations are deleted after 30 days.",
+        "Webhook addresses are checked more strictly, and the data sources with the attribution their licences "
+        "require are listed at /v1/attributions."]),
     ("2026-12-10", "Agent API 1.4.0", [
         "Sandbox keys: one request without a key returns a test key in its own organisation, valid 14 days, with 5 "
         "design runs a day and 10 calls a minute, not billed.",
@@ -1034,7 +1057,7 @@ CHANGES = [
         "Pricing, security and this changelog.",
         "Fonts served from lumen8.ai itself, and lighter pages on phones.",
         "The agent API page and pricing describe the free sandbox keys, with a first request to copy; the security "
-        "page states the shared platform sign-in, the hosting and backups plainly, and what is being added.",
+        "page states the shared platform sign-in, the hosting and backups plainly, and what is not in place yet.",
         "The study request form asks what you need (a study, platform access or API access).",
         "Bahasa Indonesia menus and footer on the Indonesian pages, and a security.txt for reporting problems."]),
     ("2026-12-04", "Website", [

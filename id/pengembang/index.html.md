@@ -57,6 +57,7 @@ Contoh entri klien MCP (nama berkasnya tergantung agen Anda):
 | Pekerjaan | `get_job` (long-poll), `list_jobs`, `cancel_job` |
 | Hasil | `get_design`, `list_designs`, `compare_designs`, `shading_report`, `export_design` (tautan bertanda tangan, berlaku satu jam) |
 | Referensi | `list_catalog`, `get_schema`, `changelog`, `whoami` |
+| Kunci dan webhook | `revoke_this_key`, `rotate_webhook_secret`, `test_webhook`, `replay_webhook`, `get_usage` |
 
 Proses desain berjalan sebagai pekerjaan asinkron: kirim `wait_s` untuk menunggu langsung, atau periksa berkala. Header `Idempotency-Key` mengembalikan pekerjaan yang sama untuk permintaan yang sama, `callback_url` menerima pekerjaan yang selesai dengan tanda tangan HMAC, dan `engine_version` menolak perubahan mesin diam-diam. Permintaan yang akan ditolak mesin langsung gagal dengan HTTP 400 dan tidak pernah masuk antrean.
 
@@ -75,9 +76,10 @@ export LUMEN8_KEY=l8_test_…
 curl -H "Authorization: Bearer $LUMEN8_KEY" https://api.lumen8.ai/v1/me
 ```
 - Kunci `l8_test_` dalam organisasinya sendiri: kunci ini hanya melihat lokasi, desain dan pekerjaan yang dibuatnya.
-- 5 proses desain per hari dan 10 panggilan per menit; uji kering (`validate_design`) tidak dihitung sebagai proses.
-- Berlaku 14 hari dan tidak ditagih. Kunci hanya ditampilkan sekali, jadi simpan saat Anda menerimanya.
-- Paling banyak 2 kunci sandbox per hari per alamat dan 50 per hari secara keseluruhan. Lokasi harus di Indonesia.
+- 5 proses desain per hari pada tingkat interaktif, satu pekerjaan pada satu waktu (masing-masing paling lama 10 menit), dan 10 panggilan per menit; uji kering (`validate_design`) tidak dihitung sebagai proses.
+- Pencarian lebih kecil daripada kunci produksi: `run_batch` paling banyak 3 varian, `optimise_plant` paling banyak 12 evaluasi; lokasi paling luas 100 ha, 10 lokasi dan 5 berkas cuaca per sandbox. Lokasi harus di Indonesia.
+- Berlaku 14 hari dan tidak ditagih. Kunci hanya ditampilkan sekali, jadi simpan saat Anda menerimanya; kunci bisa mencabut dirinya sendiri (`revoke_this_key`).
+- Paling banyak 2 kunci sandbox per hari per alamat dan 50 per hari secara keseluruhan.
 
 Butuh lebih banyak proses, batas sendiri atau kunci yang tidak kedaluwarsa? Minta kunci produksi.
 

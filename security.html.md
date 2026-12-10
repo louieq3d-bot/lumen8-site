@@ -20,11 +20,11 @@ Your sites, designs and files are yours: we use them to deliver your study or ru
 
 ## Agent API
 - **Organisation-scoped keys.** Every key belongs to one organisation. Sites, designs, jobs, exports and usage are filtered by that organisation; asking for another organisation's record returns "not found".
-- **Keys stored as hashes.** A key is shown once when it is issued; we keep only a SHA-256 hash of it and compare in constant time. Keys carry scopes (read, write, grid data), and we can revoke a key at once; a key holder cannot revoke their own key yet (see not in place yet).
-- **Sandbox keys.** Anyone can get a sandbox key (`l8_test_…`) without signing up, through `POST /v1/keys/sandbox`. It works in its own isolated organisation, so it sees only what it created; it is valid for 14 days, rate limited (10 calls a minute, 5 design runs a day) and not billed. At most 2 are issued a day per address and 50 a day in total. [How to get one](https://lumen8.ai/developers.html#sandbox).
+- **Keys stored as hashes.** A key is shown once when it is issued; we keep only a SHA-256 hash of it and compare in constant time. Keys carry scopes (read, write, grid data). A key holder can revoke their own key at once (`revoke_this_key`, or `DELETE /v1/keys/self`), and so can we.
+- **Sandbox keys.** Anyone can get a sandbox key (`l8_test_…`) without signing up, through `POST /v1/keys/sandbox`. It works in its own isolated organisation, so it sees only what it created; it is valid for 14 days, rate limited (10 calls a minute, 5 design runs a day, one job at a time), held to small sites and searches, runs on a shared lane of its own, and is not billed. At most 2 are issued a day per address and 50 a day in total. A sandbox organisation is deleted 30 days after its key expires. [How to get one](https://lumen8.ai/developers.html#sandbox).
 - **Limits.** Per-key request and daily run limits, a queue cap per organisation, and invalid keys throttled per address after 20 failures a minute.
 - **Strict input.** Every tool has a schema that refuses unknown fields; contradictory requests are refused before they are queued; request bodies have a size cap.
-- **Signed webhooks.** Finished-job callbacks are signed with HMAC-SHA256 under a secret per organisation, with a timestamp in the `X-Lumen8-Signature` header. Callbacks go only to public HTTPS addresses: private, loopback and local-network targets are refused, the address is checked again when the connection is made, and redirects are not followed.
+- **Signed webhooks.** Finished-job callbacks are signed with HMAC-SHA256 under a secret per organisation, with a timestamp in the `X-Lumen8-Signature` header. Callbacks go only to public HTTPS addresses: private, loopback and local-network targets are refused, the address is checked again when the connection is made, and redirects are not followed. An organisation can replace its webhook secret at any time (`rotate_webhook_secret`).
 - **Expiring download links.** Export links are signed and expire after one hour. Downloaded drawings and reports are served inert (no scripts run from them).
 - **Request logs hold metadata, not content.** The usage log records organisation, key id, tool, time and result code for each call, not the request body.
 - **Idempotency.** An `Idempotency-Key` returns the same job for the same request for 24 hours and is refused if the request body changes.
@@ -51,8 +51,7 @@ So you can weigh the above fairly:
 - No security certification (such as ISO 27001 or SOC 2) and no independent penetration test yet.
 - No individual user accounts, single sign-on or two-step sign-in on the platform yet. Sign-in is one shared access password per deployment, not one per customer team: everyone who has it signs in to the same deployment.
 - No automated test yet that proves one organisation cannot read another's API data; the separation is enforced in the code paths described above.
-- Being added: a key holder revoking their own API key, and deleting job records. Today `delete_site` removes a site, its designs and its uploaded weather, but the site's job records (the request and a result summary) stay; write to us to have a key revoked or job records removed.
-- No published retention period for API sites, designs and jobs: sites and designs stay until you delete them, job records until you ask us to remove them.
+- No published retention period for production API data: sites, designs and jobs stay until you delete them (`delete_site` removes a site with its designs, job records and uploaded weather) or ask us to. Sandbox organisations are deleted 30 days after their key expires.
 - No backup copy with a separate hosting provider or outside the Netherlands (see backups).
 
 ## Reporting a security problem

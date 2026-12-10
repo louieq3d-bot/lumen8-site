@@ -1,6 +1,6 @@
 ---
 title: "delete_site: delete a solar site from your organisation"
-description: "Delete a Lumen8 utility site with its designs and uploaded weather, refused while a job on it is queued or running."
+description: "Delete a Lumen8 utility site with its designs, job records and uploaded weather, refused while a job on it is queued or running."
 product: lumen8
 lang: en
 section: api
@@ -13,10 +13,10 @@ generator: MiniMax-M3 from code fact pack (review before publishing)
 ---
 I'll rewrite the page, removing the unsupported `get_site` link and keeping everything else intact.
 
-DESCRIPTION: Delete a utility site with its designs and uploaded weather, refused while a job on it is queued or running.
+DESCRIPTION: Delete a utility site with its designs, job records and uploaded weather, refused while a job on it is queued or running.
 
 # delete_site: delete a solar site from your organisation
-The `delete_site` operation removes a utility site from your organisation, together with its designs (their stored stage results and export files) and its uploaded weather. It is refused while a job for the site is queued or running. With `keep_designs: true` it removes the site only, and its designs stay readable through `get_design` and `export_design`. Export what you need first: a deleted design cannot be restored. Job records are not deleted with the site.
+The `delete_site` operation removes a utility site from your organisation, together with its designs (their stored stage results and export files), its job records and its uploaded weather. It is refused while a job for the site is queued or running. With `keep_designs: true` it removes the site only, and its designs stay readable through `get_design` and `export_design`. Export what you need first: a deleted design cannot be restored. The site's job records are deleted with it.
 
 ## Method and path
 

@@ -443,6 +443,8 @@ LCOE, IRR, NPV atau cakupan utang terbaik), <code>rerun_design</code>, <code>siz
 <tr><th>Hasil</th><td><code>get_design</code>, <code>list_designs</code>, <code>compare_designs</code>,
 <code>shading_report</code>, <code>export_design</code> (tautan bertanda tangan, berlaku satu jam)</td></tr>
 <tr><th>Referensi</th><td><code>list_catalog</code>, <code>get_schema</code>, <code>changelog</code>, <code>whoami</code></td></tr>
+<tr><th>Kunci dan webhook</th><td><code>revoke_this_key</code>, <code>rotate_webhook_secret</code>,
+<code>test_webhook</code>, <code>replay_webhook</code>, <code>get_usage</code></td></tr>
 </tbody></table></div>
 <p>Proses desain berjalan sebagai pekerjaan asinkron: kirim <code>wait_s</code> untuk menunggu langsung, atau periksa
 berkala. Header <code>Idempotency-Key</code> mengembalikan pekerjaan yang sama untuk permintaan yang sama,
@@ -466,11 +468,14 @@ curl -H "Authorization: Bearer $LUMEN8_KEY" {API}/v1/me</code></pre>
 <ul class="doc-list">
 <li>Kunci <code>l8_test_</code> dalam organisasinya sendiri: kunci ini hanya melihat lokasi, desain dan pekerjaan yang
 dibuatnya.</li>
-<li>5 proses desain per hari dan 10 panggilan per menit; uji kering (<code>validate_design</code>) tidak dihitung
-sebagai proses.</li>
-<li>Berlaku 14 hari dan tidak ditagih. Kunci hanya ditampilkan sekali, jadi simpan saat Anda menerimanya.</li>
-<li>Paling banyak 2 kunci sandbox per hari per alamat dan 50 per hari secara keseluruhan. Lokasi harus di
-Indonesia.</li>
+<li>5 proses desain per hari pada tingkat interaktif, satu pekerjaan pada satu waktu (masing-masing paling lama 10
+menit), dan 10 panggilan per menit; uji kering (<code>validate_design</code>) tidak dihitung sebagai proses.</li>
+<li>Pencarian lebih kecil daripada kunci produksi: <code>run_batch</code> paling banyak 3 varian,
+<code>optimise_plant</code> paling banyak 12 evaluasi; lokasi paling luas 100 ha, 10 lokasi dan 5 berkas cuaca per
+sandbox. Lokasi harus di Indonesia.</li>
+<li>Berlaku 14 hari dan tidak ditagih. Kunci hanya ditampilkan sekali, jadi simpan saat Anda menerimanya; kunci bisa
+mencabut dirinya sendiri (<code>revoke_this_key</code>).</li>
+<li>Paling banyak 2 kunci sandbox per hari per alamat dan 50 per hari secara keseluruhan.</li>
 </ul>
 <p>Butuh lebih banyak proses, batas sendiri atau kunci yang tidak kedaluwarsa? <a href="#minta-kunci">Minta kunci
 produksi</a>.</p>

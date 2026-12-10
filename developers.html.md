@@ -57,6 +57,7 @@ A typical MCP client entry (the exact file depends on your agent):
 | Jobs | `get_job` (long-poll), `list_jobs`, `cancel_job` |
 | Results | `get_design`, `list_designs`, `compare_designs`, `shading_report`, `export_design` (signed one-hour links) |
 | Reference | `list_catalog`, `get_schema`, `changelog`, `whoami` |
+| Keys and webhooks | `revoke_this_key`, `rotate_webhook_secret`, `test_webhook`, `replay_webhook`, `get_usage` |
 
 Runs are asynchronous jobs: pass `wait_s` to wait inline, or poll. An `Idempotency-Key` header returns the same job for the same request, a `callback_url` receives the finished job signed with HMAC, and `engine_version` refuses a silent engine change. Requests the engine would refuse fail at once with HTTP 400 and are never queued.
 
@@ -75,9 +76,10 @@ export LUMEN8_KEY=l8_test_…
 curl -H "Authorization: Bearer $LUMEN8_KEY" https://api.lumen8.ai/v1/me
 ```
 - An `l8_test_` key in its own organisation: it sees only the sites, designs and jobs it creates.
-- 5 design runs a day and 10 calls a minute; a dry run (`validate_design`) does not count as a run.
-- Valid for 14 days and not billed. The key is shown once, so store it when you get it.
-- At most 2 sandbox keys a day per address and 50 a day in total. Sites must be in Indonesia.
+- 5 design runs a day at the interactive tier, one job at a time (up to 10 minutes each), and 10 calls a minute; a dry run (`validate_design`) does not count as a run.
+- Smaller searches than a production key: `run_batch` up to 3 variants, `optimise_plant` up to 12 evaluations; sites up to 100 ha, 10 sites and 5 weather files per sandbox. Sites must be in Indonesia.
+- Valid for 14 days and not billed. The key is shown once, so store it when you get it; it can revoke itself (`revoke_this_key`).
+- At most 2 sandbox keys a day per address and 50 a day in total.
 
 When you need more runs, your own limits or a key that does not expire, request a production key.
 

@@ -12,6 +12,14 @@ What changed in the agent API and on this website, newest first. The machine-rea
 
 Updated 10 December 2026
 
+## 10 December 2026: Agent API 1.5.0
+- Air temperature, wind, humidity and rain for soiling now come from the same satellite record as the irradiance; yields move by about one to two per cent at the test sites.
+- The province that sets the tariff ceiling comes from an open-licence boundary set, with a note when a site is within 3 km of a provincial border.
+- Grid connection: small plants near a medium-voltage line get a 20 kV route to it as a second option, chosen when it is cheaper and within the voltage-drop and loss limits; the switchgear follows the connection voltage, a pricing error on lines of three or more circuits is fixed, and results show the grid connection's share of the capital cost.
+- Sandbox keys are limited to small, interactive runs, one job at a time, on a lane of their own.
+- Any key can revoke itself, an organisation can replace its webhook secret, deleting a site also deletes its job records, and expired sandbox organisations are deleted after 30 days.
+- Webhook addresses are checked more strictly, and the data sources with the attribution their licences require are listed at /v1/attributions.
+
 ## 10 December 2026: Agent API 1.4.0
 - Sandbox keys: one request without a key returns a test key in its own organisation, valid 14 days, with 5 design runs a day and 10 calls a minute, not billed.
 - Loss waterfall: the loss chain as energy, from the irradiation on the modules down each loss to the plant output.
@@ -32,7 +40,7 @@ Updated 10 December 2026
 - The interactive demo in seven languages.
 - Pricing, security and this changelog.
 - Fonts served from lumen8.ai itself, and lighter pages on phones.
-- The agent API page and pricing describe the free sandbox keys, with a first request to copy; the security page states the shared platform sign-in, the hosting and backups plainly, and what is being added.
+- The agent API page and pricing describe the free sandbox keys, with a first request to copy; the security page states the shared platform sign-in, the hosting and backups plainly, and what is not in place yet.
 - The study request form asks what you need (a study, platform access or API access).
 - Bahasa Indonesia menus and footer on the Indonesian pages, and a security.txt for reporting problems.
 

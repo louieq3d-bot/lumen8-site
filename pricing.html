@@ -145,9 +145,13 @@ export LUMEN8_KEY=l8_test_…
 curl -H "Authorization: Bearer $LUMEN8_KEY" https://api.lumen8.ai/v1/me</code></pre>
 <ul class="doc-list">
 <li>An <code>l8_test_</code> key in its own organisation: it sees only the sites, designs and jobs it creates.</li>
-<li>5 design runs a day and 10 calls a minute; a dry run (<code>validate_design</code>) does not count as a run.</li>
-<li>Valid for 14 days and not billed. The key is shown once, so store it when you get it.</li>
-<li>At most 2 sandbox keys a day per address and 50 a day in total. Sites must be in Indonesia.</li>
+<li>5 design runs a day at the interactive tier, one job at a time (up to 10 minutes each), and 10 calls a minute;
+a dry run (<code>validate_design</code>) does not count as a run.</li>
+<li>Smaller searches than a production key: <code>run_batch</code> up to 3 variants, <code>optimise_plant</code> up to
+12 evaluations; sites up to 100 ha, 10 sites and 5 weather files per sandbox. Sites must be in Indonesia.</li>
+<li>Valid for 14 days and not billed. The key is shown once, so store it when you get it; it can revoke itself
+(<code>revoke_this_key</code>).</li>
+<li>At most 2 sandbox keys a day per address and 50 a day in total.</li>
 </ul>
 <p>The <a href="/developers.html#sandbox">developer page</a> shows the next calls.</p>
 
