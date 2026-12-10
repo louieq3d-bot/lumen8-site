@@ -17,13 +17,13 @@ Updated 27 November 2026
 | Service | Lumen8 feasibility studies, the Lumen8 platform (app.lumen8.ai), the Lumen8 API (api.lumen8.ai) and lumen8.ai |
 |---|---|
 | Trading name | Lumen8 |
-| Company | [pending registration: registered company name] |
-| Registered office and postal address | [pending registration: registered office and postal address] |
-| Register | [pending registration: company register], number [pending registration: company number] |
-| Business registration / tax number | [pending registration: business registration number] |
-| Represented by | [pending registration: director who represents the company] |
+| Company | not yet registered: Lumen8 is operated by its founder until the operating company is registered |
+| Registered office and postal address | not yet registered; write to [hello@lumen8.ai](mailto:hello@lumen8.ai) |
+| Register | not yet registered, number not yet registered |
+| Business registration / tax number | not yet registered |
+| Represented by | the founder of Lumen8 |
 | Email | [hello@lumen8.ai](mailto:hello@lumen8.ai) |
-| Responsible for content | [pending registration: director who represents the company], at the address above |
+| Responsible for content | the founder of Lumen8, at the address above |
 
 ## 2. Liability for content and links
 

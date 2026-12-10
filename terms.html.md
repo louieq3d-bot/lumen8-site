@@ -20,7 +20,7 @@ Updated 27 November 2026
 
 ## 1. Who these terms are between
 
-These terms govern feasibility studies and related services (Studies), access to the Lumen8 platform at app.lumen8.ai and the Lumen8 API at api.lumen8.ai (together the Platform), and the website at lumen8.ai (all together, the Service). The Service is provided by [pending registration: registered company name], registered with [pending registration: company register] under number [pending registration: company number], registered office [pending registration: registered office and postal address], trading as Lumen8 (Lumen8, we, us). Formal notices go to that address or to [hello@lumen8.ai](mailto:hello@lumen8.ai).
+These terms govern feasibility studies and related services (Studies), access to the Lumen8 platform at app.lumen8.ai and the Lumen8 API at api.lumen8.ai (together the Platform), and the website at lumen8.ai (all together, the Service). The Service is provided by Lumen8, operated by its founder pending registration of the operating company (contact: [hello@lumen8.ai](mailto:hello@lumen8.ai)) (Lumen8, we, us). Formal notices go to that address or to [hello@lumen8.ai](mailto:hello@lumen8.ai).
 
 By signing an order form or SOW, or by using the Service, you accept these terms on behalf of the organisation you represent (you, the Customer). If you cannot bind that organisation, do not use the Service. The Service is built for organisations, not consumers; where a law nevertheless treats you as a consumer, the protection it gives you applies and nothing here limits it.
 
@@ -80,7 +80,7 @@ Either side may end an order form or SOW by written notice if the other material
 
 ## 13. Governing law and disputes
 
-Governing law: [pending registration: governing law]. Competent courts: [pending registration: competent courts]. Before going to court, both sides first try in good faith for 30 days to settle a dispute by talking. The United Nations Convention on Contracts for the International Sale of Goods does not apply.
+Governing law: to be fixed when the operating company is registered; until then, the governing law and forum are those agreed in writing in your order form or SOW. Competent courts: as agreed in writing in your order form or SOW. Before going to court, both sides first try in good faith for 30 days to settle a dispute by talking. The United Nations Convention on Contracts for the International Sale of Goods does not apply.
 
 ## 14. Changes to these terms
 

@@ -28,11 +28,28 @@ UPDATED = "27 November 2026"
 UPDATED_ISO = "2026-11-27"
 
 
+# Interim wording while the operating company is not registered (adversarial review P0-2, 2026-12-10): say plainly who
+# runs Lumen8 today and how to reach them, invent nothing. Each field still carries an invisible
+# <!--pending registration: ...--> marker, so `tools/check.py --require-seller` keeps failing until OPERATOR is filled.
+INTERIM_CONTACT = '<a href="mailto:hello@lumen8.ai">hello@lumen8.ai</a>'
+INTERIM = {
+    "registered company name": "not yet registered: Lumen8 is operated by its founder until the operating company is registered",
+    "company register": "not yet registered",
+    "company number": "not yet registered",
+    "business registration number": "not yet registered",
+    "registered office and postal address": f"not yet registered; write to {INTERIM_CONTACT}",
+    "director who represents the company": "the founder of Lumen8",
+    "governing law": ("to be fixed when the operating company is registered; until then, the governing law and forum "
+                      "are those agreed in writing in your order form or SOW"),
+    "competent courts": "as agreed in writing in your order form or SOW",
+}
+
+
 def pending(what: str) -> str:
-    return f'<span class="pending">[pending registration: {what}]</span>'
+    return f'<!--pending registration: {what}-->{INTERIM.get(what, "not yet registered")}'
 
 
-# Fill these once the Hong Kong company is registered (D12). None renders a pending marker.
+# Fill these once the Hong Kong company is registered (D12). None renders the interim wording above.
 OPERATOR = {
     "name": None,              # registered company name
     "register": None,          # e.g. Hong Kong Companies Registry
@@ -52,7 +69,9 @@ def op(key: str, what: str) -> str:
 
 SELLER = (f"{op('name', 'registered company name')}, registered with {op('register', 'company register')} under number "
           f"{op('number', 'company number')}, registered office {op('address', 'registered office and postal address')}, "
-          "trading as Lumen8")
+          "trading as Lumen8") if OPERATOR["name"] else (
+    "<!--pending registration: seller-->Lumen8, operated by its founder pending registration of the operating company "
+    f"(contact: {INTERIM_CONTACT})")
 
 # --------------------------------------------------------------------------------------------------------- chrome
 SRC = (ROOT / "rural-electrification.html").read_text(encoding="utf-8")

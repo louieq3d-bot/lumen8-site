@@ -14,7 +14,7 @@ Updated 27 November 2026
 
 ## 1. Who is responsible
 
-The controller of the personal data described here is [pending registration: registered company name], registered with [pending registration: company register] under number [pending registration: company number], registered office [pending registration: registered office and postal address], trading as Lumen8. Contact for anything about your data: [hello@lumen8.ai](mailto:hello@lumen8.ai) (or [hello@lumen8.ai](mailto:hello@lumen8.ai)). Where we process personal data inside Customer Data on a customer's instructions, that customer is the controller and we are its processor under the [DPA](https://lumen8.ai/dpa.html).
+The controller of the personal data described here is Lumen8, operated by its founder pending registration of the operating company (contact: [hello@lumen8.ai](mailto:hello@lumen8.ai)). Contact for anything about your data: [hello@lumen8.ai](mailto:hello@lumen8.ai) (or [hello@lumen8.ai](mailto:hello@lumen8.ai)). Where we process personal data inside Customer Data on a customer's instructions, that customer is the controller and we are its processor under the [DPA](https://lumen8.ai/dpa.html).
 
 ## 2. What we collect, why, and on what basis
 

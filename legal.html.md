@@ -20,4 +20,4 @@ Lumen8 sells geospatial feasibility studies for clean power and energy access (r
 - [Cancellation and refunds](https://lumen8.ai/refunds.html): how a study or a subscription is cancelled and what is refunded.
 - [Legal notice](https://lumen8.ai/imprint.html): who we are and how to reach us.
 
-The seller is [pending registration: registered company name], registered with [pending registration: company register] under number [pending registration: company number], registered office [pending registration: registered office and postal address], trading as Lumen8. The company registration is in progress; its details appear here as soon as it is registered. Questions: [hello@lumen8.ai](mailto:hello@lumen8.ai).
+The seller is Lumen8, operated by its founder pending registration of the operating company (contact: [hello@lumen8.ai](mailto:hello@lumen8.ai)). The company registration is in progress; its details appear here as soon as it is registered. Questions: [hello@lumen8.ai](mailto:hello@lumen8.ai).
