@@ -14,6 +14,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from asset_version import stamp  # noqa: E402  (generated pages also get content-versioned CSS/JS URLs)
+
 ON, OFF = "<!--email_off-->", "<!--/email_off-->"
 ANCHOR = re.compile(r'<a\b[^>]*href="mailto:[^"]*"[^>]*>.*?</a>', re.S)
 ADDR = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+")
@@ -29,7 +32,7 @@ def wrap(text: str) -> str:
         out.append(m.group(0))
         i = m.end()
     out.append(ADDR.sub(lambda a: ON + a.group(0) + OFF, text[i:]))
-    return "".join(out)
+    return stamp("".join(out))
 
 
 def exposed(text: str) -> list[str]:

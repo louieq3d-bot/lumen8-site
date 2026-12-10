@@ -89,7 +89,7 @@ CHROME_TOP = CHROME_TOP.replace(' class="active"', '').replace('href="#contact"'
 CHROME_TOP = CHROME_TOP.replace('<span>Request access</span>', '<span>Request a study</span>')
 CHROME_TOP = CHROME_TOP.replace('>Request access</a>', '>Request a study</a>')
 FOOTER = _between(SRC, '<footer>', '</footer>') + '</footer>'
-PH = re.search(r'<script src="/assets/posthog-consent.js"[^>]*></script>', SRC).group(0)
+PH = re.search(r'<script src="/assets/posthog-consent.js(?:\?v=[0-9a-f]+)?"[^>]*></script>', SRC).group(0)
 PH = re.sub(r'data-ph-privacy="[^"]*"', 'data-ph-privacy="/privacy.html"', PH)
 
 LEGAL_NAV = [("legal.html", "Overview"), ("terms.html", "Terms"), ("privacy.html", "Privacy"), ("dpa.html", "DPA"),

@@ -241,7 +241,7 @@ else:
         err("site.css re-declares the theme tokens; they live in tokens.css")
 for page in PAGES:
     s = page.read_text(encoding="utf-8")
-    i, j = s.find('href="/tokens.css"'), s.find('href="/site.css"')
+    i, j = s.find('href="/tokens.css'), s.find('href="/site.css')
     if j != -1 and not (-1 < i < j):
         err(f"{page.name}: loads site.css without tokens.css before it")
 
@@ -249,7 +249,10 @@ for page in PAGES:
 # without its script: every address sits inside <!--email_off--> (tools/email_off.py)
 sys.path.insert(0, str(ROOT / "tools"))
 from email_off import exposed  # noqa: E402
+from asset_version import stamp  # noqa: E402
 for page in PAGES + HELP:
+    if stamp(page.read_text(encoding="utf-8")) != page.read_text(encoding="utf-8"):
+        err(f"{page.relative_to(ROOT).as_posix()}: CSS/JS URL version out of date (run python tools/asset_version.py)")
     hits = exposed(page.read_text(encoding="utf-8"))
     if hits:
         err(f"{page.relative_to(ROOT).as_posix()}: address outside <!--email_off--> (run python tools/email_off.py): {hits[0]}")
