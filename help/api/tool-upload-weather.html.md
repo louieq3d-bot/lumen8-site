@@ -12,7 +12,7 @@ Reference page for uploading, validating and using a custom hourly weather file 
 
 ## What it does
 
-`upload_weather` accepts an hourly weather file for a site. It supports TMY3, SAM CSV, Solargis CSV, PVsyst CSV, PVsyst MET and generic CSV files.
+`upload_weather` accepts an hourly weather file for a site. It supports TMY3, SAM CSV, PVsyst CSV, PVsyst MET, generic CSV files and the CSV export of a common commercial irradiance service (format `solargis`).
 
 The service parses the file, places its timestamps on the site's local clock, and validates the weather data. The response reports what was read, any warnings and the issues found. You can then run a design against the uploaded file by setting `design.resource.weather_id` to the returned `weather_id`.
 

@@ -141,7 +141,7 @@
 <h3 id="review-the-oxygen-alert">Review the oxygen alert</h3>
 <ol><li>Open <b>Peringatan DO 48 jam</b>.</li><li>Review <b>Oksigen terlarut, 48 jam ke depan</b>.</li><li>Review the dissolved oxygen warning for the selected pond.</li><li>Select <b>Refresh forecast</b> when you need current weather data.</li></ol>
 <p>The alert uses the pond’s oxygen budget for each particle. It starts from the biomass in the updated twin, so it does not run before a log has established the state.</p>
-<p>The alert uses Open-Meteo’s free tier for forecast weather and pauses when forecast weather is unavailable. It also needs the pond depth and area to calculate the oxygen budget. If the project has no site coordinates, the alert cannot run.</p>
+<p>The alert uses a public weather-forecast service and pauses when forecast weather is unavailable. It also needs the pond depth and area to calculate the oxygen budget. If the project has no site coordinates, the alert cannot run.</p>
 <h2 id="handle-missing-observations">Handle missing observations</h2>
 <p>The twin adjusts its assumptions when fields are absent:</p>
 <ul><li>Without ABW samples, the growth multiplier keeps its prior value.</li><li>Without dissolved oxygen readings, growth is assumed not to be oxygen-limited.</li><li>Without salinity readings, growth is assumed not to be salinity-limited.</li><li>If pond area or carrying capacity are unknown, growth does not slow as the pond fills.</li><li>If the species has no baseline mortality, counted deaths do not inform the mortality multiplier.</li><li>If the species has no feed table, growth is stepped at full ration.</li><li>If minimum water temperature or species energetics are missing, growth cannot be stepped.</li></ul>

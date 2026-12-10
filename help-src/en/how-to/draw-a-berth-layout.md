@@ -40,7 +40,7 @@ A free polygon accepts up to eleven corners. The tool refuses a boundary that fa
 Review the quay face, quay bearing, quay elevation and water side in the berth twin.
 
 - **OBSERVED** means the orientation came from open map coastline or quay geometry.
-- **INFERRED** means no suitable OSM quay geometry was available.
+- **INFERRED** means no suitable quay outline was available in the open map data.
 - If the scene shows buildings in the water or the ship on land, use **FLIP WATER SIDE** and place the ship again.
 
 A berth AOI requires the WebGL map. The Leaflet fallback cannot draw it.
@@ -102,7 +102,7 @@ The connection must reach the ship inlet. A successful connection animates the c
 - **Berth AOI needs the WebGL map**: use a browser with WebGL support.
 - **Too far out to draw a berth**: zoom to level 13 or closer.
 - **Every ground cell in this AOI is seaward of the quay face**: redraw the boundary or correct the water side.
-- **No OSM quay way in this AOI**: the quay orientation may remain **INFERRED**.
+- **No quay outline in the open map data for this area**: the quay orientation may remain **INFERRED**.
 - **The footprint sits on a roadway** or fouls crane infrastructure: choose a different placement.
 - **The base sits below quay deck level**: move the equipment above the flood envelope.
 - **MISSES THE MANIFOLD**: move the pit or add another pit.

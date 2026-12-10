@@ -33,7 +33,7 @@ A missing result remains a missing result even when the application and data ser
 A failed source is not the same as an area with no data. Lumen8 distinguishes these cases with messages such as **SOURCE FAILED**, **failed source, not an empty panel** or a named provider warning.
 1. Check the panel’s source or provenance information.
 2. Read the source status and any retry message.
-3. Look for **Overpass did not answer** or **Map data not available**.
+3. Look for a message that the map-data service did not answer, or **Map data not available**.
 4. Confirm that the source has returned usable rows. A successful connection with no usable rows may still be treated as a failed source.
 5. Try again after the indicated retry or cooldown period.
 6. If the same source fails repeatedly, use the **System status** view to check the relevant service.

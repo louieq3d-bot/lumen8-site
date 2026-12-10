@@ -111,7 +111,7 @@
     <p class="lead">Reference page for uploading, validating and using a custom hourly weather file in a Lumen8 utility design.</p>
     <div class="doc-body">
 <h2 id="what-it-does">What it does</h2>
-<p><code>upload_weather</code> accepts an hourly weather file for a site. It supports TMY3, SAM CSV, Solargis CSV, PVsyst CSV, PVsyst MET and generic CSV files.</p>
+<p><code>upload_weather</code> accepts an hourly weather file for a site. It supports TMY3, SAM CSV, PVsyst CSV, PVsyst MET, generic CSV files and the CSV export of a common commercial irradiance service (format <code>solargis</code>).</p>
 <p>The service parses the file, places its timestamps on the site's local clock, and validates the weather data. The response reports what was read, any warnings and the issues found. You can then run a design against the uploaded file by setting <code>design.resource.weather_id</code> to the returned <code>weather_id</code>.</p>
 <h2 id="method-and-path">Method and path</h2>
 <p><b>Tool:</b> <code>upload_weather</code></p>

@@ -107,7 +107,7 @@ The forecast also needs suitable market information. If there is no price curve 
 
 The alert uses the pond’s oxygen budget for each particle. It starts from the biomass in the updated twin, so it does not run before a log has established the state.
 
-The alert uses Open-Meteo’s free tier for forecast weather and pauses when forecast weather is unavailable. It also needs the pond depth and area to calculate the oxygen budget. If the project has no site coordinates, the alert cannot run.
+The alert uses a public weather-forecast service and pauses when forecast weather is unavailable. It also needs the pond depth and area to calculate the oxygen budget. If the project has no site coordinates, the alert cannot run.
 
 ## Handle missing observations
 

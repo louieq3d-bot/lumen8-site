@@ -151,6 +151,18 @@ for loc in re.findall(r"<loc>([^<]+)</loc>", sm):
 for name in LEGAL + ["studies.html"]:
     if f"https://lumen8.ai/{name}" not in sm:
         err(f"sitemap: {name} missing")
+# house rule: public copy never names a satellite, weather or map data source ("satellite", "from orbit", "global
+# weather archives", "open map data" instead). API field names and format ids inside <code>/<pre> are contract, not copy.
+DATA_SOURCES = re.compile(r"Sentinel-?\d|Copernicus|NASA|PVGIS|ERA5|\bEsri\b|Gridfinder|Global Solar Atlas|Open-?Meteo|"
+                          r"Overpass|OpenStreetMap|\bOSM\b|Solargis|Meteonorm|Landsat|MODIS|\bSRTM\b|Maxar", re.I)
+for p in PAGES + HELP:
+    s = p.read_text(encoding="utf-8")
+    if re.search(r'(?is)<meta\s+name="robots"\s+content="[^"]*noindex', s):
+        continue
+    v = visible(re.sub(r"(?s)<(pre|code)\b.*?</\1>", " ", s))
+    m = DATA_SOURCES.search(v)
+    if m:
+        err(f"{p.relative_to(ROOT).as_posix()}: names a data source in public copy: {m.group(0)}")
 # internal folders must never be published (adversarial review P0-1, 2026-12-10): unreviewed help drafts, reviewer
 # notes, listing copy and generator sources were live and indexable before these entries existed
 cfg = (ROOT / "_config.yml").read_text(encoding="utf-8")
