@@ -11,6 +11,9 @@
  * (lead-form.js) then points the visitor at sales@lumen8.ai.
  * Guards: same origin (lumen8.ai, www), 8 KB JSON object, 30 fields x 2,000 chars, known kind, honeypot `website`,
  * 5 a minute per IP (LEAD_RL), LEAD_HOURLY_MAX stored per hour per salted IP hash (IPv6 /64), 24-month retention.
+ * Since 2026-12-10 (adversarial review P1): browser-shaped requests only (JSON, Mozilla UA, same-origin Sec-Fetch-Site),
+ * a valid reply email, a minimum fill time (fill_ms from lead-form.js, under 3 s is dropped silently), and D1 caps of
+ * LEAD_DAILY_MAX per client and LEAD_GLOBAL_DAILY_MAX for everyone in a rolling 24 h.
  */
 import { EmailMessage } from 'cloudflare:email';
 
@@ -20,9 +23,14 @@ const FROM = 'leads@lumen8.ai';
 const EMAIL = /^[^@\s<>"',;()\\[\]]{1,64}@[A-Za-z0-9.-]{1,253}\.[A-Za-z]{2,63}$/;
 /** Hidden form field humans leave empty (add `<input name="website" tabindex="-1" autocomplete="off" hidden>`). */
 export const HONEYPOT = 'website';
+/** Milliseconds between the form appearing and its submit (lead-form.js sends it); faster than a person can type. */
+export const FILL_FIELD = 'fill_ms';
+const MIN_FILL_MS = 3000;
 /** Fields never stored or mailed as answers. */
-const META_FIELDS = new Set([HONEYPOT]);
+const META_FIELDS = new Set([HONEYPOT, FILL_FIELD]);
 const HOURLY_MAX_DEFAULT = 10;
+const DAILY_MAX_DEFAULT = 20;          // per client (salted IP hash, IPv6 /64), rolling 24 h
+const GLOBAL_DAILY_MAX_DEFAULT = 200;  // all clients together, rolling 24 h: a flood cannot fill the table or the inbox
 
 /** The leads table. Run once by the Worker (CREATE ... IF NOT EXISTS); also valid for `wrangler d1 execute`. */
 export const LEADS_SCHEMA = [
@@ -208,6 +216,12 @@ async function lead(req, env, ctx) {
       'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '600' } });
   }
   if (req.method !== 'POST') return json(405, { ok: false, error: 'method' }, origin);
+  // a browser on the form page: JSON body, a browser user agent, and (where the browser sends it) a same-origin fetch.
+  // An Origin header alone is easy to forge from a script; these three are what lead-form.js always produces.
+  const fetchSite = req.headers.get('sec-fetch-site');
+  if (!/^application\/json\b/i.test(req.headers.get('content-type') || '') ||
+      !/^Mozilla\/5\.0 /.test(req.headers.get('user-agent') || '') ||
+      (fetchSite !== null && fetchSite !== 'same-origin')) return json(403, { ok: false, error: 'client' }, origin);
   const ip = req.headers.get('cf-connecting-ip') || 'unknown';
   if (env.LEAD_RL) {
     const { success } = await env.LEAD_RL.limit({ key: ip });
@@ -225,6 +239,13 @@ async function lead(req, env, ctx) {
   if (!Object.hasOwn(SUBJECT, kind)) return json(400, { ok: false, error: 'kind' }, origin);   // F-14: not "constructor"
   // honeypot: a bot filled the hidden field. Answer like a success so it does not retry; keep nothing.
   if (oneLine(body[HONEYPOT])) return json(200, { ok: true }, origin);
+  // minimum fill time: a submit within 3 s of the form appearing is a script. Same silent answer as the honeypot.
+  // No timing at all (an old cached lead-form.js, or a hand-made request) gets 400, so a person sees the email fallback.
+  const fill = Number(body[FILL_FIELD]);
+  if (body[FILL_FIELD] === undefined || !Number.isFinite(fill)) return json(400, { ok: false, error: 'form' }, origin);
+  if (fill < MIN_FILL_MS) return json(200, { ok: true }, origin);
+  // a reply address is required: a lead nobody can answer is not a lead
+  if (!EMAIL.test(oneLine(body.email).slice(0, 254))) return json(400, { ok: false, error: 'email' }, origin);
   const fields = Object.entries(body).filter(([k]) => k !== 'kind' && !META_FIELDS.has(k)).slice(0, 30)
     .map(([k, v]) => [oneLine(k).slice(0, 80), String(v ?? '').slice(0, 2000)]).filter(([, v]) => v.trim());
   if (!fields.length) return json(400, { ok: false, error: 'empty' }, origin);
@@ -258,9 +279,18 @@ async function lead(req, env, ctx) {
       await ensureSchema(db);
       const hash = await ipHash(rateSource(ip), ipSalt(env));          // F-10: the /64, never a public salt
       const max = Number(env.LEAD_HOURLY_MAX) > 0 ? Number(env.LEAD_HOURLY_MAX) : HOURLY_MAX_DEFAULT;
+      const dayMax = Number(env.LEAD_DAILY_MAX) > 0 ? Number(env.LEAD_DAILY_MAX) : DAILY_MAX_DEFAULT;
+      const allMax = Number(env.LEAD_GLOBAL_DAILY_MAX) > 0 ? Number(env.LEAD_GLOBAL_DAILY_MAX) : GLOBAL_DAILY_MAX_DEFAULT;
       const since = new Date(Date.now() - 3600e3).toISOString();
-      const row = await db.prepare('SELECT COUNT(*) AS n FROM leads WHERE ip_hash = ?1 AND created_at > ?2').bind(hash, since).first();
-      if (row && Number(row.n) >= max) return json(429, { ok: false, error: 'rate' }, origin);
+      const day = new Date(Date.now() - 86400e3).toISOString();
+      // one query, three counts: this client in the last hour, this client in the last day, everyone in the last day
+      const row = await db.prepare(`SELECT COUNT(*) AS total, COALESCE(SUM(ip_hash = ?1), 0) AS day,
+        COALESCE(SUM(ip_hash = ?1 AND created_at > ?2), 0) AS hour FROM leads WHERE created_at > ?3`).bind(hash, since, day).first();
+      if (row && (Number(row.hour) >= max || Number(row.day) >= dayMax)) return json(429, { ok: false, error: 'rate' }, origin);
+      if (row && Number(row.total) >= allMax) {
+        console.error('lead global daily cap reached', allMax);
+        return json(429, { ok: false, error: 'busy' }, origin);
+      }
       await db.prepare(`INSERT INTO leads (id, created_at, kind, email, name, company, country, role, fields_json, source_page, landing_page,
         referrer, utm, heard, consent_version, consent_given, cf_country, ip_hash) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13, ?14, ?15, ?16, ?17, ?18)`)
         .bind(L.id, L.created_at, L.kind, L.email, L.name, L.company, L.country, L.role, L.fields_json, L.source_page, L.landing_page,

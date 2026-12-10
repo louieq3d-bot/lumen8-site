@@ -38,8 +38,11 @@ function fakeD1({ failInsert = false, failSchema = false } = {}) {
         throw new Error(`unexpected run: ${sql}`);
       },
       async first() {
-        if (/^SELECT COUNT\(\*\) AS n FROM leads WHERE ip_hash/.test(sql.trim())) {
-          return { n: rows.filter((r) => r.ip_hash === args[0] && r.created_at > args[1]).length };
+        if (/^SELECT COUNT\(\*\) AS total, COALESCE/.test(sql.trim())) {
+          const [hash, hour, day] = args;
+          const recent = rows.filter((r) => r.created_at > day);
+          return { total: recent.length, day: recent.filter((r) => r.ip_hash === hash).length,
+            hour: recent.filter((r) => r.ip_hash === hash && r.created_at > hour).length };
         }
         throw new Error(`unexpected first: ${sql}`);
       },
@@ -63,11 +66,16 @@ function envOf(o = {}) {
 }
 
 const BODY = { kind: 'study', name: 'Ada Example', email: 'ada@example.org', company: 'Example Farms', country: 'Germany',
-  role: 'Research', grow: 'Potatoes, 4 ha', heard: 'search', src_landing: '/tools/compliance-checker', src_ref: 'example.net', src_utm: '' };
+  role: 'Research', grow: 'Potatoes, 4 ha', heard: 'search', src_landing: '/tools/compliance-checker', src_ref: 'example.net', src_utm: '',
+  fill_ms: 9000 };
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
 
-function post(body, { origin = 'https://lumen8.ai', ip = '203.0.113.7', referer = 'https://lumen8.ai/studies.html', method = 'POST', raw } = {}) {
+function post(body, { origin = 'https://lumen8.ai', ip = '203.0.113.7', referer = 'https://lumen8.ai/studies.html', method = 'POST', raw,
+  ua = UA, site = 'same-origin', type = 'application/json' } = {}) {
+  const headers = { origin, 'content-type': type, 'cf-connecting-ip': ip, referer, 'user-agent': ua };
+  if (site !== null) headers['sec-fetch-site'] = site;
   return new Request('https://lumen8.ai/api/lead', {
-    method, headers: { origin, 'content-type': 'application/json', 'cf-connecting-ip': ip, referer },
+    method, headers,
     body: method === 'POST' ? (raw ?? JSON.stringify(body)) : undefined,
   });
 }
@@ -234,11 +242,61 @@ test('guards: origin, method, preflight, kind, size, empty, json', async () => {
 test('header injection: control characters never reach a mail header', async () => {
   const env = envOf();
   const ctx = ctxOf();
-  await worker.fetch(post({ ...BODY, email: 'ada@example.org\r\nBcc: x@evil.example' }), env, ctx);
+  await worker.fetch(post({ ...BODY, name: 'Ada\r\nBcc: x@evil.example' }), env, ctx);
   await ctx.settle();
+  assert.equal(env.LEAD_MAIL.sent.length, 1);
   const raw = env.LEAD_MAIL.sent[0].raw;
   const headers = raw.split('\r\n\r\n')[0];
   assert.doesNotMatch(headers, /^Bcc:/m);
+});
+
+test('non-browser requests are refused even with a forged Origin', async () => {
+  const env = envOf();
+  assert.equal((await worker.fetch(post(BODY, { ua: 'curl/8.4.0' }), env)).status, 403);
+  assert.equal((await worker.fetch(post(BODY, { ua: '' }), env)).status, 403);
+  assert.equal((await worker.fetch(post(BODY, { site: 'cross-site' }), env)).status, 403);
+  assert.equal((await worker.fetch(post(BODY, { type: 'text/plain' }), env)).status, 403);
+  assert.equal(env.LEADS_DB.rows.length, 0);
+  assert.equal((await worker.fetch(post(BODY, { site: null }), env, ctxOf())).status, 200, 'older browsers send no Sec-Fetch-Site');
+});
+
+test('a valid reply email is required', async () => {
+  const env = envOf();
+  for (const email of [undefined, '', 'not-an-address', 'ada@example.org\r\nBcc: x@evil.example']) {
+    const res = await worker.fetch(post({ ...BODY, email }), env, ctxOf());
+    assert.equal(res.status, 400, String(email));
+    assert.deepEqual(await res.json(), { ok: false, error: 'email' });
+  }
+  assert.equal(env.LEADS_DB.rows.length, 0);
+  assert.equal(env.LEAD_MAIL.tried.length, 0);
+});
+
+test('minimum fill time: too fast is dropped silently, missing timing is 400, timing is never stored', async () => {
+  const env = envOf();
+  assert.equal((await worker.fetch(post({ ...BODY, fill_ms: 800 }), env, ctxOf())).status, 200);
+  assert.equal(env.LEADS_DB.rows.length, 0);
+  assert.equal(env.LEAD_MAIL.tried.length, 0);
+  const { fill_ms, ...noTiming } = BODY;
+  assert.equal((await worker.fetch(post(noTiming), env, ctxOf())).status, 400);
+  assert.equal((await worker.fetch(post({ ...BODY, fill_ms: 'abc' }), env, ctxOf())).status, 400);
+  const ctx = ctxOf();
+  assert.equal((await worker.fetch(post(BODY), env, ctx)).status, 200);
+  await ctx.settle();
+  assert.ok(!('fill_ms' in JSON.parse(env.LEADS_DB.rows[0].fields_json)));
+});
+
+test('daily caps: per client over 24 h, and for everyone together', async () => {
+  const env = envOf({ LEAD_HOURLY_MAX: '100', LEAD_DAILY_MAX: '3', LEAD_GLOBAL_DAILY_MAX: '5' });
+  for (let i = 0; i < 3; i++) assert.equal((await worker.fetch(post(BODY), env, ctxOf())).status, 200);
+  assert.equal((await worker.fetch(post(BODY), env, ctxOf())).status, 429, 'fourth from the same client today');
+  // older rows fall out of the day window
+  env.LEADS_DB.rows[0].created_at = new Date(Date.now() - 2 * 86400e3).toISOString();
+  assert.equal((await worker.fetch(post(BODY), env, ctxOf())).status, 200);
+  assert.equal((await worker.fetch(post(BODY, { ip: '192.0.2.10' }), env, ctxOf())).status, 200);
+  assert.equal((await worker.fetch(post(BODY, { ip: '192.0.2.11' }), env, ctxOf())).status, 200);
+  const res = await worker.fetch(post(BODY, { ip: '192.0.2.12' }), env, ctxOf());
+  assert.equal(res.status, 429, 'global cap: five in the last day');
+  assert.deepEqual(await res.json(), { ok: false, error: 'busy' });
 });
 
 test('other /api paths 404', async () => {
@@ -248,7 +306,7 @@ test('other /api paths 404', async () => {
 
 test('the organisation field lands in the company column', async () => {
   const env = envOf({});
-  const res = await worker.fetch(post({ kind: 'study', name: 'Ada', email: 'ada@example.org', organisation: 'Rural Agency', message: 'two districts' }), env);
+  const res = await worker.fetch(post({ kind: 'study', name: 'Ada', email: 'ada@example.org', organisation: 'Rural Agency', message: 'two districts', fill_ms: 12000 }), env);
   assert.equal(res.status, 200);
   assert.equal(env.LEADS_DB.rows.at(-1).company, 'Rural Agency');
 });

@@ -20,6 +20,7 @@
 
   var form = document.getElementById('lead-form');
   if (!form) return;
+  var shown = Date.now();   // the Worker drops submits faster than a person can fill the form (fill_ms)
   var status = form.querySelector('.form-status');
   var button = form.querySelector('button[type=submit]');
   function say(msg, ok) { status.textContent = msg; status.className = 'form-status ' + (ok ? 'ok' : 'err'); }
@@ -31,6 +32,7 @@
     new FormData(form).forEach(function (v, k) { data[k] = String(v).trim(); });
     if (data.website) { say('Thank you. We will reply within two working days.', true); form.reset(); return; } // honeypot
     delete data.website;
+    data.fill_ms = Date.now() - shown;
     try {
       var src = JSON.parse(sessionStorage.getItem(KEY) || '{}');
       data.src_utm = src.utm || ''; data.src_ref = src.ref || ''; data.src_landing = src.landing || '';

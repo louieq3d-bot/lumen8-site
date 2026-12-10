@@ -5,17 +5,19 @@
   "name": "lumen8-site-edge",
   "main": "./worker.js",
   "compatibility_date": "2026-10-01",
-  // Every address the binding may send to must be a VERIFIED destination in Email Routing for lumen8.ai
-  // (Cloudflare dashboard > Email > Email Routing > Destination addresses).
-  "send_email": [{ "name": "LEAD_MAIL", "allowed_destination_addresses": ["sales@lumen8.ai", "louie.q3d@gmail.com"] }],
+  // Every address the binding sends to must be a VERIFIED destination in Email Routing for lumen8.ai
+  // (Cloudflare dashboard > Email > Email Routing > Destination addresses). No allow-list here: the fallback address is
+  // personal, so it lives only in the secret LEAD_TO_FALLBACK (`wrangler secret put LEAD_TO_FALLBACK`), not in git.
+  "send_email": [{ "name": "LEAD_MAIL" }],
   "vars": {
     // LEAD_INBOX: filed in Mothership Mail through /ingest (secrets LEAD_INBOX_URLS, LEAD_INGEST_SECRET); the send_email
     // targets below are only the fallback (sales@ itself is refused there as unverified, so LEAD_TO_FALLBACK takes it)
     "LEAD_INBOX": "sales@lumen8.ai",
     "LEAD_TO": "sales@lumen8.ai",
-    "LEAD_TO_FALLBACK": "louie.q3d@gmail.com",
     "CONSENT_VERSION": "study-form-notice-2026-11-27",
-    "LEAD_HOURLY_MAX": "10"
+    "LEAD_HOURLY_MAX": "10",
+    "LEAD_DAILY_MAX": "20",
+    "LEAD_GLOBAL_DAILY_MAX": "200"
   },
   "d1_databases": [{ "binding": "LEADS_DB", "database_name": "lumen8-leads", "database_id": "fbb852d2-4b94-4a83-8629-c5e811d8a295" }],
   "ratelimits": [{ "name": "LEAD_RL", "namespace_id": "4108", "simple": { "limit": 5, "period": 60 } }],
