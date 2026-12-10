@@ -18,6 +18,8 @@ Request access How it works
 
 Priority ranking Village digital twin Solar + storage sizing Tariff studio Funding stack Grant drafting Hazard & climate Grid arrival Social licence Construction pack Satellite verification
 
+## How it works: from a country to a build order
+
 01 · SCREEN
 
 ### Rank the whole country.
@@ -148,25 +150,25 @@ A single village is too small for institutional capital and too expensive to stu
 
 01
 
-#### The study cost disappears
+### The study cost disappears
 
 What used to be a bespoke consultant engagement per site becomes a repeatable run. Portfolios of hundreds of villages are screened in an afternoon.
 
 02
 
-#### Sites become portfolios
+### Sites become portfolios
 
 Because every village is analysed the same way, they can be bundled into fundable tranches with consistent risk and return figures.
 
 03
 
-#### Engineering comes with the finance
+### Engineering comes with the finance
 
 Lenders see a design, not a sketch. Drawings, bills of material and code checks sit beside the financial model in the same dossier.
 
 04
 
-#### Impact is measured afterwards
+### Impact is measured afterwards
 
 Satellite re-observation and a behavioural twin turn impact from a promise into a measurement, with every result signed.
 

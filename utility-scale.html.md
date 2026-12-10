@@ -188,25 +188,25 @@ A design tool is only useful if an engineer can trust what it hands over. Every 
 
 01
 
-#### Production-grade today
+### Production-grade today
 
 Site, resource, layout, electrical design, yield, cost, finance and documents run end to end and are wired into the workspace.
 
 02
 
-#### Maturing, and labelled as such
+### Maturing, and labelled as such
 
 Terrain earthworks, storage dispatch and grid-code profiles are in active development. The pack flags them rather than pretending.
 
 03
 
-#### Offline by design
+### Offline by design
 
 Curated reference sites carry a baked ten-year weather record so the full pipeline runs with the network unplugged.
 
 04
 
-#### Reproducible runs
+### Reproducible runs
 
 Each design slice is hashed. Two engineers running the same boundary get the same drawings, and can prove it.
 

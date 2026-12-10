@@ -381,25 +381,25 @@ A platform that decides where money goes has to show its working. Lumen8 is buil
 
 01
 
-#### Every number carries its source
+### Every number carries its source
 
 Each dataset is stamped with where it came from and how fresh it is. Real, modelled and placeholder data are labelled differently on screen.
 
 02
 
-#### Every run is reproducible
+### Every run is reproducible
 
 The same inputs give the same outputs, and each run is hashed so a reviewer can confirm the document they hold matches the analysis that produced it.
 
 03
 
-#### Every design is checked against code
+### Every design is checked against code
 
 Electrical designs run through standards-based rule sets before they leave the platform. Failures are reported, not hidden.
 
 04
 
-#### Every claim is verifiable from orbit
+### Every claim is verifiable from orbit
 
 Built assets are re-observed by satellite so impact and carbon are measured against what actually exists on the ground.
 
@@ -698,25 +698,25 @@ A design tool is only useful if an engineer can trust what it hands over. Every 
 
 01
 
-#### Production-grade today
+### Production-grade today
 
 Site, resource, layout, electrical design, yield, cost, finance and documents run end to end and are wired into the workspace.
 
 02
 
-#### Maturing, and labelled as such
+### Maturing, and labelled as such
 
 Terrain earthworks, storage dispatch and grid-code profiles are in active development. The pack flags them rather than pretending.
 
 03
 
-#### Offline by design
+### Offline by design
 
 Curated reference sites carry a baked ten-year weather record so the full pipeline runs with the network unplugged.
 
 04
 
-#### Reproducible runs
+### Reproducible runs
 
 Each design slice is hashed. Two engineers running the same boundary get the same drawings, and can prove it.
 
@@ -777,6 +777,8 @@ Screen every unelectrified village in a country. Pick the ones to build first. T
 Request access How it works
 
 Priority ranking Village digital twin Solar + storage sizing Tariff studio Funding stack Grant drafting Hazard & climate Grid arrival Social licence Construction pack Satellite verification
+
+## How it works: from a country to a build order
 
 01 · SCREEN
 
@@ -908,25 +910,25 @@ A single village is too small for institutional capital and too expensive to stu
 
 01
 
-#### The study cost disappears
+### The study cost disappears
 
 What used to be a bespoke consultant engagement per site becomes a repeatable run. Portfolios of hundreds of villages are screened in an afternoon.
 
 02
 
-#### Sites become portfolios
+### Sites become portfolios
 
 Because every village is analysed the same way, they can be bundled into fundable tranches with consistent risk and return figures.
 
 03
 
-#### Engineering comes with the finance
+### Engineering comes with the finance
 
 Lenders see a design, not a sketch. Drawings, bills of material and code checks sit beside the financial model in the same dossier.
 
 04
 
-#### Impact is measured afterwards
+### Impact is measured afterwards
 
 Satellite re-observation and a behavioural twin turn impact from a promise into a measurement, with every result signed.
 

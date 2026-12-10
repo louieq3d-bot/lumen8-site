@@ -377,25 +377,25 @@ A platform that decides where money goes has to show its working. Lumen8 is buil
 
 01
 
-#### Every number carries its source
+### Every number carries its source
 
 Each dataset is stamped with where it came from and how fresh it is. Real, modelled and placeholder data are labelled differently on screen.
 
 02
 
-#### Every run is reproducible
+### Every run is reproducible
 
 The same inputs give the same outputs, and each run is hashed so a reviewer can confirm the document they hold matches the analysis that produced it.
 
 03
 
-#### Every design is checked against code
+### Every design is checked against code
 
 Electrical designs run through standards-based rule sets before they leave the platform. Failures are reported, not hidden.
 
 04
 
-#### Every claim is verifiable from orbit
+### Every claim is verifiable from orbit
 
 Built assets are re-observed by satellite so impact and carbon are measured against what actually exists on the ground.
 

@@ -176,6 +176,15 @@ for p in PAGES + HELP:
     s = p.read_text(encoding="utf-8")
     if re.search(r'(?is)<meta\s+name="robots"\s+content="[^"]*noindex', s):
         continue
+    # one h1, and no skipped heading level (accessibility; 2026-12-10)
+    body = re.sub(r"(?s)<(script|svg|template)\b.*?</\1>", "", s)
+    lv = [int(x) for x in re.findall(r"<h([1-6])\b", body)]
+    if p.name != "404.html" and lv.count(1) != 1:
+        err(f"{p.relative_to(ROOT).as_posix()}: {lv.count(1)} h1 headings (want 1)")
+    for a, b in zip(lv, lv[1:]):
+        if b > a + 1:
+            err(f"{p.relative_to(ROOT).as_posix()}: heading level skips h{a} -> h{b}")
+            break
     v = visible(re.sub(r"(?s)<(pre|code)\b.*?</\1>", " ", s))
     m = DATA_SOURCES.search(v)
     if m:

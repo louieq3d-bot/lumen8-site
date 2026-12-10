@@ -296,7 +296,7 @@ main{position:relative;z-index:1}
 .row{display:grid;grid-template-columns:64px 1fr;gap:20px;padding:30px 0;border-top:1px solid var(--line)}
 .row:last-child{border-bottom:1px solid var(--line)}
 .row .n{font-family:var(--font-m);font-size:12px;letter-spacing:.2em;color:var(--amber);padding-top:6px}
-.row h4{font-size:clamp(19px,1.6vw,24px);margin-bottom:8px}
+.row h3,.row h4{font-size:clamp(19px,1.6vw,24px);margin-bottom:8px}
 .row p{color:var(--ink-2);font-size:15px;max-width:60ch}
 
 /* ---------- audience ---------- */
@@ -402,7 +402,7 @@ footer{position:relative;padding:80px 0 34px;border-top:1px solid var(--line);ov
 .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px;margin-bottom:60px}
 @media (max-width:900px){.foot-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
-footer h5{font-family:var(--font-m);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+footer h5,footer .foot-h{margin:0 0 16px;line-height:inherit;font-weight:700;text-wrap:wrap;font-family:var(--font-m);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
 footer ul{list-style:none;display:grid;gap:10px}
 footer li a{color:var(--ink-2);font-size:14px;transition:color .25s}
 footer li a:hover{color:var(--cyan)}
@@ -1265,7 +1265,7 @@ body{font-size:15.5px;line-height:1.58}
 .hs-card{flex-basis:min(440px,80vw);min-height:min(300px,40vh)}
 .statement{padding:clamp(56px,8vw,104px) 0}
 .statement h2{font-size:clamp(26px,3.4vw,48px)}
-.row h4{font-size:clamp(17px,1.35vw,20px)}
+.row h3,.row h4{font-size:clamp(17px,1.35vw,20px)}
 .row p{font-size:14px}
 .mod{padding:clamp(48px,6vw,84px) 0}
 .mod.full{min-height:min(82svh,720px);padding:clamp(96px,11vw,140px) 0 clamp(72px,8vw,100px)}
@@ -1371,3 +1371,10 @@ body{font-size:15.5px;line-height:1.58}
 th[aria-sort] .gap-sort span{border-top-color:var(--cyan);opacity:1}
 th[aria-sort=ascending] .gap-sort span{border-top:0;border-bottom:5px solid var(--cyan)}
 #gap-table tfoot th,#gap-table tfoot td{color:var(--muted)}
+
+/* visually hidden, still read by screen readers (heading order, 2026-12-10) */
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+/* the API link only where the header has room; the mobile menu and footer always carry it */
+@media (min-width:1101px) and (max-width:1240px){.links a.nav-demo[href="/developers.html"]{display:none}}
+/* with Demo and API in the header the full nav needs about 1,100 px; below that the menu button takes over */
+@media (max-width:1100px){.links,.nav-cta .btn{display:none}.burger{display:flex}}
