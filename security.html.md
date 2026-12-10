@@ -52,7 +52,7 @@ So you can weigh the above fairly:
 - No individual user accounts, single sign-on or two-step sign-in on the platform yet. Sign-in is one shared access password per deployment, not one per customer team: everyone who has it signs in to the same deployment.
 - No automated test yet that proves one organisation cannot read another's API data; the separation is enforced in the code paths described above.
 - Being added: a key holder revoking their own API key, and deleting job records. Today `delete_site` removes a site, its designs and its uploaded weather, but the site's job records (the request and a result summary) stay; write to us to have a key revoked or job records removed.
-- No published retention period for API sites, designs and jobs: they stay until you delete them or ask us to.
+- No published retention period for API sites, designs and jobs: sites and designs stay until you delete them, job records until you ask us to remove them.
 - No backup copy with a separate hosting provider or outside the Netherlands (see backups).
 
 ## Reporting a security problem
