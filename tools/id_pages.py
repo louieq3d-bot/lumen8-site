@@ -3,7 +3,8 @@
 hreflang with its English original.
 
 Indonesia is Lumen8's first market, so the pages a programme team or developer there reads first exist in Indonesian:
-the home page, rural electrification, utility-scale solar + storage and feasibility studies. The text is a real
+the home page, rural electrification, utility-scale solar + storage, feasibility studies and (wave 3) the
+developer page. The text is a real
 translation of what the English pages say, shortened; it adds no figure or claim the English pages do not make.
 The chrome (header, footer) is the shared English chrome from tools/pages.py, as on the demo pages.
 
@@ -36,6 +37,7 @@ PAIRS = {
     "/id/elektrifikasi-desa/": "/rural-electrification.html",
     "/id/plts-skala-utilitas/": "/utility-scale.html",
     "/id/studi-kelayakan/": "/studies.html",
+    "/id/pengembang/": "/developers.html",
 }
 
 ARROW = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" '
@@ -166,8 +168,8 @@ insinyur Anda bisa memeriksanya.</p>
 
 <h2 id="pengembang">Untuk pengembang dan agen AI</h2>
 <p>Mesin yang sama tersedia sebagai API REST dan MCP di api.lumen8.ai: kirim batas lahan di Indonesia, dapatkan
-desain PLTS dengan baterai, energi per jam, biaya, pembiayaan dan gambar. Dokumentasinya dalam bahasa Inggris:
-<a href="/developers.html" hreflang="en">Agent API untuk pengembang</a>.</p>
+desain PLTS dengan baterai, energi per jam, biaya, pembiayaan dan gambar:
+<a href="/id/pengembang/">Agent API untuk pengembang</a>.</p>
 
 <h2 id="pertanyaan">Pertanyaan</h2>
 <div class="faq">
@@ -266,8 +268,8 @@ halaman.</li>
 belum selesai dicantumkan.</li>
 <li><b>Tinjau bersama insinyur Anda</b>: paket dibuat untuk diperiksa, angka dan gambarnya dibahas bersama.</li>
 </ol>
-<p>Tim pengembang dapat menjalankan mesin yang sama lewat <a href="/developers.html" hreflang="en">Agent API (REST +
-MCP)</a>, dokumentasi dalam bahasa Inggris.</p>
+<p>Tim pengembang dapat menjalankan mesin yang sama lewat <a href="/id/pengembang/">Agent API (REST +
+MCP)</a>.</p>
 {cta(("/id/studi-kelayakan/", "Ajukan studi kelayakan"), ("/id/demo/#utility-1", "Lihat demo PLTS + baterai"))}
 
 <h2 id="pertanyaan">Pertanyaan</h2>
@@ -350,11 +352,145 @@ kerjanya.</p>
 </div>
 """, "Studi kelayakan", [STUDY_FAQ_LD], scripts='<script src="/lead-form.js" defer></script>\n')
 
-FILES = {"/id/": HOME, "/id/elektrifikasi-desa/": RURAL, "/id/plts-skala-utilitas/": UTIL, "/id/studi-kelayakan/": STUDY}
+# -------------------------------------------------------------------------------------------- /id/pengembang/
+# Wave 3: the developer page in Indonesian, translated from developers.html (tools/pages.py); code, tool names and
+# headers stay as they are in the API.
+API = P.API
+DEV_FAQ, DEV_FAQ_LD = faq([
+    ("Negara mana yang dicakup API?",
+     "Saat ini Indonesia. Batas lahan di luar Indonesia ditolak dengan pesan galat yang jelas. Pasar lain dikerjakan "
+     "sebagai studi kelayakan, bukan lewat API."),
+    ("Bagaimana cara mendapatkan kunci?",
+     "Isi formulir di halaman ini atau kirim email ke hello@lumen8.ai tentang apa yang ingin Anda bangun. Kunci "
+     "diberikan secara manual; belum ada pendaftaran mandiri dan belum ada daftar harga publik."),
+    ("Apakah MCP sama dengan API REST?",
+     "Ya. Keduanya membaca satu daftar alat yang sama, sehingga setiap alat punya argumen yang sama dan memberi hasil "
+     "yang sama lewat jalur mana pun."),
+    ("Apakah hasilnya layak bank (bankable)?",
+     "Tidak. API memberikan perkiraan perencanaan dan kelayakan dengan setiap asumsi dan peringatan dicantumkan. "
+     "Hasilnya bukan laporan insinyur independen dan bukan desain rinci."),
+])
+
+DEV = page(
+    "/id/pengembang/", "Agent API untuk Desain PLTS dan Baterai (REST + MCP) — Lumen8",
+    "Agent API Lumen8 mendesain PLTS skala utilitas dengan baterai di Indonesia dari batas lahan: tata letak, energi "
+    "8.760 jam, biaya, pembiayaan dan gambar, lewat REST atau MCP untuk agen AI.",
+    "Untuk pengembang", "Agent API",
+    "Satu API, dua pintu: REST untuk perangkat lunak Anda dan MCP untuk agen AI. Kirim batas lahan di Indonesia dan "
+    "dapatkan PLTS dengan baterai beserta tata letak, energi per jam, biaya, pembiayaan dan gambarnya.", f"""
+<h2 id="fungsi">Apa yang dikerjakan</h2>
+<p>API menjalankan mesin yang sama dengan platform Lumen8, tahap demi tahap:</p>
+<ol class="doc-list">
+<li><b>Lokasi</b>: Anda mengirim batas lahan (KMZ, KML atau GeoJSON). API mengembalikan luas, provinsi dan kabupaten,
+serta jaringan di sekitarnya: jaringan tegangan menengah, gardu induk, pembangkit dan saluran tegangan tinggi beserta
+jaraknya, dan rencana pengembangan jaringan untuk provinsi tersebut.</li>
+<li><b>Sumber daya</b>: satu tahun cuaca per jam untuk lokasi dari satelit dan arsip cuaca global, medan, cakrawala
+jauh, kotoran panel dari catatan hujan dan albedo tanah. Anda juga bisa mengunggah berkas cuaca hasil pengukuran
+sendiri.</li>
+<li><b>Tata letak</b>: modul, struktur (rangka tetap atau pelacak satu sumbu), inverter, string dan jalan ditempatkan
+di dalam batas lahan, dengan bayangan dekat.</li>
+<li><b>Energi</b>: simulasi 8.760 jam dari radiasi sampai titik sambung, dengan rantai kerugian, pemotongan daya,
+batas ekspor dan pengaturan baterai.</li>
+<li><b>Pembiayaan</b>: biaya modal dan operasi, sambungan jaringan, LCOE, IRR, NPV dan rasio cakupan utang, dengan
+arus kas yang bisa dibuka di spreadsheet.</li>
+</ol>
+<p>Setiap proses mencantumkan asumsi dan peringatannya, mencatat versi mesin, dan bisa diekspor sebagai tata letak
+(GeoJSON, KMZ, DXF, LandXML), diagram satu garis, daftar kuantitas, CSV per jam, buku kerja arus kas, kasus PVsyst
+atau SAM, atau laporan desain dalam bahasa Inggris atau bahasa Indonesia.</p>
+<p>Ingin melihat langkah-langkahnya sebelum menulis kode? <a href="/id/demo/">Demo interaktif</a> menjalankan versi
+sederhana dan ilustratif di peramban Anda.</p>
+
+<h2 id="antarmuka">REST dan MCP</h2>
+<div class="doc-table"><table><tbody>
+<tr><th>MCP (untuk agen AI)</th><td><code>POST {API}/mcp</code>: Streamable HTTP, JSON tanpa status</td></tr>
+<tr><th>REST</th><td><code>{API}/v1/…</code></td></tr>
+<tr><th>Autentikasi</th><td><code>Authorization: Bearer l8_live_…</code> atau <code>X-API-Key</code> di setiap panggilan</td></tr>
+<tr><th>Terbuka tanpa kunci</th><td>{P.open_rows}</td></tr>
+</tbody></table></div>
+<p>Seluruh kontraknya publik dan bisa dibaca tanpa kunci (dalam bahasa Inggris):</p>
+<ul class="doc-list">
+<li><a href="{API}/docs" rel="noopener">Halaman pengembang API</a>: mulai cepat, pengaturan klien MCP dan verifikasi
+webhook.</li>
+<li><a href="{API}/v1/openapi.json" rel="noopener">Dokumen OpenAPI 3.1</a>: setiap rute dan alat, skema galat, header
+batas laju, <code>Idempotency-Key</code> dan webhook <code>job.finished</code>.</li>
+<li><a href="{API}/v1/tools" rel="noopener">Daftar alat dengan skema JSON</a>: daftar yang sama dengan hasil panggilan
+MCP <code>tools/list</code>.</li>
+<li><a href="{API}/llms.txt" rel="noopener">llms.txt</a> untuk agen AI dan
+<a href="{API}/.well-known/mcp.json" rel="noopener">kartu server MCP</a>.</li>
+</ul>
+<p>Panggilan yang membaca atau membuat lokasi, desain dan pekerjaan Anda memerlukan kunci.</p>
+<p>Contoh entri klien MCP (nama berkasnya tergantung agen Anda):</p>
+<pre><code>{{"mcpServers": {{"lumen8": {{"url": "{API}/mcp",
+  "headers": {{"Authorization": "Bearer l8_live_…"}}}}}}}}</code></pre>
+
+<h2 id="alat">Alat-alatnya</h2>
+<div class="doc-table"><table>
+<thead><tr><th>Kelompok</th><th>Alat</th></tr></thead>
+<tbody>
+<tr><th>Lokasi dan jaringan</th><td><code>create_site</code>, <code>get_site</code>, <code>list_sites</code>,
+<code>update_site</code>, <code>delete_site</code>, <code>grid_context</code>, <code>upload_weather</code></td></tr>
+<tr><th>Proses desain</th><td><code>validate_design</code> (uji kering, di bawah satu detik, tidak ditagih),
+<code>run_design</code>, <code>run_batch</code> (2 sampai 20 varian di satu lokasi), <code>optimise_plant</code> (mencari
+LCOE, IRR, NPV atau cakupan utang terbaik), <code>rerun_design</code>, <code>size_storage</code></td></tr>
+<tr><th>Pekerjaan</th><td><code>get_job</code> (long-poll), <code>list_jobs</code>, <code>cancel_job</code></td></tr>
+<tr><th>Hasil</th><td><code>get_design</code>, <code>list_designs</code>, <code>compare_designs</code>,
+<code>shading_report</code>, <code>export_design</code> (tautan bertanda tangan, berlaku satu jam)</td></tr>
+<tr><th>Referensi</th><td><code>list_catalog</code>, <code>get_schema</code>, <code>changelog</code>, <code>whoami</code></td></tr>
+</tbody></table></div>
+<p>Proses desain berjalan sebagai pekerjaan asinkron: kirim <code>wait_s</code> untuk menunggu langsung, atau periksa
+berkala. Header <code>Idempotency-Key</code> mengembalikan pekerjaan yang sama untuk permintaan yang sama,
+<code>callback_url</code> menerima pekerjaan yang selesai dengan tanda tangan HMAC, dan <code>engine_version</code>
+menolak perubahan mesin diam-diam. Permintaan yang akan ditolak mesin langsung gagal dengan HTTP 400 dan tidak pernah
+masuk antrean.</p>
+<p>Halaman referensi (bahasa Inggris): <a href="/help/api/tool-create-site.html" hreflang="en">create_site</a>,
+<a href="/help/api/tool-validate-design.html" hreflang="en">validate_design</a>,
+<a href="/help/api/tool-export-design.html" hreflang="en">export_design</a>,
+<a href="/help/api/tool-upload-weather.html" hreflang="en">upload_weather</a>,
+<a href="/help/api/handle-api-errors.html" hreflang="en">galat</a> dan <a href="/help/" hreflang="en">pusat bantuan</a>.</p>
+
+<h2 id="contoh">Panggilan pertama</h2>
+<pre><code>K="Authorization: Bearer $LUMEN8_KEY"
+# desain di lokasi yang sudah ada: batas ekspor 20 MW, baterai 10 MW / 4 jam; tunggu langsung sampai 50 detik
+curl -H "$K" -H "Content-Type: application/json" -X POST {API}/v1/sites/site_…/designs \\
+     -d '{{"design":{{"export_limit_mw":20,"bess":{{"power_mw":10,"duration_h":4}}}},"wait_s":50}}'
+curl -H "$K" "{API}/v1/jobs/job_…?wait_s=50"</code></pre>
+
+<h2 id="minta-kunci">Minta kunci API</h2>
+<p>Ceritakan apa yang ingin Anda bangun. Kunci diberikan secara manual, biasanya setelah panggilan singkat; kami
+menjawab dari hello@lumen8.ai. Tahapan kerja sama dan cara penetapan harga dijelaskan di halaman
+<a href="/pricing.html" hreflang="en">cara kerja kerja sama</a> (bahasa Inggris).</p>
+<form class="lead-form" id="lead-form" data-kind="api" novalidate
+  data-msg-ok="Terima kasih. Kami akan membalas dalam dua hari kerja."
+  data-msg-sending="Mengirim…"
+  data-msg-fail="Maaf, pesan tidak terkirim. Silakan kirim email ke hello@lumen8.ai.">
+  <label>Nama Anda<input name="name" autocomplete="name" required maxlength="120"></label>
+  <label>Email kantor<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+  <label>Organisasi<input name="organisation" autocomplete="organization" required maxlength="160"></label>
+  <label>Apa yang ingin Anda bangun, dan kira-kira berapa lokasi<textarea name="message" rows="4" required maxlength="2000"></textarea></label>
+  <label>Dari mana Anda mengenal kami?<select name="heard">{heard_id}</select></label>
+  <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <p class="form-note">Data ini hanya kami pakai untuk menjawab Anda; lihat
+  <a href="/privacy.html" hreflang="en">pemberitahuan privasi</a> (bahasa Inggris).</p>
+  <button class="btn primary" type="submit"><span>Minta kunci</span></button>
+  <p class="form-status" role="status" aria-live="polite"></p>
+</form>
+<p>Lebih suka email? Tulis ke <a href="mailto:hello@lumen8.ai?subject=Kunci%20API%20Lumen8">hello@lumen8.ai</a>.
+Butuh jawabannya, bukan API-nya? <a href="/id/studi-kelayakan/">Ajukan studi kelayakan</a>.</p>
+
+<h2 id="pertanyaan">Pertanyaan</h2>
+<div class="faq">
+{DEV_FAQ}
+</div>
+""", "Agent API", [DEV_FAQ_LD], scripts='<script src="/lead-form.js" defer></script>\n')
+
+
+FILES = {"/id/": HOME, "/id/elektrifikasi-desa/": RURAL, "/id/plts-skala-utilitas/": UTIL, "/id/studi-kelayakan/": STUDY,
+         "/id/pengembang/": DEV}
 LLMS = [("/id/", "Lumen8 untuk Indonesia (beranda bahasa Indonesia)"),
         ("/id/elektrifikasi-desa/", "Perencanaan elektrifikasi desa dan jaringan mini"),
         ("/id/plts-skala-utilitas/", "Desain PLTS skala utilitas dengan baterai"),
-        ("/id/studi-kelayakan/", "Studi kelayakan: lingkup, hasil, waktu, cara mengajukan")]
+        ("/id/studi-kelayakan/", "Studi kelayakan: lingkup, hasil, waktu, cara mengajukan"),
+        ("/id/pengembang/", "Agent API (REST + MCP) untuk pengembang: desain PLTS dan baterai dari batas lahan")]
 
 
 def marked(text: str, begin: str, end: str, block: str, anchor: str) -> str:

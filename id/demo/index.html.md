@@ -79,13 +79,13 @@ Contoh ilustrasi: masukan representatif dan model per jam yang disederhanakan. I
 
 Kirimkan koordinat, batas lahan, atau daftar desa. Kami menjalankannya melalui mesin dan membahas hasilnya bersama Anda, dengan setiap asumsi dinyatakan.
 
-[Minta studi](https://lumen8.ai/studies.html#request) [Cara kerja studi](https://lumen8.ai/studies.html)
+[Minta studi](https://lumen8.ai/id/studi-kelayakan/#ajukan) [Cara kerja studi](https://lumen8.ai/id/studi-kelayakan/)
 
 ### Lebih suka memanggil mesin dari perangkat Anda sendiri?
 
 API agen (REST dan MCP) di api.lumen8.ai membuat lokasi PLTS dan baterai dari batas lahan, memvalidasi desain, dan mengekspor hasil. Kunci API diberikan kepada pelanggan studi dan tim mitra.
 
-[Baca referensi API (bahasa Inggris)](https://lumen8.ai/developers.html) · [Minta akses API](https://lumen8.ai/developers.html#request-key)
+[Baca halaman API untuk pengembang](https://lumen8.ai/id/pengembang/) · [Minta akses API](https://lumen8.ai/id/pengembang/#minta-kunci)
 
 ## Pertanyaan tentang demo
 

@@ -77,7 +77,7 @@
         '<dl class="dm-kpis" aria-live="polite"></dl>' +
         '<div class="dm-nav"><button type="button" class="btn ghost sm" data-go="-1"><span>' + esc(t('prev')) +
         '</span></button><span class="dm-count"></span><button type="button" class="btn primary sm" data-go="1"><span>' +
-        esc(t('next')) + '</span></button><a class="btn primary sm dm-run" href="/studies.html#request"><span>' +
+        esc(t('next')) + '</span></button><a class="btn primary sm dm-run" href="' + esc(I.study || '/studies.html#request') + '"><span>' +
         esc(t('cta_run')) + '</span></a></div>' +
       '</div>' +
     '</div>' +

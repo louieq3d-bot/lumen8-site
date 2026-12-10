@@ -33,7 +33,7 @@ Setiap langkah mencatat apa yang dikerjakan, apa yang diasumsikan dan apa yang b
 
 ## Untuk pengembang dan agen AI
 
-Mesin yang sama tersedia sebagai API REST dan MCP di api.lumen8.ai: kirim batas lahan di Indonesia, dapatkan desain PLTS dengan baterai, energi per jam, biaya, pembiayaan dan gambar. Dokumentasinya dalam bahasa Inggris: [Agent API untuk pengembang](https://lumen8.ai/developers.html).
+Mesin yang sama tersedia sebagai API REST dan MCP di api.lumen8.ai: kirim batas lahan di Indonesia, dapatkan desain PLTS dengan baterai, energi per jam, biaya, pembiayaan dan gambar: [Agent API untuk pengembang](https://lumen8.ai/id/pengembang/).
 
 ## Pertanyaan
 

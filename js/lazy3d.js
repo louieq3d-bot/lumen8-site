@@ -27,8 +27,27 @@
       return /swiftshader|llvmpipe|softpipe|software|basic render/i.test(r);
     } catch (e) { return true; }
   }
+  /* wave 3: on phones, small screens, slow devices, data saver and reduced motion the hero keeps its still poster or
+     2D field (no hero3d.js), and three.js with the module scenes loads only when a 3D card comes near the screen:
+     ~1 MB of script and a GPU-bound loop that a phone otherwise pays for at once, in battery and blocked taps */
+  function lite() {
+    var m = window.matchMedia;
+    return m('(prefers-reduced-motion: reduce)').matches || m('(max-width: 900px)').matches ||
+      (navigator.deviceMemory && navigator.deviceMemory <= 4) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4) ||
+      (navigator.connection && navigator.connection.saveData) || false;
+  }
   function go() { if (started) return; started = true; if (softwareGL()) return; load(0); }
   function idle() { ('requestIdleCallback' in window) ? requestIdleCallback(go, { timeout: 2500 }) : setTimeout(go, 600); }
+  if (lite()) {
+    if (SRC.length > 2) SRC.pop();
+    var cards = document.querySelectorAll('canvas[data-holo]');
+    if (!cards.length || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (en) {
+      for (var i = 0; i < en.length; i++) if (en[i].isIntersecting) { io.disconnect(); go(); return; }
+    }, { rootMargin: '400px 0px' });
+    for (var i = 0; i < cards.length; i++) io.observe(cards[i]);
+    return;
+  }
   if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle, { once: true });
   /* someone who starts interacting early gets the scenes at once */
   ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(function (e) { window.addEventListener(e, go, { once: true, passive: true }); });

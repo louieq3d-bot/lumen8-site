@@ -43,7 +43,7 @@
     const pulses = []; for (let i = 0; i < 6; i++) pulses.push({ k: (r() * N) | 0, u: r(), v: .05 + r() * .05 });
     const eqs = []; for (let i = 0; i < 6; i++) eqs.push({ s: EQ[(i * 3 + ((r() * EQ.length) | 0)) % EQ.length], x: r(), y: r(), a: r() * 10, v: 5 + r() * 6, c: cols[i % cols.length] });
     const st = { cv, ctx, cols, strands, sines, nodes, fires, pulses, eqs, t: r() * 40, vis: false, W: 0, H: 0, grad: null, dots: null, last: 0 };
-    const size = () => { const d = Math.min(1.5, devicePixelRatio || 1); st.W = cv.clientWidth; st.H = cv.clientHeight; cv.width = st.W * d; cv.height = st.H * d; ctx.setTransform(d, 0, 0, d, 0, 0); st.grad = null; st.dots = null; };
+    const size = () => { const d = Math.min(1.5, devicePixelRatio || 1); st.W = cv.clientWidth; st.H = cv.clientHeight; cv.width = st.W * d; cv.height = st.H * d; ctx.setTransform(d, 0, 0, d, 0, 0); st.grad = null; st.dots = null; st.last = 0; };
     size(); new ResizeObserver(size).observe(cv);
     new IntersectionObserver((e) => { st.vis = e[0].isIntersecting; }).observe(cv);
     list.push(st);
@@ -83,7 +83,20 @@
     ctx.globalCompositeOperation = 'source-over';
   }
   window.addEventListener('l8:theme', (e) => { day = !!(e.detail && e.detail.light); list.forEach((st) => { st.grad = null; st.last = 0; }); });
+  /* wave 3 (home TBT): the loop starts once the page has loaded and the main thread is idle, runs at about 30 frames
+     a second on small screens and slow devices, and under reduced motion each strip is drawn once, still. */
+  const lite = window.matchMedia('(max-width: 700px)').matches || (navigator.deviceMemory && navigator.deviceMemory <= 4) ||
+    (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4);
+  const STEP = lite ? 32 : 15;
   let last = performance.now();
-  function loop(now) { requestAnimationFrame(loop); const dt = Math.max(0, Math.min(.05, (now - last) / 1000)); last = now; vel *= .94; list.forEach((s) => { if (!s.vis) return; if (now - s.last < 15) return; const sdt = s.last ? Math.min(.05, (now - s.last) / 1000) : dt; s.last = now; draw(s, sdt); }); }
-  requestAnimationFrame(loop);
+  function loop(now) { requestAnimationFrame(loop); const dt = Math.max(0, Math.min(.05, (now - last) / 1000)); last = now; vel *= .94; list.forEach((s) => { if (!s.vis) return; if (now - s.last < STEP) return; const sdt = s.last ? Math.min(.05, (now - s.last) / 1000) : dt; s.last = now; draw(s, sdt); }); }
+  function still() { list.forEach((s) => { if (s.vis && !s.last) { s.last = 1; draw(s, 0); } }); requestAnimationFrame(still); }
+  function start() {
+    if (start.done) return; start.done = true;
+    if (reduce) { requestAnimationFrame(still); return; }
+    last = performance.now(); requestAnimationFrame(loop);
+  }
+  const idle = () => ('requestIdleCallback' in window) ? requestIdleCallback(start, { timeout: 2500 }) : setTimeout(start, 400);
+  if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle, { once: true });
+  ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach((e) => window.addEventListener(e, start, { once: true, passive: true }));
 })();

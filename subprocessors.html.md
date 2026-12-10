@@ -18,7 +18,7 @@ The platform (app.lumen8.ai), the API (api.lumen8.ai), study files and their bac
 |---|---|---|---|
 | Cloudflare, Inc. | Content delivery, DNS, TLS, bot protection, email routing for @lumen8.ai, the website form endpoint and its lead store (Workers, D1) | Global edge; United States | Website visitors, form submissions, email to @lumen8.ai |
 | GitHub, Inc. (Microsoft) | Hosting of the static lumen8.ai website (GitHub Pages) | United States | Website visitors (IP address in server logs) |
-| Google LLC | Web fonts loaded by the website | United States | Website visitors (IP address) |
+| Google LLC | Web fonts loaded by the platform (the lumen8.ai website serves its own fonts) | United States | Platform users (IP address) |
 | Sendinblue SAS (Brevo) | Sending transactional and service email from @lumen8.ai | France (EU) | Recipients' names and email addresses, message content |
 | PostHog Inc. (EU Cloud) | Website and product analytics: anonymous page views, and linked visits only after you consent | Germany (EU) | Usage events (no IP address kept) |
 | MapTiler AG | Base maps in the platform | Switzerland | Platform users (IP address, map tile requests) |

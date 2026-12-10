@@ -804,7 +804,7 @@ PG["id"] = {
     "cta_study": "Minta studi", "cta_how": "Cara kerja studi",
     "api_h": "Lebih suka memanggil mesin dari perangkat Anda sendiri?",
     "api_p": "API agen (REST dan MCP) di api.lumen8.ai membuat lokasi PLTS dan baterai dari batas lahan, memvalidasi desain, dan mengekspor hasil. Kunci API diberikan kepada pelanggan studi dan tim mitra.",
-    "api_docs": "Baca referensi API (bahasa Inggris)", "api_ask": "Minta akses API",
+    "api_docs": "Baca halaman API untuk pengembang", "api_ask": "Minta akses API",
     "faq_h": "Pertanyaan tentang demo",
     "faq": [
         ("Apakah ini proyek nyata?", "Bukan. Kedua lokasi adalah ilustrasi: desa, lahan, kebutuhan, dan biayanya adalah masukan representatif untuk menunjukkan metodenya, bukan data pelanggan atau proyek yang sudah dibangun."),
@@ -890,6 +890,18 @@ def static_tables(lang: str, D: dict) -> str:
 
 
 # ------------------------------------------------------------------------------------------------------- the page
+# Where a page's calls to action lead: the reader's own language when that page exists (wave 3: /id/ has its own
+# study request form and developer page), English otherwise.
+LINKS = {"study": {"id": "/id/studi-kelayakan/"}, "request": {"id": "/id/studi-kelayakan/#ajukan"},
+         "dev": {"id": "/id/pengembang/"}, "key": {"id": "/id/pengembang/#minta-kunci"}}
+LINKS_EN = {"study": "/studies.html", "request": "/studies.html#request", "dev": "/developers.html",
+            "key": "/developers.html#request-key"}
+
+
+def link(kind: str, lang: str) -> str:
+    return LINKS[kind].get(lang, LINKS_EN[kind])
+
+
 def page(lang: str, D: dict) -> str:
     u, p = UI[lang], PG[lang]
     url = "https://lumen8.ai" + path(lang)
@@ -919,7 +931,7 @@ def page(lang: str, D: dict) -> str:
         {"@type": "FAQPage", "@id": f"{url}#faq", "inLanguage": lang, "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]},
     ]
-    i18n = json.dumps({"lang": lang, "t": u}, ensure_ascii=False).replace("</", "<\\/")
+    i18n = json.dumps({"lang": lang, "study": link("request", lang), "t": u}, ensure_ascii=False).replace("</", "<\\/")
     t, d = esc(p["title"]), esc(p["desc"])
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
@@ -982,13 +994,13 @@ def page(lang: str, D: dict) -> str:
         <h2>{esc(p["cta_h"])}</h2>
         <p>{esc(p["cta_p"])}</p>
         <div class="actions">
-          <a class="btn primary" href="/studies.html#request"><span>{esc(p["cta_study"])}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="btn ghost" href="/studies.html"><span>{esc(p["cta_how"])}</span></a>
+          <a class="btn primary" href="{link("request", lang)}"><span>{esc(p["cta_study"])}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn ghost" href="{link("study", lang)}"><span>{esc(p["cta_how"])}</span></a>
         </div>
         <div class="demo-api" id="api">
           <h3>{esc(p["api_h"])}</h3>
           <p>{esc(p["api_p"])}</p>
-          <p><a href="/developers.html">{esc(p["api_docs"])}</a> · <a href="/developers.html#request-key">{esc(p["api_ask"])}</a></p>
+          <p><a href="{link("dev", lang)}">{esc(p["api_docs"])}</a> · <a href="{link("key", lang)}">{esc(p["api_ask"])}</a></p>
         </div>
       </div>
       <h2 id="faq">{esc(p["faq_h"])}</h2>

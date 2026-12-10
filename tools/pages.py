@@ -16,6 +16,7 @@ Run from the repo root: python tools/pages.py
 """
 from __future__ import annotations
 
+import datetime
 import html
 import json
 import re
@@ -98,7 +99,7 @@ LEGAL_NAV = [("legal.html", "Overview"), ("terms.html", "Terms"), ("privacy.html
 
 
 # English pages with an Indonesian twin (tools/id_pages.py): hreflang pairs in both directions
-ALTERNATES = {"studies.html": "/id/studi-kelayakan/"}
+ALTERNATES = {"studies.html": "/id/studi-kelayakan/", "developers.html": "/id/pengembang/"}
 
 
 def render(slug: str, title: str, description: str, h1: str, lead: str, body: str, *, legal: bool = True,
@@ -286,7 +287,8 @@ SUBPROCESSORS = [
      "email to @lumen8.ai"),
     ("GitHub, Inc. (Microsoft)", "Hosting of the static lumen8.ai website (GitHub Pages)", "United States",
      "Website visitors (IP address in server logs)"),
-    ("Google LLC", "Web fonts loaded by the website", "United States", "Website visitors (IP address)"),
+    ("Google LLC", "Web fonts loaded by the platform (the lumen8.ai website serves its own fonts)", "United States",
+     "Platform users (IP address)"),
     ("Sendinblue SAS (Brevo)", "Sending transactional and service email from @lumen8.ai", "France (EU)",
      "Recipients' names and email addresses, message content"),
     ("PostHog Inc. (EU Cloud)", "Website and product analytics: anonymous page views, and linked visits only after you "
@@ -539,20 +541,39 @@ service</a> and the statement of work.</p>
 
 
 # ---------------------------------------------------------------------------------------------- developers.html
-# The API contract (OpenAPI) and the API's llms.txt are linked only once they answer without a key. Checked by hand
-# when this page is regenerated (curl -s -o /dev/null -w '%{http_code}' https://api.lumen8.ai/v1/openapi.json);
-# until both say 200, the page sends people to the key request form instead. tools/check.py re-checks nothing online.
-API_DOCS_PUBLIC = False
+# The API contract (OpenAPI), its developer page and llms.txt are linked only while they answer without a key. Checked
+# by hand when this page is regenerated (curl -s -o /dev/null -w '%{http_code}' https://api.lumen8.ai/v1/openapi.json):
+# all public since API v21 (api-06e096cc, 2026-12-10, re-checked 200 at 21:15 CET). If they ever need a key again, set
+# False and the page sends people to the key request form instead. tools/check.py re-checks nothing online.
+API_DOCS_PUBLIC = True
 API = "https://api.lumen8.ai"
 
 if API_DOCS_PUBLIC:
-    contract = f"""<p>The full contract is public: the <a href="{API}/v1/openapi.json" rel="noopener">OpenAPI document</a>
-and the <a href="{API}/llms.txt" rel="noopener">llms.txt for agents</a>. The tool list with every argument comes with
-your key from <code>GET /v1/tools</code> or the MCP <code>tools/list</code> call.</p>"""
+    contract = f"""<p>The whole contract is public, no key needed to read it:</p>
+<ul class="doc-list">
+<li><a href="{API}/docs" rel="noopener">API developer page</a>: quick start, MCP client set-up and webhook
+verification.</li>
+<li><a href="{API}/v1/openapi.json" rel="noopener">OpenAPI 3.1 document</a>: every route and tool, the error schema,
+rate-limit headers, <code>Idempotency-Key</code> and the <code>job.finished</code> webhook.</li>
+<li><a href="{API}/v1/tools" rel="noopener">Tool list with JSON schemas</a>: the same list the MCP
+<code>tools/list</code> call returns.</li>
+<li><a href="{API}/llms.txt" rel="noopener">llms.txt</a> for AI agents and the
+<a href="{API}/.well-known/mcp.json" rel="noopener">MCP server card</a>.</li>
+</ul>
+<p>Calls that read or create your sites, designs and jobs need a key.</p>"""
+    open_rows = (f'<a href="{API}/docs" rel="noopener">developer page</a>, '
+                 f'<a href="{API}/v1/openapi.json" rel="noopener">OpenAPI</a>, '
+                 f'<a href="{API}/v1/tools" rel="noopener">tools</a>, '
+                 f'<a href="{API}/llms.txt" rel="noopener">llms.txt</a>, '
+                 f'<a href="{API}/.well-known/mcp.json" rel="noopener">MCP server card</a>, '
+                 f'<a href="{API}/v1/status" rel="noopener">status</a>, '
+                 f'<a href="{API}/v1/changelog" rel="noopener">changelog</a>')
 else:
     contract = """<p>The OpenAPI document (<code>GET /v1/openapi.json</code>) and the tool list with every argument
 (<code>GET /v1/tools</code>, or the MCP <code>tools/list</code> call) come with your key.
 <a href="#request-key">Request a key</a> to read them.</p>"""
+    open_rows = (f'<a href="{API}/" rel="noopener">service card</a>, <a href="{API}/v1/status" rel="noopener">status</a>, '
+                 f'<a href="{API}/v1/changelog" rel="noopener">changelog</a>')
 
 dev_faq = [
     ("Which countries does the API cover?", "Indonesia today. A site boundary outside Indonesia is refused with a clear "
@@ -605,8 +626,7 @@ simplified, illustrative version in your browser.</p>
 <tr><th>MCP (for AI agents)</th><td><code>POST {API}/mcp</code>: Streamable HTTP, stateless JSON</td></tr>
 <tr><th>REST</th><td><code>{API}/v1/…</code></td></tr>
 <tr><th>Authentication</th><td><code>Authorization: Bearer l8_live_…</code> or <code>X-API-Key</code> on every call</td></tr>
-<tr><th>Open without a key</th><td><a href="{API}/" rel="noopener">service card</a>,
-<a href="{API}/v1/status" rel="noopener">status</a>, <a href="{API}/v1/changelog" rel="noopener">changelog</a></td></tr>
+<tr><th>Open without a key</th><td>{open_rows}</td></tr>
 </tbody></table></div>
 {contract}
 <p>A typical MCP client entry (the exact file depends on your agent):</p>
@@ -646,7 +666,7 @@ curl -H "$K" "{API}/v1/jobs/job_…?wait_s=50"</code></pre>
 
 <h2 id="request-key">Request an API key</h2>
 <p>Tell us what you want to build. Keys are issued by hand, usually with a short call first; we answer from
-hello@lumen8.ai.</p>
+hello@lumen8.ai. How access is scoped and priced: <a href="/pricing.html">how engagements work</a>.</p>
 <form class="lead-form" id="lead-form" data-kind="api" novalidate>
   <label>Your name<input name="name" autocomplete="name" required maxlength="120"></label>
   <label>Work email<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
@@ -667,6 +687,218 @@ answer rather than the API? <a href="/studies.html">Request a feasibility study<
 </div>
 """, legal=False, extra_ld=[dev_faq_ld, dev_api_ld], eyebrow="For developers",
     scripts='<script src="/lead-form.js" defer></script>\n')
+
+
+
+# ------------------------------------------------------------------------------------------------- pricing.html
+# Launch readiness (review 2026-12-10, GTM/Pay lines): an honest "how engagements work" page. No price is invented:
+# studies are fixed-price per statement of work, platform and API access are quoted on request (owner decision D-L1
+# open). Limits quoted for the API are the code defaults (services/utility-api, origin/master 06e096cc).
+eng_faq = [
+    ("Why is there no price list?", "Every study is scoped to its sites and the decision it has to support, so it is "
+     "priced in the statement of work after a scoping call. API and platform access are quoted per organisation "
+     "while the first customers are onboarded. A public price list will appear on this page when there is one."),
+    ("Can I try it before I pay?", "The interactive demo shows the steps in your browser without an account. There is "
+     "no self-serve sign-up or free trial of the platform or the API today; a short call is the way in."),
+    ("How do I pay?", "Against invoice, by milestone, as the statement of work or order form sets out. When online "
+     "payment is offered, it runs through our reseller and merchant of record, as the cancellation and refunds page "
+     "explains."),
+    ("Which countries do you work in?", "Studies anywhere the data supports them; the agent API designs sites in "
+     "Indonesia only."),
+]
+eng_faq_html = "\n".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in eng_faq)
+eng_faq_ld = {"@type": "FAQPage", "@id": "https://lumen8.ai/pricing.html#faq", "mainEntity": [
+    {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in eng_faq]}
+
+PAGES["pricing.html"] = render(
+    "pricing.html", "Pricing and How Engagements Work — Lumen8",
+    "How working with Lumen8 runs: a scoping call, a fixed-price feasibility study, then platform or API access. "
+    "Prices are set per engagement and given on request; there is no public price list yet.", "How engagements work",
+    "Most work starts with a feasibility study at a fixed price agreed before it starts. Platform and API access "
+    "follow for teams that want to run the engine themselves. Prices are on request: we do not publish a price list "
+    "yet.", f"""
+<h2 id="stages">The stages</h2>
+<div class="doc-table"><table>
+<thead><tr><th>Stage</th><th>What happens</th><th>Price</th></tr></thead>
+<tbody>
+<tr><th>1. Scoping call</th><td>About 30 minutes: your sites or area, the decision you need to make and the data you
+already have. You leave knowing which study fits, if any.</td><td>Leads to a written proposal with the price</td></tr>
+<tr><th>2. Feasibility study</th><td>A pre-feasibility screen (typically 2 to 3 weeks), a feasibility study (4 to 8
+weeks) or a programme plan (6 to 12 weeks). Scope, deliverables, dates and milestones are fixed in a statement of
+work. <a href="/studies.html">What each study delivers</a>.</td><td>Fixed price per study, in the statement of work;
+billed by milestone</td></tr>
+<tr><th>3. Platform access</th><td>Study customers work with their results on the Lumen8 platform: interim results
+during the study, then the sites, designs and files afterwards. Access is set up for your team by us.</td><td>On
+request, in the order form</td></tr>
+<tr><th>4. API access</th><td>Developers and AI agents run the utility-scale engine (Indonesia) over REST or MCP with
+an organisation key. The <a href="/developers.html">contract is public</a>; keys are issued by hand after a short
+call.</td><td>On request, in the order form</td></tr>
+</tbody></table></div>
+
+<h2 id="api">API access in detail</h2>
+<ul class="doc-list">
+<li>One key per organisation, or several; every site, design and job belongs to that organisation.</li>
+<li>Default limits per key: 60 requests a minute and 200 design runs a day. Other limits are set in the order form.</li>
+<li>Only design runs count as runs. A dry run (<code>validate_design</code>) and a job that fails are not billed.</li>
+<li>Every response carries rate-limit headers, and <code>get_usage</code> shows calls and runs per day.</li>
+</ul>
+
+<h2 id="not-yet">What we do not offer yet</h2>
+<ul class="doc-list">
+<li>A public price list, a self-serve sign-up or a free trial.</li>
+<li>Online card payment.</li>
+<li>Results that replace an independent engineer's report: studies and API runs are planning and feasibility
+estimates with every assumption stated.</li>
+</ul>
+<p>Cancellation and refunds are set out on the <a href="/refunds.html">cancellation and refunds page</a>, and every
+engagement is governed by the <a href="/terms.html">terms of service</a>.</p>
+<div class="actions"><a class="btn primary" href="/studies.html#request"><span>Request a study</span></a>
+<a class="btn ghost" href="/developers.html#request-key"><span>Request an API key</span></a></div>
+
+<h2 id="faq">Questions</h2>
+<div class="faq">
+{eng_faq_html}
+</div>
+""", legal=False, extra_ld=[eng_faq_ld], eyebrow="Pricing")
+
+
+# ------------------------------------------------------------------------------------------------ security.html
+# Only what the code or the live service shows (checked 2026-12-10 against the app and API at origin/master 06e096cc
+# and live headers; the backup line from the 2026-11-13 ops audit). No certification, audit or test is claimed that
+# does not exist; the "not in place yet" list says so.
+PAGES["security.html"] = render(
+    "security.html", "Security and Data Handling — Lumen8",
+    "How Lumen8 protects the platform, the agent API and your data: where it runs, organisation-scoped API keys, "
+    "signed webhooks and links, backups, and what is not in place yet.", "Security and data handling",
+    "What protects your sites, designs and files today, stated plainly, including what is not in place yet.", f"""
+<h2 id="where">Where your data lives</h2>
+<p>The platform (app.lumen8.ai), the agent API (api.lumen8.ai), study files and their backups run on servers we
+operate ourselves in the Netherlands (EU). Traffic reaches them through Cloudflare, over HTTPS only: plain HTTP is
+redirected and browsers are told to use HTTPS (HSTS). The outside services that touch personal data are listed on the
+<a href="/subprocessors.html">subprocessors page</a>.</p>
+<p>Your sites, designs and files are yours: we use them to deliver your study or run your requests, as the
+<a href="/terms.html">terms</a> and the <a href="/dpa.html">data processing addendum</a> set out.</p>
+
+<h2 id="api">Agent API</h2>
+<ul class="doc-list">
+<li><b>Organisation-scoped keys.</b> Every key belongs to one organisation. Sites, designs, jobs, exports and usage
+are filtered by that organisation; asking for another organisation's record returns "not found".</li>
+<li><b>Keys stored as hashes.</b> A key is shown once when it is issued; we keep only a SHA-256 hash of it and
+compare in constant time. Keys can be revoked at once, and carry scopes (read, write, grid data).</li>
+<li><b>Limits.</b> Per-key request and daily run limits, a queue cap per organisation, and invalid keys throttled
+per address after 20 failures a minute.</li>
+<li><b>Strict input.</b> Every tool has a schema that refuses unknown fields; contradictory requests are refused
+before they are queued; request bodies have a size cap.</li>
+<li><b>Signed webhooks.</b> Finished-job callbacks are signed with HMAC-SHA256 under a secret per organisation, with
+a timestamp in the <code>X-Lumen8-Signature</code> header. Callbacks go only to public HTTPS addresses (private and
+local networks are refused) and redirects are not followed.</li>
+<li><b>Expiring download links.</b> Export links are signed and expire after one hour. Downloaded drawings and
+reports are served inert (no scripts run from them).</li>
+<li><b>Request logs hold metadata, not content.</b> The usage log records organisation, key id, tool, time and result
+code for each call, not the request body.</li>
+<li><b>Idempotency.</b> An <code>Idempotency-Key</code> returns the same job for the same request for 24 hours and is
+refused if the request body changes.</li>
+</ul>
+
+<h2 id="platform">Platform</h2>
+<ul class="doc-list">
+<li>Access is by invitation, for study customers, through a sign-in in front of the application.</li>
+<li>A Content Security Policy without <code>unsafe-eval</code>; the application cannot be framed by other sites.</li>
+<li>Requests that change data must come from the platform itself: cross-site and anonymous write requests are
+refused.</li>
+<li>Responses carry <code>nosniff</code>, a strict referrer policy and a permissions policy.</li>
+</ul>
+
+<h2 id="website">This website</h2>
+<ul class="doc-list">
+<li>Security headers on every page: a Content Security Policy, <code>frame-ancestors 'none'</code>,
+<code>nosniff</code>, a strict referrer policy and HSTS.</li>
+<li>Fonts are served from lumen8.ai itself, so reading a page sends your address to no font service.</li>
+<li>Analytics are cookieless until you consent, in the EU; see the <a href="/privacy.html">privacy notice</a>.</li>
+<li>The study and API key forms are rate limited and keep only what you type into them.</li>
+</ul>
+
+<h2 id="backups">Backups</h2>
+<p>The API's data (sites, designs, jobs and key hashes) is backed up every day, encrypted, to separate servers we
+operate. A restore from that backup was tested when it was set up, in November 2026.</p>
+
+<h2 id="not-yet">Not in place yet</h2>
+<p>So you can weigh the above fairly:</p>
+<ul class="doc-list">
+<li>No security certification (such as ISO 27001 or SOC 2) and no independent penetration test yet.</li>
+<li>No individual user accounts, single sign-on or two-step sign-in on the platform yet; access is set up per
+customer team by us.</li>
+<li>No automated test yet that proves one organisation cannot read another's API data; the separation is enforced in
+the code paths described above.</li>
+<li>No published retention period for API sites and designs: they stay until you delete them
+(<code>delete_site</code> removes a site and its designs) or ask us to.</li>
+</ul>
+
+<h2 id="report">Reporting a security problem</h2>
+<p>Write to {CONTACT} with "Security" in the subject and enough detail to reproduce it. We answer, fix what is real,
+and thank the people who report problems. We do not run a paid bug bounty.</p>
+""", legal=False, eyebrow="Trust")
+
+
+# ----------------------------------------------------------------------------------------------- changelog.html
+# Public-facing releases only, in plain words and without data-provider names. The machine-readable API history is
+# GET https://api.lumen8.ai/v1/changelog.
+CHANGES = [
+    ("2026-12-10", "Agent API 1.3.0", [
+        "The API contract is public: the OpenAPI document, the tool list, the developer page, llms.txt and the MCP "
+        "server card answer without a key.",
+        "Two runs started at once on a new site now share one weather set instead of fetching their own.",
+        "Single-axis tracker yields in the humid tropics are lower where the weather came from the global archive: "
+        "its split of direct and diffuse light is corrected hour by hour.",
+        "Webhooks carry an event id that stays the same on retries; a signed test ping and a usage report per day "
+        "and tool are new.",
+        "Text in API results names no data provider; it says satellite record or global weather archive."]),
+    ("2026-12-10", "Website", [
+        "Agent API page for developers with a key request form, now linking the public API documentation.",
+        "Bahasa Indonesia pages for the home page, rural electrification, utility-scale solar, feasibility studies "
+        "and the Agent API.",
+        "The interactive demo in seven languages.",
+        "Pricing, security and this changelog.",
+        "Fonts served from lumen8.ai itself, and lighter pages on phones."]),
+    ("2026-12-04", "Website", [
+        "Electrification-gap explorer for Indonesia, guides with on-page calculators, and Markdown copies of every "
+        "page for AI readers."]),
+    ("2026-11-29", "Website", ["Help centre with platform how-tos and a reference page per API tool."]),
+    ("2026-11-27", "Website", ["Terms, privacy notice, data processing addendum, subprocessors, and the feasibility "
+                               "study offer with a request form."]),
+    ("2026-11-14", "Agent API 1.2.0", [
+        "Battery firm-capacity blocks are tested at the meter; impossible grid connections fail at the electrical "
+        "stage instead of returning a result.",
+        "About forty contradictory requests are refused up front, naming the field and what would be consistent.",
+        "Compact design summaries, structured warnings, and failed jobs never billed.",
+        "New tools: goal-seek one input for a target result, LCOE against battery size, and an export that "
+        "rebuilds the headline numbers from the design's own files.",
+        "A validation report comparing the engine with independent references."]),
+    ("2026-11-13", "Agent API 1.1.0", [
+        "Upload your own measured weather, size a battery for a firm block, and battery degradation by calendar and "
+        "cycles."]),
+    ("2026-11-12", "Agent API 1.0.0", [
+        "First release: a site boundary in Indonesia in; layout, electrical design, 8,760-hour yield, battery, "
+        "costs, finance and drawings out, over REST and MCP.",
+        "Jobs that survive restarts, honest job status, validation before anything is queued, and the engine "
+        "version recorded on every design."]),
+]
+def _rid(d: str, what: str) -> str:
+    return f'r-{d}-{re.sub(r"[^a-z0-9]+", "-", what.lower()).strip("-")}'
+
+
+change_html = "\n".join(
+    f'<h2 id="{_rid(d, what)}"><time datetime="{d}">'
+    f'{datetime.date.fromisoformat(d).day} {datetime.date.fromisoformat(d).strftime("%B %Y")}</time>: '
+    f'{html.escape(what)}</h2>\n<ul class="doc-list">' + "".join(f"<li>{html.escape(c)}</li>" for c in items) + "</ul>"
+    for d, what, items in CHANGES)
+
+PAGES["changelog.html"] = render(
+    "changelog.html", "Changelog: Agent API and Website — Lumen8",
+    "What changed in the Lumen8 agent API, its engine and the lumen8.ai website, release by release, in plain words.",
+    "Changelog", "What changed in the agent API and on this website, newest first. The machine-readable API history "
+    f'is at <a href="{API}/v1/changelog" rel="noopener">api.lumen8.ai/v1/changelog</a>.', change_html,
+    legal=False, eyebrow="Changelog")
 
 
 def not_found_page() -> str:

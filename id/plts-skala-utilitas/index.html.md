@@ -32,7 +32,7 @@ Sepuluh tahap dari lokasi ke dokumen: tata letak, desain kelistrikan, energi, pe
 3. **Kunci versi untuk pemberi pinjaman**: asumsi konservatif, setiap asumsi tercatat, setiap peringatan yang belum selesai dicantumkan.
 4. **Tinjau bersama insinyur Anda**: paket dibuat untuk diperiksa, angka dan gambarnya dibahas bersama.
 
-Tim pengembang dapat menjalankan mesin yang sama lewat [Agent API (REST + MCP)](https://lumen8.ai/developers.html), dokumentasi dalam bahasa Inggris.
+Tim pengembang dapat menjalankan mesin yang sama lewat [Agent API (REST + MCP)](https://lumen8.ai/id/pengembang/).
 
 [Ajukan studi kelayakan](https://lumen8.ai/id/studi-kelayakan/) [Lihat demo PLTS + baterai](https://lumen8.ai/id/demo/#utility-1)
 

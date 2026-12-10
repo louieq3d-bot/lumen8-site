@@ -31,9 +31,15 @@ Want to see the steps before writing code? The [interactive demo](https://lumen8
 |---|---|
 | REST | `https://api.lumen8.ai/v1/…` |
 | Authentication | `Authorization: Bearer l8_live_…` or `X-API-Key` on every call |
-| Open without a key | [service card](https://api.lumen8.ai/), [status](https://api.lumen8.ai/v1/status), [changelog](https://api.lumen8.ai/v1/changelog) |
+| Open without a key | [developer page](https://api.lumen8.ai/docs), [OpenAPI](https://api.lumen8.ai/v1/openapi.json), [tools](https://api.lumen8.ai/v1/tools), [llms.txt](https://api.lumen8.ai/llms.txt), [MCP server card](https://api.lumen8.ai/.well-known/mcp.json), [status](https://api.lumen8.ai/v1/status), [changelog](https://api.lumen8.ai/v1/changelog) |
 
-The OpenAPI document (`GET /v1/openapi.json`) and the tool list with every argument (`GET /v1/tools`, or the MCP `tools/list` call) come with your key. Request a key to read them.
+The whole contract is public, no key needed to read it:
+- [API developer page](https://api.lumen8.ai/docs): quick start, MCP client set-up and webhook verification.
+- [OpenAPI 3.1 document](https://api.lumen8.ai/v1/openapi.json): every route and tool, the error schema, rate-limit headers, `Idempotency-Key` and the `job.finished` webhook.
+- [Tool list with JSON schemas](https://api.lumen8.ai/v1/tools): the same list the MCP `tools/list` call returns.
+- [llms.txt](https://api.lumen8.ai/llms.txt) for AI agents and the [MCP server card](https://api.lumen8.ai/.well-known/mcp.json).
+
+Calls that read or create your sites, designs and jobs need a key.
 
 A typical MCP client entry (the exact file depends on your agent):
 
@@ -68,7 +74,7 @@ curl -H "$K" "https://api.lumen8.ai/v1/jobs/job_…?wait_s=50"
 
 ## Request an API key
 
-Tell us what you want to build. Keys are issued by hand, usually with a short call first; we answer from hello@lumen8.ai.
+Tell us what you want to build. Keys are issued by hand, usually with a short call first; we answer from hello@lumen8.ai. How access is scoped and priced: [how engagements work](https://lumen8.ai/pricing.html).
 
 Prefer email? Write to [hello@lumen8.ai](mailto:hello@lumen8.ai?subject=Lumen8%20API%20key). Need the answer rather than the API? [Request a feasibility study](https://lumen8.ai/studies.html).
 

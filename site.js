@@ -5,6 +5,19 @@
   'use strict';
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.documentElement.classList.add('js');
+  /* Decorative motion starts only once the page has loaded and the main thread is idle (or the reader interacts),
+     so it never competes with the first paint or the first tap (wave 3: home TBT). */
+  const whenIdle = (fn) => {
+    let done = false;
+    const run = () => { if (!done) { done = true; fn(); } };
+    const idle = () => ('requestIdleCallback' in window) ? requestIdleCallback(run, { timeout: 2500 }) : setTimeout(run, 400);
+    if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle, { once: true });
+    ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach((e) => window.addEventListener(e, run, { once: true, passive: true }));
+  };
+  /* a small screen, a slow device or data saver: decorative canvases draw one still frame instead of a loop */
+  const lite = reduce || window.matchMedia('(max-width: 700px)').matches ||
+    (navigator.deviceMemory && navigator.deviceMemory <= 4) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4) ||
+    (navigator.connection && navigator.connection.saveData) || false;
   /* No tween library. The five effects GSAP + ScrollTrigger used to drive (hero intro, statement lines, orb drift,
      hero recede, parallax) are CSS transitions and one scroll handler now: 113 KB less script, one ticker fewer. */
 
@@ -21,8 +34,11 @@
   };
   if (loader) {
     document.body.classList.add('no-scroll');
-    window.addEventListener('load', () => setTimeout(finishLoad, 900));
-    setTimeout(finishLoad, 3200); // never trap the reader
+    /* the curtain lifts as soon as the type is ready (it used to wait for every image and script, then 900 ms more:
+       the hero text, the largest paint, appeared after ~3 s on a phone) */
+    const lift = () => setTimeout(finishLoad, 250);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(lift, lift); else window.addEventListener('load', lift);
+    setTimeout(finishLoad, 1600); // never trap the reader
   } else heroIntro();
 
   /* ---------- smooth scroll ---------- */
@@ -167,8 +183,8 @@
   /* ---------- hero intro ---------- */
   function heroIntro() {
     const hero = document.querySelector('.hero'); if (!hero) return;
-    hero.querySelectorAll('h1 .w i').forEach((w, i) => { w.style.transitionDelay = (.1 + i * .06) + 's'; });
-    hero.querySelectorAll('[data-hero]').forEach((el, i) => { el.style.transitionDelay = (.5 + i * .1) + 's'; });
+    hero.querySelectorAll('h1 .w i').forEach((w, i) => { w.style.transitionDelay = (.05 + i * .05) + 's'; });
+    hero.querySelectorAll('[data-hero]').forEach((el, i) => { el.style.transitionDelay = (.2 + i * .08) + 's'; });
     hero.classList.add('in');
   }
 
@@ -199,14 +215,18 @@
   document.querySelectorAll('.marquee .track').forEach((track) => {
     track.innerHTML += track.innerHTML;
     if (reduce) return;
-    let x = 0, w = track.scrollWidth / 2;
+    let x = 0, w = 0, on = false, raf = 0;
     const speed = parseFloat(track.dataset.speed || '0.6');
     const tick = () => {
+      raf = 0; if (!on) return;
       x -= speed; if (-x >= w) x = 0;
       track.style.transform = 'translate3d(' + x + 'px,0,0)';
-      requestAnimationFrame(tick);
+      raf = requestAnimationFrame(tick);
     };
-    tick();
+    whenIdle(() => {
+      w = track.scrollWidth / 2;
+      new IntersectionObserver((en) => { on = en[0].isIntersecting; if (on && !raf) raf = requestAnimationFrame(tick); }).observe(track);
+    });
   });
 
   /* ---------- scroll-driven: the orbs drift, the hero copy recedes ---------- */
@@ -366,14 +386,20 @@
       }
     };
     build();
-    window.addEventListener('resize', build);
+    window.addEventListener('resize', () => { build(); if (lite) paint(); });
     window.addEventListener('mousemove', (e) => { mx = e.clientX / window.innerWidth; my = e.clientY / window.innerHeight; }, { passive: true });
-    let visible = true;
+    let visible = true, last = 0, looping = false;
+    /* the glow of a hot point is a pre-rendered sprite: a canvas shadowBlur per point was a full blur pass each */
+    const glow = document.createElement('canvas'); glow.width = glow.height = 32;
+    { const g = glow.getContext('2d'), rg = g.createRadialGradient(16, 16, 0, 16, 16, 16); rg.addColorStop(0, 'rgba(103,232,249,0.9)'); rg.addColorStop(1, 'rgba(103,232,249,0)'); g.fillStyle = rg; g.fillRect(0, 0, 32, 32); }
+    const loop = (now) => {
+      requestAnimationFrame(loop);
+      if (!visible || now - last < 32) return; /* about 30 frames a second is plenty for a slow twinkle */
+      last = now; t += 0.016; paint();
+    };
     new IntersectionObserver((en) => { visible = en[0].isIntersecting; }).observe(canvas);
-    const draw = () => {
-      requestAnimationFrame(draw);
-      if (!visible) return;
-      t += reduce ? 0 : 0.008;
+    const draw = () => { if (lite) { paint(); return; } if (!looping) { looping = true; requestAnimationFrame(loop); } };
+    const paint = () => {
       ctx.clearRect(0, 0, W, H);
       const ox = (mx - 0.5) * 26, oy = (my - 0.5) * 18;
       // grid
@@ -398,16 +424,17 @@
         const x = p.x * W + ox * (1 + p.s * 0.2), y = p.y * H + oy * (1 + p.s * 0.2);
         const tw = 0.55 + 0.45 * Math.sin(t * p.sp * 3 + p.ph);
         if (p.hot) {
+          const r = 8 + p.s * 1.4; ctx.globalAlpha = 0.5 + 0.5 * tw; ctx.drawImage(glow, x - r, y - r, r * 2, r * 2); ctx.globalAlpha = 1;
           ctx.fillStyle = 'rgba(224,242,254,' + (0.5 + 0.5 * tw) + ')';
-          ctx.shadowColor = 'rgba(103,232,249,0.9)'; ctx.shadowBlur = 12;
-          ctx.beginPath(); ctx.arc(x, y, p.s * 1.4, 0, Math.PI * 2); ctx.fill(); ctx.shadowBlur = 0;
+          ctx.beginPath(); ctx.arc(x, y, p.s * 1.4, 0, Math.PI * 2); ctx.fill();
         } else {
           ctx.fillStyle = 'rgba(103,232,249,' + (0.18 + 0.5 * tw) + ')';
           ctx.beginPath(); ctx.arc(x, y, p.s, 0, Math.PI * 2); ctx.fill();
         }
       });
     };
-    draw();
+    paint();          /* one still frame at once, the loop once the page is idle */
+    whenIdle(draw);
   }
 
   /* ---------- live ticker ----------

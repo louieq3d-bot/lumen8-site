@@ -13,9 +13,20 @@ engineering design or an independent engineer's report.
 - [Home](https://lumen8.ai/): what Lumen8 does, the engine and the modules
 - [Feasibility studies](https://lumen8.ai/studies.html): scope, deliverables, timeline, how to request a study
 - [Agent API for developers](https://lumen8.ai/developers.html): REST + MCP API that designs solar and battery plants in Indonesia (site, resource, layout, yield, finance); how to request a key
+- [How engagements work and pricing](https://lumen8.ai/pricing.html): scoping call, fixed-price study, platform and API access; prices on request, no public price list yet
+- [Security and data handling](https://lumen8.ai/security.html): where data lives, organisation-scoped API keys, signed webhooks and links, backups, what is not in place yet
+- [Changelog](https://lumen8.ai/changelog.html): agent API and website releases in plain words
 - [Utility-scale solar and storage](https://lumen8.ai/utility-scale.html): site screening to feasibility for PV and battery plants
 - [Rural electrification](https://lumen8.ai/rural-electrification.html): national village screening, ranking and mini-grid design
 - [Modules](https://lumen8.ai/modules.html): every module of the platform (wind, hydro, geothermal, agriculture, telecoms, maritime and more)
+
+## Agent API documentation (public, no key needed)
+
+- [API developer page](https://api.lumen8.ai/docs): quick start, MCP client set-up, webhook verification
+- [OpenAPI 3.1](https://api.lumen8.ai/v1/openapi.json): every route and tool, errors, rate-limit headers, the job.finished webhook
+- [Tools with JSON schemas](https://api.lumen8.ai/v1/tools)
+- [API llms.txt](https://api.lumen8.ai/llms.txt) and [MCP server card](https://api.lumen8.ai/.well-known/mcp.json)
+- [API changelog (JSON)](https://api.lumen8.ai/v1/changelog)
 
 ## Legal
 
@@ -208,4 +219,5 @@ engineering design or an independent engineer's report.
 - [Perencanaan elektrifikasi desa dan jaringan mini](https://lumen8.ai/id/elektrifikasi-desa/)
 - [Desain PLTS skala utilitas dengan baterai](https://lumen8.ai/id/plts-skala-utilitas/)
 - [Studi kelayakan: lingkup, hasil, waktu, cara mengajukan](https://lumen8.ai/id/studi-kelayakan/)
+- [Agent API (REST + MCP) untuk pengembang: desain PLTS dan baterai dari batas lahan](https://lumen8.ai/id/pengembang/)
 <!-- id_pages:end -->
