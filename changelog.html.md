@@ -12,12 +12,19 @@ What changed in the agent API and on this website, newest first. The machine-rea
 
 Updated 10 December 2026
 
+## 10 December 2026: Agent API 1.4.0
+- Sandbox keys: one request without a key returns a test key in its own organisation, valid 14 days, with 5 design runs a day and 10 calls a minute, not billed.
+- Loss waterfall: the loss chain as energy, from the irradiation on the modules down each loss to the plant output.
+- Webhooks: the receiving address is checked again when the connection is made, a finished job can be re-sent with the same event id, and a job lists its last ten deliveries.
+- JSON request bodies are capped at 8 MB; a site boundary upload keeps its own larger limit.
+- The service tests itself on a schedule: a check of the public endpoints every 15 minutes and a full design run every 6 hours.
+
 ## 10 December 2026: Agent API 1.3.0
 - The API contract is public: the OpenAPI document, the tool list, the developer page, llms.txt and the MCP server card answer without a key.
 - Two runs started at once on a new site now share one weather set instead of fetching their own.
 - Single-axis tracker yields in the humid tropics are lower where the weather came from the global archive: its split of direct and diffuse light is corrected hour by hour.
 - Webhooks carry an event id that stays the same on retries; a signed test ping and a usage report per day and tool are new.
-- Text in API results names no data provider; it says satellite record or global weather archive.
+- Weather sources in API results are described as satellite record or global weather archive (some notes and warnings still carry source ids; they are being changed).
 
 ## 10 December 2026: Website
 - Agent API page for developers with a key request form, now linking the public API documentation.
@@ -25,6 +32,9 @@ Updated 10 December 2026
 - The interactive demo in seven languages.
 - Pricing, security and this changelog.
 - Fonts served from lumen8.ai itself, and lighter pages on phones.
+- The agent API page and pricing describe the free sandbox keys, with a first request to copy; the security page states the shared platform sign-in, the hosting and backups plainly, and what is being added.
+- The study request form asks what you need (a study, platform access or API access).
+- Bahasa Indonesia menus and footer on the Indonesian pages, and a security.txt for reporting problems.
 
 ## 4 December 2026: Website
 - Electrification-gap explorer for Indonesia, guides with on-page calculators, and Markdown copies of every page for AI readers.

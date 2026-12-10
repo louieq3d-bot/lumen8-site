@@ -90,6 +90,105 @@ CHROME_TOP = CHROME_TOP.replace(' class="active"', '').replace('href="#contact"'
 CHROME_TOP = CHROME_TOP.replace('<span>Request access</span>', '<span>Request a study</span>')
 CHROME_TOP = CHROME_TOP.replace('>Request access</a>', '>Request a study</a>')
 FOOTER = _between(SRC, '<footer>', '</footer>') + '</footer>'
+
+# Bahasa Indonesia chrome for every /id/ page (tools/id_pages.py, the /id/demo/ page in tools/demo_pages.py), wave 4:
+# the English header, mobile menu and footer with their labels translated and links pointing at the Indonesian page
+# where one exists. Every pair must match: if the English chrome changes, the generator stops instead of shipping a
+# half-English menu.
+ID_CHROME_SWAPS = [
+    ('<a class="brand" href="/" aria-label="Lumen8 home">', '<a class="brand" href="/id/" aria-label="Beranda Lumen8">'),
+    ('<b>Hydro</b>', '<b>Hidro</b>'), ('loading="lazy">Hydro</a>', 'loading="lazy">Hidro</a>'),
+    ('<li><a href="/modules/hydro.html">Hydro</a></li>', '<li><a href="/modules/hydro.html">Hidro</a></li>'),
+    ('<span class="tag">Sustainable Development</span>', '<span class="tag">Pembangunan Berkelanjutan</span>'),
+    ('<a href="/utility-scale.html">Utility Scale</a>', '<a href="/id/plts-skala-utilitas/">Skala Utilitas</a>'),
+    ('<a href="/rural-electrification.html">Rural Electrification</a>',
+     '<a href="/id/elektrifikasi-desa/">Elektrifikasi Desa</a>'),
+    ('<a href="/modules.html">Modules <svg', '<a href="/modules.html" hreflang="en">Modul <svg'),
+    ('<a href="/modules.html">Modules</a>', '<a href="/modules.html" hreflang="en">Modul</a>'),
+    ('<span class="mm-h">Clean power</span>', '<span class="mm-h">Energi bersih</span>'),
+    ('<span class="mm-h">Energy access</span>', '<span class="mm-h">Akses energi</span>'),
+    ('<span class="mm-h">Food, land &amp; water</span>', '<span class="mm-h">Pangan, lahan &amp; air</span>'),
+    ('<span class="mm-h">Connectivity &amp; trade</span>', '<span class="mm-h">Konektivitas &amp; perdagangan</span>'),
+    ('<span class="mm-h">Intelligence &amp; impact</span>', '<span class="mm-h">Kecerdasan &amp; dampak</span>'),
+    ('<a href="/utility-scale.html"><img', '<a href="/id/plts-skala-utilitas/"><img'),
+    ('<a href="/rural-electrification.html"><img', '<a href="/id/elektrifikasi-desa/"><img'),
+    ('<small>Utility-scale solar + storage</small>', '<small>PLTS skala utilitas + baterai</small>'),
+    ('<small>Wind atlas and siting</small>', '<small>Atlas angin dan pemilihan lokasi</small>'),
+    ('<small>Run-of-river hydropower <em>Early</em></small>', '<small>PLTA aliran sungai <em>Awal</em></small>'),
+    ('<small>Subsurface heat <em>Early</em></small>', '<small>Panas bawah permukaan <em>Awal</em></small>'),
+    ('<small>Rural electrification</small>', '<small>Elektrifikasi desa</small>'),
+    ('<small>Household simulation</small>', '<small>Simulasi rumah tangga</small>'),
+    ('<small>Fields from orbit</small>', '<small>Lahan dari orbit</small>'),
+    ('<small>Aquaculture <em class="dev">Soon</em></small>', '<small>Budidaya perairan <em class="dev">Segera</em></small>'),
+    ('<small>Soil-free growing <em class="dev">Soon</em></small>',
+     '<small>Bercocok tanam tanpa tanah <em class="dev">Segera</em></small>'),
+    ('<small>Tower power</small>', '<small>Listrik menara</small>'),
+    ('<small>Ports and shore power</small>', '<small>Pelabuhan dan listrik darat</small>'),
+    ('<small>Factory to site <em>Early</em></small>', '<small>Dari pabrik ke lokasi <em>Awal</em></small>'),
+    ('<small>Fleet operations <em>Early</em></small>', '<small>Operasi armada <em>Awal</em></small>'),
+    ('<small>Voice intelligence</small>', '<small>Kecerdasan suara</small>'),
+    ('<b>Wind</b>', '<b>Angin</b>'), ('<b>Geothermal</b>', '<b>Panas Bumi</b>'), ('<b>Village</b>', '<b>Desa</b>'),
+    ('<b>Hydroponics</b>', '<b>Hidroponik</b>'), ('<b>Marine</b>', '<b>Maritim</b>'),
+    ('<b>Supply Chain</b>', '<b>Rantai Pasok</b>'), ('<b>Portfolio</b>', '<b>Portofolio</b>'),
+    ('<span>Fourteen modules · five pillars · one engine</span><a href="/modules.html#all">See every module</a>',
+     '<span>Empat belas modul · lima pilar · satu mesin</span><a href="/modules.html#all" hreflang="en">'
+     'Lihat semua modul</a>'),
+    ('<a class="nav-demo" href="/demo/" data-demo-link>Demo</a>', '<a class="nav-demo" href="/id/demo/" data-demo-link>Demo</a>'),
+    ('<a class="nav-demo" href="/developers.html">API</a>', '<a class="nav-demo" href="/id/pengembang/">API</a>'),
+    ('</svg>Investors</a>', '</svg>Investor</a>'),
+    ('title="For customers with a Lumen8 account"', 'title="Untuk pelanggan yang memiliki akun Lumen8"'),
+    ('</svg>Customer sign-in</a>', '</svg>Masuk pelanggan</a>'),
+    ('aria-label="Day mode" title="Switch to day mode"', 'aria-label="Mode siang" title="Beralih ke mode siang"'),
+    ('<a class="btn primary sm" href="/studies.html#request"><span>Request a study</span></a>',
+     '<a class="btn primary sm" href="/id/studi-kelayakan/#ajukan"><span>Ajukan studi</span></a>'),
+    # mobile menu
+    ('<a href="/">Home</a>\n  <a href="/utility-scale.html">Utility Scale</a>\n  <a href="/rural-electrification.html">Rural Electrification</a>',
+     '<a href="/id/">Beranda</a>\n  <a href="/id/plts-skala-utilitas/">Skala Utilitas</a>\n  <a href="/id/elektrifikasi-desa/">Elektrifikasi Desa</a>'),
+    ('loading="lazy">Wind</a>', 'loading="lazy">Angin</a>'), ('loading="lazy">Geothermal</a>', 'loading="lazy">Panas Bumi</a>'),
+    ('loading="lazy">Village</a>', 'loading="lazy">Desa</a>'), ('loading="lazy">Hydroponics</a>', 'loading="lazy">Hidroponik</a>'),
+    ('loading="lazy">Marine</a>', 'loading="lazy">Maritim</a>'), ('loading="lazy">Supply Chain</a>', 'loading="lazy">Rantai Pasok</a>'),
+    ('loading="lazy">Portfolio</a>', 'loading="lazy">Portofolio</a>'),
+    ('<a href="/investors.html">Investors</a>', '<a href="/investors.html" hreflang="en">Investor</a>'),
+    ('<a href="/demo/" data-demo-link>Interactive demo</a>\n  <a href="/developers.html">Agent API</a>\n  <a href="/pricing.html">Pricing</a>\n  <a href="https://app.lumen8.ai" rel="noopener">Customer sign-in</a>\n  <a href="/studies.html#request">Request a study</a>',
+     '<a href="/id/demo/" data-demo-link>Demo interaktif</a>\n  <a href="/id/pengembang/">Agent API</a>\n  <a href="/pricing.html" hreflang="en">Harga</a>\n  <a href="https://app.lumen8.ai" rel="noopener">Masuk pelanggan</a>\n  <a href="/id/studi-kelayakan/#ajukan">Ajukan studi</a>'),
+    # footer
+    ('alt="Lumen8 · Sustainable Development"', 'alt="Lumen8 · Pembangunan Berkelanjutan"'),
+    ('<p>The sustainable development platform: clean power, food, water and connectivity, designed, financed and verified from a single coordinate.</p>',
+     '<p>Platform pembangunan berkelanjutan: listrik bersih, pangan, air dan konektivitas, didesain, dibiayai dan diverifikasi dari satu koordinat.</p>'),
+    ('<li><a href="/">Home</a></li><li><a href="/utility-scale.html">Utility Scale</a></li><li><a href="/rural-electrification.html">Rural Electrification</a></li><li><a href="/modules.html#all">Every module</a></li><li><a href="/demo/" data-demo-link>Interactive demo</a></li><li><a href="/developers.html">Agent API for developers</a></li><li><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/guides/">Guides</a></li><li><a href="/glossary/">Glossary</a></li><li><a href="/insights/">Insights</a></li><li><a href="/compare/">Comparisons</a></li><li><a href="/data/">Data studies</a></li><li><a href="https://app.lumen8.ai" rel="noopener">Customer sign-in</a></li>',
+     '<li><a href="/id/">Beranda</a></li><li><a href="/id/plts-skala-utilitas/">Skala Utilitas</a></li><li><a href="/id/elektrifikasi-desa/">Elektrifikasi Desa</a></li><li><a href="/modules.html#all" hreflang="en">Semua modul</a></li><li><a href="/id/demo/" data-demo-link>Demo interaktif</a></li><li><a href="/id/pengembang/">Agent API untuk pengembang</a></li><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/guides/" hreflang="en">Panduan</a></li><li><a href="/glossary/" hreflang="en">Glosarium</a></li><li><a href="/insights/" hreflang="en">Wawasan</a></li><li><a href="/compare/" hreflang="en">Perbandingan</a></li><li><a href="/data/" hreflang="en">Studi data</a></li><li><a href="https://app.lumen8.ai" rel="noopener">Masuk pelanggan</a></li>'),
+    ('<h2 class="foot-h">Clean power &amp; access</h2>', '<h2 class="foot-h">Energi bersih &amp; akses</h2>'),
+    ('<h2 class="foot-h">Food, land &amp; water</h2>', '<h2 class="foot-h">Pangan, lahan &amp; air</h2>'),
+    ('<h2 class="foot-h">Trade &amp; intelligence</h2>', '<h2 class="foot-h">Perdagangan &amp; kecerdasan</h2>'),
+    ('<li><a href="/utility-scale.html">Utility</a></li>', '<li><a href="/id/plts-skala-utilitas/">Utility</a></li>'),
+    ('<li><a href="/modules/wind.html">Wind</a></li>', '<li><a href="/modules/wind.html">Angin</a></li>'),
+    ('<li><a href="/modules/geothermal.html">Geothermal</a></li>', '<li><a href="/modules/geothermal.html">Panas Bumi</a></li>'),
+    ('<li><a href="/rural-electrification.html">Village</a></li>', '<li><a href="/id/elektrifikasi-desa/">Desa</a></li>'),
+    ('<li><a href="/modules/hydroponics.html">Hydroponics</a></li>', '<li><a href="/modules/hydroponics.html">Hidroponik</a></li>'),
+    ('<li><a href="/modules/maritime.html">Marine</a></li>', '<li><a href="/modules/maritime.html">Maritim</a></li>'),
+    ('<li><a href="/modules/supply.html">Supply Chain</a></li>', '<li><a href="/modules/supply.html">Rantai Pasok</a></li>'),
+    ('<li><a href="/modules/portfolio.html">Portfolio</a></li>', '<li><a href="/modules/portfolio.html">Portofolio</a></li>'),
+    ('<nav class="foot-legal" aria-label="Legal"><a href="/help/">Help</a><a href="/studies.html">Feasibility studies</a><a href="/pricing.html">Pricing</a><a href="/security.html">Security</a><a href="/changelog.html">Changelog</a><a href="/legal.html">Legal</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/dpa.html">DPA</a><a href="/subprocessors.html">Subprocessors</a><a href="/refunds.html">Cancellation and refunds</a><a href="/imprint.html">Legal notice</a></nav>',
+     '<nav class="foot-legal" aria-label="Hukum"><a href="/help/" hreflang="en">Bantuan</a><a href="/id/studi-kelayakan/">Studi kelayakan</a><a href="/pricing.html" hreflang="en">Harga</a><a href="/security.html" hreflang="en">Keamanan</a><a href="/changelog.html" hreflang="en">Catatan perubahan</a><a href="/legal.html" hreflang="en">Hukum</a><a href="/terms.html" hreflang="en">Ketentuan</a><a href="/privacy.html" hreflang="en">Privasi</a><a href="/dpa.html" hreflang="en">DPA</a><a href="/subprocessors.html" hreflang="en">Subprosesor</a><a href="/refunds.html" hreflang="en">Pembatalan dan pengembalian dana</a><a href="/imprint.html" hreflang="en">Informasi hukum</a></nav>'),
+    ('<span>© 2026 LUMEN8 · SUSTAINABLE DEVELOPMENT PLATFORM</span><span>DESIGN · FINANCE · BUILD · VERIFY · <a href="#" data-ph-consent-open style="color:inherit">COOKIE SETTINGS</a></span>',
+     '<span>© 2026 LUMEN8 · PLATFORM PEMBANGUNAN BERKELANJUTAN</span><span>DESAIN · PEMBIAYAAN · PEMBANGUNAN · VERIFIKASI · <a href="#" data-ph-consent-open style="color:inherit">PENGATURAN COOKIE</a></span>'),
+]
+
+
+def _id_chrome() -> tuple[str, str]:
+    """Apply the swaps in order, the long mobile-menu and footer blocks first and the single labels after; each one
+    must still match when its turn comes."""
+    text = CHROME_TOP + "\n<!--split-->\n" + FOOTER
+    blocks = [x for x in ID_CHROME_SWAPS if "\n" in x[0] or x[0].startswith('<li><a href="/">')]
+    for old, new in blocks + [x for x in ID_CHROME_SWAPS if x not in blocks]:
+        if old not in text:
+            raise SystemExit("pages.py: the English chrome changed; update ID_CHROME_SWAPS for: " + old[:90])
+        text = text.replace(old, new)
+    top, foot = text.split("\n<!--split-->\n")
+    return top, foot
+
+
+ID_CHROME_TOP, ID_FOOTER = _id_chrome()
 PH = re.search(r'<script src="/assets/posthog-consent.js(?:\?v=[0-9a-f]+)?"[^>]*></script>', SRC).group(0)
 PH = re.sub(r'data-ph-privacy="[^"]*"', 'data-ph-privacy="/privacy.html"', PH)
 
@@ -467,7 +566,8 @@ FAQ = [
      "lenders, partners, contractors and authorities."),
     ("Can we use the platform ourselves?",
      "Yes. Study customers get access to the Lumen8 platform for their study area during the study, and the agent API "
-     "is available to teams that want to run the engine from their own tools."),
+     "is available to teams that want to run the engine from their own tools; developers can try it with a free "
+     "sandbox key from the developer page."),
 ]
 faq_html = "\n".join(f"<details><summary>{html.escape(q)}<i></i></summary><p>{html.escape(a)}</p></details>"
                      for q, a in FAQ)
@@ -482,6 +582,10 @@ HEARD = [("", "Choose one (optional)"), ("search", "Search engine"), ("ai", "AI 
          ("referral", "A colleague or partner"), ("event", "Event or conference"), ("press", "Article or press"),
          ("other", "Other")]
 heard_opts = "".join(f'<option value="{v}">{html.escape(n)}</option>' for v, n in HEARD)
+# "What do you need?" on the study forms (wave 4). The API's own docs send people to studies.html#request "choose API
+# access"; lead-form.js files that choice as kind "api" (the Worker's API key request), the others as "study".
+NEED = [("study", "A feasibility study"), ("platform", "Platform access"), ("api", "API access (production key)")]
+need_opts = "".join(f'<option value="{v}">{html.escape(n)}</option>' for v, n in NEED)
 
 PAGES["studies.html"] = render(
     "studies.html", "Solar and Mini-Grid Feasibility Studies — Lumen8",
@@ -524,6 +628,7 @@ service</a> and the statement of work.</p>
   <label>Your name<input name="name" autocomplete="name" required maxlength="120"></label>
   <label>Work email<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
   <label>Organisation<input name="organisation" autocomplete="organization" required maxlength="160"></label>
+  <label>What do you need?<select name="need">{need_opts}</select></label>
   <label>Sites or area, and what you need to decide<textarea name="message" rows="4" required maxlength="2000"></textarea></label>
   <label>How did you hear about us?<select name="heard">{heard_opts}</select></label>
   <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -575,11 +680,30 @@ else:
     open_rows = (f'<a href="{API}/" rel="noopener">service card</a>, <a href="{API}/v1/status" rel="noopener">status</a>, '
                  f'<a href="{API}/v1/changelog" rel="noopener">changelog</a>')
 
+# Sandbox keys (API 1.4.0, api-4154425d): POST /v1/keys/sandbox with {"name", "use_case"?}, no key needed; an l8_test_
+# key in its own organisation, 5 design runs a day, 10 calls a minute, 14 days, not billed, shown once; issued at most
+# 2 a day per address and 50 a day overall (OpenAPI summary and /v1/changelog, checked 2026-12-10). There is no
+# self-revoke route yet (no /v1/keys/self in the OpenAPI paths): security.html lists it as being added.
+SANDBOX_CURL = f"""<pre><code># 1. get a sandbox key: no sign-up, no key needed for this call
+curl -X POST {API}/v1/keys/sandbox -H "Content-Type: application/json" \\
+     -d '{{"name":"Your name or company","use_case":"what you want to try (optional)"}}'
+# 2. the answer holds the key (shown once), its organisation, limits and expiry
+export LUMEN8_KEY=l8_test_…
+curl -H "Authorization: Bearer $LUMEN8_KEY" {API}/v1/me</code></pre>"""
+SANDBOX_LIMITS = """<ul class="doc-list">
+<li>An <code>l8_test_</code> key in its own organisation: it sees only the sites, designs and jobs it creates.</li>
+<li>5 design runs a day and 10 calls a minute; a dry run (<code>validate_design</code>) does not count as a run.</li>
+<li>Valid for 14 days and not billed. The key is shown once, so store it when you get it.</li>
+<li>At most 2 sandbox keys a day per address and 50 a day in total. Sites must be in Indonesia.</li>
+</ul>"""
+
 dev_faq = [
     ("Which countries does the API cover?", "Indonesia today. A site boundary outside Indonesia is refused with a clear "
      "error. Other markets are run as feasibility studies, not through the API."),
-    ("How do I get a key?", "Fill in the form on this page or write to hello@lumen8.ai with what you want to build. "
-     "Keys are issued by hand; there is no self-serve sign-up and no public price list yet."),
+    ("How do I get a key?", "For a first test, get a free sandbox key yourself with one request: 14 days, 5 design "
+     "runs a day, not billed. For production work, request an organisation key with the form on this page or write "
+     "to hello@lumen8.ai; production keys are issued by hand after a short call, and there is no public price list "
+     "yet."),
     ("Is MCP the same API as REST?", "Yes. Both interfaces read one tool registry, so every tool has the same "
      "arguments and returns the same result through either."),
     ("Are the results bankable?", "No. The API gives planning and feasibility estimates with every assumption and "
@@ -625,7 +749,8 @@ simplified, illustrative version in your browser.</p>
 <div class="doc-table"><table><tbody>
 <tr><th>MCP (for AI agents)</th><td><code>POST {API}/mcp</code>: Streamable HTTP, stateless JSON</td></tr>
 <tr><th>REST</th><td><code>{API}/v1/…</code></td></tr>
-<tr><th>Authentication</th><td><code>Authorization: Bearer l8_live_…</code> or <code>X-API-Key</code> on every call</td></tr>
+<tr><th>Authentication</th><td><code>Authorization: Bearer l8_live_…</code> (production) or <code>l8_test_…</code>
+(sandbox), or the same key in <code>X-API-Key</code>, on every call</td></tr>
 <tr><th>Open without a key</th><td>{open_rows}</td></tr>
 </tbody></table></div>
 {contract}
@@ -657,6 +782,13 @@ and are never queued.</p>
 <a href="/help/api/tool-upload-weather.html">upload_weather</a>,
 <a href="/help/api/handle-api-errors.html">errors</a> and the <a href="/help/">help centre</a>.</p>
 
+<h2 id="sandbox">Try it: get a free 14-day sandbox key</h2>
+<p>You can start without talking to us. One request returns a sandbox key:</p>
+{SANDBOX_CURL}
+{SANDBOX_LIMITS}
+<p>When you need more runs, your own limits or a key that does not expire, <a href="#request-key">request a
+production key</a>.</p>
+
 <h2 id="example">A first call</h2>
 <pre><code>K="Authorization: Bearer $LUMEN8_KEY"
 # a design on an existing site: 20 MW export limit, 10 MW / 4 h battery; wait up to 50 s inline
@@ -664,9 +796,10 @@ curl -H "$K" -H "Content-Type: application/json" -X POST {API}/v1/sites/site_…
      -d '{{"design":{{"export_limit_mw":20,"bess":{{"power_mw":10,"duration_h":4}}}},"wait_s":50}}'
 curl -H "$K" "{API}/v1/jobs/job_…?wait_s=50"</code></pre>
 
-<h2 id="request-key">Request an API key</h2>
-<p>Tell us what you want to build. Keys are issued by hand, usually with a short call first; we answer from
-hello@lumen8.ai. How access is scoped and priced: <a href="/pricing.html">how engagements work</a>.</p>
+<h2 id="request-key">Request a production key</h2>
+<p>Tell us what you want to build. Production keys are issued per organisation by hand, usually with a short call
+first; we answer from hello@lumen8.ai. To try the API first, <a href="#sandbox">get a sandbox key</a>. How access is
+scoped and priced: <a href="/pricing.html">how engagements work</a>.</p>
 <form class="lead-form" id="lead-form" data-kind="api" novalidate>
   <label>Your name<input name="name" autocomplete="name" required maxlength="120"></label>
   <label>Work email<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
@@ -675,7 +808,7 @@ hello@lumen8.ai. How access is scoped and priced: <a href="/pricing.html">how en
   <label>How did you hear about us?<select name="heard">{heard_opts}</select></label>
   <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
   <p class="form-note">We use these details only to answer you; see the <a href="/privacy.html">privacy notice</a>.</p>
-  <button class="btn primary" type="submit"><span>Request a key</span></button>
+  <button class="btn primary" type="submit"><span>Request a production key</span></button>
   <p class="form-status" role="status" aria-live="polite"></p>
 </form>
 <p>Prefer email? Write to <a href="mailto:hello@lumen8.ai?subject=Lumen8%20API%20key">hello@lumen8.ai</a>. Need the
@@ -698,8 +831,9 @@ eng_faq = [
     ("Why is there no price list?", "Every study is scoped to its sites and the decision it has to support, so it is "
      "priced in the statement of work after a scoping call. API and platform access are quoted per organisation "
      "while the first customers are onboarded. A public price list will appear on this page when there is one."),
-    ("Can I try it before I pay?", "The interactive demo shows the steps in your browser without an account. There is "
-     "no self-serve sign-up or free trial of the platform or the API today; a short call is the way in."),
+    ("Can I try it before I pay?", "Yes. The interactive demo shows the steps in your browser without an account, and "
+     "the agent API gives anyone a free sandbox key with one request (14 days, 5 design runs a day, not billed). "
+     "Platform access and production API keys start with a short call."),
     ("How do I pay?", "Against invoice, by milestone, as the statement of work or order form sets out. When online "
      "payment is offered, it runs through our reseller and merchant of record, as the cancellation and refunds page "
      "explains."),
@@ -713,10 +847,10 @@ eng_faq_ld = {"@type": "FAQPage", "@id": "https://lumen8.ai/pricing.html#faq", "
 PAGES["pricing.html"] = render(
     "pricing.html", "Pricing and How Engagements Work — Lumen8",
     "How working with Lumen8 runs: a scoping call, a fixed-price feasibility study, then platform or API access. "
-    "Prices are set per engagement and given on request; there is no public price list yet.", "How engagements work",
+    "Prices are set per engagement and given on request; API sandbox keys are free.", "How engagements work",
     "Most work starts with a feasibility study at a fixed price agreed before it starts. Platform and API access "
-    "follow for teams that want to run the engine themselves. Prices are on request: we do not publish a price list "
-    "yet.", f"""
+    "follow for teams that want to run the engine themselves, and developers can try the API with a free sandbox key. "
+    "Prices are on request: we do not publish a price list yet.", f"""
 <h2 id="stages">The stages</h2>
 <div class="doc-table"><table>
 <thead><tr><th>Stage</th><th>What happens</th><th>Price</th></tr></thead>
@@ -731,21 +865,30 @@ billed by milestone</td></tr>
 during the study, then the sites, designs and files afterwards. Access is set up for your team by us.</td><td>On
 request, in the order form</td></tr>
 <tr><th>4. API access</th><td>Developers and AI agents run the utility-scale engine (Indonesia) over REST or MCP with
-an organisation key. The <a href="/developers.html">contract is public</a>; keys are issued by hand after a short
-call.</td><td>On request, in the order form</td></tr>
+an organisation key. The <a href="/developers.html">contract is public</a>. Try it first with a free 14-day
+<a href="#sandbox">sandbox key</a>; production keys are issued by hand after a short call.</td><td>Sandbox: free.
+Production: on request, in the order form</td></tr>
 </tbody></table></div>
 
-<h2 id="api">API access in detail</h2>
+<h2 id="sandbox">Try it: get a free 14-day sandbox key</h2>
+<p>Developers and AI agents can try the API without a call or a contract:</p>
+{SANDBOX_CURL}
+{SANDBOX_LIMITS}
+<p>The <a href="/developers.html#sandbox">developer page</a> shows the next calls.</p>
+
+<h2 id="api">Production API access in detail</h2>
 <ul class="doc-list">
 <li>One key per organisation, or several; every site, design and job belongs to that organisation.</li>
-<li>Default limits per key: 60 requests a minute and 200 design runs a day. Other limits are set in the order form.</li>
+<li>Default limits per production key: 60 requests a minute and 200 design runs a day. Other limits are set in the
+order form.</li>
 <li>Only design runs count as runs. A dry run (<code>validate_design</code>) and a job that fails are not billed.</li>
 <li>Every response carries rate-limit headers, and <code>get_usage</code> shows calls and runs per day.</li>
 </ul>
 
 <h2 id="not-yet">What we do not offer yet</h2>
 <ul class="doc-list">
-<li>A public price list, a self-serve sign-up or a free trial.</li>
+<li>A public price list, or a self-serve sign-up for the platform or for production API keys (only sandbox keys
+are self-serve).</li>
 <li>Online card payment.</li>
 <li>Results that replace an independent engineer's report: studies and API runs are planning and feasibility
 estimates with every assumption stated.</li>
@@ -753,7 +896,7 @@ estimates with every assumption stated.</li>
 <p>Cancellation and refunds are set out on the <a href="/refunds.html">cancellation and refunds page</a>, and every
 engagement is governed by the <a href="/terms.html">terms of service</a>.</p>
 <div class="actions"><a class="btn primary" href="/studies.html#request"><span>Request a study</span></a>
-<a class="btn ghost" href="/developers.html#request-key"><span>Request an API key</span></a></div>
+<a class="btn ghost" href="/developers.html#request-key"><span>Request a production API key</span></a></div>
 
 <h2 id="faq">Questions</h2>
 <div class="faq">
@@ -764,7 +907,10 @@ engagement is governed by the <a href="/terms.html">terms of service</a>.</p>
 
 # ------------------------------------------------------------------------------------------------ security.html
 # Only what the code or the live service shows (checked 2026-12-10 against the app and API at origin/master 06e096cc
-# and live headers; the backup line from the 2026-11-13 ops audit). No certification, audit or test is claimed that
+# and live headers; the backup line from the 2026-11-13 ops audit, re-verified by the 2026-12-10 re-review: daily,
+# encrypted, to two other servers in NL, no off-site copy). Wave 4 (re-review P1-4): one shared sign-in per
+# deployment, hosting without provider names, sandbox keys, holder self-revoke and job deletion "being added" (no
+# such route in https://api.lumen8.ai/v1/openapi.json at 1.4.0; move them up when it lists one). No certification, audit or test is claimed that
 # does not exist; the "not in place yet" list says so.
 PAGES["security.html"] = render(
     "security.html", "Security and Data Handling — Lumen8",
@@ -772,10 +918,12 @@ PAGES["security.html"] = render(
     "signed webhooks and links, backups, and what is not in place yet.", "Security and data handling",
     "What protects your sites, designs and files today, stated plainly, including what is not in place yet.", f"""
 <h2 id="where">Where your data lives</h2>
-<p>The platform (app.lumen8.ai), the agent API (api.lumen8.ai), study files and their backups run on servers we
-operate ourselves in the Netherlands (EU). Traffic reaches them through Cloudflare, over HTTPS only: plain HTTP is
-redirected and browsers are told to use HTTPS (HSTS). The outside services that touch personal data are listed on the
-<a href="/subprocessors.html">subprocessors page</a>.</p>
+<p>The platform (app.lumen8.ai) and the agent API (api.lumen8.ai) run on a server in the Netherlands (EU) that we
+operate ourselves. The API's data is backed up to a second and a third server, also ours and also in the Netherlands
+(see <a href="#backups">backups</a>). Traffic reaches the servers through a content
+delivery and security network, over HTTPS only: plain HTTP is redirected and browsers are told to use HTTPS (HSTS).
+The outside services that touch personal data are listed on the <a href="/subprocessors.html">subprocessors
+page</a>.</p>
 <p>Your sites, designs and files are yours: we use them to deliver your study or run your requests, as the
 <a href="/terms.html">terms</a> and the <a href="/dpa.html">data processing addendum</a> set out.</p>
 
@@ -784,14 +932,20 @@ redirected and browsers are told to use HTTPS (HSTS). The outside services that 
 <li><b>Organisation-scoped keys.</b> Every key belongs to one organisation. Sites, designs, jobs, exports and usage
 are filtered by that organisation; asking for another organisation's record returns "not found".</li>
 <li><b>Keys stored as hashes.</b> A key is shown once when it is issued; we keep only a SHA-256 hash of it and
-compare in constant time. Keys can be revoked at once, and carry scopes (read, write, grid data).</li>
+compare in constant time. Keys carry scopes (read, write, grid data), and we can revoke a key at once; a key holder
+cannot revoke their own key yet (see <a href="#not-yet">not in place yet</a>).</li>
+<li><b>Sandbox keys.</b> Anyone can get a sandbox key (<code>l8_test_…</code>) without signing up, through
+<code>POST /v1/keys/sandbox</code>. It works in its own isolated organisation, so it sees only what it created; it is
+valid for 14 days, rate limited (10 calls a minute, 5 design runs a day) and not billed. At most 2 are issued a day
+per address and 50 a day in total. <a href="/developers.html#sandbox">How to get one</a>.</li>
 <li><b>Limits.</b> Per-key request and daily run limits, a queue cap per organisation, and invalid keys throttled
 per address after 20 failures a minute.</li>
 <li><b>Strict input.</b> Every tool has a schema that refuses unknown fields; contradictory requests are refused
 before they are queued; request bodies have a size cap.</li>
 <li><b>Signed webhooks.</b> Finished-job callbacks are signed with HMAC-SHA256 under a secret per organisation, with
-a timestamp in the <code>X-Lumen8-Signature</code> header. Callbacks go only to public HTTPS addresses (private and
-local networks are refused) and redirects are not followed.</li>
+a timestamp in the <code>X-Lumen8-Signature</code> header. Callbacks go only to public HTTPS addresses: private,
+loopback and local-network targets are refused, the address is checked again when the connection is made, and
+redirects are not followed.</li>
 <li><b>Expiring download links.</b> Export links are signed and expire after one hour. Downloaded drawings and
 reports are served inert (no scripts run from them).</li>
 <li><b>Request logs hold metadata, not content.</b> The usage log records organisation, key id, tool, time and result
@@ -802,7 +956,9 @@ refused if the request body changes.</li>
 
 <h2 id="platform">Platform</h2>
 <ul class="doc-list">
-<li>Access is by invitation, for study customers, through a sign-in in front of the application.</li>
+<li>Access is by invitation, for study customers. Sign-in is one shared access password per deployment, checked in
+front of the application, with repeated wrong attempts throttled; it is not a password per customer team or per
+person (see <a href="#not-yet">not in place yet</a>).</li>
 <li>A Content Security Policy without <code>unsafe-eval</code>; the application cannot be framed by other sites.</li>
 <li>Requests that change data must come from the platform itself: cross-site and anonymous write requests are
 refused.</li>
@@ -819,24 +975,29 @@ refused.</li>
 </ul>
 
 <h2 id="backups">Backups</h2>
-<p>The API's data (sites, designs, jobs and key hashes) is backed up every day, encrypted, to separate servers we
-operate. A restore from that backup was tested when it was set up, in November 2026.</p>
+<p>The API's data (sites, designs, jobs and key hashes) is backed up every day, encrypted, to a second and a third
+server that we operate, both also in the Netherlands. A restore from that backup was tested when it was set up, in
+November 2026. There is no copy with a separate hosting provider or outside the Netherlands yet.</p>
 
 <h2 id="not-yet">Not in place yet</h2>
 <p>So you can weigh the above fairly:</p>
 <ul class="doc-list">
 <li>No security certification (such as ISO 27001 or SOC 2) and no independent penetration test yet.</li>
-<li>No individual user accounts, single sign-on or two-step sign-in on the platform yet; access is set up per
-customer team by us.</li>
+<li>No individual user accounts, single sign-on or two-step sign-in on the platform yet. Sign-in is one shared
+access password per deployment, not one per customer team: everyone who has it signs in to the same deployment.</li>
 <li>No automated test yet that proves one organisation cannot read another's API data; the separation is enforced in
 the code paths described above.</li>
-<li>No published retention period for API sites and designs: they stay until you delete them
-(<code>delete_site</code> removes a site and its designs) or ask us to.</li>
+<li>Being added: a key holder revoking their own API key, and deleting job records. Today <code>delete_site</code>
+removes a site, its designs and its uploaded weather, but the site's job records (the request and a result summary)
+stay; write to us to have a key revoked or job records removed.</li>
+<li>No published retention period for API sites, designs and jobs: they stay until you delete them or ask us to.</li>
+<li>No backup copy with a separate hosting provider or outside the Netherlands (see <a href="#backups">backups</a>).</li>
 </ul>
 
 <h2 id="report">Reporting a security problem</h2>
 <p>Write to {CONTACT} with "Security" in the subject and enough detail to reproduce it. We answer, fix what is real,
-and thank the people who report problems. We do not run a paid bug bounty.</p>
+and thank the people who report problems. We do not run a paid bug bounty. The same contact is published in
+<a href="/.well-known/security.txt">/.well-known/security.txt</a>.</p>
 """, legal=False, eyebrow="Trust")
 
 
@@ -844,6 +1005,16 @@ and thank the people who report problems. We do not run a paid bug bounty.</p>
 # Public-facing releases only, in plain words and without data-provider names. The machine-readable API history is
 # GET https://api.lumen8.ai/v1/changelog.
 CHANGES = [
+    ("2026-12-10", "Agent API 1.4.0", [
+        "Sandbox keys: one request without a key returns a test key in its own organisation, valid 14 days, with 5 "
+        "design runs a day and 10 calls a minute, not billed.",
+        "Loss waterfall: the loss chain as energy, from the irradiation on the modules down each loss to the plant "
+        "output.",
+        "Webhooks: the receiving address is checked again when the connection is made, a finished job can be "
+        "re-sent with the same event id, and a job lists its last ten deliveries.",
+        "JSON request bodies are capped at 8 MB; a site boundary upload keeps its own larger limit.",
+        "The service tests itself on a schedule: a check of the public endpoints every 15 minutes and a full design "
+        "run every 6 hours."]),
     ("2026-12-10", "Agent API 1.3.0", [
         "The API contract is public: the OpenAPI document, the tool list, the developer page, llms.txt and the MCP "
         "server card answer without a key.",
@@ -852,14 +1023,19 @@ CHANGES = [
         "its split of direct and diffuse light is corrected hour by hour.",
         "Webhooks carry an event id that stays the same on retries; a signed test ping and a usage report per day "
         "and tool are new.",
-        "Text in API results names no data provider; it says satellite record or global weather archive."]),
+        "Weather sources in API results are described as satellite record or global weather archive (some notes and "
+        "warnings still carry source ids; they are being changed)."]),
     ("2026-12-10", "Website", [
         "Agent API page for developers with a key request form, now linking the public API documentation.",
         "Bahasa Indonesia pages for the home page, rural electrification, utility-scale solar, feasibility studies "
         "and the Agent API.",
         "The interactive demo in seven languages.",
         "Pricing, security and this changelog.",
-        "Fonts served from lumen8.ai itself, and lighter pages on phones."]),
+        "Fonts served from lumen8.ai itself, and lighter pages on phones.",
+        "The agent API page and pricing describe the free sandbox keys, with a first request to copy; the security "
+        "page states the shared platform sign-in, the hosting and backups plainly, and what is being added.",
+        "The study request form asks what you need (a study, platform access or API access).",
+        "Bahasa Indonesia menus and footer on the Indonesian pages, and a security.txt for reporting problems."]),
     ("2026-12-04", "Website", [
         "Electrification-gap explorer for Indonesia, guides with on-page calculators, and Markdown copies of every "
         "page for AI readers."]),

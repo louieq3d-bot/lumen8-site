@@ -6,7 +6,8 @@ Indonesia is Lumen8's first market, so the pages a programme team or developer t
 the home page, rural electrification, utility-scale solar + storage, feasibility studies and (wave 3) the
 developer page. The text is a real
 translation of what the English pages say, shortened; it adds no figure or claim the English pages do not make.
-The chrome (header, footer) is the shared English chrome from tools/pages.py, as on the demo pages.
+The chrome (header, menu, footer) is the shared chrome from tools/pages.py with Indonesian labels (ID_CHROME_TOP,
+ID_FOOTER; wave 4).
 
 The English originals carry the matching hreflang links: studies.html through tools/pages.py (ALTERNATES), the three
 hand-written pages directly in their <head>. tools/check.py re-runs this script and checks every pair.
@@ -96,7 +97,7 @@ def page(path: str, title: str, desc: str, eyebrow: str, h1: str, lead: str, bod
 </head>
 <body class="doc-page id-page">
 {MARK}
-{P.CHROME_TOP}<main>
+{P.ID_CHROME_TOP}<main>
 <section class="section tight doc">
   <div class="wrap">
     <span class="eyebrow">{eyebrow}</span>
@@ -110,7 +111,7 @@ def page(path: str, title: str, desc: str, eyebrow: str, h1: str, lead: str, bod
 </section>
 </main>
 
-{P.FOOTER}
+{P.ID_FOOTER}
 
 {P.PH}
 <script src="/site.js"></script>
@@ -283,6 +284,8 @@ HEARD_ID = [("", "Pilih salah satu (opsional)"), ("search", "Mesin pencari"), ("
             ("linkedin", "LinkedIn"), ("referral", "Rekan atau mitra"), ("event", "Acara atau konferensi"),
             ("press", "Artikel atau media"), ("other", "Lainnya")]
 heard_id = "".join(f'<option value="{v}">{html.escape(n)}</option>' for v, n in HEARD_ID)
+NEED_ID = [("study", "Studi kelayakan"), ("platform", "Akses platform"), ("api", "Akses API (kunci produksi)")]
+need_id = "".join(f'<option value="{v}">{html.escape(n)}</option>' for v, n in NEED_ID)
 STUDY_FAQ, STUDY_FAQ_LD = faq([
     ("Berapa biaya sebuah studi?",
      "Harga tetap per studi, ditetapkan dalam lingkup kerja (statement of work) setelah panggilan pelingkupan, dan "
@@ -336,6 +339,7 @@ kerjanya.</p>
   <label>Nama Anda<input name="name" autocomplete="name" required maxlength="120"></label>
   <label>Email kantor<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
   <label>Organisasi<input name="organisation" autocomplete="organization" required maxlength="160"></label>
+  <label>Apa yang Anda butuhkan?<select name="need">{need_id}</select></label>
   <label>Lokasi atau wilayah, dan keputusan yang perlu diambil<textarea name="message" rows="4" required maxlength="2000"></textarea></label>
   <label>Dari mana Anda mengenal kami?<select name="heard">{heard_id}</select></label>
   <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -361,8 +365,10 @@ DEV_FAQ, DEV_FAQ_LD = faq([
      "Saat ini Indonesia. Batas lahan di luar Indonesia ditolak dengan pesan galat yang jelas. Pasar lain dikerjakan "
      "sebagai studi kelayakan, bukan lewat API."),
     ("Bagaimana cara mendapatkan kunci?",
-     "Isi formulir di halaman ini atau kirim email ke hello@lumen8.ai tentang apa yang ingin Anda bangun. Kunci "
-     "diberikan secara manual; belum ada pendaftaran mandiri dan belum ada daftar harga publik."),
+     "Untuk uji coba pertama, ambil sendiri kunci sandbox gratis dengan satu permintaan: berlaku 14 hari, 5 proses "
+     "desain per hari, tidak ditagih. Untuk pekerjaan produksi, minta kunci organisasi lewat formulir di halaman ini "
+     "atau kirim email ke hello@lumen8.ai; kunci produksi diberikan secara manual setelah panggilan singkat, dan belum "
+     "ada daftar harga publik."),
     ("Apakah MCP sama dengan API REST?",
      "Ya. Keduanya membaca satu daftar alat yang sama, sehingga setiap alat punya argumen yang sama dan memberi hasil "
      "yang sama lewat jalur mana pun."),
@@ -404,7 +410,8 @@ sederhana dan ilustratif di peramban Anda.</p>
 <div class="doc-table"><table><tbody>
 <tr><th>MCP (untuk agen AI)</th><td><code>POST {API}/mcp</code>: Streamable HTTP, JSON tanpa status</td></tr>
 <tr><th>REST</th><td><code>{API}/v1/…</code></td></tr>
-<tr><th>Autentikasi</th><td><code>Authorization: Bearer l8_live_…</code> atau <code>X-API-Key</code> di setiap panggilan</td></tr>
+<tr><th>Autentikasi</th><td><code>Authorization: Bearer l8_live_…</code> (produksi) atau <code>l8_test_…</code>
+(sandbox), atau kunci yang sama di <code>X-API-Key</code>, di setiap panggilan</td></tr>
 <tr><th>Terbuka tanpa kunci</th><td>{P.open_rows}</td></tr>
 </tbody></table></div>
 <p>Seluruh kontraknya publik dan bisa dibaca tanpa kunci (dalam bahasa Inggris):</p>
@@ -448,6 +455,26 @@ masuk antrean.</p>
 <a href="/help/api/tool-upload-weather.html" hreflang="en">upload_weather</a>,
 <a href="/help/api/handle-api-errors.html" hreflang="en">galat</a> dan <a href="/help/" hreflang="en">pusat bantuan</a>.</p>
 
+<h2 id="sandbox">Coba sekarang: kunci sandbox gratis 14 hari</h2>
+<p>Anda bisa mulai tanpa menghubungi kami. Satu permintaan mengembalikan kunci sandbox:</p>
+<pre><code># 1. ambil kunci sandbox: tanpa pendaftaran, panggilan ini tidak perlu kunci
+curl -X POST {API}/v1/keys/sandbox -H "Content-Type: application/json" \\
+     -d '{{"name":"Nama Anda atau perusahaan","use_case":"apa yang ingin dicoba (opsional)"}}'
+# 2. jawabannya berisi kunci (hanya ditampilkan sekali), organisasinya, batas dan tanggal kedaluwarsa
+export LUMEN8_KEY=l8_test_…
+curl -H "Authorization: Bearer $LUMEN8_KEY" {API}/v1/me</code></pre>
+<ul class="doc-list">
+<li>Kunci <code>l8_test_</code> dalam organisasinya sendiri: kunci ini hanya melihat lokasi, desain dan pekerjaan yang
+dibuatnya.</li>
+<li>5 proses desain per hari dan 10 panggilan per menit; uji kering (<code>validate_design</code>) tidak dihitung
+sebagai proses.</li>
+<li>Berlaku 14 hari dan tidak ditagih. Kunci hanya ditampilkan sekali, jadi simpan saat Anda menerimanya.</li>
+<li>Paling banyak 2 kunci sandbox per hari per alamat dan 50 per hari secara keseluruhan. Lokasi harus di
+Indonesia.</li>
+</ul>
+<p>Butuh lebih banyak proses, batas sendiri atau kunci yang tidak kedaluwarsa? <a href="#minta-kunci">Minta kunci
+produksi</a>.</p>
+
 <h2 id="contoh">Panggilan pertama</h2>
 <pre><code>K="Authorization: Bearer $LUMEN8_KEY"
 # desain di lokasi yang sudah ada: batas ekspor 20 MW, baterai 10 MW / 4 jam; tunggu langsung sampai 50 detik
@@ -455,11 +482,12 @@ curl -H "$K" -H "Content-Type: application/json" -X POST {API}/v1/sites/site_…
      -d '{{"design":{{"export_limit_mw":20,"bess":{{"power_mw":10,"duration_h":4}}}},"wait_s":50}}'
 curl -H "$K" "{API}/v1/jobs/job_…?wait_s=50"</code></pre>
 
-<h2 id="minta-kunci">Minta kunci API</h2>
-<p>Ceritakan apa yang ingin Anda bangun. Kunci diberikan secara manual, biasanya setelah panggilan singkat; kami
+<h2 id="minta-kunci">Minta kunci produksi</h2>
+<p>Ingin mencoba API lebih dulu? <a href="#sandbox">Ambil kunci sandbox</a>. Ceritakan apa yang ingin Anda bangun.
+Kunci produksi diberikan per organisasi secara manual, biasanya setelah panggilan singkat; kami
 menjawab dari hello@lumen8.ai. Tahapan kerja sama dan cara penetapan harga dijelaskan di halaman
 <a href="/pricing.html" hreflang="en">cara kerja kerja sama</a> (bahasa Inggris).</p>
-<form class="lead-form" id="lead-form" data-kind="api" novalidate
+<form class="lead-form" id="request-key" data-kind="api" novalidate
   data-msg-ok="Terima kasih. Kami akan membalas dalam dua hari kerja."
   data-msg-sending="Mengirim…"
   data-msg-fail="Maaf, pesan tidak terkirim. Silakan kirim email ke hello@lumen8.ai.">
@@ -471,7 +499,7 @@ menjawab dari hello@lumen8.ai. Tahapan kerja sama dan cara penetapan harga dijel
   <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
   <p class="form-note">Data ini hanya kami pakai untuk menjawab Anda; lihat
   <a href="/privacy.html" hreflang="en">pemberitahuan privasi</a> (bahasa Inggris).</p>
-  <button class="btn primary" type="submit"><span>Minta kunci</span></button>
+  <button class="btn primary" type="submit"><span>Minta kunci produksi</span></button>
   <p class="form-status" role="status" aria-live="polite"></p>
 </form>
 <p>Lebih suka email? Tulis ke <a href="mailto:hello@lumen8.ai?subject=Kunci%20API%20Lumen8">hello@lumen8.ai</a>.

@@ -59,4 +59,4 @@ You do. Once paid, you may use the deliverables for any purpose of your organisa
 
 Can we use the platform ourselves?
 
-Yes. Study customers get access to the Lumen8 platform for their study area during the study, and the agent API is available to teams that want to run the engine from their own tools.
+Yes. Study customers get access to the Lumen8 platform for their study area during the study, and the agent API is available to teams that want to run the engine from their own tools; developers can try it with a free sandbox key from the developer page.

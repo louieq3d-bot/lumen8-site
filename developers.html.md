@@ -30,7 +30,7 @@ Want to see the steps before writing code? The [interactive demo](https://lumen8
 | MCP (for AI agents) | `POST https://api.lumen8.ai/mcp`: Streamable HTTP, stateless JSON |
 |---|---|
 | REST | `https://api.lumen8.ai/v1/…` |
-| Authentication | `Authorization: Bearer l8_live_…` or `X-API-Key` on every call |
+| Authentication | `Authorization: Bearer l8_live_…` (production) or `l8_test_…` (sandbox), or the same key in `X-API-Key`, on every call |
 | Open without a key | [developer page](https://api.lumen8.ai/docs), [OpenAPI](https://api.lumen8.ai/v1/openapi.json), [tools](https://api.lumen8.ai/v1/tools), [llms.txt](https://api.lumen8.ai/llms.txt), [MCP server card](https://api.lumen8.ai/.well-known/mcp.json), [status](https://api.lumen8.ai/v1/status), [changelog](https://api.lumen8.ai/v1/changelog) |
 
 The whole contract is public, no key needed to read it:
@@ -62,6 +62,25 @@ Runs are asynchronous jobs: pass `wait_s` to wait inline, or poll. An `Idempoten
 
 Reference pages: [create_site](https://lumen8.ai/help/api/tool-create-site.html), [validate_design](https://lumen8.ai/help/api/tool-validate-design.html), [export_design](https://lumen8.ai/help/api/tool-export-design.html), [upload_weather](https://lumen8.ai/help/api/tool-upload-weather.html), [errors](https://lumen8.ai/help/api/handle-api-errors.html) and the [help centre](https://lumen8.ai/help/).
 
+## Try it: get a free 14-day sandbox key
+
+You can start without talking to us. One request returns a sandbox key:
+
+```
+# 1. get a sandbox key: no sign-up, no key needed for this call
+curl -X POST https://api.lumen8.ai/v1/keys/sandbox -H "Content-Type: application/json" \
+     -d '{"name":"Your name or company","use_case":"what you want to try (optional)"}'
+# 2. the answer holds the key (shown once), its organisation, limits and expiry
+export LUMEN8_KEY=l8_test_…
+curl -H "Authorization: Bearer $LUMEN8_KEY" https://api.lumen8.ai/v1/me
+```
+- An `l8_test_` key in its own organisation: it sees only the sites, designs and jobs it creates.
+- 5 design runs a day and 10 calls a minute; a dry run (`validate_design`) does not count as a run.
+- Valid for 14 days and not billed. The key is shown once, so store it when you get it.
+- At most 2 sandbox keys a day per address and 50 a day in total. Sites must be in Indonesia.
+
+When you need more runs, your own limits or a key that does not expire, request a production key.
+
 ## A first call
 
 ```
@@ -72,9 +91,9 @@ curl -H "$K" -H "Content-Type: application/json" -X POST https://api.lumen8.ai/v
 curl -H "$K" "https://api.lumen8.ai/v1/jobs/job_…?wait_s=50"
 ```
 
-## Request an API key
+## Request a production key
 
-Tell us what you want to build. Keys are issued by hand, usually with a short call first; we answer from hello@lumen8.ai. How access is scoped and priced: [how engagements work](https://lumen8.ai/pricing.html).
+Tell us what you want to build. Production keys are issued per organisation by hand, usually with a short call first; we answer from hello@lumen8.ai. To try the API first, get a sandbox key. How access is scoped and priced: [how engagements work](https://lumen8.ai/pricing.html).
 
 Prefer email? Write to [hello@lumen8.ai](mailto:hello@lumen8.ai?subject=Lumen8%20API%20key). Need the answer rather than the API? [Request a feasibility study](https://lumen8.ai/studies.html).
 
@@ -86,7 +105,7 @@ Indonesia today. A site boundary outside Indonesia is refused with a clear error
 
 How do I get a key?
 
-Fill in the form on this page or write to hello@lumen8.ai with what you want to build. Keys are issued by hand; there is no self-serve sign-up and no public price list yet.
+For a first test, get a free sandbox key yourself with one request: 14 days, 5 design runs a day, not billed. For production work, request an organisation key with the form on this page or write to hello@lumen8.ai; production keys are issued by hand after a short call, and there is no public price list yet.
 
 Is MCP the same API as REST?
 

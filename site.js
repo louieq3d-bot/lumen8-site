@@ -578,7 +578,8 @@
   const isLight = () => root.getAttribute('data-theme') === 'light';
   const sync = () => {
     const light = isLight();
-    btns.forEach((b) => { b.setAttribute('aria-checked', String(light)); b.title = light ? 'Switch to night mode' : 'Switch to day mode'; });
+    const id = root.lang === 'id';
+    btns.forEach((b) => { b.setAttribute('aria-checked', String(light)); b.title = light ? (id ? 'Beralih ke mode malam' : 'Switch to night mode') : (id ? 'Beralih ke mode siang' : 'Switch to day mode'); });
     if (meta) meta.setAttribute('content', light ? '#fbfcfe' : '#04060c');
   };
   const apply = (light) => {

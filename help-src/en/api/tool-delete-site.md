@@ -1,6 +1,6 @@
 ---
 title: "delete_site: delete a solar site from your organisation"
-description: "Delete a Lumen8 utility site when it has no queued or running jobs, while preserving designs that have already run."
+description: "Delete a Lumen8 utility site with its designs and uploaded weather, refused while a job on it is queued or running."
 product: lumen8
 lang: en
 section: api
@@ -13,10 +13,10 @@ generator: MiniMax-M3 from code fact pack (review before publishing)
 ---
 I'll rewrite the page, removing the unsupported `get_site` link and keeping everything else intact.
 
-DESCRIPTION: Delete a utility site, refused while a job on it is queued or running; already-run designs stay readable.
+DESCRIPTION: Delete a utility site with its designs and uploaded weather, refused while a job on it is queued or running.
 
 # delete_site: delete a solar site from your organisation
-The `delete_site` operation removes a utility site from your organisation. It is refused while a job for the site is queued or running. Designs that have already run remain readable.
+The `delete_site` operation removes a utility site from your organisation, together with its designs (their stored stage results and export files) and its uploaded weather. It is refused while a job for the site is queued or running. With `keep_designs: true` it removes the site only, and its designs stay readable through `get_design` and `export_design`. Export what you need first: a deleted design cannot be restored. Job records are not deleted with the site.
 
 ## Method and path
 
@@ -47,6 +47,7 @@ Required scope: `design:write`
 | Name | In | Type | Required | Description |
 |---|---|---|---|---|
 | `site_id` | Path | String | Yes | Identifier of the site to delete. |
+| `keep_designs` | Body | Boolean | No | `true` removes the site only and keeps its designs readable. Default `false`. |
 
 For the tool endpoint, send `site_id` in the JSON request body.
 

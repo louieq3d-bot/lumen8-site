@@ -962,7 +962,7 @@ def page(lang: str, D: dict) -> str:
 </head>
 <body class="doc-page demo-page">
 {MARK}
-{P.CHROME_TOP}<main>
+{P.ID_CHROME_TOP if lang == 'id' else P.CHROME_TOP}<main>
 <section class="section tight doc">
   <div class="wrap">
     <nav class="doc-crumbs" aria-label="Breadcrumb"><a href="/">{esc(p["crumb_home"])}</a></nav>
@@ -1012,7 +1012,7 @@ def page(lang: str, D: dict) -> str:
 </section>
 </main>
 
-{P.FOOTER}
+{P.ID_FOOTER if lang == 'id' else P.FOOTER}
 
 <script type="application/json" id="demo-i18n">{i18n}</script>
 {P.PH}

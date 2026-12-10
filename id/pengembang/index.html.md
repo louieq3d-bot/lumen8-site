@@ -30,7 +30,7 @@ Ingin melihat langkah-langkahnya sebelum menulis kode? [Demo interaktif](https:/
 | MCP (untuk agen AI) | `POST https://api.lumen8.ai/mcp`: Streamable HTTP, JSON tanpa status |
 |---|---|
 | REST | `https://api.lumen8.ai/v1/…` |
-| Autentikasi | `Authorization: Bearer l8_live_…` atau `X-API-Key` di setiap panggilan |
+| Autentikasi | `Authorization: Bearer l8_live_…` (produksi) atau `l8_test_…` (sandbox), atau kunci yang sama di `X-API-Key`, di setiap panggilan |
 | Terbuka tanpa kunci | [developer page](https://api.lumen8.ai/docs), [OpenAPI](https://api.lumen8.ai/v1/openapi.json), [tools](https://api.lumen8.ai/v1/tools), [llms.txt](https://api.lumen8.ai/llms.txt), [MCP server card](https://api.lumen8.ai/.well-known/mcp.json), [status](https://api.lumen8.ai/v1/status), [changelog](https://api.lumen8.ai/v1/changelog) |
 
 Seluruh kontraknya publik dan bisa dibaca tanpa kunci (dalam bahasa Inggris):
@@ -62,6 +62,25 @@ Proses desain berjalan sebagai pekerjaan asinkron: kirim `wait_s` untuk menunggu
 
 Halaman referensi (bahasa Inggris): [create_site](https://lumen8.ai/help/api/tool-create-site.html), [validate_design](https://lumen8.ai/help/api/tool-validate-design.html), [export_design](https://lumen8.ai/help/api/tool-export-design.html), [upload_weather](https://lumen8.ai/help/api/tool-upload-weather.html), [galat](https://lumen8.ai/help/api/handle-api-errors.html) dan [pusat bantuan](https://lumen8.ai/help/).
 
+## Coba sekarang: kunci sandbox gratis 14 hari
+
+Anda bisa mulai tanpa menghubungi kami. Satu permintaan mengembalikan kunci sandbox:
+
+```
+# 1. ambil kunci sandbox: tanpa pendaftaran, panggilan ini tidak perlu kunci
+curl -X POST https://api.lumen8.ai/v1/keys/sandbox -H "Content-Type: application/json" \
+     -d '{"name":"Nama Anda atau perusahaan","use_case":"apa yang ingin dicoba (opsional)"}'
+# 2. jawabannya berisi kunci (hanya ditampilkan sekali), organisasinya, batas dan tanggal kedaluwarsa
+export LUMEN8_KEY=l8_test_…
+curl -H "Authorization: Bearer $LUMEN8_KEY" https://api.lumen8.ai/v1/me
+```
+- Kunci `l8_test_` dalam organisasinya sendiri: kunci ini hanya melihat lokasi, desain dan pekerjaan yang dibuatnya.
+- 5 proses desain per hari dan 10 panggilan per menit; uji kering (`validate_design`) tidak dihitung sebagai proses.
+- Berlaku 14 hari dan tidak ditagih. Kunci hanya ditampilkan sekali, jadi simpan saat Anda menerimanya.
+- Paling banyak 2 kunci sandbox per hari per alamat dan 50 per hari secara keseluruhan. Lokasi harus di Indonesia.
+
+Butuh lebih banyak proses, batas sendiri atau kunci yang tidak kedaluwarsa? Minta kunci produksi.
+
 ## Panggilan pertama
 
 ```
@@ -72,9 +91,9 @@ curl -H "$K" -H "Content-Type: application/json" -X POST https://api.lumen8.ai/v
 curl -H "$K" "https://api.lumen8.ai/v1/jobs/job_…?wait_s=50"
 ```
 
-## Minta kunci API
+## Minta kunci produksi
 
-Ceritakan apa yang ingin Anda bangun. Kunci diberikan secara manual, biasanya setelah panggilan singkat; kami menjawab dari hello@lumen8.ai. Tahapan kerja sama dan cara penetapan harga dijelaskan di halaman [cara kerja kerja sama](https://lumen8.ai/pricing.html) (bahasa Inggris).
+Ingin mencoba API lebih dulu? Ambil kunci sandbox. Ceritakan apa yang ingin Anda bangun. Kunci produksi diberikan per organisasi secara manual, biasanya setelah panggilan singkat; kami menjawab dari hello@lumen8.ai. Tahapan kerja sama dan cara penetapan harga dijelaskan di halaman [cara kerja kerja sama](https://lumen8.ai/pricing.html) (bahasa Inggris).
 
 Lebih suka email? Tulis ke [hello@lumen8.ai](mailto:hello@lumen8.ai?subject=Kunci%20API%20Lumen8). Butuh jawabannya, bukan API-nya? [Ajukan studi kelayakan](https://lumen8.ai/id/studi-kelayakan/).
 
@@ -86,7 +105,7 @@ Saat ini Indonesia. Batas lahan di luar Indonesia ditolak dengan pesan galat yan
 
 Bagaimana cara mendapatkan kunci?
 
-Isi formulir di halaman ini atau kirim email ke hello@lumen8.ai tentang apa yang ingin Anda bangun. Kunci diberikan secara manual; belum ada pendaftaran mandiri dan belum ada daftar harga publik.
+Untuk uji coba pertama, ambil sendiri kunci sandbox gratis dengan satu permintaan: berlaku 14 hari, 5 proses desain per hari, tidak ditagih. Untuk pekerjaan produksi, minta kunci organisasi lewat formulir di halaman ini atau kirim email ke hello@lumen8.ai; kunci produksi diberikan secara manual setelah panggilan singkat, dan belum ada daftar harga publik.
 
 Apakah MCP sama dengan API REST?
 

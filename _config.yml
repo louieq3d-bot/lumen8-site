@@ -2,6 +2,9 @@
 # help-src/ holds unreviewed help drafts and reviewer notes, marketing/ internal listing copy, content/ the keyword-page
 # sources: none of them is a page. Underscore folders (_edge/) are skipped by Jekyll anyway. tools/check.py checks
 # that these entries stay here.
+# Jekyll skips dot folders unless listed: /.well-known/security.txt (RFC 9116) must be published.
+include:
+  - .well-known
 exclude:
   - tools
   - SEO-NOTES.md

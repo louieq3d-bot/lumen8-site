@@ -40,7 +40,7 @@ Guides for the Lumen8 platform and the utility agent API, by task. Search or bro
 ## Utility agent API
 - [**Handle API errors**](https://lumen8.ai/help/api/handle-api-errors.html): Guidance for reading an API error response, deciding whether to retry a failed call, and recording details for diagnosis.
 - [**create_site: create a solar site from a boundary file**](https://lumen8.ai/help/api/tool-create-site.html): Create an Indonesian solar and battery site from a KMZ, KML or GeoJSON land boundary.
-- [**delete_site: delete a solar site from your organisation**](https://lumen8.ai/help/api/tool-delete-site.html): Delete a Lumen8 utility site when it has no queued or running jobs, while preserving designs that have already run.
+- [**delete_site: delete a solar site from your organisation**](https://lumen8.ai/help/api/tool-delete-site.html): Delete a Lumen8 utility site with its designs and uploaded weather, refused while a job on it is queued or running.
 - [**export_design: export drawings, 3D models and data files**](https://lumen8.ai/help/api/tool-export-design.html): Export drawings, 3D models and data files from a finished utility-scale design through the Lumen8 API.
 - [**shading_report: get a design's shading losses**](https://lumen8.ai/help/api/tool-shading-report.html): Reference page for the shading_report tool, which returns a design's loss chain, horizon profile and near-shading method.
 - [**update_site: rename a site or change its currency**](https://lumen8.ai/help/api/tool-update-site.html): Rename a utility site or change its project currency without changing its boundary or existing design inputs.

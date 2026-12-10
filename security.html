@@ -117,10 +117,12 @@
     <div class="doc-body">
 
 <h2 id="where">Where your data lives</h2>
-<p>The platform (app.lumen8.ai), the agent API (api.lumen8.ai), study files and their backups run on servers we
-operate ourselves in the Netherlands (EU). Traffic reaches them through Cloudflare, over HTTPS only: plain HTTP is
-redirected and browsers are told to use HTTPS (HSTS). The outside services that touch personal data are listed on the
-<a href="/subprocessors.html">subprocessors page</a>.</p>
+<p>The platform (app.lumen8.ai) and the agent API (api.lumen8.ai) run on a server in the Netherlands (EU) that we
+operate ourselves. The API's data is backed up to a second and a third server, also ours and also in the Netherlands
+(see <a href="#backups">backups</a>). Traffic reaches the servers through a content
+delivery and security network, over HTTPS only: plain HTTP is redirected and browsers are told to use HTTPS (HSTS).
+The outside services that touch personal data are listed on the <a href="/subprocessors.html">subprocessors
+page</a>.</p>
 <p>Your sites, designs and files are yours: we use them to deliver your study or run your requests, as the
 <a href="/terms.html">terms</a> and the <a href="/dpa.html">data processing addendum</a> set out.</p>
 
@@ -129,14 +131,20 @@ redirected and browsers are told to use HTTPS (HSTS). The outside services that 
 <li><b>Organisation-scoped keys.</b> Every key belongs to one organisation. Sites, designs, jobs, exports and usage
 are filtered by that organisation; asking for another organisation's record returns "not found".</li>
 <li><b>Keys stored as hashes.</b> A key is shown once when it is issued; we keep only a SHA-256 hash of it and
-compare in constant time. Keys can be revoked at once, and carry scopes (read, write, grid data).</li>
+compare in constant time. Keys carry scopes (read, write, grid data), and we can revoke a key at once; a key holder
+cannot revoke their own key yet (see <a href="#not-yet">not in place yet</a>).</li>
+<li><b>Sandbox keys.</b> Anyone can get a sandbox key (<code>l8_test_…</code>) without signing up, through
+<code>POST /v1/keys/sandbox</code>. It works in its own isolated organisation, so it sees only what it created; it is
+valid for 14 days, rate limited (10 calls a minute, 5 design runs a day) and not billed. At most 2 are issued a day
+per address and 50 a day in total. <a href="/developers.html#sandbox">How to get one</a>.</li>
 <li><b>Limits.</b> Per-key request and daily run limits, a queue cap per organisation, and invalid keys throttled
 per address after 20 failures a minute.</li>
 <li><b>Strict input.</b> Every tool has a schema that refuses unknown fields; contradictory requests are refused
 before they are queued; request bodies have a size cap.</li>
 <li><b>Signed webhooks.</b> Finished-job callbacks are signed with HMAC-SHA256 under a secret per organisation, with
-a timestamp in the <code>X-Lumen8-Signature</code> header. Callbacks go only to public HTTPS addresses (private and
-local networks are refused) and redirects are not followed.</li>
+a timestamp in the <code>X-Lumen8-Signature</code> header. Callbacks go only to public HTTPS addresses: private,
+loopback and local-network targets are refused, the address is checked again when the connection is made, and
+redirects are not followed.</li>
 <li><b>Expiring download links.</b> Export links are signed and expire after one hour. Downloaded drawings and
 reports are served inert (no scripts run from them).</li>
 <li><b>Request logs hold metadata, not content.</b> The usage log records organisation, key id, tool, time and result
@@ -147,7 +155,9 @@ refused if the request body changes.</li>
 
 <h2 id="platform">Platform</h2>
 <ul class="doc-list">
-<li>Access is by invitation, for study customers, through a sign-in in front of the application.</li>
+<li>Access is by invitation, for study customers. Sign-in is one shared access password per deployment, checked in
+front of the application, with repeated wrong attempts throttled; it is not a password per customer team or per
+person (see <a href="#not-yet">not in place yet</a>).</li>
 <li>A Content Security Policy without <code>unsafe-eval</code>; the application cannot be framed by other sites.</li>
 <li>Requests that change data must come from the platform itself: cross-site and anonymous write requests are
 refused.</li>
@@ -164,24 +174,29 @@ refused.</li>
 </ul>
 
 <h2 id="backups">Backups</h2>
-<p>The API's data (sites, designs, jobs and key hashes) is backed up every day, encrypted, to separate servers we
-operate. A restore from that backup was tested when it was set up, in November 2026.</p>
+<p>The API's data (sites, designs, jobs and key hashes) is backed up every day, encrypted, to a second and a third
+server that we operate, both also in the Netherlands. A restore from that backup was tested when it was set up, in
+November 2026. There is no copy with a separate hosting provider or outside the Netherlands yet.</p>
 
 <h2 id="not-yet">Not in place yet</h2>
 <p>So you can weigh the above fairly:</p>
 <ul class="doc-list">
 <li>No security certification (such as ISO 27001 or SOC 2) and no independent penetration test yet.</li>
-<li>No individual user accounts, single sign-on or two-step sign-in on the platform yet; access is set up per
-customer team by us.</li>
+<li>No individual user accounts, single sign-on or two-step sign-in on the platform yet. Sign-in is one shared
+access password per deployment, not one per customer team: everyone who has it signs in to the same deployment.</li>
 <li>No automated test yet that proves one organisation cannot read another's API data; the separation is enforced in
 the code paths described above.</li>
-<li>No published retention period for API sites and designs: they stay until you delete them
-(<code>delete_site</code> removes a site and its designs) or ask us to.</li>
+<li>Being added: a key holder revoking their own API key, and deleting job records. Today <code>delete_site</code>
+removes a site, its designs and its uploaded weather, but the site's job records (the request and a result summary)
+stay; write to us to have a key revoked or job records removed.</li>
+<li>No published retention period for API sites, designs and jobs: they stay until you delete them or ask us to.</li>
+<li>No backup copy with a separate hosting provider or outside the Netherlands (see <a href="#backups">backups</a>).</li>
 </ul>
 
 <h2 id="report">Reporting a security problem</h2>
 <p>Write to <!--email_off--><a href="mailto:hello@lumen8.ai">hello@lumen8.ai</a><!--/email_off--> with "Security" in the subject and enough detail to reproduce it. We answer, fix what is real,
-and thank the people who report problems. We do not run a paid bug bounty.</p>
+and thank the people who report problems. We do not run a paid bug bounty. The same contact is published in
+<a href="/.well-known/security.txt">/.well-known/security.txt</a>.</p>
 
     </div>
   </div>
@@ -204,6 +219,6 @@ and thank the people who report problems. We do not run a paid bug bounty.</p>
 </footer>
 
 <script src="/assets/posthog-consent.js?v=f530fc14" data-ph-key="phc_BJAzzcRZorRZ3Ckbyc3LoSvkJ2iXQYQzyJqZ5YiPY4Pb" data-ph-company="lumen8" data-ph-surface="site" data-ph-privacy="/privacy.html" defer></script>
-<script src="/site.js?v=772ea101"></script>
+<script src="/site.js?v=355e73fa"></script>
 </body>
 </html>
