@@ -39,6 +39,7 @@ PAIRS = {
     "/id/plts-skala-utilitas/": "/utility-scale.html",
     "/id/studi-kelayakan/": "/studies.html",
     "/id/pengembang/": "/developers.html",
+    "/id/data/desa-belum-berlistrik/": "/data/indonesia-unelectrified-villages/",
 }
 
 ARROW = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" '
@@ -517,13 +518,168 @@ Butuh jawabannya, bukan API-nya? <a href="/id/studi-kelayakan/">Ajukan studi kel
 """, "Agent API", [DEV_FAQ_LD], scripts='<script src="/lead-form.js" defer></script>\n')
 
 
+# ------------------------------------------------------------------------- /id/data/desa-belum-berlistrik/ (L8-KW-06)
+# Translation of the English data study (content/kw/l8-030.json); same figures, same sources, nothing added.
+ESDM_1 = ("https://www.esdm.go.id/id/media-center/arsip-berita/jadi-kebijakan-strategis-presiden-prabowo-menteri-esdm-"
+          "kebut-program-listrik-desa")
+ESDM_2 = ("https://esdm.go.id/id/media-center/arsip-berita/peningkatan-akses-listrik-desa-jadi-prioritas-pemerintah-"
+          "menjangkau-12-juta-rumah-tangga")
+DATA_FAQ, DATA_FAQ_LD = faq([
+    ("Berapa jumlah desa yang belum berlistrik di Indonesia?",
+     "Tergantung sumber dan satuannya. Pada Agustus 2025 Kementerian ESDM menyebut sekitar 5.700 desa atau kelurahan "
+     "dan 4.400 dusun masih perlu dilistriki, dan Listrik Desa 2025-2029 menargetkan 5.758 desa tanpa listrik PLN. "
+     "Register PLN yang dipakai Lumen8 memuat 8.493 desa dengan kesenjangan elektrifikasi (platform Lumen8, November 2026)."),
+    ("Mengapa hitungan Lumen8 lebih tinggi daripada angka ESDM?",
+     "Register juga memuat desa yang sebagian sudah berlistrik, dan 2.954 desa di dalamnya tidak memiliki rumah tangga "
+     "yang belum berlistrik sama sekali. ESDM juga menghitung dusun terpisah dari desa dan mengacu pada pasokan PLN. "
+     "Berkas-berkas itu belum dicocokkan desa demi desa, jadi rekonsiliasinya masih berjalan."),
+    ("Provinsi mana yang paling banyak memiliki rumah tangga belum berlistrik?",
+     "Dalam register, Papua Tengah memiliki rumah tangga belum berlistrik terbanyak, 178.358, disusul Papua Pegunungan "
+     "dengan 144.934 dan Kalimantan Barat dengan 86.226 (platform Lumen8, November 2026). Papua Pegunungan memiliki "
+     "desa terbanyak, 2.139."),
+    ("Apakah studi ini cocok untuk pemberi pinjaman atau tim konstruksi?",
+     "Studi ini cocok untuk penyaringan dan penentuan prioritas program. Studi ini bukan desain teknik rinci, bukan "
+     "laporan insinyur independen dan bukan opini pembiayaan. Desa yang dipilih tetap memerlukan uji tuntas lokasi, "
+     "desain teknis dan kajian pembiayaan sebelum ada komitmen."),
+])
+
+DATA = page(
+    "/id/data/desa-belum-berlistrik/", "Data Desa Belum Berlistrik di Indonesia per Provinsi | Lumen8",
+    "Desa belum berlistrik di Indonesia dalam angka: isi register PLN per provinsi, bedanya dengan 5.700 desa versi "
+    "ESDM, dan metode studinya.",
+    "Data · Elektrifikasi desa", "Desa belum berlistrik di Indonesia: data per provinsi dan metodenya",
+    "Lumen8 mengindeks 8.493 desa dari register PLN tentang desa tanpa listrik, dengan 813.588 rumah tangga belum "
+    "berlistrik (platform Lumen8, November 2026). ESDM menyebut sekitar 5.700 desa dan menargetkan 5.758 desa dalam "
+    "Listrik Desa 2025-2029. Satuan hitungnya berbeda, jadi halaman ini menampilkan setiap angka beserta sumbernya "
+    "dan menjelaskan metode studinya.", f"""
+<h2 id="register">Apa isi register PLN tentang desa belum berlistrik?</h2>
+<p>Register yang dipakai Lumen8 memuat 8.493 desa di 36 provinsi dengan 2.631.482 rumah tangga, dan 813.588 di
+antaranya belum berlistrik (platform Lumen8, November 2026). Itu 30,9 persen dari rumah tangga yang tercatat.</p>
+<p>Sumbernya adalah <i>Data Pemetaan Lokasi Desa Tidak Berlistrik</i> dari PLN, sebagaimana dimuat di modul desa
+Lumen8. Setiap catatan berisi nama desa, provinsi, kabupaten dan kecamatan, kode Kemendagri, koordinat, jumlah rumah
+tangga, rumah tangga tersambung PLN, rumah tangga belum berlistrik dan persentase elektrifikasi. Satuannya selalu
+rumah tangga; tidak ada kolom jumlah penduduk.</p>
+<ul class="doc-list">
+<li><b>Desa dalam register:</b> 8.493 di 36 provinsi.</li>
+<li><b>Rumah tangga:</b> 2.631.482, dengan 1.817.894 berlangganan PLN dan 813.588 belum berlistrik (30,9 persen).</li>
+<li><b>Desa dengan elektrifikasi 0 persen:</b> 4.715.</li>
+<li><b>Desa tanpa rumah tangga belum berlistrik:</b> 2.954, sehingga 5.539 desa memiliki setidaknya satu rumah tangga
+tanpa listrik.</li>
+<li><b>Tidak ada dalam register:</b> Bali dan DKI Jakarta, karena BPS 2024 tidak mencatat kesenjangan elektrifikasi
+perdesaan di sana.</li>
+</ul>
+<p>Register ini adalah kerangka studi, bukan hitungan desa yang gelap total: banyak catatan sudah sebagian berlistrik,
+dan itu salah satu alasan angkanya lebih besar daripada angka nasional di bawah.</p>
+
+<h2 id="provinsi">Provinsi mana yang paling banyak memiliki desa belum berlistrik?</h2>
+<p>Indonesia timur mendominasi. Angka di bawah dihitung dari register desa (platform Lumen8, November 2026) dan
+mengurutkan provinsi dengan dua cara, karena provinsi dengan banyak desa kecil membutuhkan program yang berbeda dari
+provinsi dengan sedikit desa besar.</p>
+<div class="table-wrap"><table class="t">
+<thead><tr><th>Peringkat</th><th>Menurut jumlah desa dalam register</th><th>Menurut rumah tangga belum berlistrik</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Papua Pegunungan: 2.139</td><td>Papua Tengah: 178.358</td></tr>
+<tr><td>2</td><td>Papua Tengah: 956</td><td>Papua Pegunungan: 144.934</td></tr>
+<tr><td>3</td><td>Nusa Tenggara Timur: 727</td><td>Kalimantan Barat: 86.226</td></tr>
+<tr><td>4</td><td>Kalimantan Barat: 598</td><td>Nusa Tenggara Timur: 70.620</td></tr>
+<tr><td>5</td><td>Papua Barat Daya: 444</td><td>Papua Barat Daya: 45.773</td></tr>
+</tbody></table></div>
+<p>Lima provinsi teratas menurut rumah tangga belum berlistrik memuat 525.911 dari 813.588 rumah tangga belum
+berlistrik dalam register, atau 64,6 persen. Menurut jumlah desa, lima teratas memuat 4.864 dari 8.493 desa, atau
+57,3 persen.</p>
+<p>Register juga mencatat medan. Dataran tinggi adalah kelas terbesar dengan 3.095 desa, disusul dataran rendah
+(1.639), campuran (740), pegunungan-pesisir (733), perbukitan kering (727), pesisir (698), padat (440) dan pulau
+(421). Medan menentukan biaya logistik dan sering kali menentukan apakah perluasan jaringan atau sistem setempat yang
+lebih murah.</p>
+<p>Tabel lengkap per provinsi akan ditambahkan setelah hasil modul desa ditinjau. Sementara itu,
+<a href="/data/electrification-gap-explorer/" hreflang="en">penjelajah kesenjangan elektrifikasi</a> (bahasa Inggris)
+menampilkan angka provinsi yang sudah terbit dalam tabel yang bisa diurutkan, beserta perkiraan kasar biaya
+penyambungannya.</p>
+
+<h2 id="esdm">Bedanya dengan 5.700 desa versi ESDM</h2>
+<p><strong>Tiga angka yang beredar</strong></p>
+<ul class="doc-list">
+<li><b>Register Lumen8:</b> 8.493 desa (platform Lumen8, November 2026). Register ini memuat setiap desa dalam berkas
+pemetaan PLN, termasuk 2.954 desa tanpa rumah tangga belum berlistrik dan desa lain yang hanya sebagian belum
+berlistrik.</li>
+<li><b>ESDM, 12 Agustus 2025:</b> Menteri ESDM menyebut sekitar 5.700 desa atau kelurahan dan 4.400 dusun, sekitar
+10.068 titik, masih harus dilistriki (<a href="{ESDM_1}" rel="noopener">ESDM</a>).</li>
+<li><b>Listrik Desa 2025-2029, 2 September 2025:</b> program ini menargetkan elektrifikasi 5.758 desa tanpa listrik
+PLN dan sambungan untuk sekitar 1,2 juta rumah tangga (<a href="{ESDM_2}" rel="noopener">ESDM</a>).</li>
+</ul>
+<p>Mengapa angkanya berbeda:</p>
+<ul class="doc-list">
+<li><b>Satuan.</b> ESDM menghitung desa dan, terpisah, dusun. Sebuah desa bisa tercatat berlistrik walaupun sebagian
+dusunnya belum.</li>
+<li><b>Pasokan.</b> Target ESDM mengacu pada desa tanpa listrik PLN; sebagian desa mendapat pasokan non-PLN seperti
+PLTS komunal.</li>
+<li><b>Cakupan berkas.</b> Register yang dipakai Lumen8 memuat desa dengan kesenjangan elektrifikasi apa pun, jadi
+desa yang sebagian besar sudah tersambung pun ikut tercatat.</li>
+<li><b>Tanggal.</b> Angka-angka itu terbit pada waktu berbeda, dan desa disambungkan setiap tahun.</li>
+</ul>
+<p>Jika 2.954 desa tanpa rumah tangga belum berlistrik dikeluarkan, tersisa 5.539 desa, dekat dengan angka nasional,
+tetapi berkas-berkas itu belum dicocokkan desa demi desa. Sampai itu dilakukan, halaman ini tidak menyatakan satu
+angka benar dan yang lain salah.</p>
+
+<h2 id="metode">Bagaimana studi desa ini disusun?</h2>
+<ol class="doc-list">
+<li><b>Bangun kerangka desa.</b> Mulai dari register PLN sebagaimana dipakai modul desa Lumen8; nama desa, provinsi,
+jumlah rumah tangga dan status elektrifikasi dipertahankan.</li>
+<li><b>Tambahkan lapisan keputusan.</b> Perkiraan kedekatan jaringan, potensi surya, topografi, aksesibilitas dan
+data perencanaan lain digabungkan ke setiap desa.</li>
+<li><b>Saring jalur biaya terendah.</b> Perluasan jaringan, jaringan mini dan pasokan mandiri dibandingkan dengan
+asumsi yang sama. Jika dua opsi berdekatan, ketidakpastiannya dipertahankan, bukan dipaksa menjadi satu jawaban.</li>
+<li><b>Tinjau dan terbitkan.</b> Tabel provinsi, catatan sumber dan batasan diperiksa sebelum hasilnya ditambahkan
+ke halaman ini.</li>
+</ol>
+<p>Lapisan pendukung mencakup perkiraan jalur jaringan tegangan menengah (203.708 km jaringan diperkirakan untuk
+Indonesia), basis data surya dari beberapa sumber, medan, akses jalan, data sensus dan ekonomi sebagai konteks, serta
+pengamatan satelit bila tersedia. Setiap lapisan menyimpan tanggal dan asal-usulnya. Bidang hasil pemodelan diberi
+label.</p>
+
+<h2 id="batasan">Apa batasan studi ini?</h2>
+<p>Ini penyaringan nasional, bukan desain teknik atau opini pembiayaan.</p>
+<ul class="doc-list">
+<li>Register dan angka ESDM serta Listrik Desa memakai tanggal dan satuan hitung yang berbeda.</li>
+<li>Kedekatan jaringan memakai infrastruktur yang dipetakan dan diperkirakan, jadi bukan penawaran penyambungan.</li>
+<li>Lapisan potensi surya menggabungkan sumber dengan periode dan metode berbeda.</li>
+<li>Aksesibilitas adalah proksi perencanaan, bukan survei lapangan.</li>
+<li>Pendapatan rumah tangga, kemiskinan dan status IDM dimodelkan dari provinsi, topografi dan tingkat prioritas,
+sehingga banyak desa berbagi satu nilai.</li>
+<li>Tahun masuknya Lisdes PLN per desa dimodelkan dengan aturan tetap. RUPTL 2025-2034 tidak menyebut nama desa.</li>
+<li>Cahaya malam adalah satu pembacaan tahun 2019 per desa, bukan tren.</li>
+<li>Opsi biaya terendah adalah hasil penyaringan dengan asumsi tertulis; risiko lahan, perizinan, pengadaan, tarif,
+pembiayaan dan konstruksi tetap ada.</li>
+</ul>
+<p>Desa yang dipilih bisa dibawa ke <a href="/id/studi-kelayakan/">studi kelayakan</a> formal dengan asumsi yang
+terdokumentasi dan tinjauan analis.</p>
+{cta(("/id/studi-kelayakan/", "Ajukan studi kelayakan"), ("/id/elektrifikasi-desa/", "Perencanaan elektrifikasi desa"))}
+
+<h2 id="pertanyaan">Pertanyaan</h2>
+<div class="faq">
+{DATA_FAQ}
+</div>
+
+<h2 id="sumber">Sumber</h2>
+<ul class="doc-list">
+<li>PLN, <i>Data Pemetaan Lokasi Desa Tidak Berlistrik</i>, sebagaimana dimuat di modul desa Lumen8 (November 2026).</li>
+<li><a href="{ESDM_1}" rel="noopener">esdm.go.id</a>: sekitar 5.700 desa/kelurahan dan 4.400 dusun (12 Agustus 2025).</li>
+<li><a href="{ESDM_2}" rel="noopener">esdm.go.id</a>: Listrik Desa 2025-2029, 5.758 desa dan sekitar 1,2 juta rumah
+tangga (2 September 2025).</li>
+</ul>
+""", "Data desa belum berlistrik", [DATA_FAQ_LD, {"@type": "Article", "headline": "Desa belum berlistrik di Indonesia: data per provinsi dan metodenya",
+     "inLanguage": "id", "author": {"@id": f"{SITE}/#organization"}, "publisher": {"@id": f"{SITE}/#organization"},
+     "datePublished": "2026-12-11", "dateModified": "2026-12-11"}])
+
+
 FILES = {"/id/": HOME, "/id/elektrifikasi-desa/": RURAL, "/id/plts-skala-utilitas/": UTIL, "/id/studi-kelayakan/": STUDY,
-         "/id/pengembang/": DEV}
+         "/id/pengembang/": DEV, "/id/data/desa-belum-berlistrik/": DATA}
 LLMS = [("/id/", "Lumen8 untuk Indonesia (beranda bahasa Indonesia)"),
         ("/id/elektrifikasi-desa/", "Perencanaan elektrifikasi desa dan jaringan mini"),
         ("/id/plts-skala-utilitas/", "Desain PLTS skala utilitas dengan baterai"),
         ("/id/studi-kelayakan/", "Studi kelayakan: lingkup, hasil, waktu, cara mengajukan"),
-        ("/id/pengembang/", "Agent API (REST + MCP) untuk pengembang: desain PLTS dan baterai dari batas lahan")]
+        ("/id/pengembang/", "Agent API (REST + MCP) untuk pengembang: desain PLTS dan baterai dari batas lahan"),
+        ("/id/data/desa-belum-berlistrik/", "Data desa belum berlistrik di Indonesia per provinsi, dan bedanya dengan angka ESDM")]
 
 
 def marked(text: str, begin: str, end: str, block: str, anchor: str) -> str:

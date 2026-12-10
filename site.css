@@ -1321,6 +1321,7 @@ body{font-size:15.5px;line-height:1.58}
 .lead-form input,.lead-form textarea,.lead-form select{font:inherit;font-size:15px;color:var(--ink);background:rgba(var(--fg-rgb),.04);
   border:1px solid var(--line-2);border-radius:10px;padding:11px 13px;width:100%}
 .lead-form input:focus,.lead-form textarea:focus,.lead-form select:focus{outline:2px solid var(--cyan);outline-offset:1px}
+.lead-form .form-check{display:block;font-size:14px;line-height:1.5}.lead-form .form-check input{width:auto;margin:0 8px 0 0;vertical-align:-2px}
 .lead-form .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .lead-form .btn{justify-self:start}
 .form-note{font-size:13px;color:var(--muted);margin:0}

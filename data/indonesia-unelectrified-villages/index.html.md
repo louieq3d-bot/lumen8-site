@@ -78,7 +78,7 @@ For each province the study reports villages without PLN power, distance to the 
 
 Supporting layers include predicted medium-voltage grid lines (203,708 km of grid predicted for Indonesia), a multi-source solar baseline, terrain, road access, census and economic inputs for context, and satellite observation where available. Each layer keeps its date and provenance.
 
-The Bahasa Indonesia version of this study covers the same data for Indonesian readers, and the [mini-grid site-selection guide](https://lumen8.ai/guides/mini-grid-site-selection/) explains how screening feeds a site assessment.
+The [Bahasa Indonesia version of this study](https://lumen8.ai/id/data/desa-belum-berlistrik/) covers the same data for Indonesian readers, and the [mini-grid site-selection guide](https://lumen8.ai/guides/mini-grid-site-selection/) explains how screening feeds a site assessment.
 
 ## What are the study's limits?
 
@@ -129,6 +129,7 @@ It is suitable for screening and programme prioritisation. It is not a detailed 
 ## Related
 - [least-cost electrification planning](https://lumen8.ai/guides/least-cost-electrification-planning/)
 - [rural electrification workflow](https://lumen8.ai/rural-electrification.html)
+- [Bahasa Indonesia version of this study](https://lumen8.ai/id/data/desa-belum-berlistrik/)
 - [mini-grid site-selection guide](https://lumen8.ai/guides/mini-grid-site-selection/)
 - [feasibility study service](https://lumen8.ai/studies.html)
 

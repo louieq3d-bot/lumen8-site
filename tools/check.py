@@ -151,7 +151,7 @@ if ID_PAGES:
         alt = dict((l, h) for l, h in re.findall(r'<link rel="alternate" hreflang="([a-z-]+)" href="([^"]+)"', s))
         en = alt.get("en", "")
         enp = urlparse(en).path
-        f = ROOT / ("index.html" if enp == "/" else enp.lstrip("/"))
+        f = ROOT / ("index.html" if enp == "/" else enp.lstrip("/") + ("index.html" if enp.endswith("/") else ""))
         back = f.read_text(encoding="utf-8") if f.is_file() else ""
         if f'hreflang="id" href="{alt.get("id")}"' not in back:
             err(f"{p.relative_to(ROOT).as_posix()}: English twin {enp or '?'} lacks hreflang id back to it")

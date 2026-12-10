@@ -20,7 +20,7 @@ import math
 PATH = "/data/electrification-gap-explorer/index.html"
 URL = "/data/electrification-gap-explorer/"
 JSON_PATH = "/data/electrification-gap-explorer/gap.json"
-SCRIPT = '<script src="/js/gap-explorer.js" defer></script>\n'
+SCRIPT = '<script src="/js/gap-explorer.js" defer></script>\n<script src="/lead-form.js" defer></script>\n'
 
 TITLE = "Electrification Gap Explorer: Indonesia | Lumen8"
 H1 = "Electrification-gap explorer: Indonesia by province"
@@ -193,6 +193,24 @@ def body() -> str:
 </ul>
 
 <div class="doc-summary"><p>Want this for your district, with grid distance, solar resource and the least-cost option for each village?</p><p><a class="btn primary" href="/studies.html#request"><span>Request a study for your district</span></a></p></div>
+
+<h2 id="updates">Get the full province table</h2>
+<p>The full table, every province with grid distance, solar resource and the least-cost option, is published after the
+village module run is reviewed. Leave your email and we send you one message when it is out.</p>
+<form class="lead-form" id="gap-updates" data-kind="contact" novalidate
+  data-msg-ok="Thank you. We will email you once, when the full province table is published.">
+  <input type="hidden" name="topic" value="Gap explorer: email me when the full province table is published">
+  <input type="hidden" name="consent_version" value="gap-explorer-updates-2026-12-11">
+  <label>Work email<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+  <label>Organisation (optional)<input name="organisation" autocomplete="organization" maxlength="160"></label>
+  <label class="form-check"><span><input type="checkbox" name="consent" value="1" required> Email me once when the
+  full province table is published. Lumen8 may reply to me about it and nothing else; I can ask for my address to be
+  deleted at any time.</span></label>
+  <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <p class="form-note">We use your address only for this; see the <a href="/privacy.html">privacy notice</a>.</p>
+  <button class="btn primary" type="submit"><span>Email me the full table</span></button>
+  <p class="form-status" role="status" aria-live="polite"></p>
+</form>
 
 <h2 id="sources">Sources</h2>
 <ul class="doc-list">

@@ -83,6 +83,10 @@ Want this for your district, with grid distance, solar resource and the least-co
 
 [Request a study for your district](https://lumen8.ai/studies.html#request)
 
+## Get the full province table
+
+The full table, every province with grid distance, solar resource and the least-cost option, is published after the village module run is reviewed. Leave your email and we send you one message when it is out.
+
 ## Sources
 - [Lumen8 data study](https://lumen8.ai/data/indonesia-unelectrified-villages/): PLN register of villages without electricity, as loaded in the Lumen8 village module (November 2026); national totals and the five published provinces.
 - [data.worldbank.org](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=ID): World Bank, World Development Indicators, access to electricity (% of population), Indonesia, 2024: 99.9; rural: 99.7.

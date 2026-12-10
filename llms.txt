@@ -220,4 +220,5 @@ engineering design or an independent engineer's report.
 - [Desain PLTS skala utilitas dengan baterai](https://lumen8.ai/id/plts-skala-utilitas/)
 - [Studi kelayakan: lingkup, hasil, waktu, cara mengajukan](https://lumen8.ai/id/studi-kelayakan/)
 - [Agent API (REST + MCP) untuk pengembang: desain PLTS dan baterai dari batas lahan](https://lumen8.ai/id/pengembang/)
+- [Data desa belum berlistrik di Indonesia per provinsi, dan bedanya dengan angka ESDM](https://lumen8.ai/id/data/desa-belum-berlistrik/)
 <!-- id_pages:end -->
