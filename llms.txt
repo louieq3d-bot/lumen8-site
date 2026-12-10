@@ -200,3 +200,12 @@ engineering design or an independent engineer's report.
 - [Interactieve demo: mini-grids en zon met opslag plannen | Lumen8](https://lumen8.ai/nl/demo/): Twee illustratieve projecten stap voor stap: een mini-grid voor een dorp in Indonesië en een zonnepark van 100 MWp met opslag. Locatie, zon, ontwerp en LCOE.
 - [Demo Interaktif: Perencanaan PLTS Komunal dan PLTS + Baterai | Lumen8](https://lumen8.ai/id/demo/): Dua proyek ilustrasi langkah demi langkah, PLTS komunal desa di Sumba dan PLTS 100 MWp dengan baterai di Lombok: lokasi, matahari, tata letak, energi, dan LCOE.
 <!-- demo_pages:end -->
+
+<!-- id_pages:begin -->
+## Bahasa Indonesia
+
+- [Lumen8 untuk Indonesia (beranda bahasa Indonesia)](https://lumen8.ai/id/)
+- [Perencanaan elektrifikasi desa dan jaringan mini](https://lumen8.ai/id/elektrifikasi-desa/)
+- [Desain PLTS skala utilitas dengan baterai](https://lumen8.ai/id/plts-skala-utilitas/)
+- [Studi kelayakan: lingkup, hasil, waktu, cara mengajukan](https://lumen8.ai/id/studi-kelayakan/)
+<!-- id_pages:end -->

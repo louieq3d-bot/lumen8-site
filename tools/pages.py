@@ -97,6 +97,10 @@ LEGAL_NAV = [("legal.html", "Overview"), ("terms.html", "Terms"), ("privacy.html
              ("imprint.html", "Legal notice")]
 
 
+# English pages with an Indonesian twin (tools/id_pages.py): hreflang pairs in both directions
+ALTERNATES = {"studies.html": "/id/studi-kelayakan/"}
+
+
 def render(slug: str, title: str, description: str, h1: str, lead: str, body: str, *, legal: bool = True,
            extra_ld: list | None = None, scripts: str = "", eyebrow: str | None = None) -> str:
     url = f"https://lumen8.ai/{slug}"
@@ -111,6 +115,9 @@ def render(slug: str, title: str, description: str, h1: str, lead: str, body: st
                  {"@type": "ListItem", "position": 2, "name": h1, "item": url}]}] + (extra_ld or [])
     t = html.escape(title)
     d = html.escape(description)
+    alt = (f'<link rel="alternate" hreflang="en" href="{url}">\n<link rel="alternate" hreflang="id" '
+           f'href="https://lumen8.ai{ALTERNATES[slug]}">\n<link rel="alternate" hreflang="x-default" href="{url}">\n'
+           if slug in ALTERNATES else "")
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -119,7 +126,7 @@ def render(slug: str, title: str, description: str, h1: str, lead: str, body: st
 <title>{t}</title>
 <meta name="description" content="{d}">
 <link rel="canonical" href="{url}">
-<meta name="robots" content="index,follow">
+{alt}<meta name="robots" content="index,follow">
 <meta property="og:title" content="{t}">
 <meta property="og:description" content="{d}">
 <meta property="og:type" content="website">
