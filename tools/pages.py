@@ -24,8 +24,8 @@ from pathlib import Path
 from email_off import wrap as email_off
 
 ROOT = Path(__file__).resolve().parent.parent
-UPDATED = "27 November 2026"
-UPDATED_ISO = "2026-11-27"
+UPDATED = "10 December 2026"
+UPDATED_ISO = "2026-12-10"
 
 
 # Interim wording while the operating company is not registered (adversarial review P0-2, 2026-12-10): say plainly who
@@ -98,7 +98,7 @@ LEGAL_NAV = [("legal.html", "Overview"), ("terms.html", "Terms"), ("privacy.html
 
 
 def render(slug: str, title: str, description: str, h1: str, lead: str, body: str, *, legal: bool = True,
-           extra_ld: list | None = None, scripts: str = "") -> str:
+           extra_ld: list | None = None, scripts: str = "", eyebrow: str | None = None) -> str:
     url = f"https://lumen8.ai/{slug}"
     nav = ""
     if legal:
@@ -136,7 +136,7 @@ def render(slug: str, title: str, description: str, h1: str, lead: str, body: st
 {CHROME_TOP}<main>
 <section class="section tight doc">
   <div class="wrap">
-    <span class="eyebrow">{'Legal' if legal else 'Feasibility studies'}</span>
+    <span class="eyebrow">{eyebrow or ('Legal' if legal else 'Feasibility studies')}</span>
     <h1 class="h-l">{html.escape(h1)}</h1>
     <p class="lead">{lead}</p>
     <p class="doc-updated">Updated {UPDATED}</p>
@@ -529,6 +529,137 @@ service</a> and the statement of work.</p>
 {faq_html}
 </div>
 """, legal=False, extra_ld=[faq_ld, svc_ld], scripts='<script src="/lead-form.js" defer></script>\n')
+
+
+# ---------------------------------------------------------------------------------------------- developers.html
+# The API contract (OpenAPI) and the API's llms.txt are linked only once they answer without a key. Checked by hand
+# when this page is regenerated (curl -s -o /dev/null -w '%{http_code}' https://api.lumen8.ai/v1/openapi.json);
+# until both say 200, the page sends people to the key request form instead. tools/check.py re-checks nothing online.
+API_DOCS_PUBLIC = False
+API = "https://api.lumen8.ai"
+
+if API_DOCS_PUBLIC:
+    contract = f"""<p>The full contract is public: the <a href="{API}/v1/openapi.json" rel="noopener">OpenAPI document</a>
+and the <a href="{API}/llms.txt" rel="noopener">llms.txt for agents</a>. The tool list with every argument comes with
+your key from <code>GET /v1/tools</code> or the MCP <code>tools/list</code> call.</p>"""
+else:
+    contract = """<p>The OpenAPI document (<code>GET /v1/openapi.json</code>) and the tool list with every argument
+(<code>GET /v1/tools</code>, or the MCP <code>tools/list</code> call) come with your key.
+<a href="#request-key">Request a key</a> to read them.</p>"""
+
+dev_faq = [
+    ("Which countries does the API cover?", "Indonesia today. A site boundary outside Indonesia is refused with a clear "
+     "error. Other markets are run as feasibility studies, not through the API."),
+    ("How do I get a key?", "Fill in the form on this page or write to hello@lumen8.ai with what you want to build. "
+     "Keys are issued by hand; there is no self-serve sign-up and no public price list yet."),
+    ("Is MCP the same API as REST?", "Yes. Both interfaces read one tool registry, so every tool has the same "
+     "arguments and returns the same result through either."),
+    ("Are the results bankable?", "No. The API gives planning and feasibility estimates with every assumption and "
+     "warning stated. It is not an independent engineer's report or a detailed design."),
+]
+dev_faq_html = "\n".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in dev_faq)
+dev_faq_ld = {"@type": "FAQPage", "@id": "https://lumen8.ai/developers.html#faq", "mainEntity": [
+    {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in dev_faq]}
+dev_api_ld = {"@type": "WebAPI", "@id": "https://lumen8.ai/developers.html#api", "name": "Lumen8 Agent API",
+              "description": "REST and MCP API that designs utility-scale solar and battery storage plants in "
+              "Indonesia from a site boundary: layout, hourly energy yield, costs, finance and drawings.",
+              "url": "https://lumen8.ai/developers.html", "provider": {"@id": "https://lumen8.ai/#organization"},
+              "documentation": "https://lumen8.ai/developers.html"}
+
+PAGES["developers.html"] = render(
+    "developers.html", "Agent API for Solar and Storage Design (REST + MCP) — Lumen8",
+    "The Lumen8 Agent API designs utility-scale solar and battery plants in Indonesia from a site boundary: layout, "
+    "8,760-hour yield, costs, finance and drawings, over REST or MCP for AI agents.", "Agent API",
+    "One API, two doors: REST for your software and MCP for AI agents. Send a site boundary in Indonesia and get "
+    "back a solar and battery plant with its layout, hourly energy, costs, finance and drawings.", f"""
+<h2 id="what">What it does</h2>
+<p>The API runs the same engine as the Lumen8 platform, stage by stage:</p>
+<ol class="doc-list">
+<li><b>Site</b>: you send a boundary (KMZ, KML or GeoJSON). The API returns the area, the province and district, and
+the grid around it: the medium-voltage network, substations, power plants and high-voltage lines, with distances,
+and the utility's expansion plans for the province.</li>
+<li><b>Resource</b>: an hourly weather year for the site from satellite and global weather archives, terrain, far
+horizon, soiling from the rain record and ground albedo. You can also upload your own measured weather file.</li>
+<li><b>Layout</b>: modules, structures (fixed tilt or single-axis trackers), inverters, strings and roads placed
+inside the boundary, with near shading.</li>
+<li><b>Energy yield</b>: an 8,760-hour simulation from irradiance to the connection point, with the loss chain,
+clipping, export limits and battery dispatch.</li>
+<li><b>Finance</b>: capital and operating costs, the grid connection, LCOE, IRR, NPV and debt cover, with a cash flow
+you can open in a spreadsheet.</li>
+</ol>
+<p>Each run states its assumptions and warnings, records the engine version, and can be exported as a layout
+(GeoJSON, KMZ, DXF, LandXML), a single-line diagram, a bill of quantities, an hourly CSV, a cash-flow workbook, a
+PVsyst or SAM case, or a design report in English or Indonesian.</p>
+<p>Want to see the steps before writing code? The <a href="/demo/" data-demo-link>interactive demo</a> walks through a
+simplified, illustrative version in your browser.</p>
+
+<h2 id="interfaces">REST and MCP</h2>
+<div class="doc-table"><table><tbody>
+<tr><th>MCP (for AI agents)</th><td><code>POST {API}/mcp</code>: Streamable HTTP, stateless JSON</td></tr>
+<tr><th>REST</th><td><code>{API}/v1/…</code></td></tr>
+<tr><th>Authentication</th><td><code>Authorization: Bearer l8_live_…</code> or <code>X-API-Key</code> on every call</td></tr>
+<tr><th>Open without a key</th><td><a href="{API}/" rel="noopener">service card</a>,
+<a href="{API}/v1/status" rel="noopener">status</a>, <a href="{API}/v1/changelog" rel="noopener">changelog</a></td></tr>
+</tbody></table></div>
+{contract}
+<p>A typical MCP client entry (the exact file depends on your agent):</p>
+<pre><code>{{"mcpServers": {{"lumen8": {{"url": "{API}/mcp",
+  "headers": {{"Authorization": "Bearer l8_live_…"}}}}}}}}</code></pre>
+
+<h2 id="tools">The tools</h2>
+<div class="doc-table"><table>
+<thead><tr><th>Group</th><th>Tools</th></tr></thead>
+<tbody>
+<tr><th>Site and grid</th><td><code>create_site</code>, <code>get_site</code>, <code>list_sites</code>,
+<code>update_site</code>, <code>delete_site</code>, <code>grid_context</code>, <code>upload_weather</code></td></tr>
+<tr><th>Design runs</th><td><code>validate_design</code> (dry run, under a second, not billed), <code>run_design</code>,
+<code>run_batch</code> (2 to 20 variants on one site), <code>optimise_plant</code> (search for the best LCOE, IRR, NPV
+or debt cover), <code>rerun_design</code>, <code>size_storage</code></td></tr>
+<tr><th>Jobs</th><td><code>get_job</code> (long-poll), <code>list_jobs</code>, <code>cancel_job</code></td></tr>
+<tr><th>Results</th><td><code>get_design</code>, <code>list_designs</code>, <code>compare_designs</code>,
+<code>shading_report</code>, <code>export_design</code> (signed one-hour links)</td></tr>
+<tr><th>Reference</th><td><code>list_catalog</code>, <code>get_schema</code>, <code>changelog</code>, <code>whoami</code></td></tr>
+</tbody></table></div>
+<p>Runs are asynchronous jobs: pass <code>wait_s</code> to wait inline, or poll. An <code>Idempotency-Key</code> header
+returns the same job for the same request, a <code>callback_url</code> receives the finished job signed with HMAC, and
+<code>engine_version</code> refuses a silent engine change. Requests the engine would refuse fail at once with HTTP 400
+and are never queued.</p>
+<p>Reference pages: <a href="/help/api/tool-create-site.html">create_site</a>,
+<a href="/help/api/tool-validate-design.html">validate_design</a>,
+<a href="/help/api/tool-export-design.html">export_design</a>,
+<a href="/help/api/tool-upload-weather.html">upload_weather</a>,
+<a href="/help/api/handle-api-errors.html">errors</a> and the <a href="/help/">help centre</a>.</p>
+
+<h2 id="example">A first call</h2>
+<pre><code>K="Authorization: Bearer $LUMEN8_KEY"
+# a design on an existing site: 20 MW export limit, 10 MW / 4 h battery; wait up to 50 s inline
+curl -H "$K" -H "Content-Type: application/json" -X POST {API}/v1/sites/site_…/designs \\
+     -d '{{"design":{{"export_limit_mw":20,"bess":{{"power_mw":10,"duration_h":4}}}},"wait_s":50}}'
+curl -H "$K" "{API}/v1/jobs/job_…?wait_s=50"</code></pre>
+
+<h2 id="request-key">Request an API key</h2>
+<p>Tell us what you want to build. Keys are issued by hand, usually with a short call first; we answer from
+hello@lumen8.ai.</p>
+<form class="lead-form" id="lead-form" data-kind="api" novalidate>
+  <label>Your name<input name="name" autocomplete="name" required maxlength="120"></label>
+  <label>Work email<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+  <label>Organisation<input name="organisation" autocomplete="organization" required maxlength="160"></label>
+  <label>What you want to build, and roughly how many sites<textarea name="message" rows="4" required maxlength="2000"></textarea></label>
+  <label>How did you hear about us?<select name="heard">{heard_opts}</select></label>
+  <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <p class="form-note">We use these details only to answer you; see the <a href="/privacy.html">privacy notice</a>.</p>
+  <button class="btn primary" type="submit"><span>Request a key</span></button>
+  <p class="form-status" role="status" aria-live="polite"></p>
+</form>
+<p>Prefer email? Write to <a href="mailto:hello@lumen8.ai?subject=Lumen8%20API%20key">hello@lumen8.ai</a>. Need the
+answer rather than the API? <a href="/studies.html">Request a feasibility study</a>.</p>
+
+<h2 id="faq">Questions</h2>
+<div class="faq">
+{dev_faq_html}
+</div>
+""", legal=False, extra_ld=[dev_faq_ld, dev_api_ld], eyebrow="For developers",
+    scripts='<script src="/lead-form.js" defer></script>\n')
 
 
 def not_found_page() -> str:

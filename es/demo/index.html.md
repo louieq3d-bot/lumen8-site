@@ -85,7 +85,7 @@ Envíanos una coordenada, un perímetro o una lista de aldeas. Lo pasamos por el
 
 La API para agentes (REST y MCP) en api.lumen8.ai crea emplazamientos solares y con baterías a partir de un perímetro, valida diseños y exporta resultados. Las claves se conceden a clientes de estudios y equipos asociados.
 
-[Leer la referencia de la API (en inglés)](https://lumen8.ai/help/api/tool-create-site.html) · [Solicitar acceso a la API](mailto:sales@lumen8.ai?subject=Lumen8%20API%20access)
+[Leer la referencia de la API (en inglés)](https://lumen8.ai/developers.html) · [Solicitar acceso a la API](https://lumen8.ai/developers.html#request-key)
 
 ## Preguntas sobre la demo
 

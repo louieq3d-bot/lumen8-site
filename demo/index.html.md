@@ -85,7 +85,7 @@ Send us a coordinate, a boundary or a list of villages. We run it through the en
 
 The agent API (REST and MCP) at api.lumen8.ai creates solar and battery sites from a boundary, validates designs and exports results. Keys are issued to study customers and partner teams.
 
-[Read the API reference](https://lumen8.ai/help/api/tool-create-site.html) · [Ask about API access](mailto:sales@lumen8.ai?subject=Lumen8%20API%20access)
+[Read the API reference](https://lumen8.ai/developers.html) · [Ask about API access](https://lumen8.ai/developers.html#request-key)
 
 ## Questions about the demo
 

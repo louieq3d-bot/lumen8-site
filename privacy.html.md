@@ -10,7 +10,7 @@ Legal
 
 What personal data we hold, why, for how long, who helps us process it, and your rights.
 
-Updated 27 November 2026
+Updated 10 December 2026
 
 ## 1. Who is responsible
 

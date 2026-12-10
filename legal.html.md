@@ -10,7 +10,7 @@ Legal
 
 The documents that govern Lumen8 feasibility studies, access to the Lumen8 platform and API, and this website.
 
-Updated 27 November 2026
+Updated 10 December 2026
 
 Lumen8 sells geospatial feasibility studies for clean power and energy access (rural electrification, mini-grids, utility-scale solar and storage) and gives study customers and selected partners access to the Lumen8 platform at app.lumen8.ai and the agent API at api.lumen8.ai. These pages apply to all of it.
 - [Terms of service](https://lumen8.ai/terms.html): the agreement for studies, platform and API access, and the website.

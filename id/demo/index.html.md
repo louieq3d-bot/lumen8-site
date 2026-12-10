@@ -85,7 +85,7 @@ Kirimkan koordinat, batas lahan, atau daftar desa. Kami menjalankannya melalui m
 
 API agen (REST dan MCP) di api.lumen8.ai membuat lokasi PLTS dan baterai dari batas lahan, memvalidasi desain, dan mengekspor hasil. Kunci API diberikan kepada pelanggan studi dan tim mitra.
 
-[Baca referensi API (bahasa Inggris)](https://lumen8.ai/help/api/tool-create-site.html) · [Minta akses API](mailto:sales@lumen8.ai?subject=Lumen8%20API%20access)
+[Baca referensi API (bahasa Inggris)](https://lumen8.ai/developers.html) · [Minta akses API](https://lumen8.ai/developers.html#request-key)
 
 ## Pertanyaan tentang demo
 

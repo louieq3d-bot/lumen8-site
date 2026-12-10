@@ -10,7 +10,7 @@ Legal
 
 The agreement between your organisation and Lumen8 for studies, the platform at app.lumen8.ai, the API at api.lumen8.ai and this website.
 
-Updated 27 November 2026
+Updated 10 December 2026
 
 **In short.**
 - Lumen8 is for professionals: governments, utilities, development-finance programmes, developers and their advisers.

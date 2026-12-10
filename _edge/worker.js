@@ -18,7 +18,7 @@
 import { EmailMessage } from 'cloudflare:email';
 
 const ORIGINS = new Set(['https://lumen8.ai', 'https://www.lumen8.ai']);
-const SUBJECT = { study: 'Lumen8 website: study request', contact: 'Lumen8 website: enquiry' };
+const SUBJECT = { study: 'Lumen8 website: study request', api: 'Lumen8 website: API key request', contact: 'Lumen8 website: enquiry' };
 const FROM = 'leads@lumen8.ai';
 const EMAIL = /^[^@\s<>"',;()\\[\]]{1,64}@[A-Za-z0-9.-]{1,253}\.[A-Za-z]{2,63}$/;
 /** Hidden form field humans leave empty (add `<input name="website" tabindex="-1" autocomplete="off" hidden>`). */

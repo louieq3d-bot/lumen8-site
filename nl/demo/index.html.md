@@ -85,7 +85,7 @@ Stuur ons een coördinaat, een grens of een lijst met dorpen. Wij halen ze door 
 
 De agent-API (REST en MCP) op api.lumen8.ai maakt zon- en batterijlocaties aan vanuit een grens, valideert ontwerpen en exporteert resultaten. Sleutels gaan naar studieklanten en partnerteams.
 
-[Lees de API-referentie (Engels)](https://lumen8.ai/help/api/tool-create-site.html) · [API-toegang aanvragen](mailto:sales@lumen8.ai?subject=Lumen8%20API%20access)
+[Lees de API-referentie (Engels)](https://lumen8.ai/developers.html) · [API-toegang aanvragen](https://lumen8.ai/developers.html#request-key)
 
 ## Vragen over de demo
 

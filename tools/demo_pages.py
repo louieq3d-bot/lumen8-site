@@ -921,7 +921,6 @@ def page(lang: str, D: dict) -> str:
     ]
     i18n = json.dumps({"lang": lang, "t": u}, ensure_ascii=False).replace("</", "<\\/")
     t, d = esc(p["title"]), esc(p["desc"])
-    mail = "mailto:sales@lumen8.ai?subject=Lumen8%20API%20access"
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -989,7 +988,7 @@ def page(lang: str, D: dict) -> str:
         <div class="demo-api" id="api">
           <h3>{esc(p["api_h"])}</h3>
           <p>{esc(p["api_p"])}</p>
-          <p><a href="/help/api/tool-create-site.html">{esc(p["api_docs"])}</a> · <a href="{mail}">{esc(p["api_ask"])}</a></p>
+          <p><a href="/developers.html">{esc(p["api_docs"])}</a> · <a href="/developers.html#request-key">{esc(p["api_ask"])}</a></p>
         </div>
       </div>
       <h2 id="faq">{esc(p["faq_h"])}</h2>

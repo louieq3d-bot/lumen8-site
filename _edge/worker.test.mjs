@@ -299,6 +299,16 @@ test('daily caps: per client over 24 h, and for everyone together', async () => 
   assert.deepEqual(await res.json(), { ok: false, error: 'busy' });
 });
 
+test('API key requests (developers page) are a known kind with their own subject', async () => {
+  const env = envOf();
+  const ctx = ctxOf();
+  const res = await worker.fetch(post({ ...BODY, kind: 'api', message: 'agent that screens 40 sites' }), env, ctx);
+  assert.equal(res.status, 200);
+  await ctx.settle();
+  assert.equal(env.LEADS_DB.rows[0].kind, 'api');
+  assert.match(env.LEAD_MAIL.sent[0].raw, /^Subject: Lumen8 website: API key request$/m);
+});
+
 test('other /api paths 404', async () => {
   const env = envOf({});
   assert.equal((await worker.fetch(new Request('https://lumen8.ai/api/nope'), env)).status, 404);

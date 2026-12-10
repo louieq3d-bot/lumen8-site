@@ -10,7 +10,7 @@ Legal
 
 Our commitments when we process personal data for you during a Study or on the Platform. It forms part of the terms of service; a countersigned copy is available on request.
 
-Updated 27 November 2026
+Updated 10 December 2026
 
 ## 1. Roles and scope
 

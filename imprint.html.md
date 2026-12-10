@@ -10,7 +10,7 @@ Legal
 
 Who provides this website, Lumen8 studies and the Lumen8 platform, and how to reach us. This page is the Impressum and mentions légales for lumen8.ai.
 
-Updated 27 November 2026
+Updated 10 December 2026
 
 ## 1. Provider
 

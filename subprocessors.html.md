@@ -10,7 +10,7 @@ Legal
 
 Every outside service that processes personal data for Lumen8, what it does, and where.
 
-Updated 27 November 2026
+Updated 10 December 2026
 
 The platform (app.lumen8.ai), the API (api.lumen8.ai), study files and their backups run on servers we operate ourselves in the Netherlands (EU); no hosting provider has access to them. The services below process personal data on our behalf. Transfers outside the EU and the United Kingdom rely on the European Commission's adequacy decisions (including the EU-US Data Privacy Framework where the provider is certified) or on the Standard Contractual Clauses.
 

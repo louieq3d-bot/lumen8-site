@@ -85,7 +85,7 @@ Inviaci una coordinata, un perimetro o un elenco di villaggi. Li facciamo passar
 
 L'API per agenti (REST e MCP) su api.lumen8.ai crea siti solari e con batterie a partire da un perimetro, convalida i progetti ed esporta i risultati. Le chiavi vengono rilasciate ai clienti degli studi e ai team partner.
 
-[Leggi la documentazione dell'API (in inglese)](https://lumen8.ai/help/api/tool-create-site.html) · [Chiedi l'accesso all'API](mailto:sales@lumen8.ai?subject=Lumen8%20API%20access)
+[Leggi la documentazione dell'API (in inglese)](https://lumen8.ai/developers.html) · [Chiedi l'accesso all'API](https://lumen8.ai/developers.html#request-key)
 
 ## Domande sulla demo
 

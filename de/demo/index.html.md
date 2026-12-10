@@ -85,7 +85,7 @@ Schicken Sie uns eine Koordinate, eine Flächengrenze oder eine Liste von Dörfe
 
 Die Agenten-API (REST und MCP) unter api.lumen8.ai legt Solar- und Batteriestandorte aus einer Flächengrenze an, prüft Entwürfe und exportiert Ergebnisse. Schlüssel erhalten Studienkunden und Partnerteams.
 
-[API-Referenz lesen (Englisch)](https://lumen8.ai/help/api/tool-create-site.html) · [API-Zugang anfragen](mailto:sales@lumen8.ai?subject=Lumen8%20API%20access)
+[API-Referenz lesen (Englisch)](https://lumen8.ai/developers.html) · [API-Zugang anfragen](https://lumen8.ai/developers.html#request-key)
 
 ## Fragen zur Demo
 

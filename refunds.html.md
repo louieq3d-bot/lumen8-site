@@ -10,7 +10,7 @@ Legal
 
 How a Study, Platform access or an API plan is cancelled, and what is refunded.
 
-Updated 27 November 2026
+Updated 10 December 2026
 
 ## 1. Studies
 
