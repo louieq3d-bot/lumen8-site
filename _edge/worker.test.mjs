@@ -336,7 +336,7 @@ test('pages pass through to the origin with security headers; CSP only on HTML',
   assert.equal(html.headers.get('content-security-policy'), CSP);
   assert.equal(html.headers.get('x-content-type-options'), 'nosniff');
   assert.match(CSP, /frame-ancestors 'none'/);
-  assert.match(CSP, /https:\/\/fonts\.googleapis\.com/);
+  assert.doesNotMatch(CSP, /fonts.(googleapis|gstatic).com/, 'fonts are self-hosted (/fonts/)');
   const css = await page(new Request('https://lumen8.ai/site.css'), async () => new Response('a{}', { headers: { 'content-type': 'text/css' } }));
   assert.equal(css.headers.get('content-security-policy'), null);
   assert.equal(css.headers.get('referrer-policy'), 'strict-origin-when-cross-origin');
