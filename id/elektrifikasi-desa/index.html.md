@@ -10,7 +10,7 @@ Akses energi · Elektrifikasi desa
 
 Saring setiap desa yang belum berlistrik, pilih yang dibangun lebih dulu, lalu bawa setiap desa dari klik di peta ke paket konstruksi, lengkap dengan dokumen yang diminta pemberi dana.
 
-[Read this page in English](https://lumen8.ai/rural-electrification.html)
+[Baca halaman ini dalam bahasa Inggris](https://lumen8.ai/rural-electrification.html)
 
 ## Dari wilayah ke urutan pembangunan
 1. **Saring**: enam sinyal berbobot per desa menghasilkan satu daftar berurutan, bisa disaring per provinsi, tingkat akses dan medan. Desa yang segera dijangkau jaringan ditandai. *Hasil: daftar berurutan beserta alasannya.*

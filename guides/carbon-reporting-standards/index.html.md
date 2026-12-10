@@ -68,7 +68,7 @@ Voluntary standards and carbon market methods govern how a claim is made, credit
 - Verification statement
 - Registry and serial-number requirements
 
-Lumen8 produces a carbon ledger and a signed annual verification report for a built asset. These outputs support the evidence trail. They do not by themselves establish programme eligibility, additionality or registry compliance.
+Lumen8 produces a carbon ledger: a modelled estimate with the method and baseline factor stated. Satellite checks of built assets are planned, not offered yet. These outputs support the evidence trail. They do not by themselves establish programme eligibility, additionality or registry compliance.
 
 ### 4. Sector standards and disclosure taxonomies
 
@@ -84,7 +84,7 @@ Review [Lumen8's carbon impact outputs](https://lumen8.ai/carbon-impact.html) be
 
 ## How Lumen8 study outputs map to reporting fields
 
-Lumen8's carbon layer provides a project carbon ledger for each site. It records the diesel or grid baseline replaced, embodied emissions by component, carbon payback, the net balance and the source of each figure. For built assets, annual verification reports are signed and reproducible. These are reporting inputs, not proof that a project meets a selected framework.
+Lumen8's carbon layer provides a project carbon ledger for each site. It records the diesel or grid baseline replaced, embodied emissions by component, carbon payback, the net balance and the source of each figure. Re-observing built assets by satellite is planned, not offered yet. These are reporting inputs, not proof that a project meets a selected framework.
 
 Map the outputs field by field.
 
@@ -95,8 +95,8 @@ Map the outputs field by field.
 | Scope or category | Diesel displaced, grid displacement and embodied emissions by component | Assign categories under the selected framework |
 | Calculation period | 25-year net balance and carbon payback year | Confirm the period required by the rule |
 | Data and factors | Assumptions and provenance shown with each result | Replace or adjust factors where the rule requires it |
-| Monitoring | Load, generation and fuel-burn observations for a built asset | Define the monitoring plan and data controls |
-| Verification | Signed annual verification report | Apply the recipient's review or audit process |
+| Monitoring | Modelled load, generation and fuel burn from the design run | Define the monitoring plan and data controls |
+| Verification | None yet; satellite checks of built assets are planned | Appoint an accredited verifier and apply the recipient's review |
 | Documentation | Report, data files and a walkthrough | Package the evidence for the recipient |
 
 Two checks matter. First, confirm that every output falls within the boundary set by the reporting rule. Second, apply the rule's treatment of missing data and uncertainty. Lumen8 shows sources and confidence so the review team can identify where additional evidence is required.
@@ -128,7 +128,7 @@ A practical sequence:
 3. **Confirm the boundary.** Check that the sites, assets and reporting period match the request.
 4. **Review the carbon ledger.** Examine the baseline, embodied emissions, payback, net balance, sources and assumptions.
 5. **Map the gaps.** List every required field that the study cannot support and assign an owner.
-6. **Package the evidence.** Deliver the report, data files and walkthrough. For a built asset, include the annual verification report.
+6. **Package the evidence.** Deliver the report, data files and walkthrough. Add any independent verification the recipient requires.
 
 Lumen8 offers three study levels:
 
@@ -142,7 +142,7 @@ The price is fixed per study, set in the statement of work after a scoping call,
 
 ## What Lumen8 does not certify
 
-Lumen8 does not claim that a study, carbon ledger or verification report conforms to a reporting standard. It also does not claim that a project qualifies for a carbon programme. Its planning and feasibility outputs identify data sources, assumptions and uncertainty so a qualified reviewer can assess the figures against the selected framework.
+Lumen8 does not claim that a study or carbon ledger conforms to a reporting standard. It also does not claim that a project qualifies for a carbon programme. Its planning and feasibility outputs identify data sources, assumptions and uncertainty so a qualified reviewer can assess the figures against the selected framework.
 
 Lenders usually appoint their own independent engineer for financial close. A carbon programme, registry or corporate auditor may require its own review, sampling or additional factors.
 
@@ -164,7 +164,7 @@ Confirm which GHG Protocol project guidance, and which version, applies to the p
 
 Can Lumen8 produce a report that complies with a carbon standard?
 
-Lumen8 produces carbon ledgers, study reports, data files and signed annual verification reports for built assets. It does not claim conformity with a reporting standard or programme. Its outputs are designed to help a reviewer trace each number, apply the selected framework and identify missing evidence.
+Lumen8 produces carbon ledgers (modelled estimates with the method stated), study reports and data files; it does not verify built assets yet. It does not claim conformity with a reporting standard or programme. Its outputs are designed to help a reviewer trace each number, apply the selected framework and identify missing evidence.
 
 What evidence do carbon programmes usually require?
 

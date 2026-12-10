@@ -92,7 +92,7 @@ An avoided emissions number answers a physical question. An attribution question
 
 **Dual reporting.** Some frameworks expect gross and attributed figures to be reported side by side rather than merged. Where that applies, report the gross reduction and the attributed amount in separate lines, so the reader can see the difference rather than infer it.
 
-**What Lumen8 does.** Every design carries a carbon ledger: the diesel it displaces, the embodied emissions in modules, steel, batteries and civils, and the year the two cross. After construction the asset is re-observed by satellite so the avoided tonnes are measured, signed and reported rather than asserted, and gross and attributed figures are reported separately.
+**What Lumen8 does.** Every design carries a carbon ledger: the diesel it displaces, the embodied emissions in modules, steel, batteries and civils, and the year the two cross. The avoided tonnes are a modelled estimate with the method and baseline factor stated, and gross and attributed figures are reported separately. Re-observing built assets by satellite after construction is planned; it is not offered yet.
 
 The terms used here are defined in the [glossary entry for avoided emissions](https://lumen8.ai/glossary/avoided-emissions/).
 
@@ -114,7 +114,7 @@ Put the following in the report, in this order, so a reviewer can follow the cha
 
 **Do not let the boundary hide.** If the headline number is a gross operational figure and the embodied emissions sit in a separate table, say so in the sentence next to the headline. A reader who finds the boundary later will assume the headline was worse than it is.
 
-**Re-observation closes the loop.** The platform re-observes built assets from orbit, measures the impact against what exists, and signs the result so it cannot be quietly edited. That turns an estimate into a checkable record, and it is the part a lender or verifier asks about first.
+**Re-observation closes the loop.** Checking what was actually built is the part a lender or verifier asks about first. Lumen8 does not do this yet: re-observing built assets from orbit is planned, not offered. Today the estimate shows its inputs so a lender or verifier can check it, and independent verification by an accredited verifier is the project's step.
 
 ## Common boundary and attribution mistakes
 
@@ -162,7 +162,7 @@ Only if the rules you work to allow it, and only if the claims are clearly separ
 
 Does Lumen8 measure avoided emissions after the asset is built?
 
-Yes, in the sense that built assets are re-observed from orbit and the impact is measured against what exists, with the result signed so it cannot be quietly edited. This moves the claim from an estimate made before construction to a measurement made after it. The method, baseline and boundary still have to be stated for the result to be interpretable.
+Not yet. Lumen8 makes a modelled estimate in the same run that designs the asset. Re-observing built assets from orbit after construction is planned; it is not offered yet, and independent verification remains the project's step. The method, baseline and boundary still have to be stated for the result to be interpretable.
 
 ## Related
 - [how avoided emissions are calculated](https://lumen8.ai/guides/avoided-emissions-calculation/)

@@ -69,7 +69,7 @@ The field pack contains a bill of quantities, pole schedule, drawings, logistics
 
 ### 6. Verify after construction
 
-Built assets are re-observed by satellite. Impact and carbon are measured against the asset and reported with a signed result rather than left as an unsupported forecast.
+Re-observing built assets by satellite after construction is planned; it is not offered yet. Today the impact and carbon figures are a modelled estimate from the same run, with the method and baseline factor stated, so a lender or verifier can check them.
 
 ## What data does a least-cost electrification plan need?
 

@@ -22,7 +22,7 @@ The workflow has six stages.
 3. **Size** — Dispatch solar and battery across 8,760 hours for 25 years. Report yield from P50 through P99, with Monte Carlo analysis behind the headline results.
 4. **Finance** — Model ability to pay and willingness to pay. Test three tariff scenarios, then match programme funding instruments and prepare application drafts from the run.
 5. **Build** — Prepare a bill of quantities, pole schedule, drawings, logistics route and offline briefing for the field team.
-6. **Verify** — Re-observe built assets by satellite. Measure impact and carbon against the baseline and sign the result.
+6. **Verify** — Estimate impact and carbon against the stated baseline in the same run. Re-observing built assets by satellite after construction is planned; it is not offered yet.
 
 The same approach makes national screening repeatable. Sites can be analysed on the same basis and grouped into programme tranches with consistent design and financial files.
 
@@ -72,7 +72,7 @@ The dossier is designed for review by a programme lead, lender, ministry or cont
 Three additional outputs support the investment decision:
 - **Funding stack.** Twelve programme instruments are matched to the site, with applications drafted from the run.
 - **Construction pack.** The field team receives the bill of quantities, pole schedule, drawings, logistics route and an offline briefing.
-- **Carbon and impact ledger.** The dossier records diesel displaced, embodied emissions from modules, steel, batteries and civils, carbon payback and signed annual verification from satellite passes.
+- **Carbon and impact ledger.** The dossier records diesel displaced, embodied emissions from modules, steel, batteries and civils, carbon payback and net balance, estimated with the method and baseline factor stated. Satellite checks after construction are planned, not yet offered.
 
 To scope a formal study, use the [mini-grid feasibility study guide](https://lumen8.ai/guides/mini-grid-feasibility-study/). The [mini-grid feasibility study terms of reference](https://lumen8.ai/guides/mini-grid-feasibility-study/terms-of-reference/) helps define the required inputs and outputs.
 

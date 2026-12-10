@@ -153,8 +153,8 @@ ID_CHROME_SWAPS = [
      '<a href="/id/demo/" data-demo-link>Demo interaktif</a>\n  <a href="/id/pengembang/">Agent API</a>\n  <a href="/pricing.html" hreflang="en">Harga</a>\n  <a href="https://app.lumen8.ai" rel="noopener">Masuk pelanggan</a>\n  <a href="/id/studi-kelayakan/#ajukan">Ajukan studi</a>'),
     # footer
     ('alt="Lumen8 · Sustainable Development"', 'alt="Lumen8 · Pembangunan Berkelanjutan"'),
-    ('<p>The sustainable development platform: clean power, food, water and connectivity, designed, financed and verified from a single coordinate.</p>',
-     '<p>Platform pembangunan berkelanjutan: listrik bersih, pangan, air dan konektivitas, didesain, dibiayai dan diverifikasi dari satu koordinat.</p>'),
+    ('<p>The sustainable development platform: clean power, food, water and connectivity, screened, designed and costed from a single coordinate.</p>',
+     '<p>Platform pembangunan berkelanjutan: listrik bersih, pangan, air dan konektivitas, disaring, didesain dan dihitung biayanya dari satu koordinat.</p>'),
     ('<li><a href="/">Home</a></li><li><a href="/utility-scale.html">Utility Scale</a></li><li><a href="/rural-electrification.html">Rural Electrification</a></li><li><a href="/modules.html#all">Every module</a></li><li><a href="/demo/" data-demo-link>Interactive demo</a></li><li><a href="/developers.html">Agent API for developers</a></li><li><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/guides/">Guides</a></li><li><a href="/glossary/">Glossary</a></li><li><a href="/insights/">Insights</a></li><li><a href="/compare/">Comparisons</a></li><li><a href="/data/">Data studies</a></li><li><a href="/data/electrification-gap-explorer/">Electrification-gap explorer</a></li><li><a href="https://app.lumen8.ai" rel="noopener">Customer sign-in</a></li>',
      '<li><a href="/id/">Beranda</a></li><li><a href="/id/plts-skala-utilitas/">Skala Utilitas</a></li><li><a href="/id/elektrifikasi-desa/">Elektrifikasi Desa</a></li><li><a href="/modules.html#all" hreflang="en">Semua modul</a></li><li><a href="/id/demo/" data-demo-link>Demo interaktif</a></li><li><a href="/id/pengembang/">Agent API untuk pengembang</a></li><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/guides/" hreflang="en">Panduan</a></li><li><a href="/glossary/" hreflang="en">Glosarium</a></li><li><a href="/insights/" hreflang="en">Wawasan</a></li><li><a href="/compare/" hreflang="en">Perbandingan</a></li><li><a href="/data/" hreflang="en">Studi data</a></li><li><a href="/data/electrification-gap-explorer/" hreflang="en">Penjelajah kesenjangan listrik</a></li><li><a href="https://app.lumen8.ai" rel="noopener">Masuk pelanggan</a></li>'),
     ('<h2 class="foot-h">Clean power &amp; access</h2>', '<h2 class="foot-h">Energi bersih &amp; akses</h2>'),
@@ -191,6 +191,206 @@ def _id_chrome() -> tuple[str, str]:
 
 
 ID_CHROME_TOP, ID_FOOTER = _id_chrome()
+
+# German, French, Italian, Spanish and Dutch chrome for the /<lang>/demo/ pages (tools/demo_pages.py), wave 5: the
+# English header, mega menu, mobile menu and footer with every label in the page's language. Only the demo exists in
+# these languages, so the links keep pointing at the English pages (marked hreflang="en"); the Demo links go to the
+# reader's own demo. Each row: the places the label sits in the English chrome ({} = the label), the English label,
+# then de, fr, it, es, nl. Every place must still match, or the generator stops (same rule as ID_CHROME_SWAPS).
+LOCAL_LANGS = ["de", "fr", "it", "es", "nl"]
+_A, _B, _LZ, _LI = ">{}</a>", "<b>{}</b>", 'loading="lazy">{}</a>', ">{}</a></li>"
+_MMH, _FH, _SM = '<span class="mm-h">{}</span>', '<h2 class="foot-h">{}</h2>', "<small>{}"
+LOCAL_CHROME = [
+    (('aria-label="{}"',), "Lumen8 home",
+     "Lumen8 Startseite", "Accueil Lumen8", "Home page di Lumen8", "Inicio de Lumen8", "Lumen8 startpagina"),
+    (('<span class="tag">{}</span>', 'alt="Lumen8 · {}"'), "Sustainable Development",
+     "Nachhaltige Entwicklung", "Développement durable", "Sviluppo sostenibile", "Desarrollo sostenible",
+     "Duurzame ontwikkeling"),
+    ((_A,), "Utility Scale", "Solarparks", "Centrales solaires", "Grandi impianti", "Plantas a gran escala", "Zonneparken"),
+    ((_A,), "Rural Electrification", "Ländliche Elektrifizierung", "Électrification rurale", "Elettrificazione rurale",
+     "Electrificación rural", "Plattelandselektrificatie"),
+    ((">{} <svg", _A), "Modules", "Module", "Modules", "Moduli", "Módulos", "Modules"),
+    ((_MMH,), "Clean power", "Saubere Energie", "Énergie propre", "Energia pulita", "Energía limpia", "Schone energie"),
+    ((_MMH,), "Energy access", "Energiezugang", "Accès à l’énergie", "Accesso all’energia", "Acceso a la energía",
+     "Toegang tot energie"),
+    ((_MMH, _FH), "Food, land &amp; water", "Ernährung, Land &amp; Wasser", "Alimentation, terres &amp; eau",
+     "Cibo, terra &amp; acqua", "Alimentos, tierra &amp; agua", "Voedsel, land &amp; water"),
+    ((_MMH,), "Connectivity &amp; trade", "Konnektivität &amp; Handel", "Connectivité &amp; commerce",
+     "Connettività &amp; commercio", "Conectividad &amp; comercio", "Connectiviteit &amp; handel"),
+    ((_MMH,), "Intelligence &amp; impact", "Analyse &amp; Wirkung", "Analyse &amp; impact", "Analisi &amp; impatto",
+     "Análisis &amp; impacto", "Inzicht &amp; impact"),
+    # module names: the product names (Utility, Agri, Aqua, Telco, Jarvis, Behavioural Twin) stay as they are
+    ((_B, _LZ, _LI), "Wind", "Wind", "Éolien", "Eolico", "Eólica", "Wind"),
+    ((_B, _LZ, _LI), "Hydro", "Wasserkraft", "Hydro", "Idroelettrico", "Hidroeléctrica", "Waterkracht"),
+    ((_B, _LZ, _LI), "Geothermal", "Geothermie", "Géothermie", "Geotermia", "Geotermia", "Geothermie"),
+    ((_B, _LZ, _LI), "Village", "Dorf", "Village", "Villaggio", "Aldea", "Dorp"),
+    ((_B, _LZ, _LI), "Hydroponics", "Hydroponik", "Hydroponie", "Idroponica", "Hidroponía", "Hydrocultuur"),
+    ((_B, _LZ, _LI), "Marine", "Maritim", "Maritime", "Marittimo", "Marítimo", "Maritiem"),
+    ((_B, _LZ, _LI), "Supply Chain", "Lieferkette", "Logistique", "Catena di fornitura", "Cadena de suministro",
+     "Toeleveringsketen"),
+    ((_B, _LZ, _LI), "Portfolio", "Portfolio", "Portefeuille", "Portafoglio", "Cartera", "Portefeuille"),
+    ((_SM,), "Utility-scale solar + storage</small>", "Solarparks mit Speicher</small>",
+     "Solaire à grande échelle + stockage</small>", "Fotovoltaico su larga scala + accumulo</small>",
+     "Solar a gran escala + almacenamiento</small>", "Grootschalige zonne-energie + opslag</small>"),
+    ((_SM,), "Wind atlas and siting", "Windatlas und Standortwahl", "Atlas éolien et choix des sites",
+     "Atlante eolico e scelta dei siti", "Atlas eólico y emplazamiento", "Windatlas en locatiekeuze"),
+    ((_SM,), "Run-of-river hydropower <em>", "Laufwasserkraft <em>", "Hydroélectricité au fil de l’eau <em>",
+     "Idroelettrico ad acqua fluente <em>", "Hidroeléctrica de pasada <em>", "Rivierwaterkracht <em>"),
+    ((_SM,), "Subsurface heat <em>", "Erdwärme <em>", "Chaleur du sous-sol <em>", "Calore del sottosuolo <em>",
+     "Calor del subsuelo <em>", "Aardwarmte <em>"),
+    ((_SM,), "Rural electrification</small>", "Ländliche Elektrifizierung</small>", "Électrification rurale</small>",
+     "Elettrificazione rurale</small>", "Electrificación rural</small>", "Plattelandselektrificatie</small>"),
+    ((_SM,), "Household simulation", "Haushaltssimulation", "Simulation des ménages", "Simulazione delle famiglie",
+     "Simulación de hogares", "Huishoudsimulatie"),
+    ((_SM,), "Fields from orbit", "Felder aus dem Orbit", "Les champs vus d’orbite", "Campi visti dall’orbita",
+     "Cultivos desde la órbita", "Akkers vanuit de ruimte"),
+    ((_SM,), "Aquaculture <em", "Aquakultur <em", "Aquaculture <em", "Acquacoltura <em", "Acuicultura <em",
+     "Aquacultuur <em"),
+    ((_SM,), "Soil-free growing <em", "Anbau ohne Erde <em", "Culture hors-sol <em", "Coltivazione fuori suolo <em",
+     "Cultivo sin suelo <em", "Telen zonder grond <em"),
+    ((_SM,), "Tower power", "Strom für Funkmasten", "Énergie des pylônes télécoms", "Energia per le torri radio",
+     "Energía para torres de telecomunicación", "Stroom voor zendmasten"),
+    ((_SM,), "Ports and shore power", "Häfen und Landstrom", "Ports et alimentation à quai",
+     "Porti ed energia da banchina", "Puertos y suministro eléctrico en muelle", "Havens en walstroom"),
+    ((_SM,), "Factory to site <em>", "Vom Werk zur Baustelle <em>", "De l’usine au chantier <em>",
+     "Dalla fabbrica al cantiere <em>", "De la fábrica a la obra <em>", "Van fabriek naar bouwplaats <em>"),
+    ((_SM,), "Fleet operations <em>", "Betrieb des Anlagenparks <em>", "Exploitation du parc <em>",
+     "Gestione del parco impianti <em>", "Operación del parque de plantas <em>", "Beheer van het installatiepark <em>"),
+    ((_SM,), "Voice intelligence", "Sprachassistent", "Assistant vocal", "Assistente vocale", "Asistente de voz",
+     "Spraakassistent"),
+    (("<em>{}</em>",), "Early", "Früh", "Précoce", "Iniziale", "Inicial", "Vroeg"),
+    (('<em class="dev">{}</em>',), "Soon", "Bald", "Bientôt", "Presto", "Pronto", "Binnenkort"),
+    (("<span>{}</span>",), "Fourteen modules · five pillars · one engine",
+     "Vierzehn Module · fünf Säulen · eine Engine", "Quatorze modules · cinq piliers · un seul moteur",
+     "Quattordici moduli · cinque pilastri · un solo motore", "Catorce módulos · cinco pilares · un solo motor",
+     "Veertien modules · vijf pijlers · één engine"),
+    ((_A,), "See every module", "Alle Module ansehen", "Voir tous les modules", "Vedi tutti i moduli",
+     "Ver todos los módulos", "Alle modules bekijken"),
+    (("data-demo-link>{}</a>",), "Demo", "Demo", "Démo", "Demo", "Demo", "Demo"),
+    ((_A,), "Investors", "Investoren", "Investisseurs", "Investitori", "Inversores", "Investeerders"),
+    (('title="{}"',), "For customers with a Lumen8 account", "Für Kunden mit einem Lumen8-Konto",
+     "Pour les clients disposant d’un compte Lumen8", "Per i clienti con un account Lumen8",
+     "Para clientes con una cuenta de Lumen8", "Voor klanten met een Lumen8-account"),
+    ((_A,), "Customer sign-in", "Kundenzugang", "Espace client", "Area clienti", "Acceso de clientes",
+     "Inloggen voor klanten"),
+    (('aria-label="{}" title="Switch to day mode"',), "Day mode", "Tagmodus", "Mode jour", "Modalità giorno",
+     "Modo día", "Dagmodus"),
+    (('title="{}"',), "Switch to day mode", "Zum Tagmodus wechseln", "Passer en mode jour",
+     "Passa alla modalità giorno", "Cambiar al modo día", "Naar dagmodus"),
+    ((">{}<",), "Request a study", "Studie anfragen", "Demander une étude", "Richiedi uno studio",
+     "Solicitar un estudio", "Studie aanvragen"),
+    (('aria-label="{}"><i>',), "Menu", "Menü", "Menu", "Menu", "Menú", "Menu"),
+    ((_A,), "Home", "Startseite", "Accueil", "Home", "Inicio", "Home"),
+    ((_A,), "Interactive demo", "Interaktive Demo", "Démo interactive", "Demo interattiva", "Demo interactiva",
+     "Interactieve demo"),
+    ((_A,), "Agent API", "Agent-API", "API pour agents", "API per agenti", "API para agentes", "Agent-API"),
+    ((_A,), "Pricing", "Preise", "Tarifs", "Prezzi", "Precios", "Prijzen"),
+    # footer
+    (("<p>{}</p>",), "The sustainable development platform: clean power, food, water and connectivity, screened, "
+     "designed and costed from a single coordinate.",
+     "Die Plattform für nachhaltige Entwicklung: saubere Energie, Ernährung, Wasser und Konnektivität, bewertet, "
+     "geplant und kalkuliert ausgehend von einer einzigen Koordinate.",
+     "La plateforme du développement durable : énergie propre, alimentation, eau et connectivité, évaluées, conçues "
+     "et chiffrées à partir d’une seule coordonnée.",
+     "La piattaforma per lo sviluppo sostenibile: energia pulita, cibo, acqua e connettività, valutati, progettati "
+     "e stimati nei costi a partire da una sola coordinata.",
+     "La plataforma de desarrollo sostenible: energía limpia, alimentos, agua y conectividad, evaluados, diseñados "
+     "y presupuestados a partir de una sola coordenada.",
+     "Het platform voor duurzame ontwikkeling: schone energie, voedsel, water en connectiviteit, beoordeeld, "
+     "ontworpen en doorgerekend vanuit één coördinaat."),
+    ((_FH,), "Platform", "Plattform", "Plateforme", "Piattaforma", "Plataforma", "Platform"),
+    ((_A,), "Every module", "Alle Module", "Tous les modules", "Tutti i moduli", "Todos los módulos", "Alle modules"),
+    ((_A,), "Agent API for developers", "Agent-API für Entwickler", "API pour les développeurs",
+     "API per sviluppatori", "API para desarrolladores", "Agent-API voor ontwikkelaars"),
+    ((_A,), "Guides", "Leitfäden", "Guides", "Guide", "Guías", "Handleidingen"),
+    ((_A,), "Glossary", "Glossar", "Glossaire", "Glossario", "Glosario", "Woordenlijst"),
+    ((_A,), "Insights", "Fachbeiträge", "Analyses", "Approfondimenti", "Análisis", "Inzichten"),
+    ((_A,), "Comparisons", "Vergleiche", "Comparatifs", "Confronti", "Comparativas", "Vergelijkingen"),
+    ((_A,), "Data studies", "Datenstudien", "Études de données", "Studi sui dati", "Estudios de datos", "Datastudies"),
+    ((_A,), "Electrification-gap explorer", "Karte der Elektrifizierungslücken", "Carte des zones sans électricité",
+     "Mappa delle aree senza elettricità", "Mapa de las zonas sin electricidad", "Kaart van gebieden zonder stroom"),
+    ((_FH,), "Clean power &amp; access", "Saubere Energie &amp; Zugang", "Énergie propre &amp; accès",
+     "Energia pulita &amp; accesso", "Energía limpia &amp; acceso", "Schone energie &amp; toegang"),
+    ((_FH,), "Trade &amp; intelligence", "Handel &amp; Analyse", "Commerce &amp; analyse", "Commercio &amp; analisi",
+     "Comercio &amp; análisis", "Handel &amp; inzicht"),
+    ((_A,), "Mini-grids", "Mini-Grids", "Mini-réseaux", "Mini-reti", "Minirredes", "Minigrids"),
+    ((_A,), "Carbon &amp; impact", "CO₂ &amp; Wirkung", "Carbone &amp; impact", "Carbonio &amp; impatto",
+     "Carbono &amp; impacto", "CO₂ &amp; impact"),
+    (('<nav class="foot-legal" aria-label="{}">',), "Legal", "Rechtliches", "Informations juridiques",
+     "Informazioni legali", "Información legal", "Juridisch"),
+    ((_A,), "Help", "Hilfe", "Aide", "Assistenza", "Ayuda", "Help"),
+    ((_A,), "Feasibility studies", "Machbarkeitsstudien", "Études de faisabilité", "Studi di fattibilità",
+     "Estudios de viabilidad", "Haalbaarheidsstudies"),
+    ((_A,), "Security", "Sicherheit", "Sécurité", "Sicurezza", "Seguridad", "Beveiliging"),
+    ((_A,), "Changelog", "Änderungen", "Nouveautés", "Novità", "Novedades", "Wijzigingen"),
+    ((_A,), "Legal", "Rechtliches", "Juridique", "Informazioni legali", "Información legal", "Juridisch"),
+    ((_A,), "Terms", "AGB", "Conditions générales", "Termini e condizioni", "Condiciones", "Voorwaarden"),
+    ((_A,), "Privacy", "Datenschutz", "Confidentialité", "Privacy", "Privacidad", "Privacy"),
+    ((_A,), "DPA", "AV-Vertrag", "Accord de traitement", "Accordo sul trattamento", "Contrato de encargo",
+     "Verwerkersovereenkomst"),
+    ((_A,), "Subprocessors", "Unterauftragsverarbeiter", "Sous-traitants", "Sub-responsabili", "Subencargados",
+     "Subverwerkers"),
+    ((_A,), "Cancellation and refunds", "Kündigung und Erstattung", "Résiliation et remboursements",
+     "Recesso e rimborsi", "Cancelación y reembolsos", "Opzegging en terugbetaling"),
+    ((_A,), "Legal notice", "Impressum", "Mentions légales", "Note legali", "Aviso legal", "Colofon"),
+    (("<span>© 2026 LUMEN8 · {}</span>",), "SUSTAINABLE DEVELOPMENT PLATFORM", "PLATTFORM FÜR NACHHALTIGE ENTWICKLUNG",
+     "PLATEFORME DE DÉVELOPPEMENT DURABLE", "PIATTAFORMA PER LO SVILUPPO SOSTENIBILE",
+     "PLATAFORMA DE DESARROLLO SOSTENIBLE", "PLATFORM VOOR DUURZAME ONTWIKKELING"),
+    (('<span>{} · <a href="#"',), "DESIGN · FINANCE · BUILD · VERIFY", "PLANEN · FINANZIEREN · BAUEN · PRÜFEN",
+     "CONCEVOIR · FINANCER · CONSTRUIRE · VÉRIFIER", "PROGETTARE · FINANZIARE · COSTRUIRE · VERIFICARE",
+     "DISEÑAR · FINANCIAR · CONSTRUIR · VERIFICAR", "ONTWERPEN · FINANCIEREN · BOUWEN · VERIFIËREN"),
+    ((_A,), "COOKIE SETTINGS", "COOKIE-EINSTELLUNGEN", "PARAMÈTRES DES COOKIES", "IMPOSTAZIONI DEI COOKIE",
+     "CONFIGURACIÓN DE COOKIES", "COOKIE-INSTELLINGEN"),
+]
+# "Skip to content": the first link on every page with a translated chrome (and the English demo), wave 5
+SKIP = {"en": "Skip to content", "de": "Zum Inhalt springen", "fr": "Aller au contenu", "it": "Vai al contenuto",
+        "es": "Ir al contenido", "nl": "Naar de inhoud", "id": "Langsung ke konten"}
+
+
+def skip_link(lang: str) -> str:
+    return f'<a class="skip-link" href="#main">{SKIP[lang]}</a>\n'
+
+
+def mark_english(text: str, own: str) -> str:
+    """Links from a translated page to a page that exists only in English get hreflang="en"."""
+    def rep(m: re.Match) -> str:
+        tag, href = m.group(0), m.group(1)
+        if "hreflang=" in tag or href.startswith(own) or href.startswith("/id/"):
+            return tag
+        return tag.replace(f'href="{href}"', f'href="{href}" hreflang="en"', 1)
+    return re.sub(r'<a [^>]*?href="(/[^"]*)"[^>]*>', rep, text)
+
+
+def _local_chrome(lang: str) -> tuple[str, str]:
+    k = 2 + LOCAL_LANGS.index(lang)
+    text = CHROME_TOP + "\n<!--split-->\n" + FOOTER
+    swaps = [('href="/demo/" data-demo-link', f'href="/{lang}/demo/" data-demo-link'),
+             ('<li><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>',
+              '<li><a href="/" hreflang="en" lang="en">English</a></li>'
+              '<li><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>')]
+    for row in LOCAL_CHROME:
+        swaps += [(t.format(row[1]), t.format(row[k])) for t in row[0]]
+    for old, new in swaps:
+        if old not in text:
+            raise SystemExit(f"pages.py: the English chrome changed; update LOCAL_CHROME ({lang}) for: " + old[:90])
+        text = text.replace(old, new)
+    top, foot = mark_english(text, f"/{lang}/").split("\n<!--split-->\n")
+    return top, foot
+
+
+LOCAL_CHROME_TOP, LOCAL_FOOTER = {}, {}
+for _l in LOCAL_LANGS:
+    LOCAL_CHROME_TOP[_l], LOCAL_FOOTER[_l] = _local_chrome(_l)
+ID_CHROME_TOP, ID_FOOTER = mark_english(ID_CHROME_TOP, "/id/"), mark_english(ID_FOOTER, "/id/")
+
+
+def chrome(lang: str) -> tuple[str, str]:
+    """Header + footer in the page's language (en, id, de, fr, it, es, nl)."""
+    if lang == "id":
+        return ID_CHROME_TOP, ID_FOOTER
+    if lang in LOCAL_CHROME_TOP:
+        return LOCAL_CHROME_TOP[lang], LOCAL_FOOTER[lang]
+    return CHROME_TOP, FOOTER
 PH = re.search(r'<script src="/assets/posthog-consent.js(?:\?v=[0-9a-f]+)?"[^>]*></script>', SRC).group(0)
 PH = re.sub(r'data-ph-privacy="[^"]*"', 'data-ph-privacy="/privacy.html"', PH)
 

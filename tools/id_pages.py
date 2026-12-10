@@ -98,13 +98,13 @@ def page(path: str, title: str, desc: str, eyebrow: str, h1: str, lead: str, bod
 </head>
 <body class="doc-page id-page">
 {MARK}
-{P.ID_CHROME_TOP}<main>
+{P.skip_link("id")}{P.ID_CHROME_TOP}<main id="main">
 <section class="section tight doc">
   <div class="wrap">
     <span class="eyebrow">{eyebrow}</span>
     <h1 class="h-l">{html.escape(h1)}</h1>
     <p class="lead">{lead}</p>
-    <p class="doc-updated"><a href="{PAIRS[path]}" hreflang="en" lang="en">Read this page in English</a></p>
+    <p class="doc-updated"><a href="{PAIRS[path]}" hreflang="en">Baca halaman ini dalam bahasa Inggris</a></p>
     <div class="doc-body">
 {body}
     </div>

@@ -79,7 +79,7 @@ Subtract the embodied emissions for the panels, battery, inverter and civil work
 
 Name the baseline, energy assumption, emission factor, publisher and year. If the source is partly displaced rather than fully replaced, report the attributed portion separately from the gross calculation.
 
-Before construction, this is a modelled estimate. After construction, Lumen8 re-observes built assets by satellite and reports signed annual verification figures.
+Lumen8 reports this as a modelled estimate, with the method and baseline factor stated. Re-observing built assets by satellite after construction is planned; it is not offered yet.
 
 ## Where avoided emissions appear in an energy study
 
@@ -88,7 +88,7 @@ Avoided emissions form part of the carbon ledger attached to Lumen8 studies and 
 In a study, the carbon figures should sit within the wider project case:
 - **Solar feasibility.** The ledger connects the energy yield and bill of materials to the avoided-emissions estimate, embodied emissions and net balance.
 - **Village electrification.** The rural electrification workflow compares the least-cost option for each settlement and places technical, financial and impact information in one dossier.
-- **Operational verification.** After construction, Lumen8 re-observes built assets by satellite and produces a signed annual verification report. Gross and attributed figures remain separate.
+- **Operational verification.** Re-observing built assets by satellite after construction is planned; it is not offered yet. Independent verification is the project's step. Gross and attributed figures remain separate.
 
 Use the [solar feasibility study guide](https://lumen8.ai/guides/solar-feasibility-study/) for the wider planning process and the [rural electrification page](https://lumen8.ai/rural-electrification.html) for village programmes. The [glossary index](https://lumen8.ai/glossary/) lists related terms.
 
@@ -112,7 +112,7 @@ Avoided emissions are emissions expected not to occur through the project’s ch
 
 Are avoided emissions measured or modelled?
 
-Before construction, they are modelled from the project’s energy output and the selected baseline factor. After construction, Lumen8 re-observes the built asset by satellite and produces signed annual verification figures. A modelled estimate and a verified result should be labelled differently.
+Before construction, they are modelled from the project’s energy output and the selected baseline factor. Lumen8's figures are modelled estimates; re-observing built assets by satellite is planned, not offered yet. A modelled estimate and a verified result should be labelled differently.
 
 Why does the baseline emission factor matter?
 

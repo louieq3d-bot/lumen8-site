@@ -10,7 +10,7 @@ Studi kelayakan
 
 Studi pra-kelayakan dan kelayakan untuk PLTS skala utilitas dengan baterai, jaringan mini dan program elektrifikasi desa, dibangun di atas mesin Lumen8 dan disampaikan oleh orang yang menjawab pertanyaan Anda.
 
-[Read this page in English](https://lumen8.ai/studies.html)
+[Baca halaman ini dalam bahasa Inggris](https://lumen8.ai/studies.html)
 
 ## Yang Anda dapatkan
 

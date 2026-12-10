@@ -122,7 +122,7 @@ A written output might read:
 
 Estimated contribution to SDG 7 access to electricity for the [district] reporting frame, [year]: [number] of the [number] people without electricity in the reporting unit gain access through [number] new connections from this project, against a baseline of [number] additional connections expected from grid extension over the same period. Baseline is modelled. Population denominator is [source, year]. This is an estimate for planning and reporting, not a validated or audited result.
 
-Lumen8's platform applies the same discipline to carbon: avoided tonnes are reported against the diesel or grid baseline the asset replaces, gross and attributed figures are kept separate, and every annual verification is signed. For the wider measurement offer, see [the carbon impact page](https://lumen8.ai/carbon-impact.html).
+Lumen8's platform applies the same discipline to carbon: avoided tonnes are reported against the diesel or grid baseline the asset replaces, gross and attributed figures are kept separate, and the method and baseline factor are stated with each estimate. For the wider measurement offer, see [the carbon impact page](https://lumen8.ai/carbon-impact.html).
 
 ## Limitations you should state rather than hide
 
@@ -176,7 +176,7 @@ Village household counts and electrification status come from the utility's own 
 
 Does Lumen8 verify SDG 7 results against satellite imagery?
 
-For carbon, yes: built assets are re-observed by satellite, the avoided tonnes are measured against what exists, and each annual verification is signed and reproducible. For SDG 7 access indicators, the platform provides the registry counts, the ranking, the grid arrival signal and the household simulation inputs. The indicator contribution itself is your estimate, produced from those inputs.
+Not yet. Carbon figures are a modelled estimate with the method and baseline stated; re-observing built assets by satellite after construction is planned, not offered yet. For SDG 7 access indicators, the platform provides the registry counts, the ranking, the grid arrival signal and the household simulation inputs. The indicator contribution itself is your estimate, produced from those inputs.
 
 ## Sources
 - [unstats.un.org](https://unstats.un.org/sdgs/metadata/?Text=&Goal=7&Target=): The titles of SDG targets 7.1, 7.2 and 7.3 and of indicators 7.1.1, 7.2.1 and 7.3.1 (UN SDG indicator metadata).

@@ -10,7 +10,7 @@ Lumen8 untuk Indonesia
 
 Lumen8 adalah platform perencanaan berbasis peta untuk dua pekerjaan yang paling dibutuhkan Indonesia: melistriki desa yang belum terjangkau, dan membangun PLTS skala utilitas dengan baterai.
 
-[Read this page in English](https://lumen8.ai/)
+[Baca halaman ini dalam bahasa Inggris](https://lumen8.ai/)
 
 ## Dua pekerjaan, satu mesin
 

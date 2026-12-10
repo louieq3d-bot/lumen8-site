@@ -8,7 +8,7 @@ Lumen8
 
 # SDG 7 impact measurement for energy access
 
-Lumen8 measures SDG 7 impact for energy access through a carbon and impact ledger. It tracks diesel displaced, embodied emissions, carbon payback, household energy use and affordability. Built assets are checked from satellite. The ledger names its data sources and assumptions. It is a planning record, not an issued carbon credit.
+Lumen8 measures SDG 7 impact for energy access through a carbon and impact ledger. It tracks diesel displaced, embodied emissions, carbon payback, household energy use and affordability. Checking built assets by satellite is planned, not yet offered. The ledger names its data sources and assumptions. It is a planning record, not an issued carbon credit.
 
 ## What the carbon and impact ledger tracks
 
@@ -20,13 +20,13 @@ The impact side measures what changes for households and businesses. Lumen8 uses
 
 For SDG 7, the platform maps each module to the goals it serves and reports against those goals from the same run that designed and priced the asset. SDG 7 covers affordable and clean energy. For energy access programmes, the ledger sits beside the rural electrification dossier, where households served, affordability, tariffs and the build order are recorded.
 
-After construction, the platform re-observes built assets from satellite. Generation, fuel burn and land-use change are monitored and compared with the design. The annual verification report is signed and reproducible.
+The ledger is a modelled estimate made in the same run, with the method and baseline factor stated. Re-observing built assets by satellite after construction, and an annual report comparing the built asset with the design, are planned; neither is offered yet.
 
 Read how avoided emissions are calculated in the [avoided-emissions calculation guide](https://lumen8.ai/guides/avoided-emissions-calculation/). For the factor behind a grid comparison, see [grid emission factors](https://lumen8.ai/data/grid-emission-factors/).
 
 ## How avoided emissions are computed
 
-Avoided emissions start with delivered energy and the baseline it replaces. Lumen8 reports the diesel or grid baseline used, applies the stated emissions factor and keeps gross and attributed figures apart. Embodied carbon comes from the bill of materials that prices the asset. Results remain estimates until the built asset is checked from satellite.
+Avoided emissions start with delivered energy and the baseline it replaces. Lumen8 reports the diesel or grid baseline used, applies the stated emissions factor and keeps gross and attributed figures apart. Embodied carbon comes from the bill of materials that prices the asset. The results are estimates. Independent verification by an accredited verifier is a step for the project or buyer.
 
 The calculation has four steps:
 1. **Establish the baseline.** For a diesel-powered site, the ledger estimates the diesel use that the new system removes. For a grid-connected site, it uses the grid emissions factor for the baseline. The factor and its source must be named in the dossier.
@@ -50,7 +50,7 @@ For a village or mini-grid programme, the measurement chain runs as follows:
 - The economics engine models ability to pay and willingness to pay, then tests three tariff scenarios.
 - The Behavioural Twin measures how household behaviour changes, with a counterfactual and placebo test behind the result.
 - The carbon ledger records diesel displaced, embodied emissions and the carbon payback year.
-- Satellite re-observation checks the built asset after construction.
+- Re-observing the built asset by satellite after construction is planned, not yet offered.
 
 Household counts and electrification status come from PLN's village register in the underlying product data. Income, poverty status and IDM status are modelled from province, topography and priority tier, so many villages share a value. The platform labels that difference. It also states when per-village grid arrival timing is modelled rather than taken from a village-level PLN list.
 
@@ -67,7 +67,7 @@ There is a clear line between a planning estimate and a verified outcome.
 - An embodied-carbon figure drawn from the bill of materials that prices the project.
 - A carbon payback year and a 25-year net balance.
 - SDG goal mapping linked to the same run that designed and priced the asset.
-- Signed annual verification after construction, based on satellite re-observation.
+- A stated method and baseline factor, so a lender or verifier can check each estimate.
 - Clear labels for modelled, replayed, synthetic and live inputs.
 
 **What it does not support**
@@ -77,9 +77,9 @@ There is a clear line between a planning estimate and a verified outcome.
 - It does not replace an independent engineer's report.
 - It does not turn modelled household income into a survey result.
 
-The Behavioural Twin adds a further test. Every built asset is re-observed by satellite, the Twin runs a counterfactual against a placebo test, and the annual result is signed. Gross and attributed figures stay separate.
+The Behavioural Twin adds a further test. The Twin runs a counterfactual against a placebo test. Re-observing built assets by satellite is planned, not offered yet. Gross and attributed figures stay separate.
 
-The [modules overview](https://lumen8.ai/modules.html) sets out which modules run end to end and which remain early access or in development. It also describes the carbon ledger and its satellite verification process.
+The [modules overview](https://lumen8.ai/modules.html) sets out which modules run end to end and which remain early access or in development. It also describes the carbon ledger and how its estimates are made.
 
 ## Turn the ledger into a funding or delivery decision
 
@@ -109,7 +109,7 @@ Use this checklist when you review an impact dossier:
 4. **Embodied carbon.** Does the figure match the bill of materials used for cost?
 5. **Attribution.** Are gross and attributed results shown separately?
 6. **Behaviour.** Does the impact result include a counterfactual and placebo test?
-7. **Verification.** What is checked from satellite after construction, and how is the report signed?
+7. **Verification.** Who verifies the result after construction, and against what evidence?
 8. **Uncertainty.** Which inputs are measured, modelled, replayed or synthetic?
 
 No benchmark emissions factor is printed on this page. Check the named publisher for each figure and record the figure, publisher and year in your review file. For grid comparisons, start with [grid emission factors](https://lumen8.ai/data/grid-emission-factors/). For the calculation method, use the [avoided-emissions calculation guide](https://lumen8.ai/guides/avoided-emissions-calculation/).
@@ -122,7 +122,7 @@ Request a study
 
 Does Lumen8 issue verified carbon credits?
 
-No. Lumen8 produces a carbon ledger for the planning and feasibility record. It calculates avoided emissions, embodied carbon, payback and net balance, then checks built assets from satellite and signs the annual verification report. It does not issue carbon credits or promise registry approval.
+No. Lumen8 produces a carbon ledger for the planning and feasibility record. It estimates avoided emissions, embodied carbon, payback and net balance, with the method and baseline factor stated. There is no verification yet: satellite checks of built assets are planned, not offered. It does not issue carbon credits or promise registry approval; independent verification by an accredited verifier is the project's or buyer's step.
 
 How does Lumen8 measure SDG 7 impact?
 
@@ -130,7 +130,7 @@ Lumen8 reports against the goals each module serves from the same run that desig
 
 Are the avoided-emissions figures measured or estimated?
 
-They are estimates until the asset is built and checked. The calculation uses the energy output, the diesel or grid baseline and the stated emissions factor. Embodied carbon comes from the bill of materials. After construction, satellite re-observation checks the built asset against the design.
+They are estimates. The calculation uses the energy output, the diesel or grid baseline and the stated emissions factor. Embodied carbon comes from the bill of materials. Re-observing the built asset by satellite after construction is planned; it is not offered yet.
 
 Can a lender rely on the ledger?
 

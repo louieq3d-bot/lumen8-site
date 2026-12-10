@@ -97,7 +97,7 @@ Lumen8's carbon ledger includes:
 - The year when carbon payback occurs.
 - The 25-year net balance.
 
-The ledger reports gross and attributed figures separately. After construction, the built asset can be re-observed by satellite, with annual verification reports that are signed and reproducible.
+The ledger reports gross and attributed figures separately. Lumen8 reports the result as a modelled estimate with the factor and its source stated. Re-observing built assets by satellite after construction is planned; it is not offered yet.
 
 The factor does not replace LCOE, yield, cost or funding analysis. It adds the carbon consequence to those financial and engineering results. See [LCOE defined](https://lumen8.ai/glossary/lcoe/) for the separate cost metric.
 

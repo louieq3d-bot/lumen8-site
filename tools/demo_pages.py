@@ -19,7 +19,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import pages as P  # noqa: E402  (HEAD_FONTS, CHROME_TOP, FOOTER, PH: shared chrome)
+import pages as P  # noqa: E402  (HEAD_FONTS, chrome(lang), skip_link, PH: shared chrome)
 from email_off import wrap as email_off  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -113,7 +113,7 @@ PG["en"] = {
     "desc": "Step through two illustrative projects, a village mini-grid in Indonesia and a 100 MWp solar plant with storage: site, sun, layout, hourly yield and LCOE.",
     "eyebrow": "Interactive demo", "h1": "From a point on the map to a cost per kWh.",
     "lead": "Two illustrative projects in eastern Indonesia, stepped through the way Lumen8 works: site, solar resource, layout, an hourly energy simulation and the finance. Change the sizes and watch every number move.",
-    "lang_label": "Language", "suggest_close": "No thanks", "crumb_home": "Home",
+    "lang_label": "Language", "crumb_label": "Breadcrumb", "suggest_close": "No thanks", "crumb_home": "Home",
     "noscript": "The interactive demo needs JavaScript. Below are the default results of both examples; the steps and assumptions are described further down.",
     "static_v": "Village mini-grid (default sizes)", "static_u": "Solar plant with storage (default sizes)",
     "how_h": "How the two examples work", "assum_h": "Assumptions",
@@ -223,7 +223,7 @@ PG["de"] = {
     "desc": "Zwei Anschauungsprojekte Schritt für Schritt: ein Dorf-Mini-Grid in Indonesien und ein 100-MWp-Solarpark mit Speicher. Standort, Sonne, Layout, Ertrag, LCOE.",
     "eyebrow": "Interaktive Demo", "h1": "Vom Punkt auf der Karte zu den Kosten pro kWh.",
     "lead": "Zwei Anschauungsprojekte im Osten Indonesiens, so durchgerechnet, wie Lumen8 arbeitet: Standort, Solarressource, Layout, eine stündliche Energiesimulation und die Finanzierung. Ändern Sie die Größen und sehen Sie, wie sich jede Zahl bewegt.",
-    "lang_label": "Sprache", "suggest_close": "Nein, danke", "crumb_home": "Startseite",
+    "lang_label": "Sprache", "crumb_label": "Pfadnavigation", "suggest_close": "Nein, danke", "crumb_home": "Startseite",
     "noscript": "Die interaktive Demo benötigt JavaScript. Unten stehen die Standardergebnisse beider Beispiele; Schritte und Annahmen sind weiter unten beschrieben.",
     "static_v": "Dorf-Mini-Grid (Standardgrößen)", "static_u": "Solarpark mit Speicher (Standardgrößen)",
     "how_h": "So funktionieren die beiden Beispiele", "assum_h": "Annahmen",
@@ -334,7 +334,7 @@ PG["fr"] = {
     "desc": "Deux projets illustratifs pas à pas, un mini-réseau villageois en Indonésie et une centrale solaire de 100 MWc avec stockage : site, soleil, implantation, LCOE.",
     "eyebrow": "Démo interactive", "h1": "D'un point sur la carte à un coût par kWh.",
     "lead": "Deux projets illustratifs dans l'est de l'Indonésie, déroulés comme travaille Lumen8 : site, ressource solaire, implantation, simulation énergétique heure par heure et finance. Modifiez les dimensions et regardez chaque chiffre bouger.",
-    "lang_label": "Langue", "suggest_close": "Non merci", "crumb_home": "Accueil",
+    "lang_label": "Langue", "crumb_label": "Fil d’Ariane", "suggest_close": "Non merci", "crumb_home": "Accueil",
     "noscript": "La démo interactive nécessite JavaScript. Voici les résultats par défaut des deux exemples ; les étapes et les hypothèses sont décrites plus bas.",
     "static_v": "Mini-réseau villageois (dimensions par défaut)", "static_u": "Centrale solaire avec stockage (dimensions par défaut)",
     "how_h": "Comment fonctionnent les deux exemples", "assum_h": "Hypothèses",
@@ -445,7 +445,7 @@ PG["it"] = {
     "desc": "Due progetti illustrativi passo per passo, una mini-rete di villaggio in Indonesia e un impianto solare da 100 MWp con accumulo: sito, sole, layout, resa e LCOE.",
     "eyebrow": "Demo interattiva", "h1": "Da un punto sulla mappa a un costo per kWh.",
     "lead": "Due progetti illustrativi nell'Indonesia orientale, sviluppati come lavora Lumen8: sito, risorsa solare, layout, simulazione energetica ora per ora e finanza. Cambia le dimensioni e guarda muoversi ogni numero.",
-    "lang_label": "Lingua", "suggest_close": "No, grazie", "crumb_home": "Home",
+    "lang_label": "Lingua", "crumb_label": "Percorso di navigazione", "suggest_close": "No, grazie", "crumb_home": "Home",
     "noscript": "La demo interattiva richiede JavaScript. Qui sotto trovi i risultati predefiniti dei due esempi; i passaggi e le ipotesi sono descritti più in basso.",
     "static_v": "Mini-rete di villaggio (dimensioni predefinite)", "static_u": "Impianto solare con accumulo (dimensioni predefinite)",
     "how_h": "Come funzionano i due esempi", "assum_h": "Ipotesi",
@@ -556,7 +556,7 @@ PG["es"] = {
     "desc": "Dos proyectos ilustrativos paso a paso, una minirred de aldea en Indonesia y una planta solar de 100 MWp con almacenamiento: emplazamiento, sol, diseño y LCOE.",
     "eyebrow": "Demo interactiva", "h1": "De un punto en el mapa a un coste por kWh.",
     "lead": "Dos proyectos ilustrativos en el este de Indonesia, recorridos como trabaja Lumen8: emplazamiento, recurso solar, diseño, una simulación energética hora a hora y las finanzas. Cambia los tamaños y mira cómo se mueve cada cifra.",
-    "lang_label": "Idioma", "suggest_close": "No, gracias", "crumb_home": "Inicio",
+    "lang_label": "Idioma", "crumb_label": "Ruta de navegación", "suggest_close": "No, gracias", "crumb_home": "Inicio",
     "noscript": "La demo interactiva necesita JavaScript. Abajo están los resultados por defecto de los dos ejemplos; los pasos y los supuestos se describen más abajo.",
     "static_v": "Minirred de aldea (tamaños por defecto)", "static_u": "Planta solar con almacenamiento (tamaños por defecto)",
     "how_h": "Cómo funcionan los dos ejemplos", "assum_h": "Supuestos",
@@ -665,7 +665,7 @@ PG["nl"] = {
     "desc": "Twee illustratieve projecten stap voor stap: een mini-grid voor een dorp in Indonesië en een zonnepark van 100 MWp met opslag. Locatie, zon, ontwerp en LCOE.",
     "eyebrow": "Interactieve demo", "h1": "Van een punt op de kaart naar een prijs per kWh.",
     "lead": "Twee illustratieve projecten in Oost-Indonesië, doorgerekend zoals Lumen8 werkt: locatie, zoninstraling, ontwerp, een energiesimulatie per uur en de financiën. Verander de afmetingen en zie elk getal meebewegen.",
-    "lang_label": "Taal", "suggest_close": "Nee, bedankt", "crumb_home": "Home",
+    "lang_label": "Taal", "crumb_label": "Kruimelpad", "suggest_close": "Nee, bedankt", "crumb_home": "Home",
     "noscript": "De interactieve demo heeft JavaScript nodig. Hieronder staan de standaardresultaten van beide voorbeelden; de stappen en aannames staan verderop.",
     "static_v": "Mini-grid voor een dorp (standaardafmetingen)", "static_u": "Zonnepark met opslag (standaardafmetingen)",
     "how_h": "Zo werken de twee voorbeelden", "assum_h": "Aannames",
@@ -776,7 +776,7 @@ PG["id"] = {
     "desc": "Dua proyek ilustrasi langkah demi langkah, PLTS komunal desa di Sumba dan PLTS 100 MWp dengan baterai di Lombok: lokasi, matahari, tata letak, energi, dan LCOE.",
     "eyebrow": "Demo interaktif", "h1": "Dari satu titik di peta menjadi biaya per kWh.",
     "lead": "Dua proyek ilustrasi di Indonesia timur, dijalankan seperti cara kerja Lumen8: lokasi, sumber daya surya, tata letak, simulasi energi per jam, dan keuangan. Ubah ukurannya dan lihat setiap angka ikut bergerak.",
-    "lang_label": "Bahasa", "suggest_close": "Tidak, terima kasih", "crumb_home": "Beranda",
+    "lang_label": "Bahasa", "crumb_label": "Navigasi jejak", "suggest_close": "Tidak, terima kasih", "crumb_home": "Beranda",
     "noscript": "Demo interaktif memerlukan JavaScript. Di bawah ini hasil bawaan kedua contoh; langkah dan asumsinya dijelaskan lebih lanjut di bawah.",
     "static_v": "PLTS komunal desa (ukuran bawaan)", "static_u": "PLTS dengan baterai (ukuran bawaan)",
     "how_h": "Cara kerja kedua contoh", "assum_h": "Asumsi",
@@ -926,7 +926,7 @@ def page(lang: str, D: dict) -> str:
          "isPartOf": {"@id": "https://lumen8.ai/#website"}, "inLanguage": lang, "dateModified": UPDATED_ISO,
          "breadcrumb": {"@id": f"{url}#breadcrumb"}, "publisher": {"@id": "https://lumen8.ai/#organization"}},
         {"@type": "BreadcrumbList", "@id": f"{url}#breadcrumb", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": p["crumb_home"], "item": "https://lumen8.ai/"},
+            {"@type": "ListItem", "position": 1, "name": p["crumb_home"], "item": "https://lumen8.ai/" + ("id/" if lang == "id" else "")},
             {"@type": "ListItem", "position": 2, "name": p["eyebrow"], "item": url}]},
         {"@type": "FAQPage", "@id": f"{url}#faq", "inLanguage": lang, "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]},
@@ -962,10 +962,10 @@ def page(lang: str, D: dict) -> str:
 </head>
 <body class="doc-page demo-page">
 {MARK}
-{P.ID_CHROME_TOP if lang == 'id' else P.CHROME_TOP}<main>
+{P.skip_link(lang)}{P.chrome(lang)[0]}<main id="main">
 <section class="section tight doc">
   <div class="wrap">
-    <nav class="doc-crumbs" aria-label="Breadcrumb"><a href="/">{esc(p["crumb_home"])}</a></nav>
+    <nav class="doc-crumbs" aria-label="{esc(p["crumb_label"])}"><a href="{'/id/' if lang == 'id' else '/'}"{'' if lang in ('en', 'id') else ' hreflang="en"'}>{esc(p["crumb_home"])}</a></nav>
     <div class="demo-head">
       <div>
         <span class="eyebrow">{esc(p["eyebrow"])}</span>
@@ -1012,7 +1012,7 @@ def page(lang: str, D: dict) -> str:
 </section>
 </main>
 
-{P.ID_FOOTER if lang == 'id' else P.FOOTER}
+{P.chrome(lang)[1]}
 
 <script type="application/json" id="demo-i18n">{i18n}</script>
 {P.PH}

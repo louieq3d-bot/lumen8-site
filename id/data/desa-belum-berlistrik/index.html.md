@@ -10,7 +10,7 @@ Data · Elektrifikasi desa
 
 Lumen8 mengindeks 8.493 desa dari register PLN tentang desa tanpa listrik, dengan 813.588 rumah tangga belum berlistrik (platform Lumen8, November 2026). ESDM menyebut sekitar 5.700 desa dan menargetkan 5.758 desa dalam Listrik Desa 2025-2029. Satuan hitungnya berbeda, jadi halaman ini menampilkan setiap angka beserta sumbernya dan menjelaskan metode studinya.
 
-[Read this page in English](https://lumen8.ai/data/indonesia-unelectrified-villages/)
+[Baca halaman ini dalam bahasa Inggris](https://lumen8.ai/data/indonesia-unelectrified-villages/)
 
 ## Apa isi register PLN tentang desa belum berlistrik?
 

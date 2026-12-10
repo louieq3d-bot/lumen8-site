@@ -22,7 +22,7 @@
   {
    "h2": "How Lumen8 uses a grid emission factor",
    "answer": "Lumen8's carbon ledger places grid emissions beside diesel displacement and embodied carbon from modules, steel, batteries and civil works. It reports the carbon payback year and the 25-year net balance. Gross and attributed emissions figures are reported separately.",
-   "body_md": "The grid factor forms the grid side of the carbon comparison. The project side includes embodied emissions from modules, steel, batteries and civil works.\n\nLumen8's carbon ledger includes:\n\n- Diesel displaced or grid emissions avoided.\n- Embodied carbon by component.\n- The year when carbon payback occurs.\n- The 25-year net balance.\n\nThe ledger reports gross and attributed figures separately. After construction, the built asset can be re-observed by satellite, with annual verification reports that are signed and reproducible.\n\nThe factor does not replace LCOE, yield, cost or funding analysis. It adds the carbon consequence to those financial and engineering results. See [LCOE defined](/glossary/lcoe/) for the separate cost metric."
+   "body_md": "The grid factor forms the grid side of the carbon comparison. The project side includes embodied emissions from modules, steel, batteries and civil works.\n\nLumen8's carbon ledger includes:\n\n- Diesel displaced or grid emissions avoided.\n- Embodied carbon by component.\n- The year when carbon payback occurs.\n- The 25-year net balance.\n\nThe ledger reports gross and attributed figures separately. Lumen8 reports the result as a modelled estimate with the factor and its source stated. Re-observing built assets by satellite after construction is planned; it is not offered yet.\n\nThe factor does not replace LCOE, yield, cost or funding analysis. It adds the carbon consequence to those financial and engineering results. See [LCOE defined](/glossary/lcoe/) for the separate cost metric."
   }
  ],
  "comparison_table": null,
@@ -111,7 +111,7 @@
    "source": "pack"
   },
   {
-   "claim": "Built assets are re-observed by satellite, with annual verification reports that are signed and reproducible.",
+   "claim": "Avoided emissions are a modelled estimate with the factor stated; re-observing built assets by satellite is planned, not offered yet.",
    "source": "pack"
   },
   {

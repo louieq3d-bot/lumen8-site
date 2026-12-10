@@ -10,7 +10,7 @@ Untuk pengembang
 
 Satu API, dua pintu: REST untuk perangkat lunak Anda dan MCP untuk agen AI. Kirim batas lahan di Indonesia dan dapatkan PLTS dengan baterai beserta tata letak, energi per jam, biaya, pembiayaan dan gambarnya.
 
-[Read this page in English](https://lumen8.ai/developers.html)
+[Baca halaman ini dalam bahasa Inggris](https://lumen8.ai/developers.html)
 
 ## Apa yang dikerjakan
 

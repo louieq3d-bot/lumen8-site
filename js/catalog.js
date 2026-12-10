@@ -49,7 +49,7 @@ export const MODULES = [
   { id: 'village', scene: 'energy', pillar: 'access', title: 'Village', tag: 'Rural electrification', status: 'live', sdgs: [7, 1, 8],
     href: '/rural-electrification.html',
     pitch: 'Find, size and finance solar mini-grids for the villages still without reliable power, then engineer them house by house.',
-    does: ['8,493 villages screened', 'Mini-grid sizing and 3D twin', 'Bankable feasibility dossier'] },
+    does: ['8,493 villages screened', 'Mini-grid sizing and 3D twin', 'Feasibility dossier'] },
   { id: 'twin', pillar: 'access', title: 'Behavioural Twin', tag: 'Household simulation', status: 'live', sdgs: [1, 8, 10],
     href: '/modules.html#twin',
     pitch: 'A living model of how a community uses power. Test tariffs and appliances before you build, and measure impact after.',

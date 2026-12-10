@@ -10,7 +10,7 @@ Energi bersih · PLTS skala utilitas + baterai
 
 Sepuluh tahap dari lokasi ke dokumen: tata letak, desain kelistrikan, energi, penyimpanan, biaya, pembiayaan dan satu set gambar yang bisa dibuka insinyur Anda di CAD.
 
-[Read this page in English](https://lumen8.ai/utility-scale.html)
+[Baca halaman ini dalam bahasa Inggris](https://lumen8.ai/utility-scale.html)
 
 ## Sepuluh tahap, satu proses
 

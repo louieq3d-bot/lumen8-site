@@ -37,7 +37,7 @@ The workflow then moves through six stages:
 3. **Size:** dispatch solar and storage across 8,760 hours for 25 years. Yield is reported from P50 through P99, with Monte Carlo runs behind the headline figures.
 4. **Finance:** model ability to pay, willingness to pay and three tariff scenarios, then match programme instruments.
 5. **Build:** prepare the bill of quantities, pole schedule, drawings, logistics route and offline briefing.
-6. **Verify:** re-observe built assets by satellite and report signed impact results.
+6. **Verify:** estimate impact and carbon with the method stated; re-observing built assets by satellite after construction is planned, not offered yet.
 
 Lumen8's feasibility-study service adds a controlled delivery process. It also covers programme-level work: ranking unelectrified settlements, selecting the least-cost option for each one, phasing the build order and preparing an investment plan.
 
@@ -59,7 +59,7 @@ Use HOMER Pro when the site is fixed and you need the least-cost system among ma
 - You need a ranked build order with written reasons.
 - You need affordability, willingness-to-pay and three tariff scenarios per village.
 - You need a funding stack, grant drafts and field-ready documents.
-- You need satellite verification after construction.
+- You need a carbon and impact estimate with its method and baseline stated.
 
 **Use both when:** a Lumen8 shortlist is passed to HOMER Pro to test the least-cost configuration for the hardest sites, then the results are folded into the wider study dossier.
 
@@ -114,7 +114,7 @@ If you are ready, request a study. The team will confirm the boundary or area of
 | Capability | HOMER Pro (UL Solutions) | Lumen8 |  |
 |---|---|---|---|
 | What it is | Microgrid optimisation software for hybrid power systems. | A geospatial planning engine and feasibility-study service for clean power and energy access, including mini-grids and rural electrification programmes. | https://homerenergy.com/products/pro/index.html |
-| Core method | Simulation, optimisation and sensitivity analysis across equipment combinations for a defined system. | Screen, twin, size, finance, build and verify across a national village register, followed by a funding stack and construction pack. | https://homerenergy.com/products/pro/index.html |
+| Core method | Simulation, optimisation and sensitivity analysis across equipment combinations for a defined system. | Screen, twin, size, finance, build and estimate impact across a national village register, followed by a funding stack and construction pack. | https://homerenergy.com/products/pro/index.html |
 | Best suited to | Finding and comparing system configurations for one site using solar, wind, batteries, diesel and grid inputs. | Choosing which settlements to build first and preparing each project for lenders, contractors and authorities. | https://homerenergy.com/products/pro/index.html |
 | Simulation detail | Models hybrid microgrid operation for an entire year in time steps from one minute to one hour. | Sizes rural electrification systems across 8,760 hours for 25 years; yield is reported from P50 through P99 with Monte Carlo runs behind the headline figures. | https://homerenergy.com/products/pro/index.html |
 | Financing and grants | Evaluates the cost-effectiveness and economics of the modelled system. | Matches twelve programme instruments per site and drafts applications from the run. | https://homerenergy.com/products/pro/index.html ; Lumen8 fact pack |
