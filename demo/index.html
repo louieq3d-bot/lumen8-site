@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interactive Demo: Mini-Grid and Solar + Storage Planning | Lumen8</title>
+<meta name="description" content="Step through two illustrative projects, a village mini-grid in Indonesia and a 100 MWp solar plant with storage: site, sun, layout, hourly yield and LCOE.">
+<link rel="canonical" href="https://lumen8.ai/demo/">
+<link rel="alternate" hreflang="en" href="https://lumen8.ai/demo/">
+<link rel="alternate" hreflang="de" href="https://lumen8.ai/de/demo/">
+<link rel="alternate" hreflang="fr" href="https://lumen8.ai/fr/demo/">
+<link rel="alternate" hreflang="it" href="https://lumen8.ai/it/demo/">
+<link rel="alternate" hreflang="es" href="https://lumen8.ai/es/demo/">
+<link rel="alternate" hreflang="nl" href="https://lumen8.ai/nl/demo/">
+<link rel="alternate" hreflang="id" href="https://lumen8.ai/id/demo/">
+<link rel="alternate" hreflang="x-default" href="https://lumen8.ai/demo/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:title" content="Interactive Demo: Mini-Grid and Solar + Storage Planning | Lumen8">
+<meta property="og:description" content="Step through two illustrative projects, a village mini-grid in Indonesia and a 100 MWp solar plant with storage: site, sun, layout, hourly yield and LCOE.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lumen8.ai/demo/">
+<meta property="og:site_name" content="Lumen8">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:image" content="https://lumen8.ai/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Interactive Demo: Mini-Grid and Solar + Storage Planning | Lumen8">
+<meta name="twitter:description" content="Step through two illustrative projects, a village mini-grid in Indonesia and a 100 MWp solar plant with storage: site, sun, layout, hourly yield and LCOE.">
+<meta name="twitter:image" content="https://lumen8.ai/assets/og.png">
+<meta name="theme-color" content="#04060c">
+<script>(function(){try{if(localStorage.getItem('l8-theme')==='light'){document.documentElement.setAttribute('data-theme','light');document.querySelector('meta[name="theme-color"]').setAttribute('content','#fbfcfe')}}catch(e){}})()</script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tokens.css">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/demo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://lumen8.ai/demo/#webpage", "url": "https://lumen8.ai/demo/", "name": "Interactive Demo: Mini-Grid and Solar + Storage Planning | Lumen8", "description": "Step through two illustrative projects, a village mini-grid in Indonesia and a 100 MWp solar plant with storage: site, sun, layout, hourly yield and LCOE.", "isPartOf": {"@id": "https://lumen8.ai/#website"}, "inLanguage": "en", "dateModified": "2026-12-10", "breadcrumb": {"@id": "https://lumen8.ai/demo/#breadcrumb"}, "publisher": {"@id": "https://lumen8.ai/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://lumen8.ai/demo/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lumen8.ai/"}, {"@type": "ListItem", "position": 2, "name": "Interactive demo", "item": "https://lumen8.ai/demo/"}]}, {"@type": "FAQPage", "@id": "https://lumen8.ai/demo/#faq", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Is this a real project?", "acceptedAnswer": {"@type": "Answer", "text": "No. Both sites are illustrative: the village, the parcel, the demand and the costs are representative inputs chosen to show the method, not data from a customer or a built project."}}, {"@type": "Question", "name": "How is the demo different from the platform?", "acceptedAnswer": {"@type": "Answer", "text": "The demo runs a deliberately small model in your browser: one representative year, a simple battery rule and textbook cost arithmetic. The platform reads the real site, simulates with the full loss chain, checks the electrical design against code and produces drawings, a bill of materials and a financial model."}}, {"@type": "Question", "name": "Why does energy cost so much more in the village than at the plant?", "acceptedAnswer": {"@type": "Answer", "text": "A 75 kWp mini-grid on a remote island carries its own network, storage for the night and the logistics, spread over a few hundred kWh a day. The plant spreads one grid connection over about 140 GWh a year. For the village, the comparison that matters is the alternative: diesel generators or a 22 km grid extension."}}, {"@type": "Question", "name": "Can I use these numbers?", "acceptedAnswer": {"@type": "Answer", "text": "Use them to understand the method, not to decide a project. For a decision, send us your site: the study states every source and assumption so an engineer can check it."}}]}]}</script>
+</head>
+<body class="doc-page demo-page">
+<!-- generated by tools/demo_pages.py; edit there, not here -->
+<div class="progress"></div>
+<div class="orbs"><div class="orb c"></div><div class="orb a"></div><div class="orb v"></div></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Lumen8 home"><img width="1000" height="187" class="wm-d" src="/assets/wordmark.webp" alt="Lumen8"><img width="1000" height="187" class="wm-l" src="/assets/wordmark-ink.webp" alt="" aria-hidden="true" loading="lazy"><span class="tag">Sustainable Development</span></a>
+    <nav class="links">
+      <a href="/utility-scale.html">Utility Scale</a>
+      <a href="/rural-electrification.html">Rural Electrification</a>
+      <span class="has-menu mega-host"><a href="/modules.html">Modules <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a><div class="menu mega">
+        <div class="mm-col" style="--pc:var(--p-power)"><span class="mm-h">Clean power</span>
+          <a href="/utility-scale.html"><img src="/assets/dioramas/sm/utility.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Utility</b><small>Utility-scale solar + storage</small></a>
+          <a href="/modules/wind.html"><img src="/assets/dioramas/sm/wind.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Wind</b><small>Wind atlas and siting</small></a>
+          <a href="/modules/hydro.html"><img src="/assets/dioramas/sm/hydro.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Hydro</b><small>Run-of-river hydropower <em>Early</em></small></a>
+          <a href="/modules/geothermal.html"><img src="/assets/dioramas/sm/geothermal.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Geothermal</b><small>Subsurface heat <em>Early</em></small></a>
+        </div>
+        <div class="mm-col" style="--pc:var(--p-access)"><span class="mm-h">Energy access</span>
+          <a href="/rural-electrification.html"><img src="/assets/dioramas/sm/village.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Village</b><small>Rural electrification</small></a>
+          <a href="/modules/twin.html"><img src="/assets/dioramas/sm/twin.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Behavioural Twin</b><small>Household simulation</small></a>
+        </div>
+        <div class="mm-col" style="--pc:var(--p-land)"><span class="mm-h">Food, land &amp; water</span>
+          <a href="/modules/agriculture.html"><img src="/assets/dioramas/sm/agri.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Agri</b><small>Fields from orbit</small></a>
+          <a href="/modules/aqua.html"><img src="/assets/dioramas/sm/aqua.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Aqua</b><small>Aquaculture <em class="dev">Soon</em></small></a>
+          <a href="/modules/hydroponics.html"><img src="/assets/dioramas/sm/hydroponics.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Hydroponics</b><small>Soil-free growing <em class="dev">Soon</em></small></a>
+        </div>
+        <div class="mm-col" style="--pc:var(--p-trade)"><span class="mm-h">Connectivity &amp; trade</span>
+          <a href="/modules/telecoms.html"><img src="/assets/dioramas/sm/telco.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Telco</b><small>Tower power</small></a>
+          <a href="/modules/maritime.html"><img src="/assets/dioramas/sm/maritime.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Marine</b><small>Ports and shore power</small></a>
+          <a href="/modules/supply.html"><img src="/assets/dioramas/sm/supply.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Supply Chain</b><small>Factory to site <em>Early</em></small></a>
+        </div>
+        <div class="mm-col" style="--pc:var(--p-intel)"><span class="mm-h">Intelligence &amp; impact</span>
+          <a href="/modules/portfolio.html"><img src="/assets/dioramas/sm/portfolio.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Portfolio</b><small>Fleet operations <em>Early</em></small></a>
+          <a href="/modules/jarvis.html"><img src="/assets/dioramas/sm/jarvis.webp" alt="" width="144" height="144" loading="lazy" decoding="async"><b>Jarvis</b><small>Voice intelligence</small></a>
+        </div>
+        <div class="mm-foot"><span>Fourteen modules · five pillars · one engine</span><a href="/modules.html#all">See every module</a></div>
+      </div></span>
+      <a class="nav-demo" href="/demo/" data-demo-link>Demo</a>
+      <a class="platform-link investors-link" href="/investors.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Investors</a>
+      <a class="platform-link" href="https://app.lumen8.ai" rel="noopener" title="For customers with a Lumen8 account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Customer sign-in</a>
+    </nav>
+    <div class="nav-cta">
+      <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Day mode" title="Switch to day mode"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 14.6A8.5 8.5 0 0 1 9.4 3.6a8.5 8.5 0 1 0 11 11z"/></svg><span class="knob" aria-hidden="true"></span></button>
+      <a class="btn primary sm" href="/studies.html#request"><span>Request a study</span></a>
+      <button class="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<div class="mobile">
+  <a href="/">Home</a>
+  <a href="/utility-scale.html">Utility Scale</a>
+  <a href="/rural-electrification.html">Rural Electrification</a>
+  <a href="/modules.html">Modules</a>
+  <div class="m-mods">
+    <a href="/utility-scale.html"><img src="/assets/dioramas/sm/utility.webp" alt="" width="144" height="144" loading="lazy">Utility</a>
+    <a href="/modules/wind.html"><img src="/assets/dioramas/sm/wind.webp" alt="" width="144" height="144" loading="lazy">Wind</a>
+    <a href="/modules/hydro.html"><img src="/assets/dioramas/sm/hydro.webp" alt="" width="144" height="144" loading="lazy">Hydro</a>
+    <a href="/modules/geothermal.html"><img src="/assets/dioramas/sm/geothermal.webp" alt="" width="144" height="144" loading="lazy">Geothermal</a>
+    <a href="/rural-electrification.html"><img src="/assets/dioramas/sm/village.webp" alt="" width="144" height="144" loading="lazy">Village</a>
+    <a href="/modules/twin.html"><img src="/assets/dioramas/sm/twin.webp" alt="" width="144" height="144" loading="lazy">Behavioural Twin</a>
+    <a href="/modules/agriculture.html"><img src="/assets/dioramas/sm/agri.webp" alt="" width="144" height="144" loading="lazy">Agri</a>
+    <a href="/modules/aqua.html"><img src="/assets/dioramas/sm/aqua.webp" alt="" width="144" height="144" loading="lazy">Aqua</a>
+    <a href="/modules/hydroponics.html"><img src="/assets/dioramas/sm/hydroponics.webp" alt="" width="144" height="144" loading="lazy">Hydroponics</a>
+    <a href="/modules/telecoms.html"><img src="/assets/dioramas/sm/telco.webp" alt="" width="144" height="144" loading="lazy">Telco</a>
+    <a href="/modules/maritime.html"><img src="/assets/dioramas/sm/maritime.webp" alt="" width="144" height="144" loading="lazy">Marine</a>
+    <a href="/modules/supply.html"><img src="/assets/dioramas/sm/supply.webp" alt="" width="144" height="144" loading="lazy">Supply Chain</a>
+    <a href="/modules/portfolio.html"><img src="/assets/dioramas/sm/portfolio.webp" alt="" width="144" height="144" loading="lazy">Portfolio</a>
+    <a href="/modules/jarvis.html"><img src="/assets/dioramas/sm/jarvis.webp" alt="" width="144" height="144" loading="lazy">Jarvis</a>
+  </div>
+  <a href="/investors.html">Investors</a>
+  <a href="/demo/" data-demo-link>Interactive demo</a>
+  <a href="https://app.lumen8.ai" rel="noopener">Customer sign-in</a>
+  <a href="/studies.html#request">Request a study</a>
+</div>
+
+<main>
+<section class="section tight doc">
+  <div class="wrap">
+    <nav class="doc-crumbs" aria-label="Breadcrumb"><a href="/">Home</a></nav>
+    <div class="demo-head">
+      <div>
+        <span class="eyebrow">Interactive demo</span>
+        <h1 class="h-l">From a point on the map to a cost per kWh.</h1>
+        <p class="lead">Two illustrative projects in eastern Indonesia, stepped through the way Lumen8 works: site, solar resource, layout, an hourly energy simulation and the finance. Change the sizes and watch every number move.</p>
+      </div>
+      <nav class="langs" data-langs aria-label="Language"><span aria-hidden="true">Language</span><a href="/demo/" hreflang="en" lang="en" aria-current="page">English</a><a href="/de/demo/" hreflang="de" lang="de">Deutsch</a><a href="/fr/demo/" hreflang="fr" lang="fr">Français</a><a href="/it/demo/" hreflang="it" lang="it">Italiano</a><a href="/es/demo/" hreflang="es" lang="es">Español</a><a href="/nl/demo/" hreflang="nl" lang="nl">Nederlands</a><a href="/id/demo/" hreflang="id" lang="id">Bahasa Indonesia</a></nav>
+    </div>
+    <div class="lang-suggest" data-lang-suggest hidden><span lang="de" data-say-de hidden>Diese Demo gibt es auch auf Deutsch:</span><span lang="fr" data-say-fr hidden>Cette démo existe aussi en français :</span><span lang="it" data-say-it hidden>Questa demo è disponibile anche in italiano:</span><span lang="es" data-say-es hidden>Esta demo también está disponible en español:</span><span lang="nl" data-say-nl hidden>Deze demo is ook beschikbaar in het Nederlands:</span><span lang="id" data-say-id hidden>Demo ini juga tersedia dalam Bahasa Indonesia:</span><a href="/demo/">English</a><button type="button">No thanks</button></div>
+    <div class="dm-app" id="demo-app">
+      <div class="dm-static"><p>The interactive demo needs JavaScript. Below are the default results of both examples; the steps and assumptions are described further down.</p><table><caption>Village mini-grid (default sizes)</caption><tbody><tr><th scope="row">Households</th><td>180</td></tr><tr><th scope="row">Solar array</th><td>75 kWp</td></tr><tr><th scope="row">Battery</th><td>240 kWh</td></tr><tr><th scope="row">Renewable share</th><td>99.0%</td></tr><tr><th scope="row">Capital cost</th><td>$309,000</td></tr><tr><th scope="row">Per connection</th><td>$1,630</td></tr><tr><th scope="row">Levelised cost of energy</th><td>$0.55/kWh</td></tr><tr><th scope="row">Grid extension instead</th><td>$459,000</td></tr></tbody></table><table><caption>Solar plant with storage (default sizes)</caption><tbody><tr><th scope="row">Solar array</th><td>100 MWp</td></tr><tr><th scope="row">Battery</th><td>40 MW · 160 MWh</td></tr><tr><th scope="row">Delivered</th><td>141 GWh a year</td></tr><tr><th scope="row">Specific yield</th><td>1,485 kWh/kWp</td></tr><tr><th scope="row">Share in the evening peak</th><td>37%</td></tr><tr><th scope="row">Capital cost</th><td>$110,600,000</td></tr><tr><th scope="row">LCOE, solar only</th><td>$56/MWh</td></tr><tr><th scope="row">LCOE, solar + storage</th><td>$99/MWh</td></tr></tbody></table><p class="dm-note">Illustrative example: representative inputs and a simplified hourly model. It is not a real project, a customer site or a quote, and the costs are assumptions for the example. The Lumen8 platform runs the full engineering chain on your own site.</p></div>
+    </div>
+    <div class="doc-body">
+      <h2>How the two examples work</h2>
+      <h3>Village mini-grid · Sample village, Sumba · 180 households</h3>
+      <ol><li><strong>Site: Start with a point on the map.</strong> The only input is a coordinate. From satellite imagery the engine finds 180 homes in three clusters, the school, the health post and the rice mill, and measures 22 km to the nearest medium-voltage line.</li><li><strong>Resource: Read the sun, month by month.</strong> Hourly sun for this spot comes from global weather archives. The island is bright from August to November and greyer in the rainy months: the design has to get through January, not an average day.</li><li><strong>Layout: Place the system and size it.</strong> Solar array, battery and powerhouse go next to the school, at the centre of demand, and 4.6 km of low-voltage lines reach every cluster. A small generator covers long cloudy spells. Move the sliders: every later step recalculates.</li><li><strong>Energy yield: Simulate every hour of the year.</strong> Homes, the rice mill, the school and the street lights are played against the sun and the battery for all 8,760 hours. The chart shows an average day; pick a rainy month to see when the generator starts.</li><li><strong>Finance: Turn it into a cost per kWh.</strong> Capital cost, battery replacement, fuel and running costs become a levelised cost of energy, set against what a 22 km grid extension would cost for the same village. Change the cost of capital to see how much of the answer is finance.</li></ol>
+      <h4>Assumptions</h4>
+      <ul><li>180 households and 10 productive and public connections; demand of about 225 kWh a day, peaking near 20 kW in the evening.</li><li>Sun: a representative year for a dry island at 9.7° south, about 2,000 kWh/m² a year; performance ratio 75%; cloudy days come in spells.</li><li>Battery: lithium iron phosphate, 90% round trip, kept above 10% charge, replaced after 12 years at 60% of today&#x27;s price. Inverters 60 kW, generator 30 kW.</li><li>Costs in USD: solar 720 per kWp, battery 380 per kWh, inverters 320 per kW, generator 450 per kW, low-voltage line 11,000 per km, connection and meter 165 each; civil works and logistics 15%, development 8%.</li><li>Diesel 1.10 per litre delivered at 0.3 litres per kWh; operation 2% of capital cost a year; 20 years at a 10% cost of capital.</li><li>Grid extension for comparison: 16,000 per km of medium-voltage line plus transformers, the same low-voltage network and the same connections.</li></ul>
+      <h3>Solar plant with storage · Sample plant, Lombok · 100 MWp + 160 MWh</h3>
+      <ol><li><strong>Site: Draw the boundary.</strong> A 190 ha parcel, 8 km from a 150 kV substation. A stream with its buffer and a slope above 10% are cut out automatically, which leaves 150 ha to build on.</li><li><strong>Resource: A steady sun near the equator.</strong> At 8.6° south the sun barely changes through the year: the dry months from August to October are about a quarter brighter than the wettest. Fixed racks tilted 10° towards the north suit this latitude.</li><li><strong>Layout: Pack the rows, place the battery.</strong> Module rows fill the buildable land with inverter stations between them; the battery yard sits by the line to the substation. The export limit at the connection point is 75 MW. Try a bigger battery.</li><li><strong>Energy yield: From sunshine to the evening peak.</strong> An hourly simulation turns sun into energy at the connection point. The battery charges from the midday solar and gives it back between 18:00 and 22:00, in the evening peak.</li><li><strong>Finance: Price the energy, with and without storage.</strong> Capital cost, operation, battery augmentation and module degradation give a levelised cost for solar alone and for solar with storage. The gap is the price of moving energy into the evening.</li></ol>
+      <h4>Assumptions</h4>
+      <ul><li>100 MWp of fixed-tilt modules on about 140 ha; 75 MW export limit at the connection point; 8 km to a 150 kV substation.</li><li>Sun: a representative year for an island at 8.6° south, about 1,900 kWh/m² a year; performance ratio 78%; output falls 0.5% a year.</li><li>Battery: four-hour system, 87% round trip, charging between 09:00 and 15:00 and discharging evenly from 18:00 to 22:00; augmented in year 12 at 45% of its price.</li><li>Costs in USD: solar 560,000 per MWp, battery 240,000 per MWh, grid connection 9 million, development and contingency 7%; operation 9,000 per MWp a year plus 1.5% of the battery price a year; 25 years at a 9% cost of capital.</li><li>No revenue is assumed: the levelised cost is what each MWh costs to produce, not a tariff.</li></ul>
+      <h2>What the real platform does beyond this demo</h2>
+      <ul><li>Reads your own site: buildings, terrain, roads, grid and hazards from satellite and national data, each value stamped with its source and date.</li><li>Engineers the design: layout, single-line diagram, cable schedule and code checks, exported as DXF drawings and a fourteen-tab engineering pack.</li><li>Prices it from a catalogue of sourced components with regional cost factors, and models the finance with scenarios and sensitivities.</li><li>Runs the same chain across a whole region, so you can rank hundreds of sites before you visit one.</li></ul>
+      <div class="demo-cta" id="request">
+        <h2>Run it on a site you care about.</h2>
+        <p>Send us a coordinate, a boundary or a list of villages. We run it through the engine and walk you through the result, with every assumption stated.</p>
+        <div class="actions">
+          <a class="btn primary" href="/studies.html#request"><span>Request a study</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn ghost" href="/studies.html"><span>How a study works</span></a>
+        </div>
+        <div class="demo-api" id="api">
+          <h3>Prefer to call the engine from your own tools?</h3>
+          <p>The agent API (REST and MCP) at api.lumen8.ai creates solar and battery sites from a boundary, validates designs and exports results. Keys are issued to study customers and partner teams.</p>
+          <p><a href="/help/api/tool-create-site.html">Read the API reference</a> · <!--email_off--><a href="mailto:sales@lumen8.ai?subject=Lumen8%20API%20access">Ask about API access</a><!--/email_off--></p>
+        </div>
+      </div>
+      <h2 id="faq">Questions about the demo</h2>
+      <div class="faq"><details><summary>Is this a real project?<i></i></summary><p>No. Both sites are illustrative: the village, the parcel, the demand and the costs are representative inputs chosen to show the method, not data from a customer or a built project.</p></details><details><summary>How is the demo different from the platform?<i></i></summary><p>The demo runs a deliberately small model in your browser: one representative year, a simple battery rule and textbook cost arithmetic. The platform reads the real site, simulates with the full loss chain, checks the electrical design against code and produces drawings, a bill of materials and a financial model.</p></details><details><summary>Why does energy cost so much more in the village than at the plant?<i></i></summary><p>A 75 kWp mini-grid on a remote island carries its own network, storage for the night and the logistics, spread over a few hundred kWh a day. The plant spreads one grid connection over about 140 GWh a year. For the village, the comparison that matters is the alternative: diesel generators or a 22 km grid extension.</p></details><details><summary>Can I use these numbers?<i></i></summary><p>Use them to understand the method, not to decide a project. For a decision, send us your site: the study states every source and assumption so an engineer can check it.</p></details></div>
+      <h2>Read next</h2>
+      <ul><li><a href="/rural-electrification.html">Rural electrification planning</a></li><li><a href="/utility-scale.html">Utility-scale solar and storage</a></li><li><a href="/guides/mini-grid-feasibility-study/">Mini-grid feasibility study guide</a></li><li><a href="/guides/mini-grid-cost/">What a mini-grid costs</a></li><li><a href="/guides/solar-battery-sizing-export-cap/">Sizing a battery against an export cap</a></li><li><a href="/data/electrification-gap-explorer/">Electrification gap explorer</a></li></ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid wide">
+      <div class="foot-brand"><img width="1000" height="272" class="lk-d" src="/assets/lockup.webp" alt="Lumen8 · Sustainable Development" loading="lazy"><img width="1000" height="272" class="lk-l" src="/assets/lockup-ink.webp" alt="" aria-hidden="true" loading="lazy"><p>The sustainable development platform: clean power, food, water and connectivity, designed, financed and verified from a single coordinate.</p></div>
+      <div><h5>Platform</h5><ul><li><a href="/">Home</a></li><li><a href="/utility-scale.html">Utility Scale</a></li><li><a href="/rural-electrification.html">Rural Electrification</a></li><li><a href="/modules.html#all">Every module</a></li><li><a href="/demo/" data-demo-link>Interactive demo</a></li><li><a href="/guides/">Guides</a></li><li><a href="/glossary/">Glossary</a></li><li><a href="/insights/">Insights</a></li><li><a href="/compare/">Comparisons</a></li><li><a href="/data/">Data studies</a></li><li><a href="https://app.lumen8.ai" rel="noopener">Customer sign-in</a></li><li><!--email_off--><a href="mailto:hello@lumen8.ai">hello@lumen8.ai</a><!--/email_off--></li></ul></div>
+      <div><h5>Clean power &amp; access</h5><ul><li><a href="/utility-scale.html">Utility</a></li><li><a href="/modules/wind.html">Wind</a></li><li><a href="/modules/hydro.html">Hydro</a></li><li><a href="/modules/geothermal.html">Geothermal</a></li><li><a href="/rural-electrification.html">Village</a></li><li><a href="/modules/twin.html">Behavioural Twin</a></li></ul></div>
+      <div><h5>Food, land &amp; water</h5><ul><li><a href="/modules/agriculture.html">Agri</a></li><li><a href="/modules/aqua.html">Aqua</a></li><li><a href="/modules/hydroponics.html">Hydroponics</a></li></ul></div>
+      <div><h5>Trade &amp; intelligence</h5><ul><li><a href="/modules/telecoms.html">Telco</a></li><li><a href="/modules/maritime.html">Marine</a></li><li><a href="/modules/supply.html">Supply Chain</a></li><li><a href="/modules/portfolio.html">Portfolio</a></li><li><a href="/modules/jarvis.html">Jarvis</a></li></ul></div>
+    </div>
+    <div class="foot-word" data-reveal="fade" role="img" aria-label="LUMEN8"></div>
+    <nav class="foot-legal" aria-label="Legal"><a href="/help/">Help</a><a href="/studies.html">Feasibility studies</a><a href="/legal.html">Legal</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/dpa.html">DPA</a><a href="/subprocessors.html">Subprocessors</a><a href="/refunds.html">Cancellation and refunds</a><a href="/imprint.html">Legal notice</a></nav>
+    <div class="foot-bar"><span>© 2026 LUMEN8 · SUSTAINABLE DEVELOPMENT PLATFORM</span><span>DESIGN · FINANCE · BUILD · VERIFY · <a href="#" data-ph-consent-open style="color:inherit">COOKIE SETTINGS</a></span></div>
+  </div>
+</footer>
+
+<script type="application/json" id="demo-i18n">{"lang": "en", "t": {"l_pv_total": "Solar output", "scen_label": "Choose an example", "v_title": "Village mini-grid", "v_sub": "Sample village, Sumba · 180 households", "u_title": "Solar plant with storage", "u_sub": "Sample plant, Lombok · 100 MWp + 160 MWh", "illustrative": "Illustrative example, not a real project", "steps_label": "Steps", "s1": "Site", "s2": "Resource", "s3": "Layout", "s4": "Energy yield", "s5": "Finance", "step_n": "Step {n} of 5", "prev": "Back", "next": "Next step", "cta_run": "Run this on your own site", "reset": "Reset to the example", "month_label": "Show an average day in", "ax_day": "per day", "u_kwp": "kWp", "u_mwp": "MWp", "v1_h": "Start with a point on the map.", "v1_p": "The only input is a coordinate. From satellite imagery the engine finds 180 homes in three clusters, the school, the health post and the rice mill, and measures 22 km to the nearest medium-voltage line.", "v2_h": "Read the sun, month by month.", "v2_p": "Hourly sun for this spot comes from global weather archives. The island is bright from August to November and greyer in the rainy months: the design has to get through January, not an average day.", "v3_h": "Place the system and size it.", "v3_p": "Solar array, battery and powerhouse go next to the school, at the centre of demand, and 4.6 km of low-voltage lines reach every cluster. A small generator covers long cloudy spells. Move the sliders: every later step recalculates.", "v4_h": "Simulate every hour of the year.", "v4_p": "Homes, the rice mill, the school and the street lights are played against the sun and the battery for all 8,760 hours. The chart shows an average day; pick a rainy month to see when the generator starts.", "v5_h": "Turn it into a cost per kWh.", "v5_p": "Capital cost, battery replacement, fuel and running costs become a levelised cost of energy, set against what a 22 km grid extension would cost for the same village. Change the cost of capital to see how much of the answer is finance.", "u1_h": "Draw the boundary.", "u1_p": "A 190 ha parcel, 8 km from a 150 kV substation. A stream with its buffer and a slope above 10% are cut out automatically, which leaves 150 ha to build on.", "u2_h": "A steady sun near the equator.", "u2_p": "At 8.6° south the sun barely changes through the year: the dry months from August to October are about a quarter brighter than the wettest. Fixed racks tilted 10° towards the north suit this latitude.", "u3_h": "Pack the rows, place the battery.", "u3_p": "Module rows fill the buildable land with inverter stations between them; the battery yard sits by the line to the substation. The export limit at the connection point is 75 MW. Try a bigger battery.", "u4_h": "From sunshine to the evening peak.", "u4_p": "An hourly simulation turns sun into energy at the connection point. The battery charges from the midday solar and gives it back between 18:00 and 22:00, in the evening peak.", "u5_h": "Price the energy, with and without storage.", "u5_p": "Capital cost, operation, battery augmentation and module degradation give a levelised cost for solar alone and for solar with storage. The gap is the price of moving energy into the evening.", "c_pv": "Solar array", "c_batt": "Battery", "c_bess": "Battery energy", "c_wacc": "Cost of capital (WACC)", "k_households": "Households", "k_connections": "Connections", "k_grid": "Distance to the grid", "k_demand": "Demand per day", "k_peak": "Evening peak", "k_ghi": "Sun per year (GHI)", "k_best": "Sunniest month", "k_worst": "Dullest month", "k_pv": "Solar array", "k_batt": "Battery", "k_inv": "Inverters", "k_gen": "Backup generator", "k_lv": "Low-voltage lines", "k_ren": "Renewable share", "k_unmet": "Unserved demand", "k_curt": "Solar left unused", "k_cycles": "Battery cycles a year", "k_fuel": "Diesel", "k_capex": "Capital cost", "k_perconn": "Per connection", "k_lcoe": "Levelised cost of energy", "k_opex": "Running costs", "k_gridext": "Grid extension instead", "k_parcel": "Parcel", "k_buildable": "Buildable", "k_export": "Export limit", "k_land": "Land used", "k_bess": "Battery", "k_dcac": "DC/AC ratio", "k_energy": "Delivered", "k_spec": "Specific yield", "k_cf": "Capacity factor", "k_evening": "Share in the evening peak", "k_lcoe_pv": "LCOE, solar only", "k_lcoe_all": "LCOE, solar + storage", "k_shift": "Cost of energy moved to the evening", "k_cmp_v": "Capital cost: mini-grid or grid extension", "k_cmp_u": "Levelised cost of energy", "py": "{v} a year", "l_load": "Demand", "l_pv_direct": "Solar used directly", "l_batt_out": "Battery discharging", "l_batt_in": "Battery charging", "l_diesel": "Generator", "l_curt": "Solar left unused", "l_soc": "Battery charge (right axis)", "l_pv_grid": "Solar to the grid", "l_clip": "Clipped at the limit", "l_cap": "Export limit", "l_ghi": "Average daily sun", "l_minigrid": "Mini-grid", "l_gridext": "Grid extension, {km} km", "m_sea": "sea", "m_road": "road", "m_mv": "Medium-voltage line {km} km", "m_school": "School", "m_clinic": "Health post", "m_mill": "Rice mill", "m_power": "Powerhouse", "m_homes": "Homes", "m_public": "School, health post, mill", "m_mvl": "Way to the grid", "m_lv": "Low-voltage lines", "m_parcel": "Parcel {ha} ha", "m_parcel_l": "Parcel boundary", "m_steep": "Slope > 10%", "m_stream": "Stream buffer", "m_sub": "Substation 150 kV, {km} km", "m_bess": "Battery yard", "m_inv": "Inverter stations", "m_rows": "Module rows", "m_excl": "Excluded land", "cap_site_v": "Sketch of the sample village: three clusters of homes, a school, a health post and a rice mill; the medium-voltage grid is 22 km away.", "cap_site_u": "Sketch of the sample parcel: 190 ha, with a stream and its buffer and a steep corner excluded; the substation is 8 km to the east.", "cap_layout_v": "The mini-grid as placed: solar array, battery and powerhouse next to the school, low-voltage lines to every cluster.", "cap_layout_u": "The plant as placed: module rows across the buildable land, inverter stations between them, the battery yard by the grid line.", "cap_res": "Average daily sun on flat ground for each month, in kWh/m². The year adds up to {year} kWh/m².", "cap_day_v": "Average day in {month}: demand of {load} kWh, met by {pv} kWh of solar used directly, {batt} kWh from the battery and {gen} kWh from the generator.", "cap_day_u": "Average day in {month}: {exp} MWh delivered to the grid, {eve} MWh of it in the evening peak.", "cap_fin_v": "Capital cost {capex}; levelised cost {lcoe} per kWh; a grid extension to the same village would cost {grid}.", "cap_fin_u": "Capital cost {capex}; levelised cost {pv} per MWh for solar alone and {all} per MWh with storage.", "note": "Illustrative example: representative inputs and a simplified hourly model. It is not a real project, a customer site or a quote, and the costs are assumptions for the example. The Lumen8 platform runs the full engineering chain on your own site.", "x_pv": "Solar array", "x_batt": "Battery", "x_pcs": "Inverters", "x_gen": "Generator", "x_lv": "Low-voltage network", "x_conn": "Connections and meters", "x_bos": "Civil works and logistics", "x_dev": "Development and contingency", "x_grid": "Grid connection", "x_bess": "Battery system"}}</script>
+<script src="/assets/posthog-consent.js" data-ph-key="phc_BJAzzcRZorRZ3Ckbyc3LoSvkJ2iXQYQzyJqZ5YiPY4Pb" data-ph-company="lumen8" data-ph-surface="site" data-ph-privacy="/privacy.html" defer></script>
+<script src="/site.js"></script>
+<script src="/js/demo-model.js" defer></script>
+<script src="/js/demo.js" defer></script>
+</body>
+</html>

@@ -187,3 +187,15 @@ engineering design or an independent engineer's report.
 
 - Every public page has a clean Markdown copy of its main content at the same URL plus `.md`: for example [/modules.html.md](https://lumen8.ai/modules.html.md), [/index.html.md](https://lumen8.ai/index.html.md) for the home page and [/guides/mini-grid-sizing/index.html.md](https://lumen8.ai/guides/mini-grid-sizing/index.html.md) for a page served at a folder URL.
 - [llms-full.txt](https://lumen8.ai/llms-full.txt): the home, studies, utility-scale, rural electrification, modules, mini-grids and guides pages as one Markdown file.
+
+<!-- demo_pages:begin -->
+## Interactive demo
+
+- [Interactive Demo: Mini-Grid and Solar + Storage Planning | Lumen8](https://lumen8.ai/demo/): Step through two illustrative projects, a village mini-grid in Indonesia and a 100 MWp solar plant with storage: site, sun, layout, hourly yield and LCOE.
+- [Interaktive Demo: Mini-Grid- und Solar-Speicher-Planung | Lumen8](https://lumen8.ai/de/demo/): Zwei Anschauungsprojekte Schritt für Schritt: ein Dorf-Mini-Grid in Indonesien und ein 100-MWp-Solarpark mit Speicher. Standort, Sonne, Layout, Ertrag, LCOE.
+- [Démo interactive : mini-réseaux et solaire avec stockage | Lumen8](https://lumen8.ai/fr/demo/): Deux projets illustratifs pas à pas, un mini-réseau villageois en Indonésie et une centrale solaire de 100 MWc avec stockage : site, soleil, implantation, LCOE.
+- [Demo interattiva: mini-reti e solare con accumulo | Lumen8](https://lumen8.ai/it/demo/): Due progetti illustrativi passo per passo, una mini-rete di villaggio in Indonesia e un impianto solare da 100 MWp con accumulo: sito, sole, layout, resa e LCOE.
+- [Demo interactiva: minirredes y solar con almacenamiento | Lumen8](https://lumen8.ai/es/demo/): Dos proyectos ilustrativos paso a paso, una minirred de aldea en Indonesia y una planta solar de 100 MWp con almacenamiento: emplazamiento, sol, diseño y LCOE.
+- [Interactieve demo: mini-grids en zon met opslag plannen | Lumen8](https://lumen8.ai/nl/demo/): Twee illustratieve projecten stap voor stap: een mini-grid voor een dorp in Indonesië en een zonnepark van 100 MWp met opslag. Locatie, zon, ontwerp en LCOE.
+- [Demo Interaktif: Perencanaan PLTS Komunal dan PLTS + Baterai | Lumen8](https://lumen8.ai/id/demo/): Dua proyek ilustrasi langkah demi langkah, PLTS komunal desa di Sumba dan PLTS 100 MWp dengan baterai di Lombok: lokasi, matahari, tata letak, energi, dan LCOE.
+<!-- demo_pages:end -->

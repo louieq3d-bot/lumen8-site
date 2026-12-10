@@ -573,3 +573,18 @@
   window.addEventListener('storage', (e) => { if (e.key === KEY) apply(e.newValue === 'light'); });
   sync();
 })();
+
+/* "Demo" links open the interactive demo in the reader's language: their saved choice (l8-lang), else the browser's */
+(function () {
+  var langs = ['de', 'fr', 'it', 'es', 'nl', 'id'], want = null;
+  try { want = localStorage.getItem('l8-lang'); } catch (e) { /* storage blocked */ }
+  if (!want) {
+    var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+    for (var i = 0; i < list.length && !want; i++) {
+      var c = String(list[i]).slice(0, 2).toLowerCase();
+      if (c === 'en' || langs.indexOf(c) >= 0) want = c;
+    }
+  }
+  if (!want || langs.indexOf(want) < 0) return;
+  document.querySelectorAll('a[data-demo-link]').forEach(function (a) { a.setAttribute('href', '/' + want + '/demo/'); });
+})();
