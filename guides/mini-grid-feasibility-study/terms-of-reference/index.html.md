@@ -10,6 +10,10 @@ Guide
 
 A mini grid feasibility study terms of reference defines the decision, study area, analysis, inputs, deliverables, timetable and acceptance criteria. This free guide gives consultants and procurement teams an annotated template based on public ToR practice, not a copied live tender, plus access to an editable Word file.
 
+**Editable template:** the whole annotated terms of reference below as a Word file you can edit and issue. Free, no sign-up.
+
+[Download the Word template (.docx)](https://lumen8.ai/guides/mini-grid-feasibility-study/terms-of-reference/mini-grid-feasibility-study-terms-of-reference.docx)
+
 ## What a mini-grid feasibility study ToR should define
 
 A strong ToR tells bidders what decision the study must support, where it applies, which options must be tested, what evidence is required and how the result will be accepted. It should also state client inputs, assumptions, confidentiality, data ownership, review arrangements and a milestone-based timetable. Clear scope limits prevent a feasibility study from being mistaken for detailed design.

@@ -572,6 +572,7 @@ It should separate measured, modelled, and supplied values, state the method and
 - [terms of reference for a mini-grid feasibility study](https://lumen8.ai/guides/mini-grid-feasibility-study/terms-of-reference/)
 - [mini-grid planning overview](https://lumen8.ai/mini-grids.html)
 - [Rural electrification options analysis](https://lumen8.ai/guides/rural-electrification-options-analysis/)
+- [Free electrification-gap explorer (Indonesia by province)](https://lumen8.ai/data/electrification-gap-explorer/)
 - [Mini-grid feasibility study for cold chain facilities](https://lumen8.ai/guides/mini-grid-feasibility-study-for-cold-chain/)
 
 ## More guides

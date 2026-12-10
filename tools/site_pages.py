@@ -426,6 +426,7 @@ def sources_html(p: dict) -> str:
 # inbound links for the 2026-12-04 keyword pages: existing guides list them under Related (no copy rewritten)
 EXTRA_RELATED = {
     "l8-001": [("/guides/rural-electrification-options-analysis/", "Rural electrification options analysis"),
+               ("/data/electrification-gap-explorer/", "Free electrification-gap explorer (Indonesia by province)"),
                ("/guides/mini-grid-feasibility-study-for-cold-chain/", "Mini-grid feasibility study for cold chain facilities")],
     "lum2-001": [("/guides/mini-grid-operations-and-maintenance/", "Mini-grid operations and maintenance planning")],
     "l8-010": [("/guides/rural-electrification-options-analysis/", "Rural electrification options analysis")],
@@ -451,6 +452,14 @@ def related_html(p: dict, exclude: str) -> str:
         items.append(f'<li><a href="{html.escape(u)}">{html.escape(l.get("anchor") or u)}</a></li>')
     return ("<h2 id=\"related\">Related</h2>\n<ul class=\"doc-list\">" + "".join(items) + "</ul>\n") if items else ""
 
+
+# ungated downloads shown at the top of a keyword page (L8-KW-04: the ToR page promises an editable Word file)
+DOWNLOADS = {
+    "l8-002": ('<div class="doc-summary"><p><b>Editable template:</b> the whole annotated terms of reference below as a '
+               'Word file you can edit and issue. Free, no sign-up.</p><p><a class="btn primary" '
+               'href="/guides/mini-grid-feasibility-study/terms-of-reference/mini-grid-feasibility-study-terms-of-reference.docx" '
+               'download><span>Download the Word template (.docx)</span></a></p></div>'),
+}
 
 def cta_html(p: dict, lang: str = "en") -> str:
     c = p.get("cta") or {}
@@ -527,7 +536,7 @@ def build_kw(pid: str, p: dict) -> tuple[str, str]:
         crumbs.append((SECTION_OF[sec], f"https://lumen8.ai/{sec}/"))
         if sec == "id" and "/data/" in p["url"]:
             pass
-    body = [sections_html(p), cta_html(p, lang), faq_block(p.get("faq"))[0], sources_html(p), related_html(p, p["url"]),
+    body = [DOWNLOADS.get(pid, ""), sections_html(p), cta_html(p, lang), faq_block(p.get("faq"))[0], sources_html(p), related_html(p, p["url"]),
             siblings_html(p)]
     scripts = ""
     if pid in C.CALCS:
