@@ -14,5 +14,16 @@ Lead guards: browser-shaped request (JSON, `Mozilla/5.0` user agent, same-origin
 reply email, honeypot `website`, minimum fill time `fill_ms` >= 3 s (sent by `lead-form.js`), 5/min per IP
 (`LEAD_RL`), `LEAD_HOURLY_MAX` and `LEAD_DAILY_MAX` per client, `LEAD_GLOBAL_DAILY_MAX` for everyone (rolling 24 h).
 
+Flood resilience (wave 4, 2026-12-10; no Turnstile): `LEAD_NET_DAILY_MAX` per network (IPv4 /24, IPv6 /48), and
+the global cap split in two: ordinary submissions may use `LEAD_GLOBAL_DAILY_MAX - LEAD_RESERVED_STRONG`, the reserved
+share only takes "strong" ones (a ticket from `GET /api/lead/ticket` signed with a key derived from `LEAD_IP_SALT`,
+bound to the visitor's network and at least 8 s old; a proof of work of `LEAD_POW_BITS` over ticket + email from
+`lead-form.js`; an email domain that is not a throwaway service and has MX records, looked up over DNS-over-HTTPS;
+at most one earlier lead from that email today). Each lead row records `tier` (strong/basic) and `net_hash`.
+Refusals and downgrades (`weak_*`) are counted per day and reason in the D1 table `lead_rejects`. An alert job reads
+`GET /api/lead/stats` with `Authorization: Bearer <LEAD_STATS_TOKEN>` (counts only; `alert: true` at half the basic
+pool, a full cap, or any `busy`). Until that secret is set the route answers 404; the table can be read directly:
+`npx wrangler d1 execute lumen8-leads --remote --command "SELECT * FROM lead_rejects ORDER BY day DESC, n DESC LIMIT 30"`.
+
 Deploy: `bash tools/deploy.sh edge` (runs the gate first). Read leads:
 `npx wrangler d1 execute lumen8-leads --remote --command "SELECT created_at,kind,email,company,notified_to,notify_error FROM leads ORDER BY created_at DESC LIMIT 20"`.

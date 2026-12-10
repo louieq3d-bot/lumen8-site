@@ -14,6 +14,15 @@
  * Since 2026-12-10 (adversarial review P1): browser-shaped requests only (JSON, Mozilla UA, same-origin Sec-Fetch-Site),
  * a valid reply email, a minimum fill time (fill_ms from lead-form.js, under 3 s is dropped silently), and D1 caps of
  * LEAD_DAILY_MAX per client and LEAD_GLOBAL_DAILY_MAX for everyone in a rolling 24 h.
+ * Since wave 4 (re-review P1-5, no Turnstile yet): a flood can no longer lock real people out for a day.
+ *   - per-network cap LEAD_NET_DAILY_MAX (IPv4 /24, IPv6 /48) on top of the per-client caps (IPv4 address, IPv6 /64);
+ *   - two pools in the global cap: "basic" submissions may use LEAD_GLOBAL_DAILY_MAX - LEAD_RESERVED_STRONG, while
+ *     LEAD_RESERVED_STRONG is kept for "strong" ones: a server-signed ticket fetched when the form appeared
+ *     (GET /api/lead/ticket, bound to the visitor's network) at least MIN_STRONG_FILL_MS old, a proof of work over
+ *     ticket + email computed by lead-form.js (a few hundred ms in a browser), an email domain that is not a known
+ *     throwaway service and has mail servers (MX), and at most one earlier lead from that email today;
+ *   - every refusal is counted per day and reason in D1 (lead_rejects), readable by an alert job at
+ *     GET /api/lead/stats with the bearer secret LEAD_STATS_TOKEN (404 while that secret is not set).
  */
 import { EmailMessage } from 'cloudflare:email';
 
@@ -26,11 +35,27 @@ export const HONEYPOT = 'website';
 /** Milliseconds between the form appearing and its submit (lead-form.js sends it); faster than a person can type. */
 export const FILL_FIELD = 'fill_ms';
 const MIN_FILL_MS = 3000;
+/** The form's ticket (GET /api/lead/ticket) and the proof-of-work nonce over it (lead-form.js). */
+export const TICKET_FIELD = 'ticket';
+export const POW_FIELD = 'pow';
 /** Fields never stored or mailed as answers. */
-const META_FIELDS = new Set([HONEYPOT, FILL_FIELD]);
+const META_FIELDS = new Set([HONEYPOT, FILL_FIELD, TICKET_FIELD, POW_FIELD]);
 const HOURLY_MAX_DEFAULT = 10;
 const DAILY_MAX_DEFAULT = 20;          // per client (salted IP hash, IPv6 /64), rolling 24 h
+const NET_DAILY_MAX_DEFAULT = 30;      // per network (IPv4 /24, IPv6 /48), rolling 24 h
 const GLOBAL_DAILY_MAX_DEFAULT = 200;  // all clients together, rolling 24 h: a flood cannot fill the table or the inbox
+const RESERVED_STRONG_SHARE = 0.3;     // of the global cap, kept for submissions that pass the strong checks (60 of 200)
+const POW_BITS_DEFAULT = 13;           // leading zero bits of SHA-256: ~8,000 hashes, a few hundred ms in a browser
+export const MIN_STRONG_FILL_MS = 8000;
+const TICKET_MAX_AGE_MS = 6 * 3600e3;
+const EMAIL_DAILY_STRONG = 2;          // a strong submission: at most one earlier lead from the same email today
+/** Throwaway mail services and reserved example domains: never "strong" (they still go to the basic pool). */
+export const DISPOSABLE = new Set(['mailinator.com', 'guerrillamail.com', 'guerrillamail.net', 'sharklasers.com',
+  '10minutemail.com', 'tempmail.com', 'temp-mail.org', 'tempmail.net', 'tempmailo.com', 'yopmail.com', 'yopmail.net',
+  'trashmail.com', 'getnada.com', 'dispostable.com', 'maildrop.cc', 'throwawaymail.com', 'fakeinbox.com',
+  'mintemail.com', 'mohmal.com', 'emailondeck.com', 'tempail.com', 'burnermail.io', 'moakt.com', 'spamgourmet.com',
+  'mailnesia.com', 'mytemp.email', '1secmail.com', 'mailcatch.com', 'spam4.me', 'grr.la', 'inboxkitten.com',
+  'example.com', 'example.org', 'example.net', 'test.com', 'invalid']);
 
 /** The leads table. Run once by the Worker (CREATE ... IF NOT EXISTS); also valid for `wrangler d1 execute`. */
 export const LEADS_SCHEMA = [
@@ -53,13 +78,23 @@ export const LEADS_SCHEMA = [
   consent_given INTEGER,
   cf_country TEXT,
   ip_hash TEXT,
+  net_hash TEXT,
+  tier TEXT,
   notified_at TEXT,
   notified_to TEXT,
   notify_error TEXT
 )`,
   'CREATE INDEX IF NOT EXISTS leads_ip_created ON leads (ip_hash, created_at)',
   'CREATE INDEX IF NOT EXISTS leads_created ON leads (created_at)',
+  `CREATE TABLE IF NOT EXISTS lead_rejects (
+  day TEXT NOT NULL,
+  reason TEXT NOT NULL,
+  n INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (day, reason)
+)`,
 ];
+/** Columns added after the table first went live (wave 4); "duplicate column" errors on later runs are expected. */
+export const LEADS_MIGRATIONS = ['ALTER TABLE leads ADD COLUMN net_hash TEXT', 'ALTER TABLE leads ADD COLUMN tier TEXT'];
 
 const MAX_BYTES = 8192;
 const RETAIN_MS = 730 * 86400e3;              // leads are kept up to 24 months (privacy page), then purged (F-10)
@@ -76,6 +111,15 @@ export function rateSource(ip) {
   const fill = tail === null ? [] : Array(Math.max(0, 8 - h.length - t.length)).fill('0');
   const all = [...h, ...fill, ...t].map((x) => (x || '0').replace(/^0+(?=.)/, ''));
   return all.length >= 4 ? `${all.slice(0, 4).join(':')}::/64` : s;
+}
+
+/** The network a client address sits in, for the per-network cap: IPv4 /24, IPv6 /48 (one site or provider block). */
+export function netSource(ip) {
+  const r = rateSource(ip);
+  const v4 = r.match(/^(\d+\.\d+\.\d+)\.\d+$/);
+  if (v4) return `${v4[1]}.0/24`;
+  const v6 = r.match(/^([0-9a-f]+:[0-9a-f]+:[0-9a-f]+):[0-9a-f]+::\/64$/);
+  return v6 ? `${v6[1]}::/48` : r;
 }
 
 /** Analytics-safe campaign tags: only utm_<name>=<token> pairs, nothing free-text (an address never passes; F-10). */
@@ -132,19 +176,141 @@ function record(env, req, kind, body) {
 }
 
 let schemaReady = null;
-/** Create the table once per isolate; a failure is retried on the next request. */
+/** Create the tables once per isolate, then add the later columns; a failure is retried on the next request. */
 function ensureSchema(db) {
   if (!schemaReady) {
-    schemaReady = db.batch(LEADS_SCHEMA.map((s) => db.prepare(s))).catch((e) => { schemaReady = null; throw e; });
+    schemaReady = db.batch(LEADS_SCHEMA.map((s) => db.prepare(s))).then(async () => {
+      for (const m of LEADS_MIGRATIONS) {
+        try { await db.prepare(m).run(); } catch (e) {
+          if (!/duplicate column/i.test(String(e && e.message))) console.error('lead schema migration', m, e && e.message);
+        }
+      }
+    }).catch((e) => { schemaReady = null; throw e; });
   }
   return schemaReady;
 }
-/** For tests: forget that the table exists. */
-export function _resetSchemaCache() { schemaReady = null; lastPurge = 0; }
+/** For tests: forget that the table exists, and every per-isolate counter and cache. */
+export function _resetSchemaCache() { schemaReady = null; lastPurge = 0; rejects.clear(); lastFlush = Date.now(); mxCache.clear(); }
 
+const hex = (buf, n = 16) => [...new Uint8Array(buf)].slice(0, n).map((b) => b.toString(16).padStart(2, '0')).join('');
 async function ipHash(ip, salt) {
-  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`${salt}|${ip}`));
-  return [...new Uint8Array(buf)].slice(0, 16).map((b) => b.toString(16).padStart(2, '0')).join('');
+  return hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`${salt}|${ip}`)));
+}
+
+/* ------------------------------------------------------------------ refusals, counted for an alert job (wave 4)
+   Counted in memory per isolate and written to D1 (lead_rejects: day, reason, n) at most every 30 s or every 50
+   refusals, so a flood costs a handful of D1 writes, not one per request. A count lost with an evicted isolate is
+   acceptable: the table is for alerting, not billing. */
+const rejects = new Map();
+let lastFlush = Date.now();
+const REJECT_FLUSH_MS = 30e3;
+const REJECT_FLUSH_N = 50;
+function countReject(env, ctx, reason) {
+  rejects.set(reason, (rejects.get(reason) || 0) + 1);
+  const pending = [...rejects.values()].reduce((a, b) => a + b, 0);
+  if (env && env.LEADS_DB && ctx && typeof ctx.waitUntil === 'function' &&
+      (Date.now() - lastFlush >= REJECT_FLUSH_MS || pending >= REJECT_FLUSH_N)) {
+    ctx.waitUntil(flushRejects(env));
+  }
+}
+/** Write the counted refusals to D1 (exported for tests and the stats route). */
+export async function flushRejects(env) {
+  const db = env && env.LEADS_DB;
+  if (!db || !rejects.size) return 0;
+  lastFlush = Date.now();
+  const day = new Date().toISOString().slice(0, 10);
+  const batch = [...rejects.entries()];
+  rejects.clear();
+  try {
+    await ensureSchema(db);
+    await db.batch(batch.map(([reason, n]) => db.prepare(
+      'INSERT INTO lead_rejects (day, reason, n) VALUES (?1, ?2, ?3) ON CONFLICT(day, reason) DO UPDATE SET n = n + excluded.n')
+      .bind(day, reason, n)));
+    return batch.length;
+  } catch (e) {
+    console.error('lead reject count not saved', e && e.message);
+    for (const [reason, n] of batch) rejects.set(reason, (rejects.get(reason) || 0) + n);
+    return 0;
+  }
+}
+
+/* ------------------------------------------------------------------ strong submissions (wave 4)
+   A ticket is "<ms>.<hmac>" over the time and the visitor's network, signed with a key derived from LEAD_IP_SALT, so
+   it cannot be made without the Worker and is useless from another network. The proof of work is a nonce for which
+   SHA-256("<ticket>|<email lowercased>|<nonce>") starts with LEAD_POW_BITS zero bits. */
+async function ticketKey(env) {
+  const raw = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`lead-ticket|${ipSalt(env)}`));
+  return crypto.subtle.importKey('raw', raw, { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+}
+async function ticketSig(env, t, net) {
+  return hex(await crypto.subtle.sign('HMAC', await ticketKey(env), new TextEncoder().encode(`${t}|${net}`)));
+}
+export async function makeTicket(env, ip, now = Date.now()) {
+  return `${now}.${await ticketSig(env, String(now), netSource(ip))}`;
+}
+/** Age of a valid ticket in ms, or -1. */
+export async function ticketAge(env, ip, ticket, now = Date.now()) {
+  const m = String(ticket || '').match(/^(\d{13})\.([0-9a-f]{32})$/);
+  if (!m) return -1;
+  const want = await ticketSig(env, m[1], netSource(ip));
+  let diff = 0;
+  for (let i = 0; i < want.length; i++) diff |= want.charCodeAt(i) ^ m[2].charCodeAt(i);
+  if (diff) return -1;
+  const age = now - Number(m[1]);
+  return age >= 0 && age <= TICKET_MAX_AGE_MS ? age : -1;
+}
+export function powBits(env) {
+  const b = Number(env && env.LEAD_POW_BITS);
+  return Number.isInteger(b) && b >= 4 && b <= 24 ? b : POW_BITS_DEFAULT;
+}
+function leadingZeroBits(buf) {
+  let n = 0;
+  for (const byte of new Uint8Array(buf)) {
+    if (byte === 0) { n += 8; continue; }
+    return n + Math.clz32(byte) - 24;
+  }
+  return n;
+}
+export async function powOk(ticket, email, nonce, bits) {
+  if (!/^[0-9]{1,12}$/.test(String(nonce ?? ''))) return false;
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`${ticket}|${String(email).toLowerCase()}|${nonce}`));
+  return leadingZeroBits(buf) >= bits;
+}
+/* MX check through DNS over HTTPS (domain only, never the address), cached per isolate; a slow or failed lookup
+   counts as "no" (the lead still goes to the basic pool). env.MX_LOOKUP replaces it in tests. */
+const mxCache = new Map();
+async function dohMx(domain) {
+  const r = await fetch(`https://cloudflare-dns.com/dns-query?name=${encodeURIComponent(domain)}&type=MX`,
+    { headers: { accept: 'application/dns-json' }, signal: AbortSignal.timeout(1500) });
+  if (!r.ok) return false;
+  const j = await r.json();
+  return j.Status === 0 && Array.isArray(j.Answer) &&
+    j.Answer.some((a) => a.type === 15 && !/^\d+\s+\.?$/.test(String(a.data).trim()));   // "0 ." is a null MX
+}
+export async function hasMx(env, domain) {
+  const d = String(domain || '').toLowerCase();
+  if (!/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(d)) return false;
+  if (mxCache.has(d)) return mxCache.get(d);
+  let ok = false;
+  try { ok = Boolean(await (env.MX_LOOKUP || dohMx)(d)); } catch { ok = false; }
+  if (mxCache.size > 500) mxCache.clear();
+  mxCache.set(d, ok);
+  return ok;
+}
+export function disposable(domain) {
+  const d = String(domain || '').toLowerCase();
+  return [...DISPOSABLE].some((x) => d === x || d.endsWith(`.${x}`));
+}
+/** "strong" when every check passes, else "basic"; the reason a check failed is returned for the counters. */
+async function strength(env, ip, body, email) {
+  const age = await ticketAge(env, ip, body[TICKET_FIELD]);
+  if (age < 0) return { tier: 'basic', why: 'weak_ticket' };
+  if (age < MIN_STRONG_FILL_MS) return { tier: 'basic', why: 'weak_fast' };
+  if (!(await powOk(body[TICKET_FIELD], email, body[POW_FIELD], powBits(env)))) return { tier: 'basic', why: 'weak_pow' };
+  const domain = email.split('@')[1] || '';
+  if (disposable(domain)) return { tier: 'basic', why: 'weak_disposable' };
+  if (!(await hasMx(env, domain))) return { tier: 'basic', why: 'weak_mx' };
+  return { tier: 'strong', why: null };
 }
 
 /** Path of a same-site URL ('' when absent or from another site). */
@@ -210,45 +376,48 @@ async function notify(env, lead, lines) {
 
 async function lead(req, env, ctx) {
   const origin = req.headers.get('origin') || '';
-  if (!ORIGINS.has(origin)) return json(403, { ok: false, error: 'origin' });
+  /** every refusal (and every silent drop) is counted by reason for the alert job; the answer itself is unchanged */
+  const deny = (status, body, reason, o = origin) => { countReject(env, ctx, reason); return json(status, body, o); };
+  if (!ORIGINS.has(origin)) return deny(403, { ok: false, error: 'origin' }, 'origin', '');
   if (req.method === 'OPTIONS') {
     return new Response(null, { status: 204, headers: { 'access-control-allow-origin': origin,
       'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '600' } });
   }
-  if (req.method !== 'POST') return json(405, { ok: false, error: 'method' }, origin);
+  if (req.method !== 'POST') return deny(405, { ok: false, error: 'method' }, 'method');
   // a browser on the form page: JSON body, a browser user agent, and (where the browser sends it) a same-origin fetch.
   // An Origin header alone is easy to forge from a script; these three are what lead-form.js always produces.
   const fetchSite = req.headers.get('sec-fetch-site');
   if (!/^application\/json\b/i.test(req.headers.get('content-type') || '') ||
       !/^Mozilla\/5\.0 /.test(req.headers.get('user-agent') || '') ||
-      (fetchSite !== null && fetchSite !== 'same-origin')) return json(403, { ok: false, error: 'client' }, origin);
+      (fetchSite !== null && fetchSite !== 'same-origin')) return deny(403, { ok: false, error: 'client' }, 'client');
   const ip = req.headers.get('cf-connecting-ip') || 'unknown';
   if (env.LEAD_RL) {
     const { success } = await env.LEAD_RL.limit({ key: ip });
-    if (!success) return json(429, { ok: false, error: 'rate' }, origin);
+    if (!success) return deny(429, { ok: false, error: 'rate' }, 'rate_minute');
   }
   // F-14: the cap counts bytes, and a declared length over it is refused before the body is read
-  if (Number(req.headers.get('content-length') || 0) > MAX_BYTES) return json(413, { ok: false, error: 'size' }, origin);
+  if (Number(req.headers.get('content-length') || 0) > MAX_BYTES) return deny(413, { ok: false, error: 'size' }, 'size');
   const buf = await req.arrayBuffer();
-  if (buf.byteLength > MAX_BYTES) return json(413, { ok: false, error: 'size' }, origin);
+  if (buf.byteLength > MAX_BYTES) return deny(413, { ok: false, error: 'size' }, 'size');
   const text = new TextDecoder().decode(buf);
   let body;
-  try { body = JSON.parse(text); } catch { return json(400, { ok: false, error: 'json' }, origin); }
-  if (!body || typeof body !== 'object' || Array.isArray(body)) return json(400, { ok: false, error: 'json' }, origin);
+  try { body = JSON.parse(text); } catch { return deny(400, { ok: false, error: 'json' }, 'json'); }
+  if (!body || typeof body !== 'object' || Array.isArray(body)) return deny(400, { ok: false, error: 'json' }, 'json');
   const kind = String(body.kind || '');
-  if (!Object.hasOwn(SUBJECT, kind)) return json(400, { ok: false, error: 'kind' }, origin);   // F-14: not "constructor"
+  if (!Object.hasOwn(SUBJECT, kind)) return deny(400, { ok: false, error: 'kind' }, 'kind');   // F-14: not "constructor"
   // honeypot: a bot filled the hidden field. Answer like a success so it does not retry; keep nothing.
-  if (oneLine(body[HONEYPOT])) return json(200, { ok: true }, origin);
+  if (oneLine(body[HONEYPOT])) return deny(200, { ok: true }, 'honeypot');
   // minimum fill time: a submit within 3 s of the form appearing is a script. Same silent answer as the honeypot.
   // No timing at all (an old cached lead-form.js, or a hand-made request) gets 400, so a person sees the email fallback.
   const fill = Number(body[FILL_FIELD]);
-  if (body[FILL_FIELD] === undefined || !Number.isFinite(fill)) return json(400, { ok: false, error: 'form' }, origin);
-  if (fill < MIN_FILL_MS) return json(200, { ok: true }, origin);
+  if (body[FILL_FIELD] === undefined || !Number.isFinite(fill)) return deny(400, { ok: false, error: 'form' }, 'form');
+  if (fill < MIN_FILL_MS) return deny(200, { ok: true }, 'fast');
   // a reply address is required: a lead nobody can answer is not a lead
-  if (!EMAIL.test(oneLine(body.email).slice(0, 254))) return json(400, { ok: false, error: 'email' }, origin);
+  const email = oneLine(body.email).slice(0, 254);
+  if (!EMAIL.test(email)) return deny(400, { ok: false, error: 'email' }, 'email');
   const fields = Object.entries(body).filter(([k]) => k !== 'kind' && !META_FIELDS.has(k)).slice(0, 30)
     .map(([k, v]) => [oneLine(k).slice(0, 80), String(v ?? '').slice(0, 2000)]).filter(([, v]) => v.trim());
-  if (!fields.length) return json(400, { ok: false, error: 'empty' }, origin);
+  if (!fields.length) return deny(400, { ok: false, error: 'empty' }, 'empty');
 
   const get = (k, n = 200) => oneLine(body[k]).slice(0, n) || null;
   const now = new Date().toISOString();
@@ -277,24 +446,40 @@ async function lead(req, env, ctx) {
   if (db) {
     try {
       await ensureSchema(db);
-      const hash = await ipHash(rateSource(ip), ipSalt(env));          // F-10: the /64, never a public salt
-      const max = Number(env.LEAD_HOURLY_MAX) > 0 ? Number(env.LEAD_HOURLY_MAX) : HOURLY_MAX_DEFAULT;
-      const dayMax = Number(env.LEAD_DAILY_MAX) > 0 ? Number(env.LEAD_DAILY_MAX) : DAILY_MAX_DEFAULT;
-      const allMax = Number(env.LEAD_GLOBAL_DAILY_MAX) > 0 ? Number(env.LEAD_GLOBAL_DAILY_MAX) : GLOBAL_DAILY_MAX_DEFAULT;
+      const salt = ipSalt(env);
+      const hash = await ipHash(rateSource(ip), salt);          // F-10: the /64, never a public salt
+      const netHash = await ipHash(`net|${netSource(ip)}`, salt);
+      const caps = leadCaps(env);
       const since = new Date(Date.now() - 3600e3).toISOString();
       const day = new Date(Date.now() - 86400e3).toISOString();
-      // one query, three counts: this client in the last hour, this client in the last day, everyone in the last day
-      const row = await db.prepare(`SELECT COUNT(*) AS total, COALESCE(SUM(ip_hash = ?1), 0) AS day,
-        COALESCE(SUM(ip_hash = ?1 AND created_at > ?2), 0) AS hour FROM leads WHERE created_at > ?3`).bind(hash, since, day).first();
-      if (row && (Number(row.hour) >= max || Number(row.day) >= dayMax)) return json(429, { ok: false, error: 'rate' }, origin);
-      if (row && Number(row.total) >= allMax) {
-        console.error('lead global daily cap reached', allMax);
-        return json(429, { ok: false, error: 'busy' }, origin);
+      // one query: this client in the last hour and day, its network today, this email today, everyone today, and
+      // everyone outside the strong pool today
+      const row = await db.prepare(`SELECT COUNT(*) AS total, COALESCE(SUM(tier IS NOT 'strong'), 0) AS basic,
+        COALESCE(SUM(ip_hash = ?1), 0) AS day, COALESCE(SUM(ip_hash = ?1 AND created_at > ?2), 0) AS hour,
+        COALESCE(SUM(net_hash = ?4), 0) AS net, COALESCE(SUM(lower(email) = ?5), 0) AS mail
+        FROM leads WHERE created_at > ?3`).bind(hash, since, day, netHash, email.toLowerCase()).first();
+      const n = (k) => Number((row && row[k]) || 0);
+      if (n('hour') >= caps.hour || n('day') >= caps.day) return deny(429, { ok: false, error: 'rate' }, 'rate_client');
+      if (n('net') >= caps.net) return deny(429, { ok: false, error: 'rate' }, 'rate_network');
+      let { tier, why } = await strength(env, ip, body, email);
+      if (tier === 'strong' && n('mail') >= EMAIL_DAILY_STRONG) { tier = 'basic'; why = 'weak_repeat'; }
+      if (why) countReject(env, ctx, why);   // not a refusal: the lead goes on in the basic pool
+      if (n('total') >= caps.all) {
+        console.error('lead global daily cap reached', caps.all);
+        return deny(429, { ok: false, error: 'busy' }, 'busy_all');
       }
+      if (tier !== 'strong' && n('basic') >= caps.all - caps.reserved) {
+        console.error('lead basic pool full', caps.all - caps.reserved);
+        return deny(429, { ok: false, error: 'busy' }, 'busy_basic');
+      }
+      if (tier !== 'strong' && n('basic') + 1 === Math.ceil((caps.all - caps.reserved) / 2)) {
+        console.error('lead basic pool half full', caps.all - caps.reserved);   // the alert job also reads /api/lead/stats
+      }
+      L.tier = tier;
       await db.prepare(`INSERT INTO leads (id, created_at, kind, email, name, company, country, role, fields_json, source_page, landing_page,
-        referrer, utm, heard, consent_version, consent_given, cf_country, ip_hash) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13, ?14, ?15, ?16, ?17, ?18)`)
+        referrer, utm, heard, consent_version, consent_given, cf_country, ip_hash, net_hash, tier) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13, ?14, ?15, ?16, ?17, ?18, ?19, ?20)`)
         .bind(L.id, L.created_at, L.kind, L.email, L.name, L.company, L.country, L.role, L.fields_json, L.source_page, L.landing_page,
-          L.referrer, L.utm, L.heard, L.consent_version, L.consent_given, L.cf_country, hash).run();
+          L.referrer, L.utm, L.heard, L.consent_version, L.consent_given, L.cf_country, hash, netHash, tier).run();
       stored = true;
       await purgeOld(db);
     } catch (e) {
@@ -319,9 +504,56 @@ async function lead(req, env, ctx) {
     return json(200, { ok: true }, origin);
   }
   const r = await notify(env, L, lines);
-  if (!r.ok) return json(502, { ok: false, error: 'mail' }, origin);
+  if (!r.ok) return deny(502, { ok: false, error: 'mail' }, 'lost');
   record(env, req, kind, body);
   return json(200, { ok: true }, origin);
+}
+
+/** The configured caps (wrangler.jsonc vars), with the defaults above. */
+function leadCaps(env) {
+  const num = (v, d) => (Number(v) > 0 ? Number(v) : d);
+  const all = num(env.LEAD_GLOBAL_DAILY_MAX, GLOBAL_DAILY_MAX_DEFAULT);
+  return { hour: num(env.LEAD_HOURLY_MAX, HOURLY_MAX_DEFAULT), day: num(env.LEAD_DAILY_MAX, DAILY_MAX_DEFAULT),
+    net: num(env.LEAD_NET_DAILY_MAX, NET_DAILY_MAX_DEFAULT), all,
+    reserved: Math.min(all, env.LEAD_RESERVED_STRONG !== undefined && env.LEAD_RESERVED_STRONG !== '' &&
+      Number(env.LEAD_RESERVED_STRONG) >= 0 ? Number(env.LEAD_RESERVED_STRONG) : Math.floor(all * RESERVED_STRONG_SHARE)) };
+}
+
+/** GET /api/lead/ticket: a signed ticket for the form on this page (same-origin fetch only), and the work it asks. */
+async function ticket(req, env) {
+  const site = req.headers.get('sec-fetch-site');
+  if (req.method !== 'GET' || (site !== null && site !== 'same-origin')) return json(403, { ok: false, error: 'client' });
+  const ip = req.headers.get('cf-connecting-ip') || 'unknown';
+  return json(200, { ok: true, ticket: await makeTicket(env, ip), bits: powBits(env) });
+}
+
+/** GET /api/lead/stats (Authorization: Bearer LEAD_STATS_TOKEN): counts only, no personal data, for an alert job.
+ *  `alert` is true when the basic pool is at half or more, the whole cap is reached, or anything was refused as busy. */
+async function stats(req, env) {
+  const token = oneLine(env.LEAD_STATS_TOKEN);
+  if (!token) return json(404, { ok: false, error: 'not found' });
+  const got = (req.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
+  const a = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(got));
+  const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(token));
+  if (hex(a, 32) !== hex(b, 32)) return json(401, { ok: false, error: 'auth' });
+  const db = env.LEADS_DB;
+  if (!db) return json(503, { ok: false, error: 'no store' });
+  await flushRejects(env);
+  await ensureSchema(db);
+  const caps = leadCaps(env);
+  const since = new Date(Date.now() - 86400e3).toISOString();
+  const row = await db.prepare(`SELECT COUNT(*) AS total, COALESCE(SUM(tier IS NOT 'strong'), 0) AS basic
+    FROM leads WHERE created_at > ?1`).bind(since).first();
+  const days = [new Date(Date.now() - 86400e3).toISOString().slice(0, 10), new Date().toISOString().slice(0, 10)];
+  const res = await db.prepare('SELECT day, reason, n FROM lead_rejects WHERE day >= ?1 ORDER BY day, reason').bind(days[0]).all();
+  const rej = {};
+  for (const r of (res && res.results) || []) (rej[r.day] ||= {})[r.reason] = Number(r.n);
+  const total = Number((row && row.total) || 0), basic = Number((row && row.basic) || 0);
+  const basicMax = caps.all - caps.reserved;
+  const busy = Object.values(rej).some((x) => Object.keys(x).some((k) => k.startsWith('busy')));
+  return json(200, { ok: true, window: 'rolling 24 h', stored: { total, basic, strong: total - basic },
+    caps: { ...caps, basic: basicMax }, rejects: rej,
+    alert: total >= caps.all || (basicMax > 0 && basic >= basicMax / 2) || busy });
 }
 
 /* Security headers for every lumen8.ai page (ESS-QA-02, L8-L-09 for the site): GitHub Pages cannot set response
@@ -365,6 +597,8 @@ export default {
   async fetch(req, env, ctx) {
     const path = new URL(req.url).pathname;
     if (path === '/api/lead') return lead(req, env, ctx);
+    if (path === '/api/lead/ticket') return ticket(req, env);
+    if (path === '/api/lead/stats') return stats(req, env);
     if (path.startsWith('/api/')) return json(404, { ok: false, error: 'not found' });
     return page(req, env && env.UPSTREAM ? env.UPSTREAM : fetch);   // everything else: GitHub Pages + headers
   },

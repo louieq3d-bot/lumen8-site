@@ -17,7 +17,13 @@
     "CONSENT_VERSION": "study-form-notice-2026-11-27",
     "LEAD_HOURLY_MAX": "10",
     "LEAD_DAILY_MAX": "20",
-    "LEAD_GLOBAL_DAILY_MAX": "200"
+    "LEAD_GLOBAL_DAILY_MAX": "200",
+    // wave 4: per network (IPv4 /24, IPv6 /48) a day; of the 200, 60 are kept for "strong" submissions (signed
+    // ticket >= 8 s old + proof of work + a mail domain with MX); proof of work = 13 leading zero bits of SHA-256.
+    // GET /api/lead/stats needs the secret LEAD_STATS_TOKEN (`wrangler secret put LEAD_STATS_TOKEN`); 404 until set.
+    "LEAD_NET_DAILY_MAX": "30",
+    "LEAD_RESERVED_STRONG": "60",
+    "LEAD_POW_BITS": "13"
   },
   "d1_databases": [{ "binding": "LEADS_DB", "database_name": "lumen8-leads", "database_id": "fbb852d2-4b94-4a83-8629-c5e811d8a295" }],
   "ratelimits": [{ "name": "LEAD_RL", "namespace_id": "4108", "simple": { "limit": 5, "period": 60 } }],
