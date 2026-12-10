@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /investors/
+Disallow: /help-src/
+Disallow: /marketing/
+Disallow: /content/
 Sitemap: https://lumen8.ai/sitemap.xml

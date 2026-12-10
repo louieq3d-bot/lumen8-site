@@ -1,5 +1,18 @@
-# GitHub Pages (Jekyll): keep the build inputs and tooling out of the published site.
-exclude: [tools, SEO-NOTES.md, README.md]
+# GitHub Pages (Jekyll): keep the build inputs, tooling and internal drafts out of the published site.
+# help-src/ holds unreviewed help drafts and reviewer notes, marketing/ internal listing copy, content/ the keyword-page
+# sources: none of them is a page. Underscore folders (_edge/) are skipped by Jekyll anyway. tools/check.py checks
+# that these entries stay here.
+exclude:
+  - tools
+  - SEO-NOTES.md
+  - README.md
+  - help-src
+  - marketing
+  - content
+  - assets/brand/lumen8/src
+  - assets/brand/lumen8/README.md
+  - assets/brand/lumen8/MESSAGING.md
+  - assets/brand/lumen8/marketing/render.py
 # Serve every .md file as-is (text/markdown). GitHub Pages turns on jekyll-optional-front-matter by default, which
 # would also render each Markdown file without front matter into an extra HTML page (page.html.md -> page.html.html).
 # The Markdown copies (tools/md_copies.py, L8-SEO-06) must stay raw, so only files WITH front matter are rendered.
