@@ -519,10 +519,21 @@ function leadCaps(env) {
       Number(env.LEAD_RESERVED_STRONG) >= 0 ? Number(env.LEAD_RESERVED_STRONG) : Math.floor(all * RESERVED_STRONG_SHARE)) };
 }
 
-/** GET /api/lead/ticket: a signed ticket for the form on this page (same-origin fetch only), and the work it asks. */
+/** Where a same-origin GET came from: its Origin header if the browser sent one (browsers leave it out on same-origin
+ *  GETs), else the origin of its Referer (the site's referrer policy keeps it for same-origin requests). */
+function requestOrigin(req) {
+  const o = req.headers.get('origin');
+  if (o) return o;
+  try { return new URL(req.headers.get('referer') || '').origin; } catch { return ''; }
+}
+
+/** GET /api/lead/ticket: a signed ticket for the form on this page (same-origin fetch only), and the work it asks.
+ *  Wave 5 (re-review P2-4): only for a browser on one of our pages (Origin or Referer on lumen8.ai, Mozilla UA). */
 async function ticket(req, env) {
   const site = req.headers.get('sec-fetch-site');
   if (req.method !== 'GET' || (site !== null && site !== 'same-origin')) return json(403, { ok: false, error: 'client' });
+  if (!ORIGINS.has(requestOrigin(req))) return json(403, { ok: false, error: 'origin' });
+  if (!/^Mozilla\/5\.0 /.test(req.headers.get('user-agent') || '')) return json(403, { ok: false, error: 'client' });
   const ip = req.headers.get('cf-connecting-ip') || 'unknown';
   return json(200, { ok: true, ticket: await makeTicket(env, ip), bits: powBits(env) });
 }
@@ -582,6 +593,9 @@ export const SECURITY_HEADERS = {
   'permissions-policy': 'camera=(), microphone=(), geolocation=(), payment=(), usb=()',
   'x-frame-options': 'DENY',
   'cross-origin-opener-policy': 'same-origin',
+  // every lumen8.ai host with a web server (www, api, app, social, console, demo) redirects http to https and serves
+  // HSTS itself, checked 2026-12-11 (wave 5), so subdomains are covered too
+  'strict-transport-security': 'max-age=31536000; includeSubDomains',
 };
 
 /** Pass a page request through to the origin (GitHub Pages) and add the security headers. */
@@ -589,7 +603,11 @@ export async function page(req, upstream = fetch) {
   const res = await upstream(req);
   const out = new Response(res.body, res);
   for (const [k, v] of Object.entries(SECURITY_HEADERS)) out.headers.set(k, v);
-  if ((out.headers.get('content-type') || '').includes('text/html')) out.headers.set('content-security-policy', CSP);
+  if ((out.headers.get('content-type') || '').includes('text/html')) {
+    out.headers.set('content-security-policy', CSP);
+    // GitHub Pages sends Access-Control-Allow-Origin: * on everything; no other site needs to read our pages
+    out.headers.delete('access-control-allow-origin');
+  }
   return out;
 }
 

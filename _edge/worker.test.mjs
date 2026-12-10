@@ -357,6 +357,10 @@ test('pages pass through to the origin with security headers; CSP only on HTML',
   assert.equal(await html.text(), '<html></html>');
   assert.equal(html.headers.get('content-security-policy'), CSP);
   assert.equal(html.headers.get('x-content-type-options'), 'nosniff');
+  assert.match(html.headers.get('strict-transport-security'), /includeSubDomains/);
+  const acao = await page(new Request('https://lumen8.ai/'), async () => new Response('<html></html>',
+    { headers: { 'content-type': 'text/html', 'access-control-allow-origin': '*' } }));
+  assert.equal(acao.headers.get('access-control-allow-origin'), null, 'no wildcard CORS on HTML');
   assert.match(CSP, /frame-ancestors 'none'/);
   assert.doesNotMatch(CSP, /fonts.(googleapis|gstatic).com/, 'fonts are self-hosted (/fonts/)');
   const css = await page(new Request('https://lumen8.ai/site.css'), async () => new Response('a{}', { headers: { 'content-type': 'text/css' } }));
@@ -485,7 +489,8 @@ test('the same email twice today stays strong; a third time it is basic', async 
 test('tickets: signed, bound to the network, expire; the route is same-origin only', async () => {
   const env = { LEAD_IP_SALT: 'salt', LEAD_POW_BITS: '9' };
   const res = await worker.fetch(new Request('https://lumen8.ai/api/lead/ticket', {
-    headers: { 'cf-connecting-ip': '203.0.113.7', 'sec-fetch-site': 'same-origin' } }), env);
+    headers: { 'cf-connecting-ip': '203.0.113.7', 'sec-fetch-site': 'same-origin', referer: 'https://lumen8.ai/studies.html',
+      'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) Chrome/131.0' } }), env);
   assert.equal(res.status, 200);
   assert.equal(res.headers.get('cache-control'), 'no-store');
   const { ticket, bits } = await res.json();
@@ -498,6 +503,14 @@ test('tickets: signed, bound to the network, expire; the route is same-origin on
   assert.ok(MIN_STRONG_FILL_MS >= 5000);
   const cross = await worker.fetch(new Request('https://lumen8.ai/api/lead/ticket', { headers: { 'sec-fetch-site': 'cross-site' } }), env);
   assert.equal(cross.status, 403);
+  const ua = { 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) Chrome/131.0' };
+  const get = (h) => worker.fetch(new Request('https://lumen8.ai/api/lead/ticket', { headers: { ...ua, ...h } }), env);
+  assert.equal((await get({})).status, 403, 'no Origin and no Referer');
+  assert.equal((await get({ origin: 'https://evil.example' })).status, 403, 'foreign Origin');
+  assert.equal((await get({ referer: 'https://evil.example/lumen8.ai' })).status, 403, 'foreign Referer');
+  assert.equal((await get({ origin: 'https://www.lumen8.ai' })).status, 200, 'our Origin');
+  const bot = await worker.fetch(new Request('https://lumen8.ai/api/lead/ticket', { headers: { referer: 'https://lumen8.ai/' } }), env);
+  assert.equal(bot.status, 403, 'no browser user agent');
 });
 
 test('disposable(): known throwaway services and their subdomains, not real domains', () => {
