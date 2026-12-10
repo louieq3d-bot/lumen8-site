@@ -1336,7 +1336,7 @@ body{font-size:15.5px;line-height:1.58}
 }
 
 /* generated module and guide pages (tools/site_pages.py) */
-.doc-crumbs{font-size:.82rem;letter-spacing:.02em;color:var(--muted,inherit);opacity:.8;margin:0 0 .8rem}
+.doc-crumbs{font-size:.82rem;letter-spacing:.02em;color:var(--ink-2,inherit);margin:0 0 .8rem}
 .doc-crumbs a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor}
 .doc-body .answer{margin:.2rem 0 .9rem;font-weight:500;color:var(--ink)}
 .doc-body table caption{caption-side:top;text-align:left;font-size:.85rem;opacity:.8;padding:0 0 .4rem}

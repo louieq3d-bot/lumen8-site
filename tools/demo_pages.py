@@ -944,7 +944,7 @@ def page(lang: str, D: dict) -> str:
 <meta name="twitter:description" content="{d}">
 <meta name="twitter:image" content="https://lumen8.ai/assets/og.png">
 <meta name="theme-color" content="#04060c">
-<script>(function(){{try{{if(localStorage.getItem('l8-theme')==='light'){{document.documentElement.setAttribute('data-theme','light');document.querySelector('meta[name="theme-color"]').setAttribute('content','#fbfcfe')}}}}catch(e){{}}}})()</script>
+<script>document.documentElement.classList.add('js');(function(){{try{{if(localStorage.getItem('l8-theme')==='light'){{document.documentElement.setAttribute('data-theme','light');document.querySelector('meta[name="theme-color"]').setAttribute('content','#fbfcfe')}}}}catch(e){{}}}})()</script>
 {P.HEAD_FONTS}<link rel="stylesheet" href="/demo.css">
 <script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)}</script>
 </head>

@@ -66,7 +66,7 @@ export function mountWheel(section) {
   let auto = !reduce, inView = false;
 
   wheelHost.innerHTML = `
-    <div class="sw" tabindex="0" role="listbox" aria-label="Platform modules. Arrow keys turn the wheel.">
+    <div class="sw" tabindex="0" role="group" aria-roledescription="module wheel" aria-label="Platform modules. Arrow keys turn the wheel.">
       <svg class="sw-rings" viewBox="0 0 100 100" aria-hidden="true">
         <defs>${span.map((s, k) => `<path id="sw-lp${k}" d=""/>`).join('')}</defs>
         <circle cx="50" cy="50" r="${BEZEL}" class="sw-bezel"/>
@@ -83,7 +83,7 @@ export function mountWheel(section) {
       </svg>
       <div class="sw-center"></div>
       ${mods.map((m, i) => `
-        <button type="button" class="sw-node${m.status === 'soon' ? ' is-soon' : ''}" data-i="${i}" data-p="${m.pillar}" style="--c:${pillarOf(m).color}" role="option" aria-label="${esc(m.title)}: ${esc(m.tag)}">
+        <button type="button" class="sw-node${m.status === 'soon' ? ' is-soon' : ''}" data-i="${i}" data-p="${m.pillar}" style="--c:${pillarOf(m).color}" aria-label="${esc(m.title)}: ${esc(m.tag)}">
           <span class="sw-art"><img src="/assets/dioramas/md/${m.id}.webp" alt="" width="360" height="360" loading="lazy" decoding="async" draggable="false"></span>
           <span class="sw-lbl">${esc(m.title)}</span>
           <span class="sw-tag">${esc(m.tag)}</span>
@@ -156,7 +156,7 @@ export function mountWheel(section) {
   function select(i) {
     sel = i;
     const m = mods[i], p = pillarOf(m);
-    nodes.forEach((el, k) => { el.classList.toggle('is-sel', k === i); el.setAttribute('aria-selected', String(k === i)); });
+    nodes.forEach((el, k) => { el.classList.toggle('is-sel', k === i); if (k === i) el.setAttribute('aria-current', 'true'); else el.removeAttribute('aria-current'); });
     section.style.setProperty('--c', p.color);
     wheel.dataset.pillar = p.id;
     pillarHost?.querySelectorAll('.sw-pbtn').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.p === p.id)));
