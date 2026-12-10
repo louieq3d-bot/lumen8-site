@@ -37,6 +37,7 @@
     /* the curtain lifts as soon as the type is ready (it used to wait for every image and script, then 900 ms more:
        the hero text, the largest paint, appeared after ~3 s on a phone) */
     const lift = () => setTimeout(finishLoad, 250);
+    if (lite) finishLoad(); /* phones and slow devices: no curtain wait at all */
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(lift, lift); else window.addEventListener('load', lift);
     setTimeout(finishLoad, 1600); // never trap the reader
   } else heroIntro();
