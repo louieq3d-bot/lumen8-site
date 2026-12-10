@@ -201,7 +201,7 @@
     if (withLayout && r.input.bess) {
       var cont = Math.max(1, Math.round(r.input.bess / 4)), cols = 8, b = '';
       for (var i = 0; i < cont; i++) b += '<rect class="dm-batt" x="' + (500 + (i % cols) * 12) + '" y="' + (268 + Math.floor(i / cols) * 9) + '" width="10" height="6" rx="1"/>';
-      s += '<g class="dm-pop">' + b + '</g>' + txt(500, 262, t('m_bess'), 'dm-t dm-t-hi');
+      s += '<g class="dm-pop">' + b + '</g>' + txt(500, 268 + Math.ceil(cont / cols) * 9 + 14, t('m_bess'), 'dm-t dm-t-hi');   // under the containers, clear of the grid label
     }
     return s;
   }
