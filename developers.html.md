@@ -79,7 +79,7 @@ curl -H "Authorization: Bearer $LUMEN8_KEY" https://api.lumen8.ai/v1/me
 - 5 design runs a day at the interactive tier, one job at a time (up to 10 minutes each), and 10 calls a minute; a dry run (`validate_design`) does not count as a run.
 - Smaller searches than a production key: `run_batch` up to 3 variants, `optimise_plant` up to 12 evaluations; sites up to 100 ha, 10 sites and 5 weather files per sandbox. Sites must be in Indonesia.
 - Valid for 14 days and not billed. The key is shown once, so store it when you get it; it can revoke itself (`revoke_this_key`).
-- At most 2 sandbox keys a day per address and 50 a day in total.
+- At most 2 sandbox keys a day per address, 6 per network and 50 in total.
 
 When you need more runs, your own limits or a key that does not expire, request a production key.
 

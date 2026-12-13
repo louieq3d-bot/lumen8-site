@@ -569,11 +569,11 @@ async function stats(req, env) {
 
 /* Security headers for every lumen8.ai page (ESS-QA-02, L8-L-09 for the site): GitHub Pages cannot set response
    headers, so this Worker (route lumen8.ai/*) adds them on the way out. The CSP allows exactly what the pages load:
-   three.js from cdnjs (fonts are self-hosted under /fonts/ since 2026-12-10), PostHog EU (loader + capture), Cloudflare's own beacon, and blob: for the
+   our own files (three.js is self-hosted under /js/vendor/ since 2026-12-13, fonts under /fonts/), PostHog EU (loader + capture), Cloudflare's own beacon, and blob: for the
    investor room's decrypted documents. Inline scripts stay allowed (theme switch before first paint, JSON-LD). */
 export const CSP = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://eu-assets.i.posthog.com https://static.cloudflareinsights.com",
+  "script-src 'self' 'unsafe-inline' https://eu-assets.i.posthog.com https://static.cloudflareinsights.com",
   "style-src 'self' 'unsafe-inline'",
   "font-src 'self' data:",
   "img-src 'self' data: blob: https:",
