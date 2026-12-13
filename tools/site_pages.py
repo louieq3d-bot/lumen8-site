@@ -133,7 +133,7 @@ EXTRA = {
                "The decision it supports: none on its own. It makes every other module faster to use and easier to present."),
 }
 # general questions from modules.html, answered on every module page
-GEN_FAQ_Q = ("Can we run more than one module on the same sites?", "Which modules are production-grade today?", "How is impact verified?")
+GEN_FAQ_Q = ("Can we run more than one module on the same sites?", "Which modules are production-grade today?", "How is impact checked?")
 
 PILLARS = {"power": "Clean power", "access": "Energy access", "land": "Food, land and water",
            "trade": "Trade and logistics", "intel": "Intelligence and impact"}

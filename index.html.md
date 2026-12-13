@@ -273,7 +273,7 @@ Every figure traces to its source. Every run is reproducible. Every risk is on t
 
 A first engagement
 
-## From your first email to a signed dossier.
+## From your first email to a finished dossier.
 
 Most first engagements run in weeks, not quarters. Nothing is built in the abstract: every step runs on your own sites, and you keep every output.
 
@@ -305,7 +305,7 @@ You get · drawings, workbook, model
 
 ### Walk it through with your engineers.
 
-A dossier per site, reviewed with the people who will build it and the people who will fund it. Then the sites go into the field, and the satellites keep watching.
+A dossier per site, reviewed with the people who will build it and the people who will fund it. Then the sites go into the field, and you keep the model to update as they are built.
 
 You keep · every file, every run
 
@@ -427,7 +427,7 @@ No. It produces what an engineer would otherwise spend weeks assembling, with co
 
 Which countries does it cover?
 
-The platform was built and proven on Indonesia. The utility-scale engine runs anywhere on Earth with the grid code and currency chosen explicitly; wind covers Southeast Asia; hydro starts with Indonesia. Country coverage for the village, port, tower and agriculture modules is extended by request.
+The platform was built and proven on Indonesia. In the platform the utility-scale engine runs anywhere on Earth with the grid code and currency chosen explicitly; the agent API covers Indonesia only today; wind covers Southeast Asia; hydro starts with Indonesia. Country coverage for the village, port, tower and agriculture modules is extended by request.
 
 How do we get access?
 

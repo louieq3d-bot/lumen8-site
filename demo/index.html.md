@@ -42,7 +42,7 @@ Illustrative example: representative inputs and a simplified hourly model. It is
 
 ### Village mini-grid · Sample village, Sumba · 180 households
 1. **Site: Start with a point on the map.** The only input is a coordinate. From satellite imagery the engine finds 180 homes in three clusters, the school, the health post and the rice mill, and measures 22 km to the nearest medium-voltage line.
-2. **Resource: Read the sun, month by month.** Hourly sun for this spot comes from global weather archives. The island is bright from August to November and greyer in the rainy months: the design has to get through January, not an average day.
+2. **Resource: Read the sun, month by month.** Hourly sun for this spot comes from a long satellite weather record. The island is bright from August to November and greyer in the rainy months: the design has to get through January, not an average day.
 3. **Layout: Place the system and size it.** Solar array, battery and powerhouse go next to the school, at the centre of demand, and 4.6 km of low-voltage lines reach every cluster. A small generator covers long cloudy spells. Move the sliders: every later step recalculates.
 4. **Energy yield: Simulate every hour of the year.** Homes, the rice mill, the school and the street lights are played against the sun and the battery for all 8,760 hours. The chart shows an average day; pick a rainy month to see when the generator starts.
 5. **Finance: Turn it into a cost per kWh.** Capital cost, battery replacement, fuel and running costs become a levelised cost of energy, set against what a 22 km grid extension would cost for the same village. Change the cost of capital to see how much of the answer is finance.

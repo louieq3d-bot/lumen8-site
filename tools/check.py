@@ -30,6 +30,11 @@ DUTCH_LAW = re.compile(r"Dutch law|laws? of the Netherlands|Netherlands law|cour
 errors: list[str] = []
 
 
+# re-score 2026-12-14 (P1-1): the homepage said "planned, not offered yet" while 14 other pages sold it as a fact
+OVERCLAIMS = re.compile(r"(?:is|are) re-observed by satellite|annual result is signed|measured, signed and reported|"
+                        r"prove it from orbit|satellites keep watching|signed dossier|with every result signed", re.I)
+
+
 def err(msg: str) -> None:
     errors.append(msg)
 
@@ -74,6 +79,8 @@ for page in PAGES:
     if name != "investors.html" and 'class="foot-legal"' not in s:
         err(f"{name}: footer lacks the legal links")
     v = visible(s)
+    if OVERCLAIMS.search(s):
+        err(f"{name}: claims satellite-verified or signed impact, which is planned, not offered: {OVERCLAIMS.search(s).group(0)}")
     if BANNED_BRANDS.search(v):
         err(f"{name}: retired/foreign brand name on the page: {BANNED_BRANDS.search(v).group(0)}")
     if "[pending registration:" in v:
@@ -108,6 +115,8 @@ for page in HELP:
     if 'class="foot-legal"' not in s:
         err(f"{name}: footer lacks the legal links")
     v = visible(s)
+    if OVERCLAIMS.search(s):
+        err(f"{name}: claims satellite-verified or signed impact, which is planned, not offered: {OVERCLAIMS.search(s).group(0)}")
     if BANNED_BRANDS.search(v) or re.search(r"Amproteq|AmpiTOWER|AmpiLINK|AmpiScout", v, re.I):
         err(f"{name}: forbidden brand name on a help page")
     if "[CHECK" in v:

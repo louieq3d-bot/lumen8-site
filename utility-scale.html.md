@@ -132,7 +132,7 @@ Interactive for exploring, Standard for a defensible design, Bankable for the ve
 
 ### Anywhere on Earth
 
-Deserts, plateaus, tropics. Grid code and currency are chosen explicitly because they cannot be safely inferred.
+Deserts, plateaus, tropics. Grid code and currency are chosen explicitly because they cannot be safely inferred. The agent API covers Indonesia only today.
 
 10 Pipeline stages, site to documents *One run*
 
@@ -226,7 +226,7 @@ From a catalogue of 170 sourced component SKUs with regional cost multipliers. T
 
 What is different about Bankable mode?
 
-Interactive is for exploring and Standard gives a defensible design. Bankable runs the full chain with conservative defaults, records every assumption and lists every warning that was not cleared, so a lender's engineer sees exactly what was and was not done.
+Interactive is for exploring and Standard gives a defensible design. Bankable runs the full chain with conservative defaults, records every assumption and lists every warning that was not cleared, so a lender's engineer sees exactly what was and was not done. It is the name of a mode, not a claim: the results do not replace an independent engineer's report.
 
 Can we edit the drawings and the model?
 

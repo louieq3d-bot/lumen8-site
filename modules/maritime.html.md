@@ -169,9 +169,9 @@ Which modules are production-grade today?
 
 Utility-scale solar and storage, village mini-grids, wind, agriculture, telecom towers, ports and shore power, the behavioural twin and Jarvis run end to end, and carbon accounting is live with satellite verification. Hydro, geothermal, supply chain and the portfolio cockpit are early access: they work, on one market or on demonstration data, and are framed that way until they have run on your own sites. Aquaculture and hydroponics are on the roadmap and calculate nothing yet.
 
-How is impact verified?
+How is impact checked?
 
-Every built asset is re-observed by satellite, the twin runs a counterfactual against a placebo test, and every annual result is signed. Gross and attributed figures are reported separately.
+Carbon and impact figures are modelled estimates with the method and baseline stated. The Behavioural Twin tests them with a counterfactual and a placebo test, and gross and attributed figures are reported separately. Re-observing built assets by satellite is planned, not offered yet.
 
 What is onshore power supply, shore power or cold ironing?
 

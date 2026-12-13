@@ -50,11 +50,11 @@ Ability to pay, willingness to pay and three tariff scenarios feed a funding sta
 
 Bill of quantities with sourced components, pole schedules, drawings, logistics routes and an offline field briefing for the team on the ground.
 
-06 · VERIFY
+06 · IMPACT
 
-### Prove it from orbit.
+### State the impact.
 
-Built assets are re-observed by satellite. Impact and carbon are measured against what exists, and the result is signed so it cannot be quietly edited.
+Impact and carbon are estimated in the same run, with the method and baseline stated so a funder can check them. Re-observing built assets by satellite is planned, not offered yet.
 
 Capabilities
 
@@ -168,9 +168,9 @@ Lenders see a design, not a sketch. Drawings, bills of material and code checks 
 
 04
 
-### Impact is measured afterwards
+### Impact is estimated in the open
 
-Satellite re-observation and a behavioural twin turn impact from a promise into a measurement, with every result signed.
+A behavioural twin estimates how households change after electrification, tested against a counterfactual and a placebo. Re-observing built assets by satellite is planned, not offered yet.
 
 The dossier
 

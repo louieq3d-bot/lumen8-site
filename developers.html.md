@@ -16,7 +16,7 @@ Updated 10 December 2026
 
 The API runs the same engine as the Lumen8 platform, stage by stage:
 1. **Site**: you send a boundary (KMZ, KML or GeoJSON). The API returns the area, the province and district, and the grid around it: the medium-voltage network, substations, power plants and high-voltage lines, with distances, and the utility's expansion plans for the province.
-2. **Resource**: an hourly weather year for the site from satellite and global weather archives, terrain, far horizon, soiling from the rain record and ground albedo. You can also upload your own measured weather file.
+2. **Resource**: an hourly weather year for the site from the satellite record, terrain, far horizon, soiling from the rain record and ground albedo. You can also upload your own measured weather file.
 3. **Layout**: modules, structures (fixed tilt or single-axis trackers), inverters, strings and roads placed inside the boundary, with near shading.
 4. **Energy yield**: an 8,760-hour simulation from irradiance to the connection point, with the loss chain, clipping, export limits and battery dispatch.
 5. **Finance**: capital and operating costs, the grid connection, LCOE, IRR, NPV and debt cover, with a cash flow you can open in a spreadsheet.

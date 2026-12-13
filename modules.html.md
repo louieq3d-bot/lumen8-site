@@ -376,9 +376,9 @@ DRAG TO ORBIT · HOVER TO INSPECT · CLICK TO FOCUS
 
 Live Platform layer · Carbon
 
-## Count the carbon. Then check it from orbit.
+## Count the carbon. Then show the method.
 
-Every design carries a carbon ledger: the diesel it displaces, the embodied emissions in its modules, steel, batteries and civils, and the year the two cross. After construction the asset is re-observed by satellite so the avoided tonnes are measured, signed and reported, not asserted.
+Every design carries a carbon ledger: the diesel it displaces, the embodied emissions in its modules, steel, batteries and civils, and the year the two cross. The avoided tonnes are a modelled estimate with the method and baseline factor stated. Re-observing built assets by satellite is planned, not offered yet.
 - Avoided emissions per site from the diesel or grid baseline it replaces
 - Embodied carbon by component, from the same bill of materials that prices the plant
 - Carbon payback year and 25-year net balance on every dossier
@@ -453,9 +453,9 @@ Is vessel traffic live?
 
 No, and the product says so on screen. Ports run on traffic replay and observed port calls, labelled live, replay or synthetic by source. A commercial vessel feed is the next data purchase.
 
-How is impact verified?
+How is impact checked?
 
-Every built asset is re-observed by satellite, the twin runs a counterfactual against a placebo test, and every annual result is signed. Gross and attributed figures are reported separately.
+Carbon and impact figures are modelled estimates with the method and baseline stated. The Behavioural Twin tests them with a counterfactual and a placebo test, and gross and attributed figures are reported separately. Re-observing built assets by satellite is planned, not offered yet.
 
 ## One engine. One dataset. Every surface reports the same way.
 

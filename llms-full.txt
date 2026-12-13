@@ -277,7 +277,7 @@ Every figure traces to its source. Every run is reproducible. Every risk is on t
 
 A first engagement
 
-## From your first email to a signed dossier.
+## From your first email to a finished dossier.
 
 Most first engagements run in weeks, not quarters. Nothing is built in the abstract: every step runs on your own sites, and you keep every output.
 
@@ -309,7 +309,7 @@ You get · drawings, workbook, model
 
 ### Walk it through with your engineers.
 
-A dossier per site, reviewed with the people who will build it and the people who will fund it. Then the sites go into the field, and the satellites keep watching.
+A dossier per site, reviewed with the people who will build it and the people who will fund it. Then the sites go into the field, and you keep the model to update as they are built.
 
 You keep · every file, every run
 
@@ -431,7 +431,7 @@ No. It produces what an engineer would otherwise spend weeks assembling, with co
 
 Which countries does it cover?
 
-The platform was built and proven on Indonesia. The utility-scale engine runs anywhere on Earth with the grid code and currency chosen explicitly; wind covers Southeast Asia; hydro starts with Indonesia. Country coverage for the village, port, tower and agriculture modules is extended by request.
+The platform was built and proven on Indonesia. In the platform the utility-scale engine runs anywhere on Earth with the grid code and currency chosen explicitly; the agent API covers Indonesia only today; wind covers Southeast Asia; hydro starts with Indonesia. Country coverage for the village, port, tower and agriculture modules is extended by request.
 
 How do we get access?
 
@@ -642,7 +642,7 @@ Interactive for exploring, Standard for a defensible design, Bankable for the ve
 
 ### Anywhere on Earth
 
-Deserts, plateaus, tropics. Grid code and currency are chosen explicitly because they cannot be safely inferred.
+Deserts, plateaus, tropics. Grid code and currency are chosen explicitly because they cannot be safely inferred. The agent API covers Indonesia only today.
 
 10 Pipeline stages, site to documents *One run*
 
@@ -736,7 +736,7 @@ From a catalogue of 170 sourced component SKUs with regional cost multipliers. T
 
 What is different about Bankable mode?
 
-Interactive is for exploring and Standard gives a defensible design. Bankable runs the full chain with conservative defaults, records every assumption and lists every warning that was not cleared, so a lender's engineer sees exactly what was and was not done.
+Interactive is for exploring and Standard gives a defensible design. Bankable runs the full chain with conservative defaults, records every assumption and lists every warning that was not cleared, so a lender's engineer sees exactly what was and was not done. It is the name of a mode, not a claim: the results do not replace an independent engineer's report.
 
 Can we edit the drawings and the model?
 
@@ -810,11 +810,11 @@ Ability to pay, willingness to pay and three tariff scenarios feed a funding sta
 
 Bill of quantities with sourced components, pole schedules, drawings, logistics routes and an offline field briefing for the team on the ground.
 
-06 · VERIFY
+06 · IMPACT
 
-### Prove it from orbit.
+### State the impact.
 
-Built assets are re-observed by satellite. Impact and carbon are measured against what exists, and the result is signed so it cannot be quietly edited.
+Impact and carbon are estimated in the same run, with the method and baseline stated so a funder can check them. Re-observing built assets by satellite is planned, not offered yet.
 
 Capabilities
 
@@ -928,9 +928,9 @@ Lenders see a design, not a sketch. Drawings, bills of material and code checks 
 
 04
 
-### Impact is measured afterwards
+### Impact is estimated in the open
 
-Satellite re-observation and a behavioural twin turn impact from a promise into a measurement, with every result signed.
+A behavioural twin estimates how households change after electrification, tested against a counterfactual and a placebo. Re-observing built assets by satellite is planned, not offered yet.
 
 The dossier
 
@@ -1384,9 +1384,9 @@ DRAG TO ORBIT · HOVER TO INSPECT · CLICK TO FOCUS
 
 Live Platform layer · Carbon
 
-## Count the carbon. Then check it from orbit.
+## Count the carbon. Then show the method.
 
-Every design carries a carbon ledger: the diesel it displaces, the embodied emissions in its modules, steel, batteries and civils, and the year the two cross. After construction the asset is re-observed by satellite so the avoided tonnes are measured, signed and reported, not asserted.
+Every design carries a carbon ledger: the diesel it displaces, the embodied emissions in its modules, steel, batteries and civils, and the year the two cross. The avoided tonnes are a modelled estimate with the method and baseline factor stated. Re-observing built assets by satellite is planned, not offered yet.
 - Avoided emissions per site from the diesel or grid baseline it replaces
 - Embodied carbon by component, from the same bill of materials that prices the plant
 - Carbon payback year and 25-year net balance on every dossier
@@ -1461,9 +1461,9 @@ Is vessel traffic live?
 
 No, and the product says so on screen. Ports run on traffic replay and observed port calls, labelled live, replay or synthetic by source. A commercial vessel feed is the next data purchase.
 
-How is impact verified?
+How is impact checked?
 
-Every built asset is re-observed by satellite, the twin runs a counterfactual against a placebo test, and every annual result is signed. Gross and attributed figures are reported separately.
+Carbon and impact figures are modelled estimates with the method and baseline stated. The Behavioural Twin tests them with a counterfactual and a placebo test, and gross and attributed figures are reported separately. Re-observing built assets by satellite is planned, not offered yet.
 
 ## One engine. One dataset. Every surface reports the same way.
 
