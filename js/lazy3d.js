@@ -4,7 +4,7 @@
    same order as before: three -> holo3d -> hero3d (when the page has a hero canvas). */
 (function () {
   'use strict';
-  var SRC = ['/js/vendor/three-0.152.2.min.js', '/holo3d.js'];
+  var SRC = ['/js/vendor/three-0.152.2.min.js?v=1', '/holo3d.js'];
   if (document.querySelector('canvas[data-hero3d]')) SRC.push('/hero3d.js?v=2');  /* ?v: a cached copy from before the poster would never fade it out */
   var started = false;
   function load(i) {
