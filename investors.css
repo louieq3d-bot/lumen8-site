@@ -38,7 +38,7 @@
 .inv-nav a.on i{color:var(--cyan-ink)}
 .inv-side-f{padding:16px 8px 0;border-top:1px solid var(--line);display:grid;gap:6px;font-family:var(--font-m);font-size:10px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
 .inv-side-f a{color:var(--ink-2);text-transform:none;letter-spacing:0;font-family:var(--font-b);font-size:13px}
-.inv-main{padding:20px clamp(24px,4vw,64px) 120px;max-width:1240px}
+.inv-main{position:relative;z-index:1;padding:20px clamp(24px,4vw,64px) 120px;max-width:1240px}
 .inv-sec{padding:clamp(56px,7vw,96px) 0;border-bottom:1px solid var(--line);opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .inv-sec.in{opacity:1;transform:none}
 .inv-sec:first-child{padding-top:36px}

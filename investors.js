@@ -34,7 +34,7 @@
   const eye = $('#eye'); if (eye) eye.addEventListener('click', () => { const show = pwEl.type === 'password'; pwEl.type = show ? 'text' : 'password'; eye.classList.toggle('on', show); eye.setAttribute('aria-pressed', show); eye.setAttribute('aria-label', show ? 'Hide password' : 'Show password'); pwEl.focus(); });
   form.addEventListener('submit', async (e) => {
     e.preventDefault(); err.textContent = ''; form.classList.add('busy');
-    try { const m = await meta(); const key = await derive(pwEl.value, m); const b = await openBundle(key, m); KEY = key; BUNDLE = b; try { sessionStorage.setItem('l8ik', b64e(new Uint8Array(await crypto.subtle.exportKey('raw', key)))); } catch (x) {} mount(); }
+    try { const m = await meta(); const key = await derive(pwEl.value, m); const b = await openBundle(key, m); KEY = key; BUNDLE = b; try { sessionStorage.setItem('l8ik', b64e(new Uint8Array(await crypto.subtle.exportKey('raw', key)))); } catch (x) {} mount(); $('#main').focus({ preventScroll: true }); }
     catch (x) { form.classList.remove('busy'); form.classList.add('shake'); setTimeout(() => form.classList.remove('shake'), 500); err.textContent = x && x.name === 'OperationError' ? 'That password did not open the room.' : 'Could not open the room: ' + (x && x.message || x); pwEl.select(); }
   });
   (async () => { try { const raw = sessionStorage.getItem('l8ik'); if (!raw) return; const m = await meta(); const key = await crypto.subtle.importKey('raw', b64d(raw), { name: 'AES-GCM' }, true, ['decrypt']); BUNDLE = await openBundle(key, m); KEY = key; mount(); } catch (x) { try { sessionStorage.removeItem('l8ik'); } catch (y) {} } })();
@@ -42,7 +42,7 @@
 
   /* ---------- mount ---------- */
   function mount() {
-    const app = $('#app'), main = $('#main'); gate.hidden = true; app.hidden = false; $('#lock').hidden = false; document.body.classList.add('inv-open');
+    const app = $('#app'), main = $('#main'); gate.hidden = true; app.hidden = false; gate.removeAttribute('tabindex'); main.setAttribute('role', 'main'); const skip = $('#skip'); if (skip) skip.href = '#main'; $('#lock').hidden = false; document.body.classList.add('inv-open');
     main.innerHTML = BUNDLE.html; $('#built').textContent = 'Built ' + (META.built || '');
     const D = BUNDLE.data;
     const secs = $$('.inv-sec', main); const nav = $('#nav');
