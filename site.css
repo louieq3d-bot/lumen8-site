@@ -121,7 +121,13 @@ main{position:relative;z-index:1}
   transform:translateY(20px);opacity:0;transition:transform .5s var(--ease),opacity .5s}
 .mobile.open a{transform:none;opacity:1}
 .mobile a:nth-child(2){transition-delay:.05s}.mobile a:nth-child(3){transition-delay:.1s}.mobile a:nth-child(4){transition-delay:.15s}.mobile a:nth-child(5){transition-delay:.2s}
-@media (max-width:900px){.links,.nav-cta .btn{display:none}.burger{display:flex}}
+/* the desktop row needed ~1370px at the old spacing but the wrap caps at 1360px (1281px in a 1440px window),
+   so two-word tabs and the CTA broke onto two lines at every desktop width: nothing in the row wraps, tabs
+   sit tighter, the brand tag gives way below 1500px, and below 1280px the row hands over to the burger */
+.links a,.nav-cta .btn{white-space:nowrap}
+.links{gap:2px}.links a{padding:9px 11px}
+@media (max-width:1500px){.brand .tag{display:none}}
+@media (max-width:1280px){.links,.nav-cta .btn{display:none}.burger{display:flex}}
 
 /* ---------- hero ---------- */
 .hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:140px 0 90px;overflow:hidden}
