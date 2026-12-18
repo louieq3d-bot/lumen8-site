@@ -125,6 +125,63 @@ CALCS = {
 }
 FN = {"minigrid": minigrid, "emissions": emissions, "telecom": telecom}
 
+# ------------------------------------------------------------------------------------------- published benchmarks
+# Figures exactly as printed in the cited report (page numbers are the report's own). Checked on the date given; the
+# calculator states where the reader's capex per connection sits against the per-connection averages (js/calc.js too).
+BENCH = {
+    "l8-003": {
+        "checked": "18 December 2026",
+        "sources": {
+            "esmap19": ("ESMAP 2019", "https://documents1.worldbank.org/curated/en/300241561040821658/pdf/Mini-Grids-for-Half-"
+                        "a-Billion-People-Market-Outlook-and-Handbook-for-Decision-Makers-Executive-Summary.pdf",
+                        "ESMAP (World Bank), Mini Grids for Half a Billion People: Market Outlook and Handbook for Decision "
+                        "Makers, Executive Summary, Technical Report 014/19, June 2019"),
+            "amda22": ("AMDA 2022", "https://www.africamda.org/wp-content/uploads/2025/01/AMDAs-Benchmarking-Africas-"
+                       "Minigrids-Report_2022.pdf",
+                       "Africa Minigrids Developers Association (AMDA), Benchmarking Africa's Minigrids Report 2022"),
+            "amda24": ("AMDA 2024", "https://www.africamda.org/wp-content/uploads/2025/04/Benchmarking-Africas-Minigrids-"
+                       "Report-2024-Online-version.pdf",
+                       "Africa Minigrids Developers Association (AMDA), Benchmarking Africa's Minigrids Report 2024"),
+        },
+        # metric, figure, sample or region, data year, source, where, per-connection value (None: not per connection), label
+        "rows": [
+            ("Capex per connection", "USD 930 (average)", "35 companies in 12 African countries", "2020",
+             "amda22", "p. 43", 930, "AMDA 2022, 2020 data"),
+            ("Capex per connection", "USD 1,046 (average)", "Western and Central Africa, from 27 companies",
+             "2021 to Q3 2024", "amda24", "Figure 12, p. 45", 1046, "AMDA 2024, Western and Central Africa"),
+            ("Capex per connection", "USD 1,948 (average)", "Eastern and Southern Africa, from 27 companies",
+             "2021 to Q3 2024", "amda24", "Figure 12, p. 45", 1948, "AMDA 2024, Eastern and Southern Africa"),
+            ("Capex per connection", "USD 1,988 (average)", "53 operating mini grids surveyed, Africa and Asia",
+             "Not stated (published 2019)", "esmap19", "p. 44", 1988, "ESMAP 2019, 53 surveyed mini grids"),
+            ("Capex per connection", "USD 2,175 (average)", "More than 7,500 planned (estimated) mini grids in ESMAP's database",
+             "Not stated (published 2019)", "esmap19", "p. 45", 2175, "ESMAP 2019, planned mini grids"),
+            ("All-in capex per kWp", "USD 6,807 per kWp (four-year rolling average)", "African mini grids, from 27 companies",
+             "2021 to Q3 2024", "amda24", "p. 44", None, ""),
+            ("Capex per kW of firm output (generator plus battery inverter kW, not solar kWp)", "About USD 3,900 per kWfirm (survey median USD 3,908, projects above USD 8,000 per kWfirm removed)",
+             "Solar and solar-hybrid mini grids", "2018", "esmap19", "pp. 21-22", None, ""),
+        ],
+    },
+}
+
+
+def bench_refs(pid: str) -> list[list]:
+    """[[USD per connection, label], ...] in ascending order, for the position line (same list goes to js/calc.js)."""
+    return sorted([r[6], r[7]] for r in BENCH[pid]["rows"] if r[6] is not None)
+
+
+def bench_position(x, refs: list[list]) -> str:
+    """Where a capex per connection sits against the cited averages; js/calc.js builds the same sentence."""
+    if x is None:
+        return ""
+    x = round(x)   # compare the figure the page shows, not the unrounded one
+    def items(sel):
+        t = [f"USD {fmt(v)} ({l})" for v, l in refs if sel(v)]
+        return ", ".join(t[:-1]) + " and " + t[-1] if len(t) > 1 else "".join(t)
+    parts = [f"{w} {items(f)}" for w, f in (("above", lambda v: x > v), ("equal to", lambda v: x == v),
+                                             ("below", lambda v: x < v)) if items(f)]
+    return ("Your capex per connection against published averages (nominal USD; different years, regions and cost scopes, "
+            "see table below): " + "; ".join(parts) + ".")
+
 
 def defaults(pid: str) -> dict:
     return {f[0]: f[3] for f in CALCS[pid]["fields"]}
@@ -167,12 +224,38 @@ def render(pid: str) -> str:
         outs.append(f'<div class="calc-o{" calc-main" if i == 0 else ""}"><dt>{html.escape(label)}</dt>'
                     f'<dd><output data-out="{oid}" data-dp="{dp}" data-usd="{1 if unit == "USD" else 0}" for="calc-form-{pid}">'
                     f'{show(res[oid], unit, dp)}</output>{u}</dd></div>')
+    pos = ""
+    if pid in BENCH:
+        refs = bench_refs(pid)
+        pos = (f'<p class="calc-note calc-bench" aria-live="polite" data-bench="{html.escape(json.dumps(refs))}">'
+               f'{html.escape(bench_position(res["per_conn"], refs))}</p>\n')
     return (f'<section class="calc" data-calc="{c["kind"]}" aria-labelledby="calc-h">\n'
             f'<h2 id="calc-h">{html.escape(c["title"])}</h2>\n'
             f'<form class="calc-form" id="calc-form-{pid}" novalidate>{"".join(rows)}</form>\n'
-            f'<dl class="calc-out" aria-live="polite">{"".join(outs)}</dl>\n'
+            f'<dl class="calc-out" aria-live="polite">{"".join(outs)}</dl>\n{pos}'
             f'<p class="calc-msg" role="status" hidden></p>\n'
-            f'<p class="calc-note">{html.escape(NOTE)}</p>\n</section>')
+            f'<p class="calc-note">{html.escape(NOTE)}</p>\n</section>' + bench_html(pid))
+
+
+def bench_html(pid: str) -> str:
+    """The dated 'Published benchmarks' table under the calculator, every figure with its source, page and year."""
+    if pid not in BENCH:
+        return ""
+    b, e = BENCH[pid], html.escape
+    src = b["sources"]
+    trs = "".join(f"<tr><td>{e(m)}</td><td>{e(fig)}</td><td>{e(smp)}</td><td>{e(yr)}</td>"
+                  f'<td><a href="{e(src[k][1])}" rel="noopener">{e(src[k][0])}</a>, {e(where)}</td></tr>'
+                  for m, fig, smp, yr, k, where, _v, _l in b["rows"])
+    lis = "".join(f'<li><a href="{e(u)}" rel="noopener">{e(short)}</a>: {e(full)}.</li>' for short, u, full in src.values())
+    return ('\n<section class="calc-sources" aria-labelledby="published-benchmarks">\n'
+            '<h2 id="published-benchmarks">Published benchmarks</h2>\n'
+            f'<p>Figures as printed in each report, checked on {e(b["checked"])}. They are averages from the stated '
+            'samples (the per-kWfirm row is a median), not price ranges, and each report counts capex in its own way.</p>\n'
+            '<div class="doc-table"><table><thead><tr><th>Metric</th><th>Figure</th><th>Sample or region</th>'
+            f'<th>Data year</th><th>Source</th></tr></thead><tbody>{trs}</tbody></table></div>\n'
+            '<p>To compare, set your capex per connection beside the row closest to your project in region, year and '
+            'cost scope; a large gap is a reason to recheck your inputs and scope, not a verdict on the project.</p>\n'
+            f'<ul class="doc-list">{lis}</ul>\n</section>')
 
 
 SCRIPT = '<script src="/js/calc.js" defer></script>\n'

@@ -235,4 +235,15 @@ export function mountWheel(section) {
   return { goTo };
 }
 
-document.querySelectorAll('[data-wheel-section]').forEach((s) => mountWheel(s));
+/* L8-SEO-05: the dial is built (about a hundred SVG nodes and a layout of the section) once the section comes near
+   the screen or the page is idle, whichever is first, so it never sits in the tasks before the first paint */
+document.querySelectorAll('[data-wheel-section]').forEach((s) => {
+  let done = false, io = null;
+  const mount = () => { if (done) return; done = true; if (io) io.disconnect(); mountWheel(s); };
+  if ('IntersectionObserver' in window) {
+    io = new IntersectionObserver((en) => { if (en.some((e) => e.isIntersecting)) mount(); }, { rootMargin: '600px 0px' });
+    io.observe(s);
+  }
+  const idle = () => ('requestIdleCallback' in window) ? requestIdleCallback(mount, { timeout: 3000 }) : setTimeout(mount, 1200);
+  if (document.readyState === 'complete') idle(); else addEventListener('load', idle, { once: true });
+});

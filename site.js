@@ -14,6 +14,22 @@
     if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle, { once: true });
     ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach((e) => window.addEventListener(e, run, { once: true, passive: true }));
   };
+  /* L8-SEO-05: work that reads layout (or writes something that forces a second layout) waits until the first frame
+     has been painted, and each piece runs in its own task, so the hero text paints after one layout instead of
+     behind one long script task, and no single task blocks a tap for long. */
+  const queue = [];
+  let painted = false, pumping = false;
+  const pump = () => {
+    const fn = queue.shift();
+    if (fn) { try { fn(); } catch (e) { setTimeout(() => { throw e; }); } }
+    if (queue.length) setTimeout(pump, 0); else pumping = false;
+  };
+  const afterPaint = (fn) => {
+    queue.push(fn);
+    if (painted && !pumping) { pumping = true; setTimeout(pump, 0); }
+  };
+  /* a rAF callback runs just before the frame is painted; a task queued from it runs just after */
+  requestAnimationFrame(() => setTimeout(() => { painted = true; if (queue.length && !pumping) { pumping = true; pump(); } }, 0));
   /* a small screen, a slow device or data saver: decorative canvases draw one still frame instead of a loop */
   const lite = reduce || window.matchMedia('(max-width: 700px)').matches ||
     (navigator.deviceMemory && navigator.deviceMemory <= 4) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4) ||
@@ -56,7 +72,14 @@
       if (!el) return;
       e.preventDefault();
       closeMobile();
-      window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 70, behavior: 'smooth' });
+      const goal = () => el.getBoundingClientRect().top + window.scrollY - 70;
+      window.scrollTo({ top: goal(), behavior: 'smooth' });
+      /* sections far down are laid out only as they near the screen (content-visibility), so the first aim uses their
+         estimated heights; once the scroll settles, finish on the real position */
+      let fixed = false;
+      const settle = () => { if (fixed) return; fixed = true; const y = goal(); if (Math.abs(y - window.scrollY) > 4) window.scrollTo({ top: y, behavior: 'smooth' }); };
+      if ('onscrollend' in window) window.addEventListener('scrollend', settle, { once: true });
+      setTimeout(settle, 1500);
     });
   });
 
@@ -72,7 +95,7 @@
     }
   };
   window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
+  afterPaint(onScroll); /* scrollHeight forces a layout: not before the first paint */
 
   const burger = document.querySelector('.burger');
   const mobile = document.querySelector('.mobile');
@@ -182,10 +205,12 @@
   });
 
   /* ---------- hero intro ---------- */
+  /* the lead paragraph is the largest paint: it is on screen, in place, from the first frame (site.css) and takes no
+     delay; the other hero lines keep their staggered entrance */
   function heroIntro() {
     const hero = document.querySelector('.hero'); if (!hero) return;
     hero.querySelectorAll('h1 .w i').forEach((w, i) => { w.style.transitionDelay = (.05 + i * .05) + 's'; });
-    hero.querySelectorAll('[data-hero]').forEach((el, i) => { el.style.transitionDelay = (.2 + i * .08) + 's'; });
+    hero.querySelectorAll('[data-hero]').forEach((el, i) => { if (!el.matches('p.lead')) el.style.transitionDelay = (.2 + i * .08) + 's'; });
     hero.classList.add('in');
   }
 
@@ -213,7 +238,7 @@
   });
 
   /* ---------- marquee ---------- */
-  document.querySelectorAll('.marquee .track').forEach((track) => {
+  document.querySelectorAll('.marquee .track').forEach((track) => afterPaint(() => {
     track.innerHTML += track.innerHTML;
     if (reduce) return;
     let x = 0, w = 0, on = false, raf = 0;
@@ -228,7 +253,7 @@
       w = track.scrollWidth / 2;
       new IntersectionObserver((en) => { on = en[0].isIntersecting; if (on && !raf) raf = requestAnimationFrame(tick); }).observe(track);
     });
-  });
+  }));
 
   /* ---------- scroll-driven: the orbs drift, the hero copy recedes ---------- */
   if (!reduce) {
@@ -242,7 +267,7 @@
       if (heroWrap && heroEl) { const H = heroEl.offsetHeight, q = Math.min(1, Math.max(0, (y - H * .4) / (H * .6))); heroWrap.style.opacity = (1 - q).toFixed(3); heroWrap.style.transform = 'translateY(' + (-60 * q).toFixed(1) + 'px)'; }
     };
     window.addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(drive); } }, { passive: true });
-    drive();
+    afterPaint(drive);
   }
 
   /* ---------- pinned pipeline ---------- */
@@ -273,7 +298,7 @@
       set(Math.min(n - 1, Math.floor(p * n)));
     };
     window.addEventListener('scroll', update, { passive: true });
-    update();
+    afterPaint(update);
   });
 
   /* ---------- engagement thread ----------
@@ -314,11 +339,11 @@
     };
     window.addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(draw); } }, { passive: true });
     window.addEventListener('resize', draw);
-    draw();
+    afterPaint(draw);
   });
 
   /* ---------- horizontal scroller ---------- */
-  document.querySelectorAll('.hs').forEach((hs) => {
+  document.querySelectorAll('.hs').forEach((hs) => afterPaint(() => {
     const track = hs.querySelector('.hs-track');
     if (!track) return;
     const setup = () => {
@@ -335,7 +360,7 @@
     };
     window.addEventListener('scroll', update, { passive: true });
     update();
-  });
+  }));
 
   /* ---------- subnav active state ---------- */
   const sub = document.querySelector('.subnav');
@@ -353,7 +378,7 @@
 
   /* ---------- hero field: particle archipelago + arcs ---------- */
   const canvas = document.querySelector('.hero canvas[data-field]');
-  if (canvas) {
+  if (canvas) afterPaint(() => {
     const ctx = canvas.getContext('2d');
     let W, H, dpr, pts = [], arcs = [], t = 0, mx = 0.5, my = 0.5;
     const seed = (s) => () => { s = (s * 9301 + 49297) % 233280; return s / 233280; };
@@ -393,9 +418,13 @@
     /* the glow of a hot point is a pre-rendered sprite: a canvas shadowBlur per point was a full blur pass each */
     const glow = document.createElement('canvas'); glow.width = glow.height = 32;
     { const g = glow.getContext('2d'), rg = g.createRadialGradient(16, 16, 0, 16, 16, 16); rg.addColorStop(0, 'rgba(103,232,249,0.9)'); rg.addColorStop(1, 'rgba(103,232,249,0)'); g.fillStyle = rg; g.fillRect(0, 0, 32, 32); }
+    /* wide night screens keep the field hidden under the hero still, and hero3d.js removes it: nothing to draw then */
+    let hidden = false, checked = 0;
     const loop = (now) => {
       requestAnimationFrame(loop);
       if (!visible || now - last < 32) return; /* about 30 frames a second is plenty for a slow twinkle */
+      if (now - checked > 1000) { checked = now; const cs = getComputedStyle(canvas); hidden = cs.visibility === 'hidden' || cs.display === 'none'; }
+      if (hidden) return;
       last = now; t += 0.016; paint();
     };
     new IntersectionObserver((en) => { visible = en[0].isIntersecting; }).observe(canvas);
@@ -434,9 +463,9 @@
         }
       });
     };
-    paint();          /* one still frame at once, the loop once the page is idle */
+    paint();          /* one still frame just after the first paint, the loop once the page is idle */
     whenIdle(draw);
-  }
+  });
 
   /* ---------- live ticker ----------
      It used to scroll continuously. A marquee never rests on a whole fact: at any instant it shows the tail of one

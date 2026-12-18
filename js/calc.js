@@ -32,12 +32,28 @@
     return (x < 0 && r ? '-' : '') + s;
   }
 
+  // Where a capex per connection sits against the cited averages (tools/calculators.py bench_position, same sentence)
+  function benchPos(x, refs) {
+    x = Math.round(x); // compare the figure the page shows, not the unrounded one
+    function items(sel) {
+      var t = [];
+      for (var i = 0; i < refs.length; i++) if (sel(refs[i][0])) t.push('USD ' + fmt(refs[i][0], 0) + ' (' + refs[i][1] + ')');
+      return t.length > 1 ? t.slice(0, -1).join(', ') + ' and ' + t[t.length - 1] : t.join('');
+    }
+    var parts = [], groups = [['above', function (v) { return x > v; }], ['equal to', function (v) { return x === v; }],
+      ['below', function (v) { return x < v; }]];
+    for (var g = 0; g < groups.length; g++) { var s = items(groups[g][1]); if (s) parts.push(groups[g][0] + ' ' + s); }
+    return 'Your capex per connection against published averages (nominal USD; different years, regions and cost scopes, ' +
+      'see table below): ' + parts.join('; ') + '.';
+  }
+
   function init(box) {
     var kind = box.getAttribute('data-calc'), fn = F[kind];
     var form = box.querySelector('form'), msg = box.querySelector('.calc-msg');
     if (!fn || !form) return;
     var inputs = form.querySelectorAll('input[type=number]');
     var pick = form.querySelector('select[data-pick]');
+    var bench = box.querySelector('[data-bench]'), refs = bench ? JSON.parse(bench.getAttribute('data-bench')) : null;
 
     function run() {
       var v = {}, bad = [];
@@ -53,6 +69,7 @@
         for (var j = 0; j < outs.length; j++) outs[j].textContent = '–';
         msg.textContent = 'Check: ' + bad.join(', ') + ' (a number of at least the minimum is needed).';
         msg.hidden = false;
+        if (bench) bench.hidden = true;
         return;
       }
       msg.hidden = true;
@@ -65,6 +82,11 @@
         } else {
           o.textContent = (usd ? 'USD ' : '') + fmt(val, dp);
         }
+      }
+      if (bench) {
+        var pc = r.per_conn;
+        bench.hidden = pc === null || !isFinite(pc);
+        if (!bench.hidden) bench.textContent = benchPos(pc, refs);
       }
     }
 
@@ -88,5 +110,5 @@
 
   var boxes = document.querySelectorAll('.calc[data-calc]');
   for (var i = 0; i < boxes.length; i++) init(boxes[i]);
-  if (typeof module !== 'undefined') module.exports = { F: F, fmt: fmt };
+  if (typeof module !== 'undefined') module.exports = { F: F, fmt: fmt, benchPos: benchPos };
 })();

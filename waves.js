@@ -32,7 +32,9 @@
   /* one soft glow sprite per colour: white core, coloured halo, transparent rim. Drawn scaled; never a gradient per frame. */
   const SPR = {}; const glow = (c) => { const key = (day ? 'd' : 'n') + c; if (SPR[key]) return SPR[key]; const s = document.createElement('canvas'); s.width = s.height = 64; const x = s.getContext('2d'); const g = x.createRadialGradient(32, 32, 0, 32, 32, 32); const core = day ? c : '255,255,255'; g.addColorStop(0, 'rgba(' + core + ',1)'); g.addColorStop(.18, 'rgba(' + core + ',.75)'); g.addColorStop(.36, 'rgba(' + c + ',.55)'); g.addColorStop(1, 'rgba(' + c + ',0)'); x.fillStyle = g; x.fillRect(0, 0, 64, 64); return (SPR[key] = s); };
   const EQW = {}; /* measured text widths, once */
-  document.querySelectorAll('canvas[data-wave]').forEach((cv, idx) => {
+  /* L8-SEO-05: the strips are set up (canvas sized, which reads layout, and a 2D context made) only when the loop
+     starts, after load and idle or at the first interaction, never in the script task that delays the first paint */
+  const setup = () => document.querySelectorAll('canvas[data-wave]').forEach((cv, idx) => {
     const ctx = cv.getContext('2d'); const r = R(17 + idx * 31);
     const cols = (cv.dataset.wave || 'blue,cyan').split(',').map((c) => PAL[c.trim()] || PAL.blue);
     while (cols.length < 3) cols.push(PAL.cyan2); if (!cols.includes(PAL.silver)) cols.push(PAL.silver);
@@ -93,6 +95,7 @@
   function still() { list.forEach((s) => { if (s.vis && !s.last) { s.last = 1; draw(s, 0); } }); requestAnimationFrame(still); }
   function start() {
     if (start.done) return; start.done = true;
+    setup();
     if (reduce) { requestAnimationFrame(still); return; }
     last = performance.now(); requestAnimationFrame(loop);
   }

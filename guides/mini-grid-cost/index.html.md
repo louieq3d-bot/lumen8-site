@@ -40,7 +40,28 @@ Other costs
 
 USD 58,000
 
+Your capex per connection against published averages (nominal USD; different years, regions and cost scopes, see table below): above USD 930 (AMDA 2022, 2020 data) and USD 1,046 (AMDA 2024, Western and Central Africa); below USD 1,948 (AMDA 2024, Eastern and Southern Africa), USD 1,988 (ESMAP 2019, 53 surveyed mini grids) and USD 2,175 (ESMAP 2019, planned mini grids).
+
 Screening estimate, not engineering design. The default inputs are illustrative values that show the arithmetic; replace them with figures for your own site.
+
+## Published benchmarks
+
+Figures as printed in each report, checked on 18 December 2026. They are averages from the stated samples (the per-kWfirm row is a median), not price ranges, and each report counts capex in its own way.
+
+| Metric | Figure | Sample or region | Data year | Source |
+|---|---|---|---|---|
+| Capex per connection | USD 930 (average) | 35 companies in 12 African countries | 2020 | [AMDA 2022](https://www.africamda.org/wp-content/uploads/2025/01/AMDAs-Benchmarking-Africas-Minigrids-Report_2022.pdf), p. 43 |
+| Capex per connection | USD 1,046 (average) | Western and Central Africa, from 27 companies | 2021 to Q3 2024 | [AMDA 2024](https://www.africamda.org/wp-content/uploads/2025/04/Benchmarking-Africas-Minigrids-Report-2024-Online-version.pdf), Figure 12, p. 45 |
+| Capex per connection | USD 1,948 (average) | Eastern and Southern Africa, from 27 companies | 2021 to Q3 2024 | [AMDA 2024](https://www.africamda.org/wp-content/uploads/2025/04/Benchmarking-Africas-Minigrids-Report-2024-Online-version.pdf), Figure 12, p. 45 |
+| Capex per connection | USD 1,988 (average) | 53 operating mini grids surveyed, Africa and Asia | Not stated (published 2019) | [ESMAP 2019](https://documents1.worldbank.org/curated/en/300241561040821658/pdf/Mini-Grids-for-Half-a-Billion-People-Market-Outlook-and-Handbook-for-Decision-Makers-Executive-Summary.pdf), p. 44 |
+| Capex per connection | USD 2,175 (average) | More than 7,500 planned (estimated) mini grids in ESMAP's database | Not stated (published 2019) | [ESMAP 2019](https://documents1.worldbank.org/curated/en/300241561040821658/pdf/Mini-Grids-for-Half-a-Billion-People-Market-Outlook-and-Handbook-for-Decision-Makers-Executive-Summary.pdf), p. 45 |
+| All-in capex per kWp | USD 6,807 per kWp (four-year rolling average) | African mini grids, from 27 companies | 2021 to Q3 2024 | [AMDA 2024](https://www.africamda.org/wp-content/uploads/2025/04/Benchmarking-Africas-Minigrids-Report-2024-Online-version.pdf), p. 44 |
+| Capex per kW of firm output (generator plus battery inverter kW, not solar kWp) | About USD 3,900 per kWfirm (survey median USD 3,908, projects above USD 8,000 per kWfirm removed) | Solar and solar-hybrid mini grids | 2018 | [ESMAP 2019](https://documents1.worldbank.org/curated/en/300241561040821658/pdf/Mini-Grids-for-Half-a-Billion-People-Market-Outlook-and-Handbook-for-Decision-Makers-Executive-Summary.pdf), pp. 21-22 |
+
+To compare, set your capex per connection beside the row closest to your project in region, year and cost scope; a large gap is a reason to recheck your inputs and scope, not a verdict on the project.
+- [ESMAP 2019](https://documents1.worldbank.org/curated/en/300241561040821658/pdf/Mini-Grids-for-Half-a-Billion-People-Market-Outlook-and-Handbook-for-Decision-Makers-Executive-Summary.pdf): ESMAP (World Bank), Mini Grids for Half a Billion People: Market Outlook and Handbook for Decision Makers, Executive Summary, Technical Report 014/19, June 2019.
+- [AMDA 2022](https://www.africamda.org/wp-content/uploads/2025/01/AMDAs-Benchmarking-Africas-Minigrids-Report_2022.pdf): Africa Minigrids Developers Association (AMDA), Benchmarking Africa's Minigrids Report 2022.
+- [AMDA 2024](https://www.africamda.org/wp-content/uploads/2025/04/Benchmarking-Africas-Minigrids-Report-2024-Online-version.pdf): Africa Minigrids Developers Association (AMDA), Benchmarking Africa's Minigrids Report 2024.
 
 ## What this mini-grid cost calculator tells you
 

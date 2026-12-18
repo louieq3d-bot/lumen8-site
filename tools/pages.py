@@ -404,14 +404,16 @@ ALTERNATES = {"studies.html": "/id/studi-kelayakan/", "developers.html": "/id/pe
 
 
 def render(slug: str, title: str, description: str, h1: str, lead: str, body: str, *, legal: bool = True,
-           extra_ld: list | None = None, scripts: str = "", eyebrow: str | None = None) -> str:
+           extra_ld: list | None = None, scripts: str = "", eyebrow: str | None = None,
+           updated: tuple[str, str] | None = None) -> str:
+    upd, upd_iso = updated or (UPDATED, UPDATED_ISO)   # a page changed after the shared legal date carries its own
     url = f"https://lumen8.ai/{slug}"
     nav = ""
     if legal:
         nav = '<nav class="doc-nav" aria-label="Legal">' + "".join(
             f'<a href="/{s}"{" aria-current=\"page\"" if s == slug else ""}>{n}</a>' for s, n in LEGAL_NAV) + "</nav>"
     graph = [{"@type": "WebPage", "@id": f"{url}#webpage", "url": url, "name": title, "description": description,
-              "isPartOf": {"@id": "https://lumen8.ai/#website"}, "inLanguage": "en", "dateModified": UPDATED_ISO},
+              "isPartOf": {"@id": "https://lumen8.ai/#website"}, "inLanguage": "en", "dateModified": upd_iso},
              {"@type": "BreadcrumbList", "@id": f"{url}#breadcrumb", "itemListElement": [
                  {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lumen8.ai/"},
                  {"@type": "ListItem", "position": 2, "name": h1, "item": url}]}] + (extra_ld or [])
@@ -448,7 +450,7 @@ def render(slug: str, title: str, description: str, h1: str, lead: str, body: st
     <span class="eyebrow">{eyebrow or ('Legal' if legal else 'Feasibility studies')}</span>
     <h1 class="h-l">{html.escape(h1)}</h1>
     <p class="lead">{lead}</p>
-    <p class="doc-updated">Updated {UPDATED}</p>
+    <p class="doc-updated">Updated {upd}</p>
     {nav}
     <div class="doc-body">
 {body}
@@ -605,6 +607,45 @@ sub_rows = "\n".join(
     f"<tr><td>{html.escape(a)}</td><td>{html.escape(b)}</td><td>{html.escape(c)}</td><td>{html.escape(d)}</td></tr>"
     for a, b, c, d in SUBPROCESSORS)
 
+# Outside services the platform's pages make the visitor's browser call directly (ESS-LEG-02). Taken from the app's
+# code (its index.html Content-Security-Policy and the hosts fetched in js/), not from guesses. Re-check when the
+# app adds a data source. (service and host, what for and when, what the browser sends besides IP and user agent)
+DIRECT = [
+    ("jsDelivr (cdn.jsdelivr.net)", "A script library for on-device AI features, loaded each time the platform opens",
+     "Nothing more"),
+    ("Esri ArcGIS Online (server.arcgisonline.com)", "Dark, light and satellite base maps and place labels, whenever "
+     "a map is shown", "Which map tiles are needed, so the area on screen"),
+    ("OpenStreetMap (tile.openstreetmap.org)", "Street map, when no MapTiler map is available", "The area on screen"),
+    ("OpenTopoMap (tile.opentopomap.org)", "Terrain map, when you choose it", "The area on screen"),
+    ("CARTO (basemaps.cartocdn.com)", "Fonts for map labels, whenever a map is shown", "Nothing more"),
+    ("Overpass API (overpass-api.de, overpass.kumi.systems, overpass.private.coffee)", "OpenStreetMap data on power "
+     "lines, roads, buildings and facilities near a site, when you open or analyse a site", "The area around the site"),
+    ("Nominatim, OpenStreetMap (nominatim.openstreetmap.org)", "Finding a place by name, or naming a point on the map, "
+     "when you search or pick a location", "Your search text, or the point's coordinates"),
+    ("Photon, komoot (photon.komoot.io)", "Finding a place by name for the assistant, when you ask it about a place",
+     "Your search text"),
+    ("Open-Meteo (api., archive-api. and marine-api.open-meteo.com)", "Weather, climate, sea state and elevation for a "
+     "site, when you open a feature that needs them", "The site's coordinates"),
+    ("NASA POWER (power.larc.nasa.gov)", "Solar and climate data for a site, when a feature needs it",
+     "The site's coordinates"),
+    ("PVGIS, European Commission JRC (re.jrc.ec.europa.eu)", "Solar data for a site, only when our own server cannot "
+     "fetch it for you", "The site's coordinates"),
+    ("USGS (earthquake.usgs.gov)", "Recent earthquakes, in the monitoring and hazard views", "For a site, its "
+     "coordinates"),
+    ("World Bank (api.worldbank.org)", "Country indicators, in country and carbon-market views", "The country code"),
+    ("Frankfurter (api.frankfurter.dev)", "Currency exchange rates, when prices are converted", "Nothing more"),
+    ("EOX (tiles.maps.eox.at)", "Satellite imagery in the hydropower 3D view, when you open it", "The area shown"),
+    ("Copernicus DEM on Amazon S3 (copernicus-dem-30m.s3.amazonaws.com)", "Terrain elevation, when a feature models "
+     "terrain", "Which elevation tiles are needed, so the area"),
+    ("Source Cooperative (data.source.coop)", "Field boundary data in the agriculture map layer, when you turn it on",
+     "The area on screen"),
+    ("NLR, formerly NREL (developer.nlr.gov)", "Solar data, only if you enter your own NLR API key in settings",
+     "Your NLR key and the site's coordinates"),
+]
+
+direct_rows = "\n".join(f"<tr><td>{html.escape(a)}</td><td>{html.escape(b)}</td><td>{html.escape(c)}</td></tr>"
+                        for a, b, c in DIRECT)
+
 PAGES["subprocessors.html"] = render(
     "subprocessors.html", "Subprocessors — Lumen8", "Every outside service that processes personal data for "
     "Lumen8, what it does, and where.", "Subprocessors", "Every outside service that processes personal data for "
@@ -620,7 +661,18 @@ our behalf. Transfers outside the EU and the United Kingdom rely on the European
 </tbody></table></div>
 <p>Customers under our <a href="/dpa.html">data processing addendum</a> are told at least 30 days before we add or replace a
 subprocessor, and may object on reasonable data-protection grounds. To be told, write to {PRIV}.</p>
-""")
+<h2 id="direct">Services your browser contacts directly in the platform</h2>
+<p>When you use the platform at app.lumen8.ai, your browser also fetches maps, place searches and public data straight
+from the services below. We do not instruct them or pass them data ourselves; your browser contacts them when you open the platform or a feature that needs them. They receive
+the request from your browser and handle it under their own terms and privacy policies. Each request carries your IP
+address, your browser's user agent and the address app.lumen8.ai, plus what the table says. No Lumen8 account details
+are sent.</p>
+<div class="doc-table"><table>
+<thead><tr><th>Service</th><th>Used for, and when</th><th>What your browser sends as well</th></tr></thead>
+<tbody>
+{direct_rows}
+</tbody></table></div>
+""", updated=("18 December 2026", "2026-12-18"))
 
 PAGES["privacy.html"] = render(
     "privacy.html", "Privacy Notice — Lumen8", "What personal data Lumen8 holds about website visitors, "
@@ -651,7 +703,10 @@ tax law requires</td></tr>
 have legal or similarly significant effects.</p>''')}
 {sec(3, "Who receives it", '''<p>Only the providers listed on the <a href="/subprocessors.html">subprocessors</a> page,
 under contracts that bind them to our instructions; professional advisers and authorities where the law requires it;
-and a buyer of our business, under the same protections, if that ever happens.</p>''')}
+and a buyer of our business, under the same protections, if that ever happens.</p>
+<p>In the platform, your browser also fetches maps, place searches and public data directly from outside services,
+which then see your IP address and the area or place you look up; they are listed under
+<a href="/subprocessors.html#direct">services your browser contacts directly</a>.</p>''')}
 {sec(4, "Transfers outside the EU", '''<p>Some providers are in the United States or Switzerland. We rely on the European
 Commission's adequacy decisions (including the EU-US Data Privacy Framework where the provider is certified) or on the
 Standard Contractual Clauses, as listed per provider on the subprocessors page.</p>''')}
@@ -667,7 +722,7 @@ The platform at app.lumen8.ai uses only the cookies and browser storage it needs
 settings, and analytics only after consent.</p>''')}
 {sec(8, "Changes", f'''<p>We update this notice when our processing changes; the date at the top shows the current
 version. Material changes are announced to customers by email.</p>''')}
-""")
+""", updated=("18 December 2026", "2026-12-18"))
 
 PAGES["dpa.html"] = render(
     "dpa.html", "Data Processing Addendum — Lumen8", "Lumen8's commitments when it processes personal data on a "

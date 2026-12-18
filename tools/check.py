@@ -195,7 +195,10 @@ for p in PAGES + HELP:
             err(f"{p.relative_to(ROOT).as_posix()}: heading level skips h{a} -> h{b}")
             break
     v = visible(re.sub(r"(?s)<(pre|code)\b.*?</\1>", " ", s))
-    m = DATA_SOURCES.search(v)
+    # Legal disclosure exception (2026-12-18, ESS-LEG-02): /subprocessors.html must name every third party the
+    # visitor's browser contacts in the app, data providers included ("never name providers outside credits and
+    # legal pages"). Only that one page is exempt.
+    m = None if p.name == "subprocessors.html" else DATA_SOURCES.search(v)
     if m:
         err(f"{p.relative_to(ROOT).as_posix()}: names a data source in public copy: {m.group(0)}")
 # internal folders must never be published (adversarial review P0-1, 2026-12-10): unreviewed help drafts, reviewer

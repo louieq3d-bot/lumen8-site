@@ -10,7 +10,7 @@ Legal
 
 Every outside service that processes personal data for Lumen8, what it does, and where.
 
-Updated 10 December 2026
+Updated 18 December 2026
 
 The platform (app.lumen8.ai), the API (api.lumen8.ai), study files and their backups run on servers we operate ourselves in the Netherlands (EU); no hosting provider has access to them. The services below process personal data on our behalf. Transfers outside the EU and the United Kingdom rely on the European Commission's adequacy decisions (including the EU-US Data Privacy Framework where the provider is certified) or on the Standard Contractual Clauses.
 
@@ -26,3 +26,28 @@ The platform (app.lumen8.ai), the API (api.lumen8.ai), study files and their bac
 | OpenAI, L.L.C. | AI assistant and speech features inside the platform, when a user chooses to use them | United States | Prompts, context and audio the user sends to the assistant |
 
 Customers under our [data processing addendum](https://lumen8.ai/dpa.html) are told at least 30 days before we add or replace a subprocessor, and may object on reasonable data-protection grounds. To be told, write to [hello@lumen8.ai](mailto:hello@lumen8.ai).
+
+## Services your browser contacts directly in the platform
+
+When you use the platform at app.lumen8.ai, your browser also fetches maps, place searches and public data straight from the services below. We do not instruct them or pass them data ourselves; your browser contacts them when you open the platform or a feature that needs them. They receive the request from your browser and handle it under their own terms and privacy policies. Each request carries your IP address, your browser's user agent and the address app.lumen8.ai, plus what the table says. No Lumen8 account details are sent.
+
+| Service | Used for, and when | What your browser sends as well |
+|---|---|---|
+| jsDelivr (cdn.jsdelivr.net) | A script library for on-device AI features, loaded each time the platform opens | Nothing more |
+| Esri ArcGIS Online (server.arcgisonline.com) | Dark, light and satellite base maps and place labels, whenever a map is shown | Which map tiles are needed, so the area on screen |
+| OpenStreetMap (tile.openstreetmap.org) | Street map, when no MapTiler map is available | The area on screen |
+| OpenTopoMap (tile.opentopomap.org) | Terrain map, when you choose it | The area on screen |
+| CARTO (basemaps.cartocdn.com) | Fonts for map labels, whenever a map is shown | Nothing more |
+| Overpass API (overpass-api.de, overpass.kumi.systems, overpass.private.coffee) | OpenStreetMap data on power lines, roads, buildings and facilities near a site, when you open or analyse a site | The area around the site |
+| Nominatim, OpenStreetMap (nominatim.openstreetmap.org) | Finding a place by name, or naming a point on the map, when you search or pick a location | Your search text, or the point's coordinates |
+| Photon, komoot (photon.komoot.io) | Finding a place by name for the assistant, when you ask it about a place | Your search text |
+| Open-Meteo (api., archive-api. and marine-api.open-meteo.com) | Weather, climate, sea state and elevation for a site, when you open a feature that needs them | The site's coordinates |
+| NASA POWER (power.larc.nasa.gov) | Solar and climate data for a site, when a feature needs it | The site's coordinates |
+| PVGIS, European Commission JRC (re.jrc.ec.europa.eu) | Solar data for a site, only when our own server cannot fetch it for you | The site's coordinates |
+| USGS (earthquake.usgs.gov) | Recent earthquakes, in the monitoring and hazard views | For a site, its coordinates |
+| World Bank (api.worldbank.org) | Country indicators, in country and carbon-market views | The country code |
+| Frankfurter (api.frankfurter.dev) | Currency exchange rates, when prices are converted | Nothing more |
+| EOX (tiles.maps.eox.at) | Satellite imagery in the hydropower 3D view, when you open it | The area shown |
+| Copernicus DEM on Amazon S3 (copernicus-dem-30m.s3.amazonaws.com) | Terrain elevation, when a feature models terrain | Which elevation tiles are needed, so the area |
+| Source Cooperative (data.source.coop) | Field boundary data in the agriculture map layer, when you turn it on | The area on screen |
+| NLR, formerly NREL (developer.nlr.gov) | Solar data, only if you enter your own NLR API key in settings | Your NLR key and the site's coordinates |

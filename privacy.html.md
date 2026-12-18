@@ -10,7 +10,7 @@ Legal
 
 What personal data we hold, why, for how long, who helps us process it, and your rights.
 
-Updated 10 December 2026
+Updated 18 December 2026
 
 ## 1. Who is responsible
 
@@ -31,6 +31,8 @@ We do not sell personal data, use it for advertising profiles, or make decisions
 ## 3. Who receives it
 
 Only the providers listed on the [subprocessors](https://lumen8.ai/subprocessors.html) page, under contracts that bind them to our instructions; professional advisers and authorities where the law requires it; and a buyer of our business, under the same protections, if that ever happens.
+
+In the platform, your browser also fetches maps, place searches and public data directly from outside services, which then see your IP address and the area or place you look up; they are listed under [services your browser contacts directly](https://lumen8.ai/subprocessors.html#direct).
 
 ## 4. Transfers outside the EU
 

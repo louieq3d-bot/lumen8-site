@@ -11,6 +11,11 @@
   'use strict';
   const cv = document.querySelector('canvas[data-hero3d]');
   if (!cv || typeof THREE === 'undefined' || !window.Holo) return;
+  /* L8-SEO-05: reduced motion, data saver and low-end devices keep the still poster; the scene never starts
+     (js/lazy3d.js already skips this file there; this holds if it is ever loaded another way) */
+  const nav = navigator;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || (nav.connection && nav.connection.saveData) ||
+    (nav.deviceMemory && nav.deviceMemory <= 4) || (nav.hardwareConcurrency && nav.hardwareConcurrency <= 4)) return;
   const H = window.Holo, K = H.kit, M = H.mats, TX = H.tex, P = H.P;
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   /* built once the lettering face is loaded: the board and captions are drawn into canvases */
