@@ -111,6 +111,11 @@ def build() -> bytes:
         for f in p["faq"]:
             doc.add_paragraph().add_run(f.get("q", "")).bold = True
             _runs(doc.add_paragraph(), f.get("a", ""))
+    cited = [c for c in p.get("claims") or [] if str(c.get("source", "")).startswith("http")]
+    if cited:  # the same published sources the page lists under "Sources"
+        doc.add_heading("Sources", level=1)
+        for c in cited:
+            _runs(doc.add_paragraph(style="List Bullet"), f"{c['claim']} {c['source']}")
     raw = io.BytesIO()
     doc.save(raw)
     # byte-stable: same member order, fixed timestamps
