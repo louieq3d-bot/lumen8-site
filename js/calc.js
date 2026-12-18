@@ -54,6 +54,17 @@
     var inputs = form.querySelectorAll('input[type=number]');
     var pick = form.querySelector('select[data-pick]');
     var bench = box.querySelector('[data-bench]'), refs = bench ? JSON.parse(bench.getAttribute('data-bench')) : null;
+    var say = box.querySelector('[data-say]'), sayT = 0, first = true;
+    if (msg && !msg.id) msg.id = 'calc-msg-' + kind;
+    // Screen readers hear the headline result once typing pauses, not every output on every keystroke
+    function announce() {
+      if (!say || first) { first = false; return; }
+      clearTimeout(sayT);
+      sayT = setTimeout(function () {
+        var main = box.querySelector('.calc-main');
+        if (main) say.textContent = main.querySelector('dt').textContent + ': ' + main.querySelector('dd').textContent.replace(/\s+/g, ' ').trim();
+      }, 900);
+    }
 
     function run() {
       var v = {}, bad = [];
@@ -61,15 +72,24 @@
         var el = inputs[i], n = parseFloat(el.value), min = parseFloat(el.min);
         var ok = el.value.trim() !== '' && isFinite(n) && !(isFinite(min) && n < min);
         el.setAttribute('aria-invalid', ok ? 'false' : 'true');
-        if (!ok) bad.push(el.closest('label').querySelector('span').textContent);
+        var desc = (el.getAttribute('aria-describedby') || '').split(' ').filter(function (x) { return x && x !== msg.id; });
+        el.setAttribute('aria-describedby', (ok ? desc : desc.concat(msg.id)).join(' '));
+        if (!ok) {
+          var u = document.getElementById(el.id + '-u'), unit = u ? u.textContent : '';
+          unit = unit === 'number' ? '' : unit.charAt(0) === '%' ? '%' : unit;   // "enter 1 or more", "enter 0 % or more"
+          bad.push(el.closest('label').querySelector('span').textContent + ': ' + (isFinite(min) ? 'enter ' + fmt(min, (String(min).split('.')[1] || '').length) +
+            (unit ? ' ' + unit : '') + ' or more' : 'enter a number'));
+        }
         v[el.name] = n;
       }
       var outs = box.querySelectorAll('output[data-out]');
       if (bad.length) {
         for (var j = 0; j < outs.length; j++) outs[j].textContent = '–';
-        msg.textContent = 'Check: ' + bad.join(', ') + ' (a number of at least the minimum is needed).';
+        var m = 'Check ' + bad.join('; ') + '.';
+        if (msg.textContent !== m) msg.textContent = m;
         msg.hidden = false;
         if (bench) bench.hidden = true;
+        clearTimeout(sayT);
         return;
       }
       msg.hidden = true;
@@ -88,6 +108,7 @@
         bench.hidden = pc === null || !isFinite(pc);
         if (!bench.hidden) bench.textContent = benchPos(pc, refs);
       }
+      announce();
     }
 
     if (pick) {

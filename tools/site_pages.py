@@ -346,7 +346,7 @@ def shell(path: str, title: str, description: str, h1: str, lead: str, body: str
 </head>
 <body class="doc-page">
 {MARK}
-{P.CHROME_TOP}<main>
+{P.skip_link("en")}{P.CHROME_TOP}<main id="main">
 <section class="section tight doc">
   <div class="wrap">
     <nav class="doc-crumbs" aria-label="Breadcrumb">{nav}</nav>

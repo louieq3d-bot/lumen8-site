@@ -169,10 +169,11 @@ def body() -> str:
 <label class="calc-f" for="gap-cost"><span>Cost per connection</span><span class="calc-in"><input id="gap-cost" name="cost" type="number" inputmode="decimal" min="0" step="any" value="{cost}" required aria-describedby="gap-cost-u"><b id="gap-cost-u">USD per connection</b></span>
 <small>Default USD {fmt(cost)} is the result of the <a href="{COST_GUIDE}">mini-grid cost per connection calculator</a> with its illustrative default inputs. It is not a benchmark; use your own figure and its method.</small></label>
 </form>
-<dl class="calc-out" aria-live="polite">
+<dl class="calc-out">
 <div class="calc-o calc-main"><dt>Indicative investment</dt><dd><output data-out="investment">USD {fmt(s["investment"])}</output></dd></div>
 <div class="calc-o"><dt>Connections</dt><dd><output data-out="connections">{fmt(s["connections"])}</output> <span class="calc-u">households</span></dd></div>
 </dl>
+<p class="sr-only" data-say aria-live="polite"></p>
 <p class="calc-msg" role="status" hidden></p>
 <p class="calc-note">Screening estimate, not engineering design or a budget. Villages × households per village × cost per connection. It assumes one technology and one cost for every village; in practice some villages are cheaper to reach by grid extension, some by mini-grid and some by standalone systems, and remote logistics change the cost.</p>
 </section>

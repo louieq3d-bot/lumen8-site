@@ -34,6 +34,36 @@
     fail: form.dataset.msgFail || 'Sorry, that did not go through. Please email sales@lumen8.ai instead.' };
   function say(msg, ok) { status.textContent = msg; status.className = 'form-status ' + (ok ? 'ok' : 'err'); }
 
+  /* field errors (WCAG 3.3.1): each invalid field gets aria-invalid and its own message, tied by aria-describedby;
+     the status line says how many to fix and focus moves to the first. Messages: data-msg-required, -email, -fix. */
+  var idn = document.documentElement.lang === 'id';
+  var ERR = { required: form.dataset.msgRequired || (idn ? 'Wajib diisi.' : 'Required.'),
+    email: form.dataset.msgEmail || 'Enter an email address, like name@example.org.',
+    fix: form.dataset.msgFix || 'Fix the marked fields ({n}).' };
+  var fields = Array.prototype.filter.call(form.querySelectorAll('input,textarea,select'), function (el) {
+    return el.name && el.name !== 'website' && el.willValidate;
+  });
+  function mark(el) {
+    var id = (form.id || 'lead') + '-' + el.name + '-err', note = document.getElementById(id);
+    var blank = el.required && el.tagName !== 'SELECT' && !el.value.trim();   // spaces only count as empty
+    var bad = blank || !el.checkValidity();
+    var text = !bad ? '' : (blank || el.validity.valueMissing ? ERR.required : el.validity.typeMismatch ? ERR.email : el.validationMessage);
+    if (bad && !note) {
+      note = document.createElement('p'); note.id = id; note.className = 'field-err';
+      var label = el.closest('label') || el;
+      label.parentNode.insertBefore(note, label.nextSibling);
+    }
+    if (note) { note.textContent = text; note.hidden = !bad; }
+    var desc = (el.getAttribute('aria-describedby') || '').split(' ').filter(function (x) { return x && x !== id; });
+    if (bad) desc.push(id);
+    if (desc.length) el.setAttribute('aria-describedby', desc.join(' ')); else el.removeAttribute('aria-describedby');
+    if (bad) el.setAttribute('aria-invalid', 'true'); else el.removeAttribute('aria-invalid');
+    return !bad;
+  }
+  fields.forEach(function (el) {
+    el.addEventListener(el.tagName === 'SELECT' ? 'change' : 'input', function () { if (el.getAttribute('aria-invalid')) mark(el); });
+  });
+
   /* the ticket: fetched once, when the form appears; a failure only means the lead goes in the ordinary share */
   var ticket = null;
   try {
@@ -71,7 +101,8 @@
 
   form.addEventListener('submit', function (ev) {
     ev.preventDefault();
-    if (!form.reportValidity()) return;
+    var bad = fields.filter(function (el) { return !mark(el); });
+    if (bad.length) { say(ERR.fix.replace('{n}', bad.length), false); bad[0].focus(); return; }
     var data = { kind: form.dataset.kind || 'study' };
     new FormData(form).forEach(function (v, k) { data[k] = String(v).trim(); });
     if (data.website) { say(MSG.ok, true); form.reset(); return; } // honeypot

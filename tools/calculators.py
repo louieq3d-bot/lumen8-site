@@ -227,12 +227,14 @@ def render(pid: str) -> str:
     pos = ""
     if pid in BENCH:
         refs = bench_refs(pid)
-        pos = (f'<p class="calc-note calc-bench" aria-live="polite" data-bench="{html.escape(json.dumps(refs))}">'
+        pos = (f'<p class="calc-note calc-bench" data-bench="{html.escape(json.dumps(refs))}">'
                f'{html.escape(bench_position(res["per_conn"], refs))}</p>\n')
     return (f'<section class="calc" data-calc="{c["kind"]}" aria-labelledby="calc-h">\n'
             f'<h2 id="calc-h">{html.escape(c["title"])}</h2>\n'
             f'<form class="calc-form" id="calc-form-{pid}" novalidate>{"".join(rows)}</form>\n'
-            f'<dl class="calc-out" aria-live="polite">{"".join(outs)}</dl>\n{pos}'
+            f'<dl class="calc-out">{"".join(outs)}</dl>\n{pos}'
+            # one polite announcement of the headline result, debounced by js/calc.js (not seven outputs per keystroke)
+            f'<p class="sr-only" data-say aria-live="polite"></p>\n'
             f'<p class="calc-msg" role="status" hidden></p>\n'
             f'<p class="calc-note">{html.escape(NOTE)}</p>\n</section>' + bench_html(pid))
 

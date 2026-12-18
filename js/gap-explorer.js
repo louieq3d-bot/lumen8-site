@@ -63,6 +63,9 @@
       var key = outs[k].getAttribute('data-out');
       outs[k].textContent = (key === 'investment' ? 'USD ' : '') + fmt(r[key], 0);
     }
+    /* screen readers hear the headline once typing pauses, not both outputs on every keystroke */
+    var say = form.parentNode.querySelector('[data-say]');
+    if (say) { clearTimeout(runScreen.t); runScreen.t = setTimeout(function () { say.textContent = 'Indicative investment: USD ' + fmt(r.investment, 0); }, 900); }
   }
 
   function showProvince(d) {

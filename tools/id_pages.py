@@ -336,12 +336,14 @@ kerjanya.</p>
 <form class="lead-form" id="lead-form" data-kind="study" novalidate
   data-msg-ok="Terima kasih. Kami akan membalas dalam dua hari kerja."
   data-msg-sending="Mengirim…"
+  data-msg-required="Wajib diisi." data-msg-email="Masukkan alamat email, misalnya nama@contoh.org."
+  data-msg-fix="Perbaiki isian yang ditandai ({{n}})."
   data-msg-fail="Maaf, pesan tidak terkirim. Silakan kirim email ke sales@lumen8.ai.">
-  <label>Nama Anda<input name="name" autocomplete="name" required maxlength="120"></label>
-  <label>Email kantor<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
-  <label>Organisasi<input name="organisation" autocomplete="organization" required maxlength="160"></label>
+  <label><span>Nama Anda <span class="req">(wajib)</span></span><input name="name" autocomplete="name" required maxlength="120"></label>
+  <label><span>Email kantor <span class="req">(wajib)</span></span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+  <label><span>Organisasi <span class="req">(wajib)</span></span><input name="organisation" autocomplete="organization" required maxlength="160"></label>
   <label>Apa yang Anda butuhkan?<select name="need">{need_id}</select></label>
-  <label>Lokasi atau wilayah, dan keputusan yang perlu diambil<textarea name="message" rows="4" required maxlength="2000"></textarea></label>
+  <label><span>Lokasi atau wilayah, dan keputusan yang perlu diambil <span class="req">(wajib)</span></span><textarea name="message" rows="4" required maxlength="2000"></textarea></label>
   <label>Dari mana Anda mengenal kami?<select name="heard">{heard_id}</select></label>
   <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
   <p class="form-note">Data ini hanya kami pakai untuk menjawab Anda dan menyiapkan proposal; lihat
@@ -496,11 +498,13 @@ menjawab dari hello@lumen8.ai. Tahapan kerja sama dan cara penetapan harga dijel
 <form class="lead-form" id="request-key" data-kind="api" novalidate
   data-msg-ok="Terima kasih. Kami akan membalas dalam dua hari kerja."
   data-msg-sending="Mengirim…"
+  data-msg-required="Wajib diisi." data-msg-email="Masukkan alamat email, misalnya nama@contoh.org."
+  data-msg-fix="Perbaiki isian yang ditandai ({{n}})."
   data-msg-fail="Maaf, pesan tidak terkirim. Silakan kirim email ke hello@lumen8.ai.">
-  <label>Nama Anda<input name="name" autocomplete="name" required maxlength="120"></label>
-  <label>Email kantor<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
-  <label>Organisasi<input name="organisation" autocomplete="organization" required maxlength="160"></label>
-  <label>Apa yang ingin Anda bangun, dan kira-kira berapa lokasi<textarea name="message" rows="4" required maxlength="2000"></textarea></label>
+  <label><span>Nama Anda <span class="req">(wajib)</span></span><input name="name" autocomplete="name" required maxlength="120"></label>
+  <label><span>Email kantor <span class="req">(wajib)</span></span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+  <label><span>Organisasi <span class="req">(wajib)</span></span><input name="organisation" autocomplete="organization" required maxlength="160"></label>
+  <label><span>Apa yang ingin Anda bangun, dan kira-kira berapa lokasi <span class="req">(wajib)</span></span><textarea name="message" rows="4" required maxlength="2000"></textarea></label>
   <label>Dari mana Anda mengenal kami?<select name="heard">{heard_id}</select></label>
   <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
   <p class="form-note">Data ini hanya kami pakai untuk menjawab Anda; lihat

@@ -72,7 +72,7 @@ def shell(path, title, description, h1, lead, body, eyebrow, scripts=""):
 </head>
 <body class="doc-page">
 {MARK}
-{P.CHROME_TOP}<main>
+{P.skip_link("en")}{P.CHROME_TOP}<main id="main">
 <section class="section tight doc">
   <div class="wrap">
     <span class="eyebrow">{html.escape(eyebrow)}</span>

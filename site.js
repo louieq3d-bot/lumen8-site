@@ -73,7 +73,10 @@
       e.preventDefault();
       closeMobile();
       const goal = () => el.getBoundingClientRect().top + window.scrollY - 70;
-      window.scrollTo({ top: goal(), behavior: 'smooth' });
+      window.scrollTo({ top: goal(), behavior: reduce ? 'auto' : 'smooth' });
+      /* focus follows the jump (the skip link, "Request access"): otherwise the next Tab starts from the top again */
+      if (!el.matches('a[href],button,input,select,textarea,[tabindex]')) { el.setAttribute('tabindex', '-1'); el.setAttribute('data-jump', ''); }
+      el.focus({ preventScroll: true });
       /* sections far down are laid out only as they near the screen (content-visibility), so the first aim uses their
          estimated heights; once the scroll settles, finish on the real position */
       let fixed = false;
@@ -97,22 +100,41 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   afterPaint(onScroll); /* scrollHeight forces a layout: not before the first paint */
 
+  /* mobile menu: a modal overlay. While it is open the rest of the page is inert, Tab cycles between the burger and
+     the menu links, Escape closes it and focus goes back to the burger (WCAG 2.1.2, 2.4.3, 4.1.2). */
   const burger = document.querySelector('.burger');
   const mobile = document.querySelector('.mobile');
-  function closeMobile() {
-    if (!mobile) return;
-    mobile.classList.remove('open');
-    burger && burger.classList.remove('open');
-    document.body.classList.remove('no-scroll');
+  const outside = () => Array.from(document.body.children).filter((el) => el !== mobile && !el.contains(burger) && el.tagName !== 'SCRIPT');
+  function setMobile(open, refocus) {
+    if (!mobile || !burger || mobile.classList.contains('open') === open) return;
+    mobile.classList.toggle('open', open);
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
+    document.body.classList.toggle('no-scroll', open);
+    outside().forEach((el) => el.toggleAttribute('inert', open));
+    if (open) { const first = mobile.querySelector('a'); if (first) first.focus({ preventScroll: true }); }
+    else if (refocus) burger.focus();
   }
+  function closeMobile() { setMobile(false, false); }
   if (burger && mobile) {
-    burger.addEventListener('click', () => {
-      const open = !mobile.classList.contains('open');
-      mobile.classList.toggle('open', open);
-      burger.classList.toggle('open', open);
-      document.body.classList.toggle('no-scroll', open);
-    });
+    if (!mobile.id) mobile.id = 'mobile-menu';
+    burger.type = 'button';
+    burger.setAttribute('aria-controls', mobile.id);
+    burger.setAttribute('aria-expanded', 'false');
+    burger.addEventListener('click', () => setMobile(!mobile.classList.contains('open'), true));
     mobile.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeMobile));
+    document.addEventListener('keydown', (e) => {
+      if (!mobile.classList.contains('open')) return;
+      if (e.key === 'Escape') { e.preventDefault(); setMobile(false, true); return; }
+      if (e.key !== 'Tab') return;
+      const ring = [burger].concat(Array.from(mobile.querySelectorAll('a')));
+      const i = ring.indexOf(document.activeElement), last = ring.length - 1;
+      if (i < 0) { e.preventDefault(); ring[0].focus(); }
+      else if (!e.shiftKey && i === last) { e.preventDefault(); ring[0].focus(); }
+      else if (e.shiftKey && i === 0) { e.preventDefault(); ring[last].focus(); }
+    });
+    /* the burger is hidden on a wide screen: a menu left open by a rotate or resize must not leave the page inert */
+    window.addEventListener('resize', () => { if (mobile.classList.contains('open') && !burger.offsetParent) closeMobile(); }, { passive: true });
   }
 
   /* ---------- module dropdown on touch ---------- */
@@ -475,11 +497,30 @@
   if (tick) {
     const items = JSON.parse(tick.dataset.items || '[]');
     if (items.length) {
-      let k = 0; tick.innerHTML = items[0]; tick.setAttribute('aria-live', 'polite');
-      if (!reduce && items.length > 1) setInterval(() => {
-        tick.classList.add('swap');
-        setTimeout(() => { k = (k + 1) % items.length; tick.innerHTML = items[k]; tick.classList.remove('swap'); }, 220);
-      }, 3800);
+      let k = 0; tick.innerHTML = items[0];
+      /* no live region: a fact every 3.8 s would talk over the page. It pauses while hovered or focused, and the
+         button stops it for good (WCAG 2.2.2). Reduced motion: the first fact only, no rotation, no button. */
+      if (!reduce && items.length > 1) {
+        const box = tick.closest('.ticker');
+        const btn = document.createElement('button');
+        btn.type = 'button'; btn.className = 'tick-pause';
+        btn.setAttribute('aria-pressed', 'false'); btn.setAttribute('aria-label', 'Pause the facts'); btn.title = 'Pause the facts';
+        btn.innerHTML = '<svg viewBox="0 0 16 16" aria-hidden="true"><path class="i-pause" d="M5 3.5h2v9H5zM9 3.5h2v9H9z"/><path class="i-play" d="M5 3.2v9.6L12.8 8z"/></svg>';
+        box.appendChild(btn);
+        let held = false, hover = false, focus = false;
+        btn.addEventListener('click', () => {
+          held = !held; btn.setAttribute('aria-pressed', String(held));
+        });
+        box.addEventListener('mouseenter', () => { hover = true; });
+        box.addEventListener('mouseleave', () => { hover = false; });
+        box.addEventListener('focusin', () => { focus = true; });
+        box.addEventListener('focusout', () => { focus = false; });
+        setInterval(() => {
+          if (held || hover || focus || document.hidden) return;
+          tick.classList.add('swap');
+          setTimeout(() => { k = (k + 1) % items.length; tick.innerHTML = items[k]; tick.classList.remove('swap'); }, 220);
+        }, 3800);
+      }
     }
   }
 })();
